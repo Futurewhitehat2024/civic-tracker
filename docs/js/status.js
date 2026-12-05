@@ -4,6 +4,10 @@
 
   function render(data) {
     var items = data && Array.isArray(data.items) ? data.items : [];
+    var hidden = { "house-ptr": true, "senate-efd": true };
+    items = items.filter(function (item) {
+      return !hidden[item && item.id];
+    });
     meta.textContent = data && data.updated
       ? "Updated " + Civic.formatWhen(data.updated)
       : "Not yet updated.";
