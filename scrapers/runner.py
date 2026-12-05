@@ -23,6 +23,9 @@ from scrapers.sources.senate_efd import run_senate_efd
 from scrapers.sources.senate_votes import SOURCE_ID as SENATE_ID
 from scrapers.sources.senate_votes import SOURCE_NAME as SENATE_NAME
 from scrapers.sources.senate_votes import run_senate_votes
+from scrapers.sources.treasury import SOURCE_ID as TREASURY_ID
+from scrapers.sources.treasury import SOURCE_NAME as TREASURY_NAME
+from scrapers.sources.treasury import run_treasury
 
 log = logging.getLogger(__name__)
 
@@ -33,10 +36,12 @@ SOURCES: list[tuple[str, str, object]] = [
     (BILLS_ID, BILLS_NAME, run_congress_bills),
     (PTR_ID, PTR_NAME, run_house_ptr),
     (EFD_ID, EFD_NAME, run_senate_efd),
+    (TREASURY_ID, TREASURY_NAME, run_treasury),
 ]
 
 FEDERAL_IDS = [REGISTER_ID, HOUSE_ID, SENATE_ID, BILLS_ID]
 TRADE_IDS = [PTR_ID, EFD_ID]
+MONEY_IDS = [TREASURY_ID]
 
 
 def parse_sources(raw: str | None) -> list[str]:
@@ -48,6 +53,8 @@ def parse_sources(raw: str | None) -> list[str]:
         return list(FEDERAL_IDS)
     if text == "trades":
         return list(TRADE_IDS)
+    if text == "money":
+        return list(MONEY_IDS)
     selected: list[str] = []
     for part in text.split(","):
         name = part.strip().lower()
@@ -58,8 +65,13 @@ def parse_sources(raw: str | None) -> list[str]:
                 if source_id not in selected:
                     selected.append(source_id)
             continue
+        if name == "money":
+            for source_id in MONEY_IDS:
+                if source_id not in selected:
+                    selected.append(source_id)
+            continue
         if name not in known:
-            known_list = ", ".join(sorted(known | {"all", "federal", "trades"}))
+            known_list = ", ".join(sorted(known | {"all", "federal", "trades", "money"}))
             raise SystemExit(f"Unknown source {name!r}. Choose from: {known_list}")
         if name not in selected:
             selected.append(name)

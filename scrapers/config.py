@@ -20,6 +20,7 @@ BLOCKED_HOSTS = frozenset({"efdsearch.senate.gov"})
 # 5,000/hour. These pauses stay far under that and match a 1/second clerk pace.
 HOST_INTERVAL_SECONDS = {
     "api.congress.gov": 0.8,
+    "api.fiscaldata.treasury.gov": 0.5,
     "www.federalregister.gov": 1.0,
     "clerk.house.gov": 1.0,
     "www.senate.gov": 1.0,

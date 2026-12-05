@@ -14,6 +14,7 @@ def test_feed_timestamp_alone_is_not_a_commit() -> None:
     after = {"updated": "2026-11-17T23:40:03-05:00", "items": [{"id": "fr-1"}]}
     assert should_commit([("docs/data/federal.json", before, after)]) is False
     assert should_commit([("docs/data/federal-notices.json", before, after)]) is False
+    assert should_commit([("docs/data/spending.json", before, after)]) is False
 
 
 def test_new_or_changed_record_is_a_commit() -> None:
@@ -22,6 +23,7 @@ def test_new_or_changed_record_is_a_commit() -> None:
     edited = {"updated": "b", "items": [{"id": "fr-1", "title": "New"}]}
     assert should_commit([("docs/data/federal.json", before, added)]) is True
     assert should_commit([("docs/data/federal.json", before, edited)]) is True
+    assert should_commit([("docs/data/spending.json", before, added)]) is True
 
 
 def test_status_rows_alone_are_not_a_commit() -> None:

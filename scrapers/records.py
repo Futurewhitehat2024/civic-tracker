@@ -1,0 +1,144 @@
+"""Validate and publish money and regulator records."""
+
+import re
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+from urllib.parse import urlsplit
+
+from scrapers.config import DATA_DIR
+from scrapers.store import quarantine, upsert_items
+
+_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_MONEY = re.compile(r"^-?\d+\.\d{2}$")
+_YEAR = re.compile(r"^\d{4}$")
+
+KINDS = frozenset({"debt", "treasury-month", "reconciliation"})
+CHECKS = frozenset(
+    {
+        "debt-components",
+        "month-identity",
+        "year-to-date",
+        "year-to-date-receipts",
+        "year-to-date-deficit",
+    }
+)
+
+
+def feed_path(ctx, name: str) -> Path:
+    base = ctx.data_dir if getattr(ctx, "data_dir", None) is not None else DATA_DIR
+    return Path(base) / name
+
+
+def publish_records(
+    ctx,
+    source_id: str,
+    items: list[dict],
+    path: Path,
+    *,
+    date_key: str = "date",
+    replace_prefix: str | None = None,
+) -> tuple[int, list[str]]:
+    good: list[dict] = []
+    for item in items:
+        try:
+            good.append(validate_record(item))
+        except ValueError as exc:
+            record_id = str(item.get("id") or "record")
+            quarantine(ctx.state_dir, source_id, record_id, item, str(exc))
+    if good:
+        upsert_items(
+            path,
+            good,
+            updated=ctx.now,
+            date_key=date_key,
+            replace_prefix=replace_prefix,
+        )
+    errors: list[str] = []
+    if len(good) != len(items):
+        failed = len(items) - len(good)
+        errors.append(f"{failed} {source_id} records failed validation and were quarantined.")
+    return len(good), errors
+
+
+def validate_record(item: dict) -> dict:
+    kind = _required(item, "kind")
+    if kind not in KINDS:
+        raise ValueError(f"kind {kind!r} is not a money feed kind")
+    record = {
+        "id": _required(item, "id"),
+        "kind": kind,
+        "title": _required(item, "title"),
+        "date": _date(item.get("date"), "date"),
+        "url": _url(item.get("url")),
+        "source": _required(item, "source"),
+        "asOf": _date(item.get("asOf"), "asOf"),
+    }
+    summary = item.get("summary")
+    if isinstance(summary, str) and summary.strip():
+        record["summary"] = summary.strip()
+    if kind == "debt":
+        record["amount"] = _money(item.get("amount"), "amount")
+        unit = _required(item, "unit")
+        if unit != "USD":
+            raise ValueError("debt unit must be USD")
+        record["unit"] = unit
+    elif kind == "treasury-month":
+        record["fiscalYear"] = _year(item.get("fiscalYear"))
+        record["receipts"] = _money(item.get("receipts"), "receipts")
+        record["outlays"] = _money(item.get("outlays"), "outlays")
+        record["deficit"] = _money(item.get("deficit"), "deficit")
+    elif kind == "reconciliation":
+        check = _required(item, "check")
+        if check not in CHECKS:
+            raise ValueError(f"check {check!r} is not a reconciliation check")
+        matched = item.get("matched")
+        if not isinstance(matched, bool):
+            raise ValueError("matched must be true or false")
+        record["check"] = check
+        record["matched"] = matched
+        record["expected"] = _money(item.get("expected"), "expected")
+        record["actual"] = _money(item.get("actual"), "actual")
+        record["difference"] = _money(item.get("difference"), "difference")
+        if item.get("fiscalYear"):
+            record["fiscalYear"] = _year(item.get("fiscalYear"))
+    else:
+        raise ValueError(f"kind {kind!r} is not a money feed kind")
+    return record
+
+
+def _required(item: dict, field: str) -> str:
+    value = item.get(field)
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError(f"{field} is required")
+    return value.strip()
+
+
+def _date(value: object, field: str) -> str:
+    if not isinstance(value, str) or not _DATE.match(value):
+        raise ValueError(f"{field} must be YYYY-MM-DD")
+    return value
+
+
+def _year(value: object) -> str:
+    if not isinstance(value, str) or not _YEAR.match(value):
+        raise ValueError("fiscalYear must be a four-digit year")
+    return value
+
+
+def _money(value: object, field: str) -> str:
+    if not isinstance(value, str) or not _MONEY.match(value):
+        raise ValueError(f"{field} must be a dollar amount with cents")
+    try:
+        Decimal(value)
+    except InvalidOperation as exc:
+        raise ValueError(f"{field} must be a dollar amount with cents") from exc
+    return value
+
+
+def _url(value: object) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("url is required")
+    parts = urlsplit(value.strip())
+    if parts.scheme not in {"http", "https"} or not parts.netloc:
+        raise ValueError("url must be an http or https link")
+    return value.strip()

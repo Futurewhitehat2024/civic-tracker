@@ -65,6 +65,7 @@ def main(argv: list[str] | None = None) -> int:
             cli_end=cli_end,
             today=today_et(),
             now=now_iso(),
+            data_dir=DATA_DIR,
         )
         run_sources(ctx, source_ids)
     return 0

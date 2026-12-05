@@ -17,6 +17,7 @@ class RunContext:
     cli_end: date | None
     today: date
     now: str
+    data_dir: Path | None = None
 
 
 @dataclass

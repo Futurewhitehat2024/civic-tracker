@@ -14,6 +14,12 @@ FEED_PATHS = frozenset(
     {
         "docs/data/federal.json",
         "docs/data/federal-notices.json",
+        "docs/data/spending.json",
+        "docs/data/awards.json",
+        "docs/data/rates.json",
+        "docs/data/enforcement.json",
+        "docs/data/complaints.json",
+        "docs/data/consumer-law.json",
     }
 )
 STATUS_PATH = "docs/data/status.json"
