@@ -67,6 +67,26 @@ class StreetIndex:
         return unpack_index(Path(path).read_bytes())
 
 
+# Longer phrases first so "Fort Myers Beach" is not read as "Fort Myers".
+_CITY_COUNTY = (
+    ("FORT MYERS BEACH", "12071"),
+    ("NORTH FORT MYERS", "12071"),
+    ("CAPE CORAL", "12071"),
+    ("BONITA SPRINGS", "12071"),
+    ("LEHIGH ACRES", "12071"),
+    ("MARCO ISLAND", "12021"),
+    ("EVERGLADES CITY", "12021"),
+    ("AVE MARIA", "12021"),
+    ("GOLDEN GATE", "12021"),
+    ("FORT MYERS", "12071"),
+    ("NAPLES", "12021"),
+    ("IMMOKALEE", "12021"),
+    ("SANIBEL", "12071"),
+    ("ESTERO", "12071"),
+    ("BOKEELIA", "12071"),
+)
+
+
 def geocode(index: StreetIndex, address: str) -> StreetHit | None:
     parsed = normalize_address(address)
     if parsed.house_number is None or not parsed.street:
@@ -166,40 +186,74 @@ def _lookup(
     tokens = street.split()
     if tokens and tokens[-1] == "FL":
         tokens = tokens[:-1]
-    ranges: list[StreetRange] | None = None
     for length in range(len(tokens), 0, -1):
-        found = index.by_name.get(" ".join(tokens[:length]))
-        if found:
-            ranges = found
-            break
-    if not ranges:
+        prefix = " ".join(tokens[:length])
+        ranges = [
+            item
+            for name in _street_names(index, prefix)
+            for item in index.by_name[name]
+            if _contains(item, house)
+        ]
+        if not ranges:
+            continue
+        chosen = _choose(ranges, zip_code, _city_fips(tokens[length:]))
+        if chosen is None:
+            return None
+        latitude, longitude = _interpolate(chosen, house)
+        return StreetHit(
+            county_fips=chosen.county_fips,
+            latitude=latitude,
+            longitude=longitude,
+            house_number=house,
+            street=chosen.name,
+            zip_code=chosen.zip_code,
+        )
+    return None
+
+
+def _street_names(index: StreetIndex, prefix: str) -> list[str]:
+    """Exact street name, plus the same name with one extra direction token."""
+    names: list[str] = []
+    if prefix in index.by_name:
+        names.append(prefix)
+    extension = prefix + " "
+    for name in index.by_name:
+        if name.startswith(extension) and " " not in name[len(extension) :]:
+            names.append(name)
+    return names
+
+
+def _contains(item: StreetRange, house: int) -> bool:
+    low = min(item.start, item.end)
+    high = max(item.start, item.end)
+    return low <= house <= high and _parity_ok(item.parity, house)
+
+
+def _city_fips(tokens: list[str]) -> str | None:
+    for phrase, fips in _CITY_COUNTY:
+        parts = phrase.split()
+        width = len(parts)
+        for start in range(0, len(tokens) - width + 1):
+            if tokens[start : start + width] == parts:
+                return fips
+    return None
+
+
+def _choose(ranges: list[StreetRange], zip_code: str, city_fips: str | None) -> StreetRange | None:
+    viable = list(ranges)
+    if city_fips:
+        in_city = [item for item in viable if item.county_fips == city_fips]
+        if not in_city:
+            return None
+        viable = in_city
+    if zip_code:
+        in_zip = [item for item in viable if item.zip_code == zip_code]
+        if in_zip:
+            viable = in_zip
+    counties = {item.county_fips for item in viable}
+    if len(counties) != 1:
         return None
-    best: StreetRange | None = None
-    best_key: tuple[int, int, int, str] | None = None
-    for item in ranges:
-        low = min(item.start, item.end)
-        high = max(item.start, item.end)
-        if house < low or house > high:
-            continue
-        if not _parity_ok(item.parity, house):
-            continue
-        if zip_code and item.zip_code and item.zip_code != zip_code:
-            continue
-        key = (high - low, item.start, item.end, item.county_fips)
-        if best_key is None or key < best_key:
-            best_key = key
-            best = item
-    if best is None:
-        return None
-    latitude, longitude = _interpolate(best, house)
-    return StreetHit(
-        county_fips=best.county_fips,
-        latitude=latitude,
-        longitude=longitude,
-        house_number=house,
-        street=best.name,
-        zip_code=best.zip_code,
-    )
+    return min(viable, key=lambda item: (abs(item.end - item.start), item.start, item.end))
 
 
 def _parity_ok(parity: str, house: int) -> bool:

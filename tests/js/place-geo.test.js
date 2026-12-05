@@ -26,7 +26,7 @@ if (rows.length !== 20) {
 }
 
 rows.forEach(function (row) {
-  const hit = geo.geocode(index, row.matched);
+  const hit = geo.geocode(index, row.input);
   if (!hit) {
     throw new Error("no match for " + row.matched);
   }
@@ -38,6 +38,14 @@ rows.forEach(function (row) {
     throw new Error(row.matched + " is " + distance.toFixed(0) + " m off");
   }
 });
+
+if (geo.geocode(index, "101 1st Street") !== null) {
+  throw new Error("a shared street with no ZIP guessed a county");
+}
+const naples = geo.geocode(index, "101 1st Street, Naples");
+if (naples && naples.countyFips !== "12021") {
+  throw new Error("Naples was placed in " + naples.countyFips);
+}
 
 const outside = geo.geocode(index, "1600 Pennsylvania Avenue NW, Washington, DC 20500");
 if (outside !== null) {
