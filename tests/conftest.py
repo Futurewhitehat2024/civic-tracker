@@ -14,7 +14,7 @@ if _loaded is not None and not hasattr(_loaded, "__path__"):
     sys.modules["stdlib_platform"] = _loaded
     del sys.modules["platform"]
 
-import platform as _govwatcher_platform  # noqa: E402
+import platform as _site_platform  # noqa: E402
 
-if not callable(getattr(_govwatcher_platform, "python_version", None)):
+if not callable(getattr(_site_platform, "python_version", None)):
     raise RuntimeError("platform package did not keep the stdlib API")

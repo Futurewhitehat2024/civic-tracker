@@ -74,7 +74,8 @@ class LocalAuthProvider:
         account_id = store["accounts_by_index"].get(self._cipher.blind_index(normalized))
         record = store["accounts"].get(account_id) if account_id else None
         stored_hash = record["password_hash"] if record else self._dummy_hash
-        if record is None or not verify_password(password, stored_hash):
+        password_ok = verify_password(password, stored_hash)
+        if record is None or not password_ok:
             raise AuthenticationError(_AUTH_FAILURE)
         session = self._issue_session(store, record["id"], _band(record["age_band"]), now)
         self._save(store)
@@ -108,7 +109,9 @@ class LocalAuthProvider:
         require_aware(now)
         store = self._load()
         record = store["accounts"].get(account_id)
-        if record is None or not verify_password(current_password, record["password_hash"]):
+        stored_hash = record["password_hash"] if record else self._dummy_hash
+        password_ok = verify_password(current_password, stored_hash)
+        if record is None or not password_ok:
             raise AuthenticationError(_AUTH_FAILURE)
         email = self._cipher.decrypt(record["email_ciphertext"])
         validate_password(new_password, email)
