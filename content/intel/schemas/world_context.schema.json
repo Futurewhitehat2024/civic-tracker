@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "World-context cards",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "cards"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "brief_id", "as_of", "title", "label", "body", "disclaimer"],
+        "properties": {
+          "id": { "type": "string" },
+          "brief_id": { "type": "string" },
+          "as_of": { "type": "string" },
+          "title": { "type": "string" },
+          "label": { "const": "context" },
+          "body": { "type": "string" },
+          "disclaimer": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

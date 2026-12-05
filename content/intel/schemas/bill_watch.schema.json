@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Named-bill odds and floor flags",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "as_of", "close_vote_rule", "bills", "close_votes", "cloture_votes"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "as_of": { "type": ["string", "null"] },
+    "close_vote_rule": { "type": "string", "minLength": 1 },
+    "bills": { "type": "array", "items": { "type": "object" } },
+    "close_votes": { "type": "array", "items": { "type": "object" } },
+    "cloture_votes": { "type": "array", "items": { "type": "object" } }
+  }
+}

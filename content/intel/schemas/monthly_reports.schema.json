@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Monthly sourced reports",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "reports"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "as_of", "body", "label"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "as_of": { "type": "string" },
+          "body": { "type": "string" },
+          "label": { "const": "summary" }
+        }
+      }
+    }
+  }
+}
