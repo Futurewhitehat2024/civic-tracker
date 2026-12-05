@@ -1,6 +1,6 @@
 # Civic Tracker
 
-Nonpartisan static site for federal government actions and congressional stock trades, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles.
+Nonpartisan static site for federal government actions, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles.
 
 The site is plain HTML, CSS, and vanilla JavaScript. There is no framework and no build step. GitHub Pages should serve the **`/docs`** folder on the `main` branch. The repository root is not the site root.
 
@@ -10,18 +10,16 @@ The site is plain HTML, CSS, and vanilla JavaScript. There is no framework and n
 | --- | --- |
 | `docs/index.html` | Home: short intro and links to the feeds |
 | `docs/federal.html` | Federal actions (bills, votes, executive orders, Federal Register), with search and type filters |
-| `docs/trades.html` | STOCK Act periodic transaction reports, with member, chamber, party, and date filters |
 | `docs/status.html` | Per-scraper last run, records collected, and errors |
 | `docs/about.html` | Nonpartisan statement, official-sources note, methodology placeholder, AI and data disclaimer |
 
-Shared files: `docs/css/site.css`, `docs/js/config.js` (display name), `docs/js/common.js` (branding, fetch, empty state). Each feed has its own script: `federal.js`, `trades.js`, `status.js`.
+Shared files: `docs/css/site.css`, `docs/js/config.js` (display name), `docs/js/common.js` (branding, fetch, empty state). Each feed has its own script: `federal.js`, `status.js`.
 
 ## Data
 
 The pages do not embed records. They fetch:
 
 - `docs/data/federal.json`
-- `docs/data/trades.json`
 - `docs/data/status.json`
 
 Package support files written by the same run:
@@ -31,7 +29,7 @@ Package support files written by the same run:
 - `docs/data/counties.json` — Collier and Lee meeting records when those sources are run
 - `docs/data/manifest.json` and `docs/data/v1/` — versioned JSON and CSV exports (schema 1.1.0)
 
-`trades.json` is not included in the package exports. `--sources counties` runs the Collier and Lee CivicClerk stubs; they are not part of `all` yet. `--finalize-only` enriches stored federal feeds and rewrites the package files without fetching new source records.
+`--sources counties` runs the Collier and Lee CivicClerk stubs; they are not part of `all` yet. `--finalize-only` enriches stored federal feeds and rewrites the package files without fetching new source records.
 
 Those files are committed empty and valid:
 
@@ -58,7 +56,7 @@ python3 -m venv .venv
 
 Congress.gov bills run only when `DATA_GOV_API_KEY` is set in the environment. The value is not printed and is not written into the JSON. If it is missing, `docs/data/status.json` says the source was skipped.
 
-House electronic transaction reports are parsed from the PDF text. Scanned PDFs stay link-only. Senate rows link to the eFD search and do not download filings. See [`docs/SENATE-EFD.md`](docs/SENATE-EFD.md).
+House periodic transaction reports and Senate eFD link rows are still collected by the scrapers. Their output is written to `state/trades.json`, which is not committed and is not published under `docs/`. See [`SENATE-EFD.md`](SENATE-EFD.md).
 
 Requests identify themselves as `CivicTracker-bot/1.0` and pause between calls to the same host. The client refuses `efdsearch.senate.gov`.
 
