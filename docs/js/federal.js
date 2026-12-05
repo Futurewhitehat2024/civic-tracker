@@ -125,6 +125,34 @@
         article.appendChild(tally);
       }
 
+      var facts = [];
+      if (Array.isArray(item.agencies) && item.agencies.length) {
+        facts.push(item.agencies.join(", "));
+      }
+      if (item.commentsCloseOn) {
+        facts.push("Comments close " + item.commentsCloseOn);
+      }
+      if (item.effectiveOn) {
+        facts.push("Effective " + item.effectiveOn);
+      }
+      if (facts.length) {
+        var factLine = document.createElement("p");
+        factLine.className = "meta";
+        factLine.textContent = facts.join(" · ");
+        article.appendChild(factLine);
+      }
+      var regs = Civic.safeUrl(item.regulationsGovUrl);
+      if (regs) {
+        var regsLine = document.createElement("p");
+        var regsLink = document.createElement("a");
+        regsLink.href = regs;
+        regsLink.target = "_blank";
+        regsLink.rel = "noopener noreferrer";
+        regsLink.textContent = "Regulations.gov";
+        regsLine.appendChild(regsLink);
+        article.appendChild(regsLine);
+      }
+
       if (item.summary) {
         var summary = document.createElement("p");
         summary.textContent = item.summary;
