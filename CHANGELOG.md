@@ -6,3 +6,4 @@
 - Contract and grant awards can be filtered by organization, agency, or industry, using USAspending totals. Individual recipients are not listed.
 - A followed bill, agency, or keyword can be matched to an official change, with a plain-English line quoting what changed. The public pages are unchanged.
 - Daily and weekly digests can list those changes. Forecast lines stay off, and no score or track record is published.
+- Text alerts, once a provider exists, stay within 8 a.m. to 8 p.m. Eastern and local time and stop after three a day. Signup requires an 18+ confirmation. No messages are sent.
