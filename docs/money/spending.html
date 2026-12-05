@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federal spending</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="money.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="wide" data-page-title="Federal spending" data-flag="money.spending" data-feed="../data/spending.json">
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="index.html">Money</a>
+      <a href="spending.html" aria-current="page">Spending</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <noscript><p class="empty">JavaScript is required to load Treasury figures.</p></noscript>
+    <div id="dashboard">
+      <h1>Federal spending</h1>
+      <p class="lead">Receipts, outlays, and the deficit or surplus from the Monthly Treasury Statement, and debt outstanding from Debt to the Penny. Each check compares a total Treasury published with the sum of the components on that same statement.</p>
+      <p class="note">Source: U.S. Department of the Treasury, Fiscal Data. A negative deficit is a surplus. Information only. It may be delayed or wrong. Verify at the source. Not advice.</p>
+      <p id="updated" class="note"></p>
+      <form id="filters" class="filters">
+        <label>
+          Fiscal year
+          <select id="year" name="year">
+            <option value="">All years on this statement</option>
+          </select>
+        </label>
+      </form>
+      <h2>Checks against Treasury totals</h2>
+      <div id="checks" aria-live="polite"></div>
+      <h2>Debt to the Penny</h2>
+      <div id="debt"></div>
+      <h2>Monthly Treasury Statement</h2>
+      <div id="months" class="table-scroll"></div>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p><span data-site-name></span> is an information service. It is not legal, financial, or investment advice. Figures come from government sources and may be delayed, incomplete, or wrong. Verify with the official source. Not affiliated with or endorsed by any government agency.</p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/flags.js"></script>
+  <script src="feed.js"></script>
+</body>
+</html>

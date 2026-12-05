@@ -61,6 +61,18 @@ jobs:
           if [ -f docs/data/federal-notices.json ]; then
             git add docs/data/federal-notices.json
           fi
+          for path in \
+            docs/data/spending.json \
+            docs/data/awards.json \
+            docs/data/rates.json \
+            docs/data/enforcement.json \
+            docs/data/complaints.json \
+            docs/data/consumer-law.json
+          do
+            if [ -f "$path" ]; then
+              git add "$path"
+            fi
+          done
           if python -m scrapers.commit_gate; then
             git commit -m "Update scraped federal records"
             git push

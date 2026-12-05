@@ -55,6 +55,28 @@ Example item (not committed as data):
 }
 ```
 
+## `spending.json`
+
+Treasury Fiscal Data figures. The same envelope (`updated`, `items`) as the other feeds.
+
+| Field | Required | Type | Notes |
+| --- | --- | --- | --- |
+| `id` | yes | string | Stable id, unique within the file. Treasury rows use the `treasury-` prefix. |
+| `kind` | yes | string | `debt`, `treasury-month`, or `reconciliation`. |
+| `title` | yes | string | Row label. |
+| `date` | yes | string | Statement or record date, `YYYY-MM-DD`. |
+| `url` | yes | string | Official dataset page. |
+| `source` | yes | string | `Treasury Fiscal Data`. |
+| `asOf` | yes | string | Date the source row was current. |
+| `amount` | debt | string | Dollars with cents. |
+| `unit` | debt | string | `USD`. |
+| `fiscalYear` | month, some checks | string | Four-digit fiscal year. |
+| `receipts`, `outlays`, `deficit` | month | string | Dollars with cents. A negative deficit is a surplus. |
+| `check` | reconciliation | string | `debt-components`, `month-identity`, `year-to-date`, `year-to-date-receipts`, or `year-to-date-deficit`. |
+| `matched` | reconciliation | boolean | True when the components are within one dollar of the published total. |
+| `expected`, `actual`, `difference` | reconciliation | string | Dollars with cents. Difference is components minus the published total. |
+| `summary` | no | string | What the row is comparing. |
+
 ## `status.json`
 
 One item per scraper.

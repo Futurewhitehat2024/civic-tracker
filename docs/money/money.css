@@ -1,0 +1,21 @@
+body.wide .wrap {
+  max-width: 72rem;
+}
+
+.money-table th.num,
+.money-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.checks {
+  list-style: none;
+  padding: 0;
+}
+
+.checks li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+}
