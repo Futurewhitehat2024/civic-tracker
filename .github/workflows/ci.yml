@@ -18,3 +18,23 @@ jobs:
         run: ruff check scrapers tests platform
       - name: Test
         run: pytest
+
+  rls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Postgres
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y postgresql postgresql-contrib
+          mapfile -t pkgs < <(apt-cache search --names-only '^postgresql-[0-9]+-pgtap$' | awk '{print $1}')
+          sudo apt-get install -y "${pkgs[0]}"
+          sudo pg_ctlcluster "$(pg_lsclusters --no-header | awk 'NR==1 {print $1}')" main start
+          sudo -u postgres createuser --superuser "$USER"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt -r requirements-dev.txt
+      - name: Policy tests
+        run: REQUIRE_RLS=1 pytest tests/platform/test_rls.py
