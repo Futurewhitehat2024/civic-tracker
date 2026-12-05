@@ -1,0 +1,94 @@
+(function () {
+  var list = document.querySelector("#feed");
+  var meta = document.querySelector("#updated");
+
+  function cell(text) {
+    var item = document.createElement("td");
+    item.textContent = text;
+    return item;
+  }
+
+  function render(data) {
+    var sources = data && Array.isArray(data.sources) ? data.sources : [];
+    meta.textContent = data && data.updated
+      ? "As of " + Civic.formatWhen(data.updated) + "."
+      : "Not yet updated.";
+    if (sources.length === 0) {
+      Civic.showMessage(list, "No sources are listed.");
+      return;
+    }
+
+    var table = document.createElement("table");
+    var caption = document.createElement("caption");
+    caption.textContent = "Official sources and freshness";
+    caption.className = "note";
+    table.appendChild(caption);
+
+    var head = document.createElement("thead");
+    var headRow = document.createElement("tr");
+    ["Source", "Last run", "Latest record", "Records", "Status", "Terms"].forEach(function (label) {
+      var column = document.createElement("th");
+      column.scope = "col";
+      column.textContent = label;
+      headRow.appendChild(column);
+    });
+    head.appendChild(headRow);
+    table.appendChild(head);
+
+    var body = document.createElement("tbody");
+    sources.forEach(function (source) {
+      var row = document.createElement("tr");
+      var name = document.createElement("td");
+      var title = document.createElement("span");
+      title.textContent = source.name || source.id || "Unnamed source";
+      name.appendChild(title);
+      if (source.attribution) {
+        var credit = document.createElement("div");
+        credit.className = "note";
+        credit.textContent = source.attribution;
+        name.appendChild(credit);
+      }
+      var status = document.createElement("td");
+      if (source.enabled === false) {
+        status.textContent = "Turned off.";
+      } else if (source.stale) {
+        status.textContent = source.alarm || "Stale.";
+      } else {
+        status.textContent = "Current.";
+      }
+      var terms = document.createElement("td");
+      var termsUrl = Civic.safeUrl(source.termsUrl);
+      if (termsUrl) {
+        var link = document.createElement("a");
+        link.href = termsUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Terms for " + (source.name || "this source");
+        terms.appendChild(link);
+      } else {
+        terms.textContent = "—";
+      }
+      row.append(
+        name,
+        cell(source.lastRun ? Civic.formatWhen(source.lastRun) : "Never"),
+        cell(source.latestRecordDate || "—"),
+        cell(typeof source.recordCount === "number" ? String(source.recordCount) : "—"),
+        status,
+        terms
+      );
+      body.appendChild(row);
+    });
+    table.appendChild(body);
+    var scroller = document.createElement("div");
+    scroller.className = "table-scroll";
+    scroller.appendChild(table);
+    list.replaceChildren(scroller);
+  }
+
+  Civic.loadFeed("data/coverage.json")
+    .then(render)
+    .catch(function () {
+      meta.textContent = "";
+      Civic.showMessage(list, "Could not load coverage data.");
+    });
+})();

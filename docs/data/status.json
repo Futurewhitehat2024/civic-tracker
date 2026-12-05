@@ -1,33 +1,53 @@
 {
-  "updated": "2026-12-04T16:36:24-05:00",
+  "updated": "2026-12-05T08:48:50-05:00",
   "items": [
     {
       "id": "congress-bills",
       "name": "Congress.gov bills",
       "lastRun": "2026-12-04T16:36:24-05:00",
       "records": 262,
-      "errors": []
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 4735
     },
     {
       "id": "federal-register",
       "name": "Federal Register",
       "lastRun": "2026-12-04T16:36:24-05:00",
       "records": 112,
-      "errors": []
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "latestRecordDate": "2026-12-04",
+      "recordCount": 1534
     },
     {
       "id": "house-votes",
       "name": "House roll-call votes",
       "lastRun": "2026-12-04T16:36:24-05:00",
       "records": 0,
-      "errors": []
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 24
     },
     {
       "id": "senate-votes",
       "name": "Senate roll-call votes",
       "lastRun": "2026-12-04T16:36:24-05:00",
       "records": 0,
-      "errors": []
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 37
     }
   ]
 }
