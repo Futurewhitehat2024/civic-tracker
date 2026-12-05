@@ -11,8 +11,6 @@ from platform.geo.index import StreetIndex, StreetRange, geocode, pack_index, un
 from platform.geo.live_gate import REQUIRED_CLEAN_DAYS, record_run
 from platform.geo.normalize import normalize_address
 
-import pytest
-
 ROOT = Path(__file__).resolve().parents[1]
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "geo"
 MAX_CENTERLINE_METERS = 250
@@ -63,11 +61,24 @@ def test_twenty_collier_and_lee_addresses_match_census_points() -> None:
     counties = {row["countyFips"] for row in rows}
     assert counties == {"12021", "12071"}
     for row in rows:
-        hit = geocode(index, row["matched"])
+        hit = geocode(index, row["input"])
         assert hit is not None, row["matched"]
         assert hit.county_fips == row["countyFips"], row["matched"]
         distance = _meters(row["latitude"], row["longitude"], hit.latitude, hit.longitude)
         assert distance <= MAX_CENTERLINE_METERS, f"{row['matched']} off by {distance:.0f} m"
+
+
+def test_shared_street_without_a_zip_does_not_guess_a_county() -> None:
+    index = StreetIndex.load(ROOT / "docs" / "data" / "place" / "streets.bin")
+    assert geocode(index, "101 1st Street") is None
+
+
+def test_naples_address_is_not_placed_in_lee() -> None:
+    index = StreetIndex.load(ROOT / "docs" / "data" / "place" / "streets.bin")
+    hit = geocode(index, "101 1st Street, Naples")
+    assert hit is None or hit.county_fips == "12021"
+    coral = geocode(index, "500 Coral Dr, Naples, FL")
+    assert coral is None or coral.county_fips == "12021"
 
 
 def test_address_outside_the_pilot_counties_does_not_match() -> None:
@@ -144,8 +155,8 @@ def test_pack_roundtrip_preserves_a_range() -> None:
     hit = geocode(restored, "50 Bald Eagle Dr, Marco Island, FL 34145")
     assert hit is not None
     assert hit.county_fips == "12021"
-    assert abs(hit.latitude - 25.905) < 0.002
-    assert abs(hit.longitude - (-81.705)) < 0.002
+    assert abs(hit.latitude - 25.905) < 1e-5
+    assert abs(hit.longitude - (-81.705)) < 1e-5
 
 
 def test_county_feed_stays_dark_until_seven_clean_days() -> None:
@@ -175,7 +186,7 @@ def test_normalize_keeps_the_house_number_and_zip() -> None:
 def test_browser_geocoder_matches_the_same_census_points() -> None:
     node = shutil.which("node")
     if node is None:
-        pytest.skip("node is not installed")
+        raise AssertionError("node is required to check the browser geocoder")
     subprocess.run([node, str(ROOT / "tests" / "js" / "place-geo.test.js")], check=True)
 
 

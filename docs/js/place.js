@@ -1,6 +1,10 @@
 (function () {
   var flags = window.GW_FLAGS || {};
+  var form = document.getElementById("address-form");
   if (!flags.placeAddress) {
+    if (form) {
+      form.remove();
+    }
     return;
   }
 
@@ -17,10 +21,11 @@
   var TIGER_SOURCE = "https://www2.census.gov/geo/tiger/TIGER2024/ADDRFEAT/";
   var TIGERWEB = "https://tigerweb.geo.census.gov/tigerweb/";
 
-  var form = document.getElementById("address-form");
   var result = document.getElementById("place-result");
   var index = null;
   var indexError = "";
+  var builtLabel = "Census TIGER/Line 2024 address ranges.";
+  var requestId = 0;
 
   function setStatus(text) {
     result.replaceChildren();
@@ -69,12 +74,6 @@
     );
   }
 
-  function osmUrl(latitude, longitude) {
-    var lat = latitude.toFixed(5);
-    var lon = longitude.toFixed(5);
-    return "https://www.openstreetmap.org/?mlat=" + lat + "&mlon=" + lon + "#map=16/" + lat + "/" + lon;
-  }
-
   function loadLayer(layer, hit) {
     return fetch(tigerUrl(layer.id, hit.longitude, hit.latitude))
       .then(function (response) {
@@ -109,13 +108,15 @@
     line(list, "Street range", hit.street + (hit.zipCode ? ", ZIP " + hit.zipCode : ""));
     line(
       list,
-      "Centerline point",
+      "Approximate point",
       hit.latitude.toFixed(5) + ", " + hit.longitude.toFixed(5)
     );
+    var districtCount = 0;
     layers.forEach(function (layer) {
       if (!layer.name || layer.role === "county") {
         return;
       }
+      districtCount += 1;
       line(list, layer.label, layer.name);
     });
     var tigerCounty = layers.filter(function (layer) {
@@ -129,10 +130,12 @@
           ". That county is not the same as the street-range county."
       );
     }
-    line(list, "Street index", "Census TIGER/Line 2024 address ranges, built 2026-12-05.");
-    line(list, "Districts retrieved", retrieved);
-    var mapLink = link(osmUrl(hit.latitude, hit.longitude), "Show this point on OpenStreetMap");
-    line(list, "Map", mapLink);
+    line(list, "Street index", builtLabel);
+    if (flags.placeDistricts && districtCount > 0) {
+      line(list, "Districts retrieved", retrieved);
+    } else if (flags.placeDistricts) {
+      line(list, "Districts", "Census TIGERweb did not return a district for this point.");
+    }
     var source = document.createElement("p");
     source.className = "note";
     source.append(
@@ -141,7 +144,7 @@
       document.createTextNode(". Districts: "),
       link(TIGERWEB, "Census TIGERweb"),
       document.createTextNode(
-        " current vintage. The point lies on the street centerline, not on a building. " +
+        " current vintage. The point is on the straight segment between the ends of the TIGER address feature, not on a building. " +
           "If this page and the Census file disagree, the Census file is the record. " +
           "Not a survey. Not legal, tax, or insurance advice. " +
           "The explanation on this page was drafted with automated tools."
@@ -151,35 +154,62 @@
   }
 
   function lookup(address) {
+    var ticket = ++requestId;
+    var button = form.querySelector("button");
+    function finish() {
+      if (ticket === requestId) {
+        button.disabled = false;
+      }
+    }
+    button.disabled = true;
     if (indexError) {
       setStatus(indexError);
+      finish();
       return;
     }
     if (!index) {
       setStatus("The street index is still loading.");
+      finish();
       return;
     }
     var hit = window.PlaceGeo.geocode(index, address);
     if (!hit) {
       setStatus(
-        "No street range in Collier County or Lee County matches that address. Check the house number, street, and ZIP."
+        "No single Collier or Lee street range matches that address. Add the ZIP code, or check the house number and street."
       );
+      finish();
+      return;
+    }
+    if (!flags.placeDistricts) {
+      render(hit, [], "");
+      finish();
       return;
     }
     setStatus("Reading districts from Census TIGERweb.");
     var retrieved = new Date().toISOString();
-    if (!flags.placeDistricts) {
-      render(hit, [], retrieved);
-      return;
-    }
     Promise.all(
       LAYERS.map(function (layer) {
         return loadLayer(layer, hit);
       })
     ).then(function (layers) {
+      if (ticket !== requestId) {
+        return;
+      }
       render(hit, layers, retrieved);
+      finish();
     });
   }
+
+  fetch("../data/place/streets.json")
+    .then(function (response) {
+      return response.ok ? response.json() : null;
+    })
+    .then(function (meta) {
+      if (meta && meta.built) {
+        builtLabel = "Census TIGER/Line " + (meta.vintage || "2024") + " address ranges, built " + meta.built + ".";
+      }
+    })
+    .catch(function () {});
 
   fetch("../data/place/streets.bin")
     .then(function (response) {

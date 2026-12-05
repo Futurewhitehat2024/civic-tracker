@@ -190,19 +190,98 @@
     return { byName: byName };
   }
 
-  function rangeBefore(item, other) {
-    var span = Math.abs(item.end - item.start);
-    var otherSpan = Math.abs(other.end - other.start);
-    if (span !== otherSpan) {
-      return span < otherSpan;
+  var CITY_COUNTY = [
+    ["FORT MYERS BEACH", "12071"],
+    ["NORTH FORT MYERS", "12071"],
+    ["CAPE CORAL", "12071"],
+    ["BONITA SPRINGS", "12071"],
+    ["LEHIGH ACRES", "12071"],
+    ["MARCO ISLAND", "12021"],
+    ["EVERGLADES CITY", "12021"],
+    ["AVE MARIA", "12021"],
+    ["GOLDEN GATE", "12021"],
+    ["FORT MYERS", "12071"],
+    ["NAPLES", "12021"],
+    ["IMMOKALEE", "12021"],
+    ["SANIBEL", "12071"],
+    ["ESTERO", "12071"],
+    ["BOKEELIA", "12071"],
+  ];
+
+  function containsHouse(item, house) {
+    var low = Math.min(item.start, item.end);
+    var high = Math.max(item.start, item.end);
+    return house >= low && house <= high && parityOk(item.parity, house);
+  }
+
+  function cityFips(tokens) {
+    for (var i = 0; i < CITY_COUNTY.length; i += 1) {
+      var parts = CITY_COUNTY[i][0].split(" ");
+      for (var start = 0; start <= tokens.length - parts.length; start += 1) {
+        var same = true;
+        for (var j = 0; j < parts.length; j += 1) {
+          if (tokens[start + j] !== parts[j]) {
+            same = false;
+            break;
+          }
+        }
+        if (same) {
+          return CITY_COUNTY[i][1];
+        }
+      }
     }
-    if (item.start !== other.start) {
-      return item.start < other.start;
+    return "";
+  }
+
+  function streetNames(index, prefix) {
+    var names = [];
+    if (index.byName.has(prefix)) {
+      names.push(prefix);
     }
-    if (item.end !== other.end) {
-      return item.end < other.end;
+    var extension = prefix + " ";
+    index.byName.forEach(function (_ranges, name) {
+      if (name.indexOf(extension) === 0 && name.indexOf(" ", extension.length) === -1) {
+        names.push(name);
+      }
+    });
+    return names;
+  }
+
+  function chooseRange(ranges, zipCode, city) {
+    var viable = ranges.slice();
+    if (city) {
+      viable = viable.filter(function (item) {
+        return item.fips === city;
+      });
+      if (!viable.length) {
+        return null;
+      }
     }
-    return item.fips < other.fips;
+    if (zipCode) {
+      var inZip = viable.filter(function (item) {
+        return item.zip === zipCode;
+      });
+      if (inZip.length) {
+        viable = inZip;
+      }
+    }
+    var county = viable[0].fips;
+    for (var i = 1; i < viable.length; i += 1) {
+      if (viable[i].fips !== county) {
+        return null;
+      }
+    }
+    viable.sort(function (a, b) {
+      var span = Math.abs(a.end - a.start) - Math.abs(b.end - b.start);
+      if (span) {
+        return span;
+      }
+      if (a.start !== b.start) {
+        return a.start - b.start;
+      }
+      return a.end - b.end;
+    });
+    return viable[0];
   }
 
   function parityOk(parity, house) {
@@ -220,44 +299,35 @@
     if (tokens.length && tokens[tokens.length - 1] === "FL") {
       tokens.pop();
     }
-    var ranges = null;
     for (var length = tokens.length; length > 0; length -= 1) {
-      var found = index.byName.get(tokens.slice(0, length).join(" "));
-      if (found) {
-        ranges = found;
-        break;
+      var prefix = tokens.slice(0, length).join(" ");
+      var ranges = [];
+      streetNames(index, prefix).forEach(function (name) {
+        index.byName.get(name).forEach(function (item) {
+          if (containsHouse(item, house)) {
+            ranges.push(item);
+          }
+        });
+      });
+      if (!ranges.length) {
+        continue;
       }
+      var best = chooseRange(ranges, zipCode, cityFips(tokens.slice(length)));
+      if (!best) {
+        return null;
+      }
+      var fraction = best.start === best.end ? 0.5 : (house - best.start) / (best.end - best.start);
+      fraction = Math.min(1, Math.max(0, fraction));
+      return {
+        countyFips: best.fips,
+        latitude: best.lat1 + (best.lat2 - best.lat1) * fraction,
+        longitude: best.lon1 + (best.lon2 - best.lon1) * fraction,
+        houseNumber: house,
+        street: best.name,
+        zipCode: best.zip,
+      };
     }
-    if (!ranges) {
-      return null;
-    }
-    var best = null;
-    ranges.forEach(function (item) {
-      var low = Math.min(item.start, item.end);
-      var high = Math.max(item.start, item.end);
-      if (house < low || house > high || !parityOk(item.parity, house)) {
-        return;
-      }
-      if (zipCode && item.zip && item.zip !== zipCode) {
-        return;
-      }
-      if (!best || rangeBefore(item, best)) {
-        best = item;
-      }
-    });
-    if (!best) {
-      return null;
-    }
-    var fraction = best.start === best.end ? 0.5 : (house - best.start) / (best.end - best.start);
-    fraction = Math.min(1, Math.max(0, fraction));
-    return {
-      countyFips: best.fips,
-      latitude: best.lat1 + (best.lat2 - best.lat1) * fraction,
-      longitude: best.lon1 + (best.lon2 - best.lon1) * fraction,
-      houseNumber: house,
-      street: best.name,
-      zipCode: best.zip,
-    };
+    return null;
   }
 
   function geocode(index, address) {
