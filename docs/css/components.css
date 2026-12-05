@@ -191,6 +191,11 @@ tbody tr:hover td {
   font-size: 0.95rem;
 }
 
+.site-footer .disclaimer {
+  color: var(--on-navy);
+  border-top-color: transparent;
+}
+
 .delayed {
   display: inline-block;
   margin-inline-start: 0.35rem;
