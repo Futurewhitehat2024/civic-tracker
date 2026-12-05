@@ -84,6 +84,19 @@
         .join(" · ");
       article.appendChild(details);
 
+      var cite = document.createElement("p");
+      cite.className = "meta";
+      cite.setAttribute("data-disclosure", "d2");
+      var retrieved = source.updated ? Civic.formatWhen(source.updated) : "[DATE TIME]";
+      cite.textContent = "Source: " + (item.source || "[AGENCY]") + ". Retrieved " + retrieved + ".";
+      article.appendChild(cite);
+      var report = document.createElement("p");
+      var reportLink = document.createElement("a");
+      reportLink.href = "corrections.html";
+      reportLink.textContent = "Report an error";
+      report.appendChild(reportLink);
+      article.appendChild(report);
+
       if (item.summary) {
         var summary = document.createElement("p");
         summary.textContent = item.summary;
