@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bills</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="bills.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body data-page-title="Bills" data-bills-page="list">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="../money/index.html">Money</a>
+      <a href="index.html" aria-current="page">Bills</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main id="content" class="wrap">
+    <noscript><p class="empty">JavaScript is required to load this bill file.</p></noscript>
+    <h1>Bills</h1>
+    <p class="lead">Federal and Florida bills with the status, sponsors, and votes stored in this file. Each line links to the official page it came from. Topic tags repeat words in the official title. They are not a rating or a recommendation.</p>
+    <p id="updated" class="note">Loading.</p>
+    <form id="bill-filters" class="filters">
+      <label for="bill-search">Search titles and summaries
+        <input id="bill-search" name="q" type="search" autocomplete="off">
+      </label>
+      <label for="bill-jurisdiction">Jurisdiction
+        <select id="bill-jurisdiction" name="jurisdiction">
+          <option value="">All</option>
+          <option value="us">Federal</option>
+          <option value="fl">Florida</option>
+        </select>
+      </label>
+      <label for="bill-topic">Topic named in the title
+        <select id="bill-topic" name="topic">
+          <option value="">All</option>
+          <option value="taxes">Taxes</option>
+          <option value="insurance">Insurance</option>
+          <option value="real_estate">Real estate</option>
+          <option value="lending">Lending</option>
+          <option value="small_business">Small business</option>
+          <option value="rights">Rights</option>
+        </select>
+      </label>
+    </form>
+    <div id="results" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>Not legal, financial, or benefits advice. Not affiliated with any government.</p>
+    <p>These pages were assembled with automated tools. If a line disagrees with the linked source, the source controls.</p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="bills.js"></script>
+</body>
+</html>
