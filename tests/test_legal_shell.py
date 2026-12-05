@@ -1,4 +1,4 @@
-"""Legal page shells publish placeholders, not uncleared counsel text."""
+"""Uncleared counsel text is on this branch only and must not use the arbitration box."""
 
 from __future__ import annotations
 
@@ -8,7 +8,6 @@ import re
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PLACEHOLDER = "[Counsel draft not published.]"
 REQUIRED = (
     "terms",
     "privacy",
@@ -25,28 +24,35 @@ def _html_files() -> list[Path]:
     return sorted(DOCS.rglob("*.html"))
 
 
-def test_legal_pages_are_placeholders_with_draft_banner() -> None:
+def test_legal_pages_keep_the_draft_banner_and_courts_clause() -> None:
     manifest = json.loads((DOCS / "legal" / "versions.json").read_text(encoding="utf-8"))
     ids = [doc["id"] for doc in manifest["documents"]]
     assert ids == list(REQUIRED)
+    terms = (DOCS / "legal" / "terms.html").read_text(encoding="utf-8")
+    assert "state and federal courts located in [VENUE COUNTY, FLORIDA]" in terms
+    assert "[OPERATING ENTITY]" in terms
+    assert "[CONTACT EMAIL]" in terms
     for doc in manifest["documents"]:
         path = DOCS / doc["path"]
         text = path.read_text(encoding="utf-8")
         assert "DRAFT, pending licensed Florida attorney review." in text
-        assert f'data-legal-slot="{doc["id"]}">{PLACEHOLDER}' in text
-        assert doc["text"] == "placeholder"
+        assert doc["text"] == "draft"
         assert doc["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
         assert "arbitration" not in text.lower()
 
 
-def test_disclosure_slots_are_not_the_counsel_short_forms() -> None:
+def test_short_forms_follow_the_placement_matrix() -> None:
     home = (DOCS / "index.html").read_text(encoding="utf-8")
-    assert 'data-disclosure="d5"' in home
-    assert "[D5 short form not published.]" in home
-    assert "[D4 short form not published.]" in home
-    assert "[D1 short form not published.]" in home
+    private = (
+        "is a private service. It is not affiliated with, "
+        "operated by or endorsed by any government agency."
+    )
+    assert private in home
+    assert "is nonpartisan and independent." in home
+    assert "Not legal, financial, tax, insurance or investment advice." in home
     federal = (DOCS / "federal.html").read_text(encoding="utf-8")
-    assert "[D1 micro-banner not published.]" in federal
+    micro = "Information only. May be delayed or inaccurate. Verify at the source. Not advice."
+    assert micro in federal
 
 
 def test_off_features_are_not_on_the_site() -> None:
