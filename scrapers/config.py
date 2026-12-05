@@ -22,6 +22,7 @@ HOST_INTERVAL_SECONDS = {
     "api.congress.gov": 0.8,
     "api.fiscaldata.treasury.gov": 0.5,
     "api.usaspending.gov": 0.5,
+    "markets.newyorkfed.org": 1.0,
     "www.federalregister.gov": 1.0,
     "clerk.house.gov": 1.0,
     "www.senate.gov": 1.0,
