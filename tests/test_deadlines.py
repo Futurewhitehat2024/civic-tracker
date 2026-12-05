@@ -92,6 +92,22 @@ def test_docket_id_is_a_regulations_link_and_a_missing_docket_is_not() -> None:
     assert fields["effectiveOn"] is None
     assert fields["agencyTags"] == ["defense-department"]
     assert fields["regulationsGovUrl"] == "https://www.regulations.gov/docket/COE-2026-0100"
+    comment = official_register_fields(
+        {
+            "regulations_dot_gov_url": "http://www.regulations.gov/commenton/FAA-2026-15287-0001",
+            "docket_ids": ["Docket No. FAA-2026-15287"],
+        }
+    )
+    assert comment["regulationsGovUrl"] == (
+        "https://www.regulations.gov/commenton/FAA-2026-15287-0001"
+    )
+    prose = official_register_fields(
+        {
+            "regulations_dot_gov_url": None,
+            "docket_ids": ["Docket No. FAA-2026-15287"],
+        }
+    )
+    assert "regulationsGovUrl" not in prose
     empty = official_register_fields(
         {
             "comments_close_on": None,

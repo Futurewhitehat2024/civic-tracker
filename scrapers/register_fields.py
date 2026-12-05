@@ -58,9 +58,9 @@ def agency_fields(agencies: object) -> tuple[list[str], list[str]]:
 
 
 def regulations_gov_url(raw: dict[str, Any]) -> str | None:
-    direct = raw.get("regulations_dot_gov_url")
-    if isinstance(direct, str) and regulations_gov_link(direct):
-        return direct.strip()
+    direct = regulations_gov_link(raw.get("regulations_dot_gov_url"))
+    if direct:
+        return direct
     dockets = raw.get("docket_ids")
     if isinstance(dockets, list):
         for docket in dockets:
@@ -70,9 +70,11 @@ def regulations_gov_url(raw: dict[str, Any]) -> str | None:
 
 
 def regulations_gov_link(value: object) -> str | None:
+    """Keep an official regulations.gov URL. http is stored as https."""
     if not isinstance(value, str) or not value.strip():
         return None
     parts = urlsplit(value.strip())
-    if parts.scheme != "https" or parts.netloc not in _REGS_HOSTS:
+    if parts.scheme not in {"http", "https"} or parts.netloc not in _REGS_HOSTS:
         return None
-    return value.strip()
+    query = f"?{parts.query}" if parts.query else ""
+    return f"https://{parts.netloc}{parts.path}{query}"
