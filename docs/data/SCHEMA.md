@@ -1,6 +1,6 @@
 # Feed JSON schema
 
-The static site reads three files. Scrapers should overwrite these files in place. Do not commit API keys or credentials next to them.
+The static site reads these files. Scrapers should overwrite these files in place. Do not commit API keys or credentials next to them.
 
 Each file is a JSON object:
 
@@ -52,46 +52,6 @@ Example item (not committed as data):
   "summary": null,
   "identifier": "H.R. 1",
   "chamber": "house"
-}
-```
-
-## `trades.json`
-
-STOCK Act periodic transaction reports, one item per reported transaction. The trades page turns these fields into a short news-style line and links `url`.
-
-| Field | Required | Type | Notes |
-| --- | --- | --- | --- |
-| `id` | yes | string | Stable id, unique within the file. |
-| `member` | yes | string | Member name as on the filing. |
-| `chamber` | yes | string | `house` or `senate`. |
-| `transactionType` | yes | string | `purchase`, `sale`, `exchange`, or another label copied from the filing. |
-| `asset` | yes | string | Asset description as filed. |
-| `amountRange` | yes | string | Amount range as filed, not a computed dollar value. |
-| `filingDate` | yes | string | Date the periodic transaction report was filed. |
-| `url` | yes | string | Official filing or clerk page for that report. |
-| `party` | no | string or `null` | `Democratic`, `Republican`, `Independent`, or another label as reported. `D`, `R`, and `I` are accepted by the page filter. |
-| `state` | no | string or `null` | Postal abbreviation. |
-| `ticker` | no | string or `null` | Ticker when the filing gives one. |
-| `transactionDate` | no | string or `null` | Transaction date when the filing gives one. |
-| `owner` | no | string or `null` | `self`, `spouse`, `dependent`, `joint`, or another label copied from the filing. |
-
-Example item (not committed as data):
-
-```json
-{
-  "id": "ptr-example-1",
-  "member": "Jane Q. Public",
-  "chamber": "house",
-  "party": "Democratic",
-  "state": "CA",
-  "transactionType": "purchase",
-  "asset": "Example Corp",
-  "ticker": "EX",
-  "amountRange": "$1,001 - $15,000",
-  "transactionDate": "2026-02-01",
-  "filingDate": "2026-02-20",
-  "owner": "self",
-  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/example.pdf"
 }
 ```
 
