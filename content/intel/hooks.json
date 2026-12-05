@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "note": "These are read hooks for other streams. This importer does not send alerts, build a calendar, draw rates, or serve an API.",
+  "consumers": [
+    {
+      "id": "deadlines",
+      "stream": "WS-3",
+      "fields": ["resolve_by", "made_on"]
+    },
+    {
+      "id": "api",
+      "stream": "WS-4",
+      "documents": ["ledger", "calibration", "briefs", "digest", "bill_watch", "trade_watch"]
+    },
+    {
+      "id": "alerts",
+      "stream": "WS-5",
+      "events": ["forecast.resolved", "digest.ready"]
+    },
+    {
+      "id": "rates",
+      "stream": "WS-7",
+      "note": "Rate series stay on the rates stream. Briefs do not add a rates chart."
+    }
+  ]
+}
