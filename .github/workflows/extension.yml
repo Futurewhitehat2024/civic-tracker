@@ -1,0 +1,26 @@
+name: Extension
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extension tests
+        run: node --test extension/test/highlight.test.js
+      - name: Package
+        run: |
+          zip -r record-highlighter.zip \
+            extension/manifest.json \
+            extension/highlight.js \
+            extension/content.js \
+            extension/highlight.css \
+            extension/bills.json \
+            extension/officials.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: record-highlighter
+          path: record-highlighter.zip
