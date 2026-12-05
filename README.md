@@ -1,4 +1,4 @@
-# Civic Tracker
+# GovWatcher
 
 Nonpartisan static site for federal government actions, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles.
 
