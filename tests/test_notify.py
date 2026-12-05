@@ -200,6 +200,17 @@ def test_console_sms_obeys_confirmation_window_and_cap() -> None:
         flags=flags,
     )
     assert capped.status == "suppressed"
+    other_number = deliver_sms(
+        SmsMessage("+12025550199", "Wrong number."),
+        provider,
+        consent=confirmed,
+        purpose="alert",
+        sent_at=[],
+        at=AT,
+        recipient_zone="America/New_York",
+        flags=flags,
+    )
+    assert other_number.status == "suppressed"
     stopped, _text = handle_inbound(confirmed, "STOP", at=AT)
     opted_out = deliver_sms(
         SmsMessage(PHONE, "After stop."),

@@ -70,6 +70,17 @@ create table alerts.consent_log (
   constraint consent_channel check (channel in ('sms', 'email')),
   constraint consent_status check (
     status in ('pending', 'confirmed', 'stopped', 'unsubscribed')
+  ),
+  constraint sms_consent_recorded check (
+    channel <> 'sms'
+    or (
+      phone_e164 is not null
+      and ip is not null
+      and btrim(wording) <> ''
+    )
+  ),
+  constraint confirmed_has_timestamp check (
+    status <> 'confirmed' or confirmed_at is not null
   )
 );
 

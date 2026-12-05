@@ -15,6 +15,8 @@ def test_migration_holds_delivery_and_has_no_vendor() -> None:
     assert "create table alerts.consent_log" in lowered
     assert "create table alerts.digest_state" in lowered
     assert "subscribers_are_adults" in lowered
+    assert "sms_consent_recorded" in lowered
+    assert "confirmed_has_timestamp" in lowered
     assert "sms_window_open" in lowered
     assert "sms_under_cap" in lowered
     assert "raise exception 'sms sends are off'" in lowered

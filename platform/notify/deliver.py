@@ -50,8 +50,10 @@ def deliver_sms(
     active = production_flags() if flags is None else flags
     if not active.sms_send:
         return SendResult("sms", "held", "sms sends are off")
-    if consent is None or consent.status == "stopped":
+    if consent is None or consent.status == "stopped" or consent.checked is not True:
         return SendResult("sms", "suppressed", "opted out")
+    if message.to != consent.phone_e164:
+        return SendResult("sms", "suppressed", "phone does not match consent")
     if purpose == "alert" and consent.status != "confirmed":
         return SendResult("sms", "suppressed", "not confirmed")
     if purpose == "confirmation" and consent.status != "pending":
