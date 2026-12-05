@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coverage</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body data-page-title="Coverage">
+  <header class="site-header wrap">
+    <a class="site-name" href="index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="federal.html">Federal</a>
+      <a href="status.html">Status</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <noscript><p class="empty">JavaScript is required to load this feed.</p></noscript>
+    <h1>Coverage and freshness</h1>
+    <p class="lead">Each public source, the terms for using it, and whether its last completed run is inside the freshness window. Record dates are the dates on the official records.</p>
+    <p id="updated" class="note">Loading…</p>
+    <div id="feed" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>Official public records only. Not affiliated with the U.S. government.</p>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/coverage.js"></script>
+</body>
+</html>
