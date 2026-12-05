@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "docs" / "data"
 STATE_DIR = ROOT / "state"
 FEDERAL_PATH = DATA_DIR / "federal.json"
-TRADES_PATH = DATA_DIR / "trades.json"
+TRADES_PATH = STATE_DIR / "trades.json"
 STATUS_PATH = DATA_DIR / "status.json"
 
 USER_AGENT = (
