@@ -1,0 +1,19 @@
+{
+  "source": "US Census Bureau, TIGER/Line 2024 Address Range Feature",
+  "sourceUrl": "https://www2.census.gov/geo/tiger/TIGER2024/ADDRFEAT/",
+  "vintage": "2024",
+  "built": "2026-12-05",
+  "counties": [
+    {
+      "fips": "12021",
+      "name": "Collier County, Florida",
+      "file": "tl_2024_12021_addrfeat.zip"
+    },
+    {
+      "fips": "12071",
+      "name": "Lee County, Florida",
+      "file": "tl_2024_12071_addrfeat.zip"
+    }
+  ],
+  "method": "House numbers are interpolated from the from-address to the to-address along the TIGER street centerline."
+}

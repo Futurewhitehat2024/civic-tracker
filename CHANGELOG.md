@@ -2,6 +2,7 @@
 
 ## 2026-12-19
 
+- Collier and Lee address lookup shows the county and Census legislative districts for a street address.
 - Account signup stays off. The local account mock accepts only people 18 or older, and the site config names the hosted project.
 - Saved access rules reject individual donor files and PACER, and a deletion removes the account while keeping an anonymous terms receipt. Text alerts are not sent.
 

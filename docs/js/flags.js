@@ -15,5 +15,17 @@ window.GW_FLAGS = {
   "apiKeys": false,
   "bulkExport": false,
   "billing": false,
-  "privacySelfServe": false
+  "privacySelfServe": false,
+  "place.address": true,
+  "place.districts": true,
+  "place.flood": false,
+  "place.disasters": false,
+  "place.tax": false,
+  "place.calendar": false,
+  "place.cdd": false,
+  "place.insurance": false,
+  "place.licenses": false,
+  "place.meetings": false,
+  "place.maps": false,
+  "place.permits": false
 };

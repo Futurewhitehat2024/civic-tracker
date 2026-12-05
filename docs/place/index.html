@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body data-page-title="Collier and Lee addresses">
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="index.html" aria-current="page">Place</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <noscript><p class="empty">JavaScript is required to look up an address.</p></noscript>
+    <h1>Collier and Lee addresses</h1>
+    <p class="lead">Match a street address in Collier County or Lee County, Florida, to the Census TIGER/Line 2024 address ranges, then read the county and legislative districts from Census TIGERweb.</p>
+    <form id="address-form" class="filters">
+      <label for="address">Street address
+        <input id="address" name="address" autocomplete="street-address" required placeholder="3299 Tamiami Trail E, Naples, FL 34112">
+      </label>
+      <button type="submit">Look up this address</button>
+    </form>
+    <div id="place-result" aria-live="polite"></div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>Official public records only. Not affiliated with the U.S. government. Not a survey and not legal, tax, or insurance advice.</p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/flags.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/place-geo.js"></script>
+  <script src="../js/place.js"></script>
+</body>
+</html>
