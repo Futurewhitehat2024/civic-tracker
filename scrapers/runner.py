@@ -5,6 +5,7 @@ import logging
 from scrapers.context import Outcome, RunContext
 from scrapers.publish import publish_status
 from scrapers.redact import redact
+from scrapers.registry import disabled_ids, load_registry, purge_disabled
 from scrapers.sources.congress_bills import SOURCE_ID as BILLS_ID
 from scrapers.sources.congress_bills import SOURCE_NAME as BILLS_NAME
 from scrapers.sources.congress_bills import run_congress_bills
@@ -84,11 +85,34 @@ def parse_sources(raw: str | None) -> list[str]:
     return selected
 
 
-def run_sources(ctx: RunContext, source_ids: list[str]) -> None:
+def run_sources(ctx: RunContext, source_ids: list[str]) -> list[str]:
+    """Run each selected source. Disabled sources are skipped and purged.
+
+    Returns the ids that were allowed to run, so the caller can stamp
+    last-updated without treating a kill switch as a successful fetch.
+    """
+    registry = load_registry()
+    turned_off = disabled_ids(registry)
+    finished: list[str] = []
     by_id = {source_id: (name, fn) for source_id, name, fn in SOURCES}
     for source_id in source_ids:
         name, fn = by_id[source_id]
+        if source_id in turned_off:
+            log.info("kill switch off for %s", source_id)
+            publish_status(
+                ctx,
+                {
+                    "id": source_id,
+                    "name": name,
+                    "lastRun": ctx.now,
+                    "records": 0,
+                    "errors": [],
+                    "enabled": False,
+                },
+            )
+            continue
         log.info("starting %s", source_id)
+        finished.append(source_id)
         try:
             outcome = fn(ctx)
         except Exception as exc:
@@ -109,3 +133,5 @@ def run_sources(ctx: RunContext, source_ids: list[str]) -> None:
             },
         )
         log.info("%s records %s errors %s", source_id, outcome.records, len(errors))
+    purge_disabled(ctx, registry)
+    return finished
