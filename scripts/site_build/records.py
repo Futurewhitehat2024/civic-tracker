@@ -263,6 +263,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
         "in the public feed. Each page names the source, the time it was recorded, "
         "and the official document."
     )
+    search_link = '<p><a href="../search/index.html">Search these records</a></p>'
     list_note = (
         "The list above is the newest 20. "
         "The type menu loads the rest of this snapshot from the catalog."
@@ -270,6 +271,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
     body = "\n".join(
         (
             f'<p class="lead">{lead}</p>',
+            search_link,
             (
                 f'<p class="note">As of <time datetime="{stamped}">'
                 f"{stamped}</time>. {_esc(count_text)}.</p>"

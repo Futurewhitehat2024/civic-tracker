@@ -3,3 +3,4 @@
 ## 2026-12-05
 
 - Record pages for each federal bill, vote, executive order, and Federal Register document, with the source, the time recorded, and a link to the official document.
+- Search across those public records and open the matching record page.
