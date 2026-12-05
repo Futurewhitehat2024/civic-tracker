@@ -143,20 +143,6 @@
     return "badge";
   }
 
-  function tradeTypeLabel(value) {
-    if (value === "senate-efd-search") return "Disclosure search";
-    if (value === "scanned filing") return "Scanned filing";
-    if (value === "sale (partial)") return "Partial sale";
-    if (!value) return "Transaction";
-    return String(value).charAt(0).toUpperCase() + String(value).slice(1);
-  }
-
-  function tradeTypeClass(value) {
-    if (value === "purchase") return "badge badge-buy";
-    if (value === "sale" || value === "sale (partial)") return "badge badge-sell";
-    return "badge badge-other";
-  }
-
   function ownerLabel(value) {
     var text = String(value || "").trim();
     if (!text) return "";
@@ -253,7 +239,6 @@
     if (!document.body || !document.body.hasAttribute("data-load-updated")) return;
     Promise.all([
       loadFeed("data/federal.json").catch(function () { return null; }),
-      loadFeed("data/trades.json").catch(function () { return null; }),
     ]).then(function (feeds) {
       var stamps = [];
       feeds.forEach(function (feed) {
@@ -284,8 +269,6 @@
     partyMatches: partyMatches,
     kindLabel: kindLabel,
     kindClass: kindClass,
-    tradeTypeLabel: tradeTypeLabel,
-    tradeTypeClass: tradeTypeClass,
     ownerLabel: ownerLabel,
     noteUpdated: noteUpdated,
     latestStamp: latestStamp,
