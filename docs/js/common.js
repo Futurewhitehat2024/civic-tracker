@@ -60,6 +60,15 @@
       });
       footer.appendChild(nav);
     }
+    if (footer && !footer.querySelector('a[href="corrections.html"]')) {
+      var legalNav = footer.querySelector("[data-legal-nav]");
+      if (legalNav) {
+        var corrections = document.createElement("a");
+        corrections.href = "corrections.html";
+        corrections.textContent = "Corrections";
+        legalNav.appendChild(corrections);
+      }
+    }
     if (footer && repository && !footer.querySelector("[data-repository]")) {
       var line = document.createElement("p");
       var link = document.createElement("a");
