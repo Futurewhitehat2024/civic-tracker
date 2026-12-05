@@ -1,0 +1,15 @@
+"""Write docs/r/{kind}/{id}.html from the public federal feeds."""
+
+from pathlib import Path
+
+from scripts.site_build.records import build_from_repo
+
+
+def main() -> None:
+    root = Path(__file__).resolve().parents[2]
+    count = build_from_repo(root)
+    print(f"Wrote {count} record pages")
+
+
+if __name__ == "__main__":
+    main()
