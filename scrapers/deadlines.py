@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from scrapers.brand import site_name
+from platform.brand import site_name
 from scrapers.feeds import build_envelope, federal_items, official_day
 from scrapers.register_fields import regulations_gov_link
 from scrapers.registry import load_registry
