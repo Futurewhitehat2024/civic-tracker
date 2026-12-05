@@ -1,6 +1,7 @@
 """Command line entry for the scheduled job and for a manual backfill."""
 
 import argparse
+import json
 import logging
 import os
 
@@ -17,6 +18,7 @@ from scrapers.dates import now_iso, parse_cli_date, today_et
 from scrapers.freshness import apply_freshness
 from scrapers.http_client import PoliteClient
 from scrapers.platform import finalize_platform
+from scrapers.register_backfill import backfill_register_fields
 from scrapers.registry import REGISTRY_PATH, stamp_last_updated
 from scrapers.runner import parse_sources, run_sources
 
@@ -41,6 +43,11 @@ def main(argv: list[str] | None = None) -> int:
         dest="to_date",
         default=os.environ.get("SCRAPE_TO") or None,
         help="Backfill end date YYYY-MM-DD. Default: today in America/New_York.",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Count official Federal Register dates without writing feeds.",
     )
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(message)s")
@@ -70,8 +77,13 @@ def main(argv: list[str] | None = None) -> int:
             now=now_iso(),
             data_dir=DATA_DIR,
         )
+        if args.dry_run:
+            counts = backfill_register_fields(ctx, dry_run=True, limit=None)
+            print(json.dumps(counts, sort_keys=True))
+            return 0
         finished = run_sources(ctx, source_ids)
         stamp_last_updated(REGISTRY_PATH, finished, ctx.now)
+        backfill_register_fields(ctx, limit=200)
         apply_freshness(ctx)
         finalize_platform(ctx)
     return 0

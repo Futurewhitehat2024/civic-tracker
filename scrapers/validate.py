@@ -3,7 +3,9 @@
 import re
 from urllib.parse import urlsplit
 
+from scrapers.feeds import official_day
 from scrapers.redact import strip_api_key
+from scrapers.register_fields import regulations_gov_link
 
 FEDERAL_KINDS = frozenset({"bill", "vote", "executive_order", "federal_register"})
 CHAMBERS = frozenset({"house", "senate"})
@@ -32,6 +34,7 @@ def validate_federal(item: dict) -> dict:
     }
     if "partyTallies" in item:
         record["partyTallies"] = _party_tallies(item.get("partyTallies"))
+    _copy_register_fields(item, record)
     return record
 
 
@@ -126,6 +129,48 @@ def _date(value: object, field: str) -> str:
     if not _iso_day(day):
         raise ValueError(f"{field} must be an ISO date")
     return day
+
+
+def _copy_register_fields(item: dict, record: dict) -> None:
+    if "commentsCloseOn" in item:
+        record["commentsCloseOn"] = _optional_official_day(
+            item.get("commentsCloseOn"),
+            "commentsCloseOn",
+        )
+    if "effectiveOn" in item:
+        record["effectiveOn"] = _optional_official_day(item.get("effectiveOn"), "effectiveOn")
+    if "agencies" in item:
+        record["agencies"] = _string_list(item.get("agencies"), "agencies")
+    if "agencyTags" in item:
+        record["agencyTags"] = _string_list(item.get("agencyTags"), "agencyTags")
+    if "regulationsGovUrl" in item:
+        link = regulations_gov_link(item.get("regulationsGovUrl"))
+        if item.get("regulationsGovUrl") not in (None, "") and link is None:
+            raise ValueError("regulationsGovUrl must be an https regulations.gov link")
+        if link:
+            record["regulationsGovUrl"] = link
+
+
+def _optional_official_day(value: object, field: str) -> str | None:
+    if value is None or value == "":
+        return None
+    day = official_day(value)
+    if day is None:
+        raise ValueError(f"{field} must be an ISO date")
+    return day
+
+
+def _string_list(value: object, field: str) -> list[str]:
+    if value is None:
+        return []
+    if not isinstance(value, list):
+        raise ValueError(f"{field} must be an array of strings")
+    cleaned = []
+    for entry in value:
+        if not isinstance(entry, str) or not entry.strip():
+            raise ValueError(f"{field} must be an array of strings")
+        cleaned.append(entry.strip())
+    return cleaned
 
 
 def _optional_date(value: object) -> str | None:
