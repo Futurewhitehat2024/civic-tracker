@@ -88,6 +88,12 @@ One item per scraper.
 | `lastRun` | yes | string or `null` | ISO 8601 time the scraper last finished, or `null` if it has never finished. |
 | `records` | yes | number | Records collected on the last run. Use `0` when there were none. |
 | `errors` | yes | array of strings | Error messages from the last run. Use `[]` when the run was clean. |
+| `enabled` | no | boolean | `false` when the source kill switch is off. Omitted means the source is enabled. |
+| `stale` | no | boolean | `true` when an enabled source has not completed a run inside `staleAfterHours`. |
+| `staleAfterHours` | no | number | Freshness window copied from the source registry. |
+| `alarm` | no | string or `null` | Plain-language freshness note. `null` when the source is current or turned off. |
+| `latestRecordDate` | no | string or `null` | Newest official record date owned by this source. `null` when no record has a date. |
+| `recordCount` | no | number | Records currently owned by this source. |
 
 Example item (not committed as data):
 
@@ -100,3 +106,14 @@ Example item (not committed as data):
   "errors": []
 }
 ```
+
+## `coverage.json`
+
+Public freshness map. One `sources` entry per public registry source. Trade-only sources are not listed. `latestRecordDate` is the newest `date` on a record that source owns, or `null` when the feed has no dated record.
+
+| Field | Required | Type | Notes |
+| --- | --- | --- | --- |
+| `updated` | yes | string or `null` | When this map was written. |
+| `sources` | yes | array | One object per public source. |
+
+Each source object copies `id`, `name`, `license`, `attribution`, `termsUrl`, `sourceUrl`, `enabled`, `lastRun`, `lastUpdated`, `latestRecordDate`, `recordCount`, `stale`, `staleAfterHours`, `alarm`, and `kinds` from the registry and the current feeds.

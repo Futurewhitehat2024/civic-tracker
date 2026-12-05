@@ -39,6 +39,12 @@
       records.textContent = typeof item.records === "number" ? String(item.records) : "—";
       var errors = document.createElement("td");
       var messages = Array.isArray(item.errors) ? item.errors.filter(Boolean) : [];
+      if (item.enabled === false) {
+        messages.push("Source is turned off.");
+      }
+      if (item.stale && item.alarm) {
+        messages.push(item.alarm);
+      }
       errors.textContent = messages.length ? messages.join("; ") : "None";
       row.append(name, lastRun, records, errors);
       body.appendChild(row);
