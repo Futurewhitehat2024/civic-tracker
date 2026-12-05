@@ -12,7 +12,7 @@ import sysconfig
 from pathlib import Path
 
 _stdlib_path = Path(sysconfig.get_path("stdlib")) / "platform.py"
-_spec = importlib.util.spec_from_file_location("_govwatcher_stdlib_platform", _stdlib_path)
+_spec = importlib.util.spec_from_file_location("_stdlib_platform_copy", _stdlib_path)
 if _spec is None or _spec.loader is None:
     raise ImportError(f"standard library platform module is not at {_stdlib_path}")
 _stdlib = importlib.util.module_from_spec(_spec)
