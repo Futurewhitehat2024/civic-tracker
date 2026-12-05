@@ -11,6 +11,12 @@ from pathlib import Path
 from intel_import import SCHEMA_VERSION
 from intel_import.redact import redact_text
 
+_ACCURACY_CLAIM = re.compile(
+    r"mean brier|official brier|hit rate|track record|how we did|"
+    r"\bscorecard\b|self-grade",
+    re.IGNORECASE,
+)
+
 AI_LABEL = (
     "Imported Intel writing. Automated drafting may be part of that pipeline. "
     "This is not an official government record, and it is not legal or financial advice."
@@ -33,10 +39,9 @@ def parse_brief(text: str, brief_id: str) -> dict:
         label = _label(heading)
         if label is None:
             continue
-        cleaned = redact_text(body)
+        cleaned = _without_accuracy_claims(redact_text(body))
         if label == "forecast":
-            cleaned = _drop_market_column(cleaned)
-            cleaned = redact_text(cleaned)
+            cleaned = _without_accuracy_claims(redact_text(_drop_market_column(cleaned)))
         if not cleaned:
             continue
         section = {"heading": _public_heading(label), "label": label, "body": cleaned}
@@ -76,6 +81,19 @@ def brief_index(briefs: list[dict]) -> dict:
         for brief in sorted(briefs, key=lambda item: item["id"], reverse=True)
     ]
     return {"schema_version": SCHEMA_VERSION, "items": items}
+
+
+def _without_accuracy_claims(text: str) -> str:
+    kept: list[str] = []
+    for line in text.splitlines():
+        if not _ACCURACY_CLAIM.search(line):
+            kept.append(line)
+            continue
+        sentences = re.split(r"(?<=[.!?])\s+", line.strip())
+        safe = [part for part in sentences if part and not _ACCURACY_CLAIM.search(part)]
+        if safe:
+            kept.append(" ".join(safe))
+    return "\n".join(kept).strip()
 
 
 def _sections(text: str) -> list[tuple[str, str]]:
