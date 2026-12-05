@@ -99,8 +99,21 @@ CLOSES_P = {
     "p",
     "pre",
     "section",
+    "search",
     "table",
     "ul",
+}
+# A new tag closes these still-open elements. Otherwise a hidden <li> or <td>
+# would swallow the next visible sibling when the end tag is omitted.
+IMPLIED_CLOSE = {
+    "li": {"li"},
+    "dt": {"dt", "dd"},
+    "dd": {"dt", "dd"},
+    "td": {"td", "th"},
+    "th": {"td", "th"},
+    "tr": {"td", "th", "tr"},
+    "option": {"option"},
+    "optgroup": {"option", "optgroup"},
 }
 HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 PUBLIC_SUFFIXES = {".html", ".js", ".md", ".svg", ".txt", ".css"}
@@ -195,6 +208,11 @@ class _Page(HTMLParser):
             self._finish(self._stack.pop())
         if tag in HEADINGS and self._stack and self._stack[-1]["tag"] in HEADINGS:
             self._finish(self._stack.pop())
+        targets = IMPLIED_CLOSE.get(tag)
+        if not targets:
+            return
+        while self._stack and self._stack[-1]["tag"] in targets:
+            self._finish(self._stack.pop())
 
     def _finish(self, node: dict) -> None:
         if node["own_flag"]:
@@ -226,9 +244,29 @@ def is_on(flags: dict[str, bool], name: str) -> bool:
     return flags.get(name) is True
 
 
+_SHOWN_ATTR = re.compile(
+    r"""\b(?:placeholder|value|alt|title|aria-label)\s*=\s*(['"])(.*?)\1""",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
+def _is_flags_script(src: str) -> bool:
+    if "://" in src:
+        return False
+    path = src.split("?", 1)[0].split("#", 1)[0]
+    return path == "js/flags.js" or path.endswith("/js/flags.js")
+
+
 def normalize_copy(text: str) -> str:
-    """Drop tags and decode entities so markup cannot hide a phrase."""
-    return re.sub(r"<[^>]+>", " ", unescape(text))
+    """Keep visible attribute text, then drop tags and decode entities."""
+    extras: list[str] = []
+
+    def replace(match: re.Match[str]) -> str:
+        extras.extend(value for _quote, value in _SHOWN_ATTR.findall(match.group(0)))
+        return " "
+
+    stripped = re.sub(r"<[^>]+>", replace, text)
+    return unescape(stripped + "\n" + "\n".join(extras))
 
 
 def flag_findings(html: str, flags: dict[str, bool]) -> list[str]:
@@ -236,7 +274,7 @@ def flag_findings(html: str, flags: dict[str, bool]) -> list[str]:
     parser.feed(html)
     parser.close()
     findings: list[str] = []
-    loaded = any(src.endswith("js/flags.js") for src in parser.script_srcs)
+    loaded = any(_is_flags_script(src) for src in parser.script_srcs)
     if parser.flagged and not loaded:
         findings.append("a page with data-flag must load js/flags.js")
     for node in parser.flagged:
@@ -399,3 +437,40 @@ def test_platform_directory_does_not_shadow_stdlib() -> None:
     assert not (ROOT / "platform" / "__init__.py").exists()
     assert not list((ROOT / "platform").glob("*.py"))
     assert callable(platform.system)
+
+
+def test_visible_attributes_cannot_hide_an_off_flag_phrase() -> None:
+    flags = {"alerts": False, "accounts": False}
+    samples = [
+        '<input placeholder="Subscribe">',
+        '<input type="submit" value="Sign up">',
+        '<button aria-label="Get alerts">OK</button>',
+        '<a title="Subscribe">Read</a>',
+    ]
+    for sample in samples:
+        assert phrase_findings(sample, flags), sample
+
+
+def test_omitted_list_and_table_end_tags_do_not_hide_a_flag() -> None:
+    flags = {"billing": False}
+    script = '<script src="js/flags.js"></script>'
+    samples = [
+        script + '<ul><li hidden>note<li data-flag="billing">Choose a plan</li></ul>',
+        script + "<table><tr hidden><td>a<td>b<tr data-flag=\"billing\"><td>Choose a plan</table>",
+        script + "<select><option hidden>a<option data-flag=\"billing\">Choose a plan</select>",
+        script + '<p hidden>note<search data-flag="billing">Choose a plan</search>',
+    ]
+    for sample in samples:
+        assert any("data-flag=billing" in item for item in flag_findings(sample, flags)), sample
+
+
+def test_remote_or_lookalike_script_does_not_load_flags() -> None:
+    html = (
+        '<script src="https://evil.example/js/flags.js"></script>'
+        '<p data-flag="alerts" hidden>Follow</p>'
+    )
+    assert any("js/flags.js" in item for item in flag_findings(html, {"alerts": False}))
+    lookalike = (
+        '<script src="notjs/flags.js"></script><p data-flag="alerts" hidden>Follow</p>'
+    )
+    assert any("js/flags.js" in item for item in flag_findings(lookalike, {"alerts": False}))

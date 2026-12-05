@@ -36,8 +36,21 @@ def public_copy_files() -> list[Path]:
     return sorted(files)
 
 
+_SHOWN_ATTR = re.compile(
+    r"""\b(?:placeholder|value|alt|title|aria-label)\s*=\s*(['"])(.*?)\1""",
+    re.IGNORECASE | re.DOTALL,
+)
+
+
 def normalize_copy(text: str) -> str:
-    return re.sub(r"<[^>]+>", " ", unescape(text))
+    extras: list[str] = []
+
+    def replace(match: re.Match[str]) -> str:
+        extras.extend(value for _quote, value in _SHOWN_ATTR.findall(match.group(0)))
+        return " "
+
+    stripped = re.sub(r"<[^>]+>", replace, text)
+    return unescape(stripped + "\n" + "\n".join(extras))
 
 
 def teaser_hits(text: str) -> list[tuple[int, str]]:
@@ -59,6 +72,7 @@ def test_teaser_phrase_is_detected() -> None:
     assert teaser_hits("coming&nbsp;soon")
     assert teaser_hits("coming <em>soon</em>")
     assert teaser_hits("beta\nsoon")
+    assert teaser_hits('<button title="coming soon">Go</button>')
 
 
 def test_public_pages_have_no_teaser_wording() -> None:

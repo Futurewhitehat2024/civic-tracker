@@ -14,21 +14,13 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 PLATFORM = ROOT / "platform"
 
-DONOR_KEYS = {
-    "contributor_name",
-    "contributorName",
-    "contributor_first_name",
-    "contributor_last_name",
-    "contributor_city",
-    "contributor_street",
-    "contributor_zip",
-    "contributor_employer",
-    "contributor_occupation",
-    "donor_name",
-    "donorName",
-    "individual_name",
-    "individualName",
-}
+DONOR_KEY = re.compile(
+    r"(?i)^(?:contributor|donor|individual)_"
+    r"(?:name|first_name|middle_name|last_name|prefix|suffix|"
+    r"street(?:_\d+)?|city|state|zip(?:_code)?|employer|occupation)$"
+    r"|^(?:contributorName|donorName|individualName|"
+    r"contributorFirstName|contributorMiddleName|contributorLastName)$"
+)
 AGE_GATE = re.compile(r"\b(?:at least 18|18\s*(?:\+|or older)|i am 18)\b", re.IGNORECASE)
 SIGNUP = re.compile(
     r"\b(?:sign[\s-]*up|create\s+(?:an?\s+)?account)\b",
@@ -50,7 +42,7 @@ def _load(name: str) -> dict:
 def _walk(value: object, found: list[str], path: str) -> None:
     if isinstance(value, dict):
         for key, item in value.items():
-            if key in DONOR_KEYS:
+            if DONOR_KEY.search(key):
                 found.append(f"{path}: {key}")
             _walk(item, found, path)
         return
@@ -100,20 +92,24 @@ def test_published_feeds_have_no_individual_donor_fields() -> None:
     assert failures == [], "individual donor fields:\n" + "\n".join(failures)
 
 
+def test_itemized_donor_keys_are_rejected() -> None:
+    found: list[str] = []
+    _walk(
+        {"contributor_street_1": "123 Main Street", "contributor_middle_name": "Q"},
+        found,
+        "sample",
+    )
+    assert len(found) == 2
+    clear: list[str] = []
+    _walk({"total": 10, "committee": "Example PAC"}, clear, "sample")
+    assert clear == []
+
+
 def _without_generated_brand(text: str, brand: str) -> str:
-    """Title and meta may repeat the config name. Body copy and scripts may not."""
+    """Title and meta elements may repeat the config name. Everything else may not."""
+    del brand
     text = re.sub(r"<title\b[^>]*>.*?</title>", "", text, flags=re.DOTALL | re.IGNORECASE)
-    kept: list[str] = []
-    for line in text.splitlines(keepends=True):
-        meta = re.search(
-            r"<meta\b[^>]*\bcontent=(['\"])(.*?)\1",
-            line,
-            flags=re.IGNORECASE,
-        )
-        if meta and brand in meta.group(2):
-            continue
-        kept.append(line)
-    return "".join(kept)
+    return re.sub(r"<meta\b[^>]*>", "", text, flags=re.DOTALL | re.IGNORECASE)
 
 
 def test_brand_is_only_the_config_value() -> None:
@@ -134,6 +130,15 @@ def test_brand_is_only_the_config_value() -> None:
         if brand in visible:
             leaked.append(str(path.relative_to(ROOT)))
     assert leaked == [], "brand is hard-coded outside config.js:\n" + "\n".join(leaked)
+    same_line = '<meta name="description" content="GovWatcher"><h1>GovWatcher</h1>'
+    assert "GovWatcher" in _without_generated_brand(same_line, "GovWatcher")
+    compact = (
+        '<meta name="viewport" content="width=device-width">'
+        '<meta name="description" content="GovWatcher">'
+    )
+    assert "GovWatcher" not in _without_generated_brand(compact, "GovWatcher")
+    split = '<meta name="description"\n content="GovWatcher">'
+    assert "GovWatcher" not in _without_generated_brand(split, "GovWatcher")
 
 
 def test_unreviewed_legal_pages_stay_marked_draft() -> None:
