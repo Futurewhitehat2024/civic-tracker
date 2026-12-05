@@ -95,3 +95,7 @@ Public freshness map. One `sources` entry per public registry source. Trade-only
 | `sources` | yes | array | One object per public source. |
 
 Each source object copies `id`, `name`, `license`, `attribution`, `termsUrl`, `sourceUrl`, `enabled`, `lastRun`, `lastUpdated`, `latestRecordDate`, `recordCount`, `stale`, `staleAfterHours`, `alarm`, and `kinds` from the registry and the current feeds.
+
+## `revisions/index.json`
+
+Public trust layer for federal records. `items` lists each record that has changed since revision history started. The `path` field points at `revisions/records/<id>.json`, whose `revisions` array has `action` (`added`, `changed`, or `removed`), `hash`, `previousHash`, and `fields` with the previous and next value of each changed field. An identical republish does not add a revision.
