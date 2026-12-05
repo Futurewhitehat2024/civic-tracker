@@ -1,0 +1,88 @@
+"""RSS, JSON Feed, and calendar discovery for public federal records."""
+
+import json
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from scripts.site_build.feeds import build_feeds
+from scripts.site_build.policy import load_policy
+from scripts.site_build.records import collect_records
+
+ROOT = Path(__file__).resolve().parents[1]
+POLICY = load_policy(ROOT / "scripts" / "site_build" / "source_policy.json")
+AS_OF = "2026-12-04T16:36:24-05:00"
+BANNED = ("coming soon", "beta soon", "launching", "sign up", "subscribe")
+
+
+def _item(**overrides) -> dict:
+    base = {
+        "id": "hr-1-119",
+        "kind": "bill",
+        "title": "Example <Act>",
+        "date": "2026-01-15",
+        "url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+        "source": "Congress.gov",
+        "summary": "A summary.",
+        "identifier": "H.R. 1",
+        "chamber": "house",
+        "documentType": None,
+    }
+    base.update(overrides)
+    return base
+
+
+def _feed(*items: dict) -> dict:
+    return {"updated": AS_OF, "items": list(items)}
+
+
+def _policy() -> dict:
+    policy = json.loads(json.dumps(POLICY))
+    policy["site_name"] = "Example Site"
+    return policy
+
+
+def test_feeds_escape_titles_and_skip_trade_rows() -> None:
+    records = collect_records(
+        _feed(
+            _item(),
+            _item(
+                id="fr-due",
+                kind="federal_register",
+                title="Proposal",
+                date="2026-12-01",
+                source="Federal Register",
+                documentType="Proposed Rule",
+                summary="Submit comments on or before March 2, 2027.",
+                url="https://www.federalregister.gov/documents/2026/12/01/fr-due/example",
+            ),
+            _item(id="trade-1", kind="trade", title="Not a feed", source="House Clerk"),
+        ),
+        _feed(),
+        _policy(),
+    )
+    feeds = build_feeds(records, _policy())
+    root = ET.fromstring(feeds["actions.xml"])
+    titles = [item.findtext("title") for item in root.iter("item")]
+    assert "Example <Act>" in titles
+    assert "Not a feed" not in titles
+    assert "Example Site federal actions" in feeds["actions.xml"]
+    payload = json.loads(feeds["actions.json"])
+    assert payload["version"] == "https://jsonfeed.org/version/1.1"
+    assert payload["title"] == "Example Site federal actions"
+    assert payload["items"][0]["url"].endswith("/r/federal_register/fr-due.html")
+    assert "BEGIN:VEVENT" in feeds["deadlines.ics"]
+    assert "DTSTART;VALUE=DATE:20270302" in feeds["deadlines.ics"]
+    assert "trade-1" not in feeds["deadlines.ics"]
+
+
+def test_discovery_page_links_the_three_feeds() -> None:
+    page = (ROOT / "docs" / "widgets" / "feeds" / "index.html").read_text(encoding="utf-8")
+    lowered = page.lower()
+    for phrase in BANNED:
+        assert phrase not in lowered
+    assert 'href="actions.xml"' in page
+    assert 'href="actions.json"' in page
+    assert 'href="deadlines.ics"' in page
+    assert "trades" not in lowered
+    assert "GovWatcher" not in page
+    assert "Civic Tracker" not in page
