@@ -11,6 +11,46 @@
     document.title = page ? page + " · " + name : name;
   }
 
+  function fillLinks(selector, href) {
+    if (!href) {
+      return;
+    }
+    var nodes = document.querySelectorAll(selector);
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].setAttribute("href", href);
+    }
+  }
+
+  function applyConfigLinks() {
+    var repository = config.repository || "";
+    var contactUrl = config.contactUrl || "";
+    var contactEmail = String(config.contactEmail || "").trim();
+    fillLinks("[data-repository]", repository);
+    fillLinks("[data-contact-url]", contactUrl);
+    var mailNodes = document.querySelectorAll("[data-contact-email]");
+    for (var i = 0; i < mailNodes.length; i++) {
+      var node = mailNodes[i];
+      if (!contactEmail) {
+        node.remove();
+        continue;
+      }
+      node.setAttribute("href", "mailto:" + contactEmail);
+      if (!node.textContent.trim()) {
+        node.textContent = contactEmail;
+      }
+    }
+    var footer = document.querySelector(".site-footer");
+    if (footer && repository && !footer.querySelector("[data-repository]")) {
+      var line = document.createElement("p");
+      var link = document.createElement("a");
+      link.setAttribute("data-repository", "");
+      link.href = repository;
+      link.textContent = "Source code";
+      line.appendChild(link);
+      footer.appendChild(line);
+    }
+  }
+
   function showMessage(container, text) {
     container.replaceChildren();
     var p = document.createElement("p");
@@ -60,6 +100,9 @@
 
   window.Civic = {
     name: name,
+    repository: config.repository || "",
+    contactUrl: config.contactUrl || "",
+    contactEmail: String(config.contactEmail || "").trim(),
     EMPTY: "No records in this feed.",
     applyBrand: applyBrand,
     showMessage: showMessage,
@@ -69,4 +112,5 @@
   };
 
   applyBrand();
+  applyConfigLinks();
 })();
