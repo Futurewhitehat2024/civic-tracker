@@ -9,3 +9,5 @@
 - RSS, JSON, and calendar feeds for the public federal records.
 - Story pages that count the votes and bills in the public feed and list stated comment deadlines.
 - The site can be installed and still opens the last record pages saved in this browser while offline.
+- A browser extension that highlights bill numbers and current officials is built as a CI package and is not listed in a store.
+- Search matches bill numbers written as H R as well as H.R., and the record index lists every record of the selected type.

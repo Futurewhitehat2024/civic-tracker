@@ -45,6 +45,8 @@ const index = {
 
 test("tokenize keeps bill numbers and drops punctuation", function () {
   assert.deepEqual(tokenize("H.R. 3495"), ["hr", "3495"]);
+  assert.deepEqual(tokenize("H R 3495"), ["hr", "3495"]);
+  assert.deepEqual(tokenize("Congress.gov"), ["congress", "gov"]);
   assert.deepEqual(tokenize("  "), []);
 });
 

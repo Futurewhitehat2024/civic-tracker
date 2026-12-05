@@ -13,6 +13,17 @@
     federal_register: "Federal Register",
   };
 
+  function recordPath(item) {
+    var kinds = { bill: true, vote: true, executive_order: true, federal_register: true };
+    if (!item || !kinds[item.kind] || typeof item.id !== "string") {
+      return null;
+    }
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}$/.test(item.id) || item.id.indexOf("..") !== -1) {
+      return null;
+    }
+    return "r/" + item.kind + "/" + item.id + ".html";
+  }
+
   function matches(item) {
     if (kind.value && kind.value !== "notice" && item.kind !== kind.value) {
       return false;
@@ -82,6 +93,14 @@
       ]
         .filter(Boolean)
         .join(" · ");
+      var recordHref = recordPath(item);
+      if (recordHref) {
+        details.appendChild(document.createTextNode(" · "));
+        var recordLink = document.createElement("a");
+        recordLink.href = recordHref;
+        recordLink.textContent = "Record page";
+        details.appendChild(recordLink);
+      }
       article.appendChild(details);
 
       if (item.summary) {

@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "GovWatcher records",
+  "version": "1.0.0",
+  "description": "Highlight bill numbers and official names on a page and open their public record pages.",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "exclude_matches": [
+        "*://futurewhitehat2024.github.io/*"
+      ],
+      "js": [
+        "highlight.js",
+        "content.js"
+      ],
+      "css": [
+        "highlight.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "bills.json",
+        "officials.json"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}

@@ -20,3 +20,5 @@ jobs:
         run: pytest
       - name: Search tests
         run: node --test docs/search/query.test.js
+      - name: Extension tests
+        run: node --test extension/test/highlight.test.js

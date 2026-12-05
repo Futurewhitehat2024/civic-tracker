@@ -6,10 +6,23 @@
     root.CivicSearch = api;
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
+  var BILL_FORMS = [
+    [/\bh\.?\s*j\.?\s*res\.?\s*(?=\d)/g, "hjres "],
+    [/\bs\.?\s*j\.?\s*res\.?\s*(?=\d)/g, "sjres "],
+    [/\bh\.?\s*con\.?\s*res\.?\s*(?=\d)/g, "hconres "],
+    [/\bs\.?\s*con\.?\s*res\.?\s*(?=\d)/g, "sconres "],
+    [/\bh\.?\s*res\.?\s*(?=\d)/g, "hres "],
+    [/\bs\.?\s*res\.?\s*(?=\d)/g, "sres "],
+    [/\bh\.?\s*r\.?\s*(?=\d)/g, "hr "],
+    [/\bs\.\s*(?=\d)/g, "s "],
+  ];
+
   function tokenize(text) {
-    var normalized = String(text || "")
-      .toLowerCase()
-      .replace(/([a-z])\.(?=[a-z])/g, "$1");
+    var normalized = String(text || "").toLowerCase();
+    BILL_FORMS.forEach(function (form) {
+      form[0].lastIndex = 0;
+      normalized = normalized.replace(form[0], form[1]);
+    });
     return normalized.match(/[a-z0-9]+/g) || [];
   }
 

@@ -36,6 +36,9 @@ def _feed(*items: dict) -> dict:
 
 def test_tokenize_matches_the_browser_rules() -> None:
     assert tokenize("H.R. 3495") == ["hr", "3495"]
+    assert tokenize("On Passage: H R 3495") == ["on", "passage", "hr", "3495"]
+    assert tokenize("Congress.gov") == ["congress", "gov"]
+    assert tokenize("H.J.Res. 210") == ["hjres", "210"]
     assert tokenize("") == []
 
 
