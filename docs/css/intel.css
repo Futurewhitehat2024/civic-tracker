@@ -1,0 +1,53 @@
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+}
+
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  background: #fff;
+  padding: 0.35rem 0.6rem;
+  z-index: 1;
+}
+
+.intel-wrap {
+  max-width: 52rem;
+}
+
+.intel-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.8rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.tag {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.tag-forecast {
+  border-color: #1d4a3c;
+}
+
+.tag-inference,
+.tag-context {
+  border-style: dashed;
+}
+
+.advice {
+  font-size: 0.9rem;
+}
+
+.intel-wrap h1 {
+  margin-top: 0.25rem;
+}

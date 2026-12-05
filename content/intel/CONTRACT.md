@@ -2,9 +2,9 @@
 
 `govwatcher-intel-import` / `schema_version` `1.0.0`.
 
-This is the file contract between the Intel daily pipeline and GovWatcher. Intel may write these JSON documents directly. Until that pipeline writes them, `scripts/intel_import` builds the same documents from the current ledger, briefs, and data notes. Every document must validate against the schema of the same name in `content/intel/schemas/`.
+This is the file contract between the Intel daily pipeline and this site. The site name is the single value in `docs/js/config.js`. Intel may write these JSON documents directly. Until that pipeline writes them, `scripts/intel_import` builds the same documents from the current ledger, briefs, and data notes. Every document must validate against the schema of the same name in `content/intel/schemas/`.
 
-The public pages that read these documents stay off unless `intelProducts` is `true` in `docs/js/flags.js`. The shipped value is `false`.
+The forecast ledger page stays off unless `intelProducts` is `true` in `docs/js/flags.js`. The shipped value is `false`. Aggregate accuracy figures are computed for tests only. The site does not state a track record, a mean score, or a hit rate.
 
 ## Rules that apply to every document
 
@@ -46,6 +46,10 @@ Required: `audit_id`, `claim`, `category`, `probability` (0 to 1), `made_on`, `r
 ## Calibration buckets
 
 Lower bound inclusive, upper bound exclusive, except `80-100`, which includes 100. The overall mean for the 4 Dec 2026 ledger is **0.2846** (33 resolved). Category means use half-up rounding to 4 decimals. The tech/AI exact mean is 0.30585, which is 0.3059 under that rule.
+
+## Outside this contract
+
+This stream does not add accounts, an age gate, donor names, a people search, text alerts, prices, or an arbitration clause. Legal pages are owned elsewhere. Congressional stock-trade filings are not read or shown.
 
 ## Hooks for other streams
 

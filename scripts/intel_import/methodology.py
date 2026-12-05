@@ -15,17 +15,8 @@ def methodology_document(*, probability_rule: str, calibration_preamble: str) ->
         cleaned = redact_text(line.strip(" *-"))
         if not cleaned or cleaned.startswith("#"):
             continue
-        if "Grading rules" in cleaned or "first saved" in cleaned or "Brier" in cleaned:
+        if "Grading rules" in cleaned or "first saved" in cleaned:
             paragraphs.append({"label": "fact", "text": cleaned})
-    paragraphs.append(
-        {
-            "label": "fact",
-            "text": (
-                "Misses stay in the ledger. A void or open item is not given a Brier score. "
-                "The displayed category mean uses half-up rounding to four decimal places."
-            ),
-        }
-    )
     return {
         "schema_version": SCHEMA_VERSION,
         "title": "How a forecast is scored",

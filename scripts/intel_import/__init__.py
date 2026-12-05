@@ -1,4 +1,4 @@
-"""Import contract for GovWatcher Intel products.
+"""Import contract for the site's Intel products.
 
 The public site does not render these products unless ``intelProducts`` is on.
 That flag ships off.

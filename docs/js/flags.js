@@ -7,5 +7,6 @@ window.GW_FLAGS = {
   "alerts.push": false,
   "alerts.forecasts": false,
   "alerts.ledger": false,
-  "alerts.preference_center": false
+  "alerts.preference_center": false,
+  "intelProducts": false
 };
