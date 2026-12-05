@@ -34,7 +34,10 @@ def test_legal_pages_are_placeholders_with_draft_banner() -> None:
         text = path.read_text(encoding="utf-8")
         assert "DRAFT, pending licensed Florida attorney review." in text
         assert f'data-legal-slot="{doc["id"]}">{PLACEHOLDER}' in text
+        assert "Effective " not in text
         assert doc["text"] == "placeholder"
+        assert doc["effective"] is None
+        assert doc["requiresAcceptance"] is False
         assert doc["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
         assert "arbitration" not in text.lower()
 
