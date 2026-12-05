@@ -42,8 +42,15 @@ def publish_trades(
     )
 
 
+# These collectors still run. Their status rows are not written to the public feed.
+PUBLIC_STATUS_SKIP_IDS = frozenset({"house-ptr", "senate-efd"})
+
+
 def publish_status(ctx: RunContext, item: dict) -> None:
-    upsert_status(ctx.status_path, validate_status(item), updated=ctx.now)
+    validated = validate_status(item)
+    if str(validated.get("id") or "") in PUBLIC_STATUS_SKIP_IDS:
+        return
+    upsert_status(ctx.status_path, validated, updated=ctx.now)
 
 
 def mark_checked(ctx: RunContext, path, date_key: str) -> None:
