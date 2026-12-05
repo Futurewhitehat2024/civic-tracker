@@ -12,3 +12,4 @@
 - Legal page shells and footer slots are on the site. The counsel text is not published. An empty feed says "No records in this feed."
 - Home, federal, status, and about have a skip link, and the corrections page keeps a prefilled report link. About no longer says a summary may be added later.
 - Award pages name NAICS sectors, money pages carry the same footer slots as the other pages, and the old trades address is gone.
+- Draft legal pages carry the Dec 5 counsel text and a DRAFT banner. The drafts are not in effect.

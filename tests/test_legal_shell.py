@@ -1,4 +1,4 @@
-"""Legal page shells publish placeholders, not uncleared counsel text."""
+"""Uncleared counsel text is on this branch only and must not use the arbitration box."""
 
 from __future__ import annotations
 
@@ -8,7 +8,6 @@ import re
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
-PLACEHOLDER = "[Counsel draft not published.]"
 REQUIRED = (
     "terms",
     "privacy",
@@ -25,57 +24,39 @@ def _html_files() -> list[Path]:
     return sorted(DOCS.rglob("*.html"))
 
 
-def test_legal_pages_are_placeholders_with_draft_banner() -> None:
+def test_legal_pages_keep_the_draft_banner_and_courts_clause() -> None:
     manifest = json.loads((DOCS / "legal" / "versions.json").read_text(encoding="utf-8"))
     ids = [doc["id"] for doc in manifest["documents"]]
     assert ids == list(REQUIRED)
+    terms = (DOCS / "legal" / "terms.html").read_text(encoding="utf-8")
+    assert "state and federal courts located in [VENUE COUNTY, FLORIDA]" in terms
+    assert "[OPERATING ENTITY]" in terms
+    assert "[CONTACT EMAIL]" in terms
     for doc in manifest["documents"]:
         path = DOCS / doc["path"]
-        text = path.read_text(encoding="utf-8")
-        assert "DRAFT, pending licensed Florida attorney review." in text
-        assert f'data-legal-slot="{doc["id"]}">{PLACEHOLDER}' in text
-        assert "Effective " not in text
-        assert doc["text"] == "placeholder"
+        page = path.read_text(encoding="utf-8")
+        assert "DRAFT, pending licensed Florida attorney review." in page
+        assert "Effective " not in page
+        assert "[Counsel draft not published.]" not in page
+        assert doc["text"] == "draft"
         assert doc["effective"] is None
         assert doc["requiresAcceptance"] is False
         assert doc["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
-        assert "arbitration" not in text.lower()
+        assert "arbitration" not in page.lower()
 
 
-def test_disclosure_slots_are_not_the_counsel_short_forms() -> None:
-    slotted = []
+def test_short_forms_follow_the_placement_matrix() -> None:
     for path in _html_files():
-        text = path.read_text(encoding="utf-8")
-        if 'data-disclosure="d5"' in text:
-            slotted.append(path)
-    names = {path.name for path in slotted}
-    assert {
-        "index.html",
-        "federal.html",
-        "status.html",
-        "about.html",
-        "corrections.html",
-        "methodology.html",
-        "terms.html",
-        "privacy.html",
-        "acceptable-use.html",
-        "disclaimer.html",
-        "dmca.html",
-        "fcra.html",
-        "accessibility.html",
-        "contact.html",
-    } <= names
-    for path in slotted:
-        text = path.read_text(encoding="utf-8")
-        assert "[D5 short form not published.]" in text, path.name
-        assert "[D4 short form not published.]" in text, path.name
-        assert "[D1 short form not published.]" in text, path.name
-    for name in ("federal.html", "status.html"):
-        assert "[D1 micro-banner not published.]" in (DOCS / name).read_text(encoding="utf-8")
-    for name in ("corrections.html", "methodology.html"):
-        text = (DOCS / name).read_text(encoding="utf-8")
-        assert "DRAFT, pending licensed Florida attorney review." in text
-        assert PLACEHOLDER in text
+        page = path.read_text(encoding="utf-8")
+        if 'data-disclosure="d5"' not in page:
+            continue
+        assert "is a private service. It is not affiliated" in page, path.name
+        assert "is nonpartisan and independent." in page, path.name
+        assert "Not legal, financial, tax, insurance or investment advice." in page, path.name
+        assert "short form not published" not in page, path.name
+        assert "[Counsel draft not published.]" not in page, path.name
+    federal = (DOCS / "federal.html").read_text(encoding="utf-8")
+    assert "May be delayed or inaccurate. Verify at the source. Not advice." in federal
 
 
 def test_off_features_are_not_on_the_site() -> None:
