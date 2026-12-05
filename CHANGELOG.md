@@ -11,3 +11,4 @@
 - The status page names a source that has not completed a run within its freshness window, and a coverage page lists each public source with its terms link and latest record date.
 - When a federal record changes, or a kill switch removes it, the old and new field values are kept in a public revision history.
 - Federal records are also filed by kind and month, using each record's official date. A record with no valid date is left out of those files.
+- House and Senate roll-call pages show the official yea, nay, present, and not-voting counts for each party when the vote file includes that breakdown.
