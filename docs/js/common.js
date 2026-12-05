@@ -69,6 +69,15 @@
         legalNav.appendChild(corrections);
       }
     }
+    if (footer && !footer.querySelector('a[href="methodology.html"]')) {
+      var methodNav = footer.querySelector("[data-legal-nav]");
+      if (methodNav) {
+        var method = document.createElement("a");
+        method.href = "methodology.html";
+        method.textContent = "Methodology";
+        methodNav.appendChild(method);
+      }
+    }
     if (footer && repository && !footer.querySelector("[data-repository]")) {
       var line = document.createElement("p");
       var link = document.createElement("a");
