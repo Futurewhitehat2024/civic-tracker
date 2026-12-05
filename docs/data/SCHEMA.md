@@ -103,4 +103,8 @@ Public trust layer for federal records. `items` lists each record that has chang
 
 ## Monthly shards and the feed envelope
 
-`shards/<kind>/<YYYY-MM>.json` uses schema `govwatcher.feed.v1`. The month is the record's official `date`. Kinds are `bill`, `vote`, `executive_order`, and `federal_register`. The envelope is an object with `schema`, `kind`, `updated`, `source` (`id`, `name`, `attribution`, `termsUrl`, `asOf`), and `items`. Each item keeps `id`, `kind`, `title`, `date`, `url`, and `source`. The same envelope is the layout for any later official series file. This pipeline does not fill a series the source did not publish.
+`shards/<kind>/<YYYY-MM>.json` uses schema `record-feed.v1`. The month is the record's official `date`. Kinds are `bill`, `vote`, `executive_order`, and `federal_register`. The envelope is an object with `schema`, `kind`, `updated`, `source` (`id`, `name`, `attribution`, `termsUrl`, `asOf`), and `items`. Each item keeps `id`, `kind`, `title`, `date`, `url`, and `source`. The same envelope is the layout for any later official series file. This pipeline does not fill a series the source did not publish.
+
+## Deadlines
+
+`deadlines.json` uses the same envelope with `kind` `deadlines`. An item exists only when a Federal Register record has an official `commentsCloseOn` (`comment_due`, `dateSource` `comments_close_on`) or `effectiveOn` (`effective`, `dateSource` `effective_on`). `deadlines.ics` is the same list as a calendar. `hooks/deadlines.json` repeats those items for an alerts consumer: `hook` is `official.deadlines`, `version` is `1`, and every item has `official: true`. This file does not send messages. Optional `agencies`, `agencyTags`, and `regulationsGovUrl` are copied from the Register. `regulationsGovUrl` is the Register's regulations.gov URL or `https://www.regulations.gov/docket/` plus a docket id the Register published.
