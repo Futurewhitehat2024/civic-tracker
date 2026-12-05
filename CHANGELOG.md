@@ -2,4 +2,4 @@
 
 ## 2026-12-05
 
-- The about page names its sources directly, and public pages cannot show signup, alert, price, or teaser copy for a feature that is switched off.
+- The site name is GovWatcher, set in one place. Signup, prices, forecasts, and teaser copy stay off public pages while those features are switched off.

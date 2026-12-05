@@ -11,7 +11,10 @@ window.CIVIC_FLAGS = {
   "api": false,
   "archiveSearch": false,
   "billing": false,
-  "widgets": false
+  "widgets": false,
+  "forecasts": false,
+  "peopleSearch": false,
+  "legalReviewed": false
 };
 window.civicFlag = function (name) {
   var flags = window.CIVIC_FLAGS || {};

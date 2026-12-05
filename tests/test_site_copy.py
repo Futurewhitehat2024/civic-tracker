@@ -6,6 +6,7 @@ not site copy, and is not scanned.
 """
 
 import re
+from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +21,7 @@ BANNED: tuple[tuple[re.Pattern[str], str], ...] = (
 )
 
 PUBLIC_SUFFIXES = {".html", ".js", ".md", ".svg", ".txt", ".css"}
+ARBITRATION = re.compile(r"\barbitration\b", re.IGNORECASE)
 
 
 def public_copy_files() -> list[Path]:
@@ -34,11 +36,16 @@ def public_copy_files() -> list[Path]:
     return sorted(files)
 
 
+def normalize_copy(text: str) -> str:
+    return re.sub(r"<[^>]+>", " ", unescape(text))
+
+
 def teaser_hits(text: str) -> list[tuple[int, str]]:
+    normalized = normalize_copy(text)
     hits: list[tuple[int, str]] = []
     for pattern, label in BANNED:
-        for match in pattern.finditer(text):
-            line = text[: match.start()].count("\n") + 1
+        for match in pattern.finditer(normalized):
+            line = normalized[: match.start()].count("\n") + 1
             hits.append((line, label))
     return hits
 
@@ -49,6 +56,9 @@ def test_teaser_phrase_is_detected() -> None:
     assert "planned" in labels
     assert "launching" in labels
     assert teaser_hits("<p>Sources are Congress.gov.</p>") == []
+    assert teaser_hits("coming&nbsp;soon")
+    assert teaser_hits("coming <em>soon</em>")
+    assert teaser_hits("beta\nsoon")
 
 
 def test_public_pages_have_no_teaser_wording() -> None:
@@ -60,3 +70,15 @@ def test_public_pages_have_no_teaser_wording() -> None:
         for line, label in teaser_hits(text):
             failures.append(f"{path.relative_to(ROOT)}:{line}: {label}")
     assert failures == [], "teaser wording on a public page:\n" + "\n".join(failures)
+
+
+def test_public_pages_have_no_arbitration_language() -> None:
+    """Disputes go to courts. Arbitration wording stays off the public site."""
+    failures: list[str] = []
+    for path in public_copy_files():
+        text = normalize_copy(path.read_text(encoding="utf-8"))
+        match = ARBITRATION.search(text)
+        if match:
+            line = text[: match.start()].count("\n") + 1
+            failures.append(f"{path.relative_to(ROOT)}:{line}")
+    assert failures == [], "arbitration language on a public page:\n" + "\n".join(failures)
