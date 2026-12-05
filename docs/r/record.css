@@ -1,0 +1,27 @@
+.skip {
+  position: absolute;
+  left: 0.5rem;
+  transform: translateY(-150%);
+}
+
+.skip:focus {
+  transform: none;
+  background: #fff;
+  padding: 0.35rem 0.6rem;
+  z-index: 2;
+}
+
+.citation {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+.revisions {
+  padding-left: 1.2rem;
+}
+
+h1,
+.citation,
+.meta {
+  overflow-wrap: anywhere;
+}
