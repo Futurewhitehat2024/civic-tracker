@@ -11,8 +11,11 @@ from scrapers.store import quarantine, upsert_items
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _MONEY = re.compile(r"^-?\d+\.\d{2}$")
 _YEAR = re.compile(r"^\d{4}$")
+_NAICS = re.compile(r"^\d{2,6}$")
 
-KINDS = frozenset({"debt", "treasury-month", "reconciliation"})
+KINDS = frozenset(
+    {"debt", "treasury-month", "reconciliation", "award", "grant", "agency", "naics"}
+)
 CHECKS = frozenset(
     {
         "debt-components",
@@ -101,6 +104,21 @@ def validate_record(item: dict) -> dict:
         record["difference"] = _money(item.get("difference"), "difference")
         if item.get("fiscalYear"):
             record["fiscalYear"] = _year(item.get("fiscalYear"))
+    elif kind in {"award", "grant"}:
+        record["company"] = _required(item, "company")
+        record["agency"] = _required(item, "agency")
+        record["amount"] = _money(item.get("amount"), "amount")
+        record["unit"] = _usd(item)
+        if item.get("naics"):
+            record["naics"] = _naics(item.get("naics"))
+    elif kind == "agency":
+        record["agency"] = _required(item, "agency")
+        record["amount"] = _money(item.get("amount"), "amount")
+        record["unit"] = _usd(item)
+    elif kind == "naics":
+        record["naics"] = _naics(item.get("naics"))
+        record["amount"] = _money(item.get("amount"), "amount")
+        record["unit"] = _usd(item)
     else:
         raise ValueError(f"kind {kind!r} is not a money feed kind")
     return record
@@ -132,6 +150,19 @@ def _money(value: object, field: str) -> str:
         Decimal(value)
     except InvalidOperation as exc:
         raise ValueError(f"{field} must be a dollar amount with cents") from exc
+    return value
+
+
+def _usd(item: dict) -> str:
+    unit = _required(item, "unit")
+    if unit != "USD":
+        raise ValueError("unit must be USD")
+    return unit
+
+
+def _naics(value: object) -> str:
+    if not isinstance(value, str) or not _NAICS.match(value):
+        raise ValueError("naics must be a 2 to 6 digit code")
     return value
 
 

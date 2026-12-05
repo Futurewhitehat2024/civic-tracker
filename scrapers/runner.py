@@ -26,6 +26,9 @@ from scrapers.sources.senate_votes import run_senate_votes
 from scrapers.sources.treasury import SOURCE_ID as TREASURY_ID
 from scrapers.sources.treasury import SOURCE_NAME as TREASURY_NAME
 from scrapers.sources.treasury import run_treasury
+from scrapers.sources.usaspending import SOURCE_ID as USA_ID
+from scrapers.sources.usaspending import SOURCE_NAME as USA_NAME
+from scrapers.sources.usaspending import run_usaspending
 
 log = logging.getLogger(__name__)
 
@@ -37,11 +40,12 @@ SOURCES: list[tuple[str, str, object]] = [
     (PTR_ID, PTR_NAME, run_house_ptr),
     (EFD_ID, EFD_NAME, run_senate_efd),
     (TREASURY_ID, TREASURY_NAME, run_treasury),
+    (USA_ID, USA_NAME, run_usaspending),
 ]
 
 FEDERAL_IDS = [REGISTER_ID, HOUSE_ID, SENATE_ID, BILLS_ID]
 TRADE_IDS = [PTR_ID, EFD_ID]
-MONEY_IDS = [TREASURY_ID]
+MONEY_IDS = [TREASURY_ID, USA_ID]
 
 
 def parse_sources(raw: str | None) -> list[str]:

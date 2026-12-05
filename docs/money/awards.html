@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contract and grant awards</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="money.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="wide" data-page-title="Contract and grant awards" data-flag="money.awards" data-feed="../data/awards.json">
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="index.html">Money</a>
+      <a href="spending.html">Spending</a>
+      <a href="awards.html" aria-current="page">Awards</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <noscript><p class="empty">JavaScript is required to load award figures.</p></noscript>
+    <div id="dashboard">
+      <h1>Contract and grant awards</h1>
+      <p class="lead">Largest contract and grant obligations reported to USAspending for organizations, plus totals by awarding agency and industry. The window is the 12 months ending on the date shown for each row.</p>
+      <p class="note">Source: USAspending. An award is the amount the agency reported. It is not a finding about the recipient. Information only. It may be delayed or wrong. Verify at the source. Not advice.</p>
+      <p id="updated" class="note"></p>
+      <form id="filters" class="filters cols-2">
+        <label>
+          Organization, agency, or industry
+          <input id="q" type="search" name="q" autocomplete="off">
+        </label>
+        <label>
+          Show
+          <select id="kind" name="kind">
+            <option value="">All rows</option>
+            <option value="award">Contracts</option>
+            <option value="grant">Grants</option>
+            <option value="agency">Agencies</option>
+            <option value="naics">Industries</option>
+          </select>
+        </label>
+      </form>
+      <div id="feed" class="table-scroll" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p><span data-site-name></span> is an information service. It is not legal, financial, or investment advice. Figures come from government sources and may be delayed, incomplete, or wrong. Verify with the official source. Not affiliated with or endorsed by any government agency.</p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/flags.js"></script>
+  <script src="awards.js"></script>
+</body>
+</html>

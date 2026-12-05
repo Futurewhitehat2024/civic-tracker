@@ -117,6 +117,43 @@ class PoliteClient:
             raise HttpError(f"{self._host(url)} returned JSON that was not an object")
         return payload
 
+    def post_json(
+        self,
+        url: str,
+        *,
+        body: dict,
+        headers: dict[str, str] | None = None,
+    ) -> dict:
+        """POST a JSON object. Same pause, retry, and redaction rules as GET."""
+        self._reject_blocked(url)
+        last_error = "request failed"
+        for attempt in range(1, self.max_attempts + 1):
+            self._pause(url)
+            try:
+                response = self._client.post(url, json=body, headers=headers)
+            except (httpx.TimeoutException, httpx.TransportError) as exc:
+                last_error = redact(f"{type(exc).__name__}", self.secrets)
+                if attempt == self.max_attempts:
+                    break
+                self._backoff(attempt, None)
+                continue
+            if response.status_code in RETRYABLE_STATUS and attempt < self.max_attempts:
+                last_error = f"HTTP {response.status_code}"
+                self._backoff(attempt, response)
+                continue
+            if response.status_code >= 400:
+                raise HttpError(self._status_error(url, response))
+            try:
+                payload = response.json()
+            except ValueError as exc:
+                raise HttpError(f"{self._host(url)} returned a response that was not JSON") from exc
+            if not isinstance(payload, dict):
+                raise HttpError(f"{self._host(url)} returned JSON that was not an object")
+            return payload
+        raise HttpError(
+            f"{self._host(url)} failed after {self.max_attempts} attempts: {last_error}"
+        )
+
     def get_text(
         self,
         url: str,
