@@ -156,20 +156,6 @@
     return "badge";
   }
 
-  function tradeTypeLabel(value) {
-    if (value === "senate-efd-search") return "Disclosure search";
-    if (value === "scanned filing") return "Scanned filing";
-    if (value === "sale (partial)") return "Partial sale";
-    if (!value) return "Transaction";
-    return String(value).charAt(0).toUpperCase() + String(value).slice(1);
-  }
-
-  function tradeTypeClass(value) {
-    if (value === "purchase") return "badge badge-buy";
-    if (value === "sale" || value === "sale (partial)") return "badge badge-sell";
-    return "badge badge-other";
-  }
-
   function ownerLabel(value) {
     var text = String(value || "").trim();
     if (!text) return "";
@@ -267,74 +253,6 @@
     return { key: "federal", section: "federal", doc: "Federal actions", crumbs: ["Federal actions"] };
   }
 
-  function tradePlace(chamber, party, hash) {
-    var parties = {
-      Democratic: ["officials-d", "Democratic members"],
-      Republican: ["officials-r", "Republican members"],
-      Independent: ["officials-i", "Independent members"],
-    };
-    var chambers = { house: "House", senate: "Senate" };
-    var partyInfo = parties[party];
-    var chamberLabel = chambers[chamber];
-    var officials = !!partyInfo || hash === "#officials";
-    if (officials && partyInfo && chamberLabel) {
-      return {
-        key: partyInfo[0],
-        section: "officials",
-        doc: partyInfo[1],
-        kicker: "Officials",
-        title: partyInfo[1],
-        crumbs: [
-          crumbLink("trades.html#officials", "Officials"),
-          crumbLink("trades.html?chamber=" + chamber + "#officials", chamberLabel + " members"),
-          partyInfo[1],
-        ],
-        also: ["trades-" + chamber],
-      };
-    }
-    if (officials && partyInfo) {
-      return {
-        key: partyInfo[0],
-        section: "officials",
-        doc: partyInfo[1],
-        kicker: "Officials",
-        title: partyInfo[1],
-        crumbs: [crumbLink("trades.html#officials", "Officials"), partyInfo[1]],
-      };
-    }
-    if (officials && chamberLabel) {
-      return {
-        key: "officials-" + chamber,
-        section: "officials",
-        doc: chamberLabel + " members",
-        kicker: "Officials",
-        title: chamberLabel + " members",
-        crumbs: [crumbLink("trades.html#officials", "Officials"), chamberLabel + " members"],
-        also: ["trades-" + chamber],
-      };
-    }
-    if (officials) {
-      return {
-        key: "officials",
-        section: "officials",
-        doc: "Officials",
-        kicker: "Officials",
-        title: "Officials",
-        crumbs: ["Officials"],
-      };
-    }
-    if (chamberLabel) {
-      return {
-        key: "trades-" + chamber,
-        section: "trades",
-        doc: chamberLabel + " disclosures",
-        kicker: "Trades and disclosures",
-        title: chamberLabel + " disclosures",
-        crumbs: [crumbLink("trades.html", "Trades and disclosures"), chamberLabel],
-      };
-    }
-    return { key: "trades", section: "trades", doc: "Congressional trades", crumbs: ["Trades and disclosures"] };
-  }
 
   function aboutPlace(hash) {
     var sections = {
@@ -368,7 +286,6 @@
     var hash = window.location.hash || "";
     if (file === "index.html") return { key: "home", section: "", doc: "Home" };
     if (file === "about.html") return aboutPlace(hash);
-    if (file === "trades.html") return tradePlace(chamber, party, hash);
     if (file === "federal.html") return federalPlace(kind, chamber);
     return { key: "", section: "", doc: "" };
   }
@@ -614,7 +531,6 @@
     if (!document.body || !document.body.hasAttribute("data-load-updated")) return;
     Promise.all([
       loadFeed("data/federal.json").catch(function () { return null; }),
-      loadFeed("data/trades.json").catch(function () { return null; }),
     ]).then(function (feeds) {
       var stamps = [];
       feeds.forEach(function (feed) {
@@ -645,8 +561,6 @@
     partyMatches: partyMatches,
     kindLabel: kindLabel,
     kindClass: kindClass,
-    tradeTypeLabel: tradeTypeLabel,
-    tradeTypeClass: tradeTypeClass,
     ownerLabel: ownerLabel,
     noteUpdated: noteUpdated,
     latestStamp: latestStamp,
