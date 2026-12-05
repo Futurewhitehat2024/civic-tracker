@@ -2,7 +2,7 @@
 
 Every run rewrites feed `updated` timestamps, status rows, and the cursor
 `window`. Those diffs are not published records. A commit still happens when
-federal or trade items change, or when other cursor state has to be saved so
+federal items change, or when other cursor state has to be saved so
 the next run can resume.
 """
 
@@ -14,7 +14,6 @@ FEED_PATHS = frozenset(
     {
         "docs/data/federal.json",
         "docs/data/federal-notices.json",
-        "docs/data/trades.json",
         "docs/data/deadlines.json",
         "docs/data/counties.json",
     }

@@ -104,15 +104,6 @@ def write_exports(
         "schemaVersion": SCHEMA_VERSION,
         "updated": updated,
         "datasets": entries,
-        "excluded": [
-            {
-                "id": "trades",
-                "reason": (
-                    "Congressional stock-trade filings stay on the free public news "
-                    "page and are not part of the package API or bulk export."
-                ),
-            }
-        ],
     }
     save_json(manifest_path, manifest)
     save_json(export_dir / "manifest.json", manifest)
