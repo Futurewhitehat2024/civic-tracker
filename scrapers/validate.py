@@ -1,5 +1,6 @@
 """Check records against docs/data/SCHEMA.md before they are published."""
 
+import re
 from urllib.parse import urlsplit
 
 from scrapers.redact import strip_api_key
@@ -17,7 +18,7 @@ def validate_federal(item: dict) -> dict:
         raise ValueError(f"chamber {chamber!r} is not house or senate")
     if kind in {"executive_order", "federal_register"} and chamber not in {None, ""}:
         raise ValueError("executive and Federal Register items have no chamber")
-    return {
+    record = {
         "id": _required(item, "id"),
         "kind": kind,
         "title": _required(item, "title"),
@@ -29,6 +30,9 @@ def validate_federal(item: dict) -> dict:
         "chamber": chamber if chamber in CHAMBERS else None,
         "documentType": _optional_text(item.get("documentType")),
     }
+    if "partyTallies" in item:
+        record["partyTallies"] = _party_tallies(item.get("partyTallies"))
+    return record
 
 
 def validate_trade(item: dict) -> dict:
@@ -82,6 +86,28 @@ def _required(item: dict, field: str) -> str:
     if not isinstance(value, str) or not value.strip():
         raise ValueError(f"{field} is required")
     return value.strip()
+
+
+def _party_tallies(value: object) -> dict | None:
+    if value is None:
+        return None
+    if not isinstance(value, dict) or not value:
+        raise ValueError("partyTallies must be an object")
+    cleaned: dict = {}
+    for party, counts in value.items():
+        if not isinstance(party, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", party):
+            raise ValueError("party key is not a slug")
+        if not isinstance(counts, dict) or not counts:
+            raise ValueError("party tally must be an object")
+        row = {}
+        for key, number in counts.items():
+            if not isinstance(key, str) or not re.fullmatch(r"[a-z][A-Za-z0-9]*", key):
+                raise ValueError("tally field name is invalid")
+            if isinstance(number, bool) or not isinstance(number, int) or number < 0:
+                raise ValueError("tally counts must be non-negative integers")
+            row[key] = number
+        cleaned[party] = row
+    return cleaned
 
 
 def _optional_text(value: object) -> str | None:

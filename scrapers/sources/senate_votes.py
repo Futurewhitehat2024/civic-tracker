@@ -14,6 +14,7 @@ from scrapers.dates import parse_month_day, parse_senate_vote_date, sessions_cov
 from scrapers.http_client import HttpError
 from scrapers.publish import mark_checked, publish_federal
 from scrapers.store import load_state, save_state
+from scrapers.tallies import senate_party_tallies
 from scrapers.windows import resolve_window, window_key
 
 log = logging.getLogger(__name__)
@@ -85,7 +86,7 @@ def parse_senate_vote(xml: str, congress: int, session: int, number: int) -> dic
     result_text = (root.findtext("vote_result_text") or "").strip()
     result = (root.findtext("vote_result") or "").strip()
     summary = result_text or _count_summary(result, root.find("count"))
-    return {
+    item = {
         "id": f"senate-vote-{congress}-{session}-{number}",
         "kind": "vote",
         "title": title,
@@ -96,6 +97,10 @@ def parse_senate_vote(xml: str, congress: int, session: int, number: int) -> dic
         "identifier": f"Vote {number}",
         "chamber": "senate",
     }
+    tallies = senate_party_tallies(root)
+    if tallies:
+        item["partyTallies"] = tallies
+    return item
 
 
 def parse_vote_menu(xml: str) -> list[tuple[int, int, int, date]]:

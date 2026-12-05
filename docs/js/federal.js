@@ -13,6 +13,39 @@
     federal_register: "Federal Register",
   };
 
+  var partyLabels = {
+    democratic: "Democratic",
+    republican: "Republican",
+    independent: "Independent",
+  };
+  var castLabels = {
+    yea: "yea",
+    nay: "nay",
+    present: "present",
+    notVoting: "not voting",
+  };
+
+  function partyLine(tallies) {
+    if (!tallies || typeof tallies !== "object") {
+      return "";
+    }
+    return Object.keys(tallies).map(function (party) {
+      var row = tallies[party];
+      if (!row || typeof row !== "object") {
+        return "";
+      }
+      var bits = Object.keys(row).map(function (key) {
+        var count = row[key];
+        if (typeof count !== "number") {
+          return "";
+        }
+        return count + " " + (castLabels[key] || key);
+      }).filter(Boolean);
+      var label = partyLabels[party] || party;
+      return bits.length ? label + " " + bits.join(", ") : "";
+    }).filter(Boolean).join("; ");
+  }
+
   function matches(item) {
     if (kind.value && kind.value !== "notice" && item.kind !== kind.value) {
       return false;
@@ -83,6 +116,14 @@
         .filter(Boolean)
         .join(" · ");
       article.appendChild(details);
+
+      var parties = partyLine(item.partyTallies);
+      if (parties) {
+        var tally = document.createElement("p");
+        tally.className = "meta";
+        tally.textContent = parties;
+        article.appendChild(tally);
+      }
 
       if (item.summary) {
         var summary = document.createElement("p");
