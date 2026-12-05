@@ -6,3 +6,4 @@
 - Search across those public records and open the matching record page.
 - The site name is set in one place and shown as GovWatcher.
 - Embeddable widgets for the latest votes, final rules, and comment deadlines, each with a credit link.
+- RSS, JSON, and calendar feeds for the public federal records.
