@@ -1,5 +1,6 @@
 """Schema checks for sourced bill records."""
 
+import json
 from pathlib import Path
 
 import pytest
@@ -14,8 +15,14 @@ BILLS = ROOT / "content" / "civic" / "bills"
 def _bill(**overrides) -> dict:
     record = {
         "id": "us-119-hr1",
-        "title": "Example Act",
-        "plain_summary": "Congress.gov shows this title.",
+        "title": {
+            "text": "Example Act",
+            "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+        },
+        "plain_summary": {
+            "text": "Congress.gov shows this title.",
+            "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+        },
         "who_affected": [
             {
                 "text": "The official title does not name a person.",
@@ -73,6 +80,21 @@ def test_rejects_unsourced_claim_and_bad_url():
     record["what_changes"] = [{"text": "Raises a rate.", "source_url": "javascript:alert(1)"}]
     with pytest.raises(CivicRecordError, match="source_url"):
         validate_bill(record)
+    record = _bill()
+    record["what_changes"] = [{"text": "Raises a rate."}]
+    with pytest.raises(CivicRecordError, match="source_url"):
+        validate_bill(record)
+    record = _bill()
+    record["title"] = "Example Act"
+    with pytest.raises(CivicRecordError, match="title"):
+        validate_bill(record)
+    record = _bill()
+    record["plain_summary"] = {
+        "text": "We endorse this bill.",
+        "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+    }
+    with pytest.raises(CivicRecordError, match="endorse"):
+        validate_bill(record)
 
 
 def test_id_must_match_jurisdiction_session_and_number():
@@ -85,11 +107,16 @@ def test_id_must_match_jurisdiction_session_and_number():
 
 
 def test_committed_bills_match_the_published_feed():
+    paths = sorted(BILLS.glob("*.json"))
     feed = build_bill_feed(BILLS)
-    ids = {item["id"] for item in feed["items"]}
-    assert "us-119-hr8552" in ids
-    assert "fl-2026-sb100" in ids
+    assert [item["id"] for item in feed["items"]] == [path.stem for path in paths]
+    raw = {path.stem: json.loads(path.read_text(encoding="utf-8")) for path in paths}
     for item in feed["items"]:
+        source = raw[item["id"]]
+        assert item["title"]["text"] == source["title"]["text"]
+        assert item["title"]["source_url"].startswith("https://")
+        assert item["plain_summary"]["text"] == source["plain_summary"]["text"]
+        assert item["plain_summary"]["source_url"].startswith("https://")
         assert item["sources"]
         assert item["status_timeline"]
         for claim in item["who_affected"] + item["what_changes"]:

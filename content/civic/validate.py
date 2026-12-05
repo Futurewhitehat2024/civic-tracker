@@ -53,6 +53,8 @@ def validate_bill(item: dict) -> dict:
     citation = item.get("citation")
     if citation is not None:
         citation = _text(citation, "citation")
+    title = _sourced(item.get("title"), "title")
+    summary = _sourced(item.get("plain_summary"), "plain_summary")
     fiscal = item.get("fiscal")
     if fiscal is not None:
         fiscal = _fiscal(fiscal)
@@ -63,8 +65,8 @@ def validate_bill(item: dict) -> dict:
         "session": session,
         "number": number,
         "citation": citation,
-        "title": _text(item.get("title"), "title"),
-        "plain_summary": _text(item.get("plain_summary"), "plain_summary"),
+        "title": title,
+        "plain_summary": summary,
         "who_affected": _claims(item.get("who_affected"), "who_affected"),
         "what_changes": _claims(item.get("what_changes"), "what_changes"),
         "fiscal": fiscal,
@@ -74,6 +76,22 @@ def validate_bill(item: dict) -> dict:
         "sponsors": _sponsors(item.get("sponsors")),
         "sources": _sources(item.get("sources")),
     }
+
+
+def _sourced(value: object, field: str) -> dict:
+    if not isinstance(value, dict):
+        raise CivicRecordError(f"{field} needs text and source_url")
+    _only(value, {"text", "source_url"}, field)
+    text = _text(value.get("text"), field)
+    _no_endorsement(text, field)
+    return {"text": text, "source_url": _url(value.get("source_url"), field)}
+
+
+def _no_endorsement(text: str, field: str) -> None:
+    lowered = text.lower()
+    for phrase in ("we endorse", "we oppose"):
+        if phrase in lowered:
+            raise CivicRecordError(f"{field} must not endorse or oppose")
 
 
 def _fiscal(value: object) -> dict:
@@ -108,9 +126,11 @@ def _claims(value: object, field: str) -> list[dict]:
     cleaned = []
     for row in rows:
         _only(row, {"text", "source_url"}, field)
+        text = _text(row.get("text"), field)
+        _no_endorsement(text, field)
         cleaned.append(
             {
-                "text": _text(row.get("text"), field),
+                "text": text,
                 "source_url": _url(row.get("source_url"), field),
             }
         )
