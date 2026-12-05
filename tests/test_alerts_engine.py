@@ -93,6 +93,11 @@ def test_morning_votes_and_rules_are_classified_from_the_text() -> None:
     assert cloture.event_class is EventClass.CLOTURE
     assert rejected.event_class is EventClass.VOTE_REJECTED
     assert notice.event_class is EventClass.PRESIDENTIAL_ACTION
+    line = what_changed(changes["fr-2026-24614"])
+    assert changes["fr-2026-24614"].current.summary is None
+    assert changes["fr-2026-24614"].current.title in line
+    assert "Presidential Notice" in line
+    assert "none published" not in line
     boeing = classify(changes["fr-2026-24634"].current)
     assert boeing.routine is True
     airspace = classify(changes["fr-2026-24601"].current)

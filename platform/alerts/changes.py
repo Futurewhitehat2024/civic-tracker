@@ -73,18 +73,32 @@ def _quoted(value: str | None) -> str:
     return value if value else "none published"
 
 
+def _without_summary(record: GovernmentRecord) -> str:
+    if record.document_type:
+        return f"{record.document_type}: {record.title}"
+    return record.title
+
+
+def _arrival(record: GovernmentRecord, *, added: bool) -> str:
+    label = _label(record)
+    if record.summary:
+        if added:
+            return f"{label} was added to the feed. Latest official action: {record.summary}"
+        return (
+            f"{label} was removed from the feed. "
+            f'The last official action on file was "{record.summary}".'
+        )
+    described = _without_summary(record)
+    if added:
+        return f"{label} was added to the feed. {described}"
+    return f"{label} was removed from the feed. The last record on file was {described}."
+
+
 def what_changed(change: RecordChange) -> str:
     if change.kind is ChangeKind.ADDED:
-        return (
-            f"{_label(change.record)} was added to the feed. "
-            f"Latest official action: {_quoted(change.record.summary)}"
-        )
+        return _arrival(change.record, added=True)
     if change.kind is ChangeKind.REMOVED:
-        previous = change.previous or change.record
-        return (
-            f"{_label(previous)} was removed from the feed. "
-            f'The last official action on file was "{_quoted(previous.summary)}".'
-        )
+        return _arrival(change.previous or change.record, added=False)
     if change.kind is ChangeKind.UPDATED:
         previous = change.previous
         if previous is None:
@@ -104,13 +118,20 @@ def what_changed(change: RecordChange) -> str:
                 f"the action date changed from {previous.date} to {change.record.date}"
             )
         if previous.url != change.record.url:
-            parts.append("the official link changed")
+            parts.append(
+                f'the official link changed from "{previous.url}" to "{change.record.url}"'
+            )
         if previous.identifier != change.record.identifier:
             parts.append(
                 "the identifier changed from "
                 f'"{_quoted(previous.identifier)}" to "{_quoted(change.record.identifier)}"'
             )
+        if previous.document_type != change.record.document_type:
+            parts.append(
+                "the document type changed from "
+                f'"{_quoted(previous.document_type)}" to "{_quoted(change.record.document_type)}"'
+            )
         if not parts:
-            parts.append("the record was updated")
+            parts.append(f"the title remains {change.record.title}")
         return f"{_label(change.record)}: " + "; ".join(parts) + "."
     assert_never(change.kind)
