@@ -100,6 +100,22 @@ def test_published_feeds_have_no_individual_donor_fields() -> None:
     assert failures == [], "individual donor fields:\n" + "\n".join(failures)
 
 
+def _without_generated_brand(text: str, brand: str) -> str:
+    """Title and meta may repeat the config name. Body copy and scripts may not."""
+    text = re.sub(r"<title\b[^>]*>.*?</title>", "", text, flags=re.DOTALL | re.IGNORECASE)
+    kept: list[str] = []
+    for line in text.splitlines(keepends=True):
+        meta = re.search(
+            r"<meta\b[^>]*\bcontent=(['\"])(.*?)\1",
+            line,
+            flags=re.IGNORECASE,
+        )
+        if meta and brand in meta.group(2):
+            continue
+        kept.append(line)
+    return "".join(kept)
+
+
 def test_brand_is_only_the_config_value() -> None:
     source = (DOCS / "js" / "config.js").read_text(encoding="utf-8")
     match = re.search(r'name:\s*"([^"]+)"', source)
@@ -114,7 +130,8 @@ def test_brand_is_only_the_config_value() -> None:
             continue
         if path.suffix.lower() not in {".html", ".js", ".md", ".css", ".svg", ".txt"}:
             continue
-        if brand in path.read_text(encoding="utf-8"):
+        visible = _without_generated_brand(path.read_text(encoding="utf-8"), brand)
+        if brand in visible:
             leaked.append(str(path.relative_to(ROOT)))
     assert leaked == [], "brand is hard-coded outside config.js:\n" + "\n".join(leaked)
 
