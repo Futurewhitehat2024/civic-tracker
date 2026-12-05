@@ -4,13 +4,15 @@ from pathlib import Path
 
 from scripts.site_build.records import build_from_repo
 from scripts.site_build.search_index import build_search_from_repo
+from scripts.site_build.widgets import build_widgets_from_repo
 
 
 def main() -> None:
     root = Path(__file__).resolve().parents[2]
     count = build_from_repo(root)
     indexed = build_search_from_repo(root)
-    print(f"Wrote {count} record pages and indexed {indexed} records")
+    widgets = build_widgets_from_repo(root)
+    print(f"Wrote {count} record pages, indexed {indexed}, widgets {widgets}")
 
 
 if __name__ == "__main__":
