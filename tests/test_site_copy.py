@@ -1,0 +1,62 @@
+"""Public pages must not carry teaser wording.
+
+Banned on every file Pages can serve outside the record dumps: "coming soon",
+"beta soon", "launching", and "planned". Feed JSON under docs/data is a record,
+not site copy, and is not scanned.
+"""
+
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+
+# Flexible whitespace so a newline cannot hide a phrase.
+BANNED: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"coming\s+soon", re.IGNORECASE), "coming soon"),
+    (re.compile(r"beta\s+soon", re.IGNORECASE), "beta soon"),
+    (re.compile(r"\blaunching\b", re.IGNORECASE), "launching"),
+    (re.compile(r"\bplanned\b", re.IGNORECASE), "planned"),
+)
+
+PUBLIC_SUFFIXES = {".html", ".js", ".md", ".svg", ".txt", ".css"}
+
+
+def public_copy_files() -> list[Path]:
+    files: list[Path] = []
+    for path in DOCS.rglob("*"):
+        if not path.is_file():
+            continue
+        if "data" in path.relative_to(DOCS).parts:
+            continue
+        if path.suffix.lower() in PUBLIC_SUFFIXES:
+            files.append(path)
+    return sorted(files)
+
+
+def teaser_hits(text: str) -> list[tuple[int, str]]:
+    hits: list[tuple[int, str]] = []
+    for pattern, label in BANNED:
+        for match in pattern.finditer(text):
+            line = text[: match.start()].count("\n") + 1
+            hits.append((line, label))
+    return hits
+
+
+def test_teaser_phrase_is_detected() -> None:
+    hits = teaser_hits("<p>Accounts are planned. Launching next month.</p>")
+    labels = {label for _line, label in hits}
+    assert "planned" in labels
+    assert "launching" in labels
+    assert teaser_hits("<p>Sources are Congress.gov.</p>") == []
+
+
+def test_public_pages_have_no_teaser_wording() -> None:
+    failures: list[str] = []
+    files = public_copy_files()
+    assert files, "expected public files under docs/"
+    for path in files:
+        text = path.read_text(encoding="utf-8")
+        for line, label in teaser_hits(text):
+            failures.append(f"{path.relative_to(ROOT)}:{line}: {label}")
+    assert failures == [], "teaser wording on a public page:\n" + "\n".join(failures)
