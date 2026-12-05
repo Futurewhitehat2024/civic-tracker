@@ -60,7 +60,7 @@
 
   window.Civic = {
     name: name,
-    EMPTY: "No data yet; scrapers not live",
+    EMPTY: "No records in this feed.",
     applyBrand: applyBrand,
     showMessage: showMessage,
     loadFeed: loadFeed,
