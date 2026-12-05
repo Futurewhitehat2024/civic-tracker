@@ -125,6 +125,8 @@ def make_follow(
             longitude=float(longitude) if longitude is not None else None,
             radius_miles=float(radius_miles) if radius_miles is not None else None,
         )
+    if parsed is FollowKind.SOURCE and target in {"house-ptr", "senate-efd"}:
+        raise ValueError("Congressional stock-trade sources are not followed.")
     if len(target) < 2:
         raise ValueError("follow target is too short")
     if parsed in {FollowKind.TOPIC, FollowKind.AGENCY, FollowKind.COMPANY, FollowKind.COUNTY}:

@@ -12,7 +12,7 @@ from platform.alerts.flags import production_flags
 from platform.alerts.follows import make_follow
 from platform.alerts.forecasts import alert_changes, load_forecast_dir, resolution_changes
 from platform.alerts.records import DonorRecordRejected, record_from_feed_item
-from platform.alerts.staleness import is_stale
+from platform.alerts.staleness import SourceStatus, is_stale
 from tests.alert_fixtures import (
     afternoon_as_of,
     afternoon_changes,
@@ -174,6 +174,33 @@ def test_forecast_alerts_stay_off_unless_asked() -> None:
     for item in shown.items:
         _assert_no_accuracy_claim(item.what_changed)
         _assert_no_accuracy_claim(item.why)
+
+
+def test_trade_sources_do_not_raise_alerts() -> None:
+    with pytest.raises(ValueError, match="stock-trade"):
+        make_follow(
+            follow_id="src-ptr",
+            subscriber_id="subscriber-1",
+            kind="source",
+            target_id="house-ptr",
+            label="House periodic transaction reports",
+            created_at="2026-12-04T16:36:24-05:00",
+        )
+    stale = SourceStatus(
+        source_id="house-ptr",
+        name="House periodic transaction reports",
+        last_run="2026-12-03T00:00:00-05:00",
+        records=0,
+        errors=("late",),
+        as_of="2026-12-04T16:36:24-05:00",
+    )
+    digest = _digest(
+        cadence=Cadence.DAILY,
+        follows=[_follow("keyword", "Ukraine")],
+        changes=[],
+        statuses_after=[stale],
+    )
+    assert digest.notices == ()
 
 
 def test_public_pages_do_not_publish_a_track_record() -> None:

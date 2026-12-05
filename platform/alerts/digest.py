@@ -212,11 +212,21 @@ def _notice(event: StalenessEvent) -> AlertItem:
     )
 
 
+_TRADE_SOURCES = frozenset({"house-ptr", "senate-efd"})
+_ACTION_SOURCES = frozenset(
+    {"congress-bills", "house-votes", "senate-votes", "federal-register"}
+)
+
+
 def _cares_about_source(follows: list[Follow], source_id: str) -> bool:
+    if source_id in _TRADE_SOURCES or source_id not in _ACTION_SOURCES:
+        return False
     for follow in follows:
         if follow.kind is FollowKind.SOURCE and follow.target_id == source_id:
             return True
         if follow.kind is FollowKind.BILL and source_id == "congress-bills":
+            return True
+        if follow.kind is FollowKind.COMPANY and source_id == "federal-register":
             return True
         if follow.kind in {
             FollowKind.TOPIC,
@@ -224,8 +234,6 @@ def _cares_about_source(follows: list[Follow], source_id: str) -> bool:
             FollowKind.OFFICIAL,
             FollowKind.COUNTY,
         }:
-            return True
-        if follow.kind is FollowKind.COMPANY and source_id == "federal-register":
             return True
     return False
 
