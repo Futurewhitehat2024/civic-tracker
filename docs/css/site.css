@@ -155,6 +155,34 @@ td {
   font-size: 0.9rem;
 }
 
+nav[data-legal-nav] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin: 0.5rem 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  transform: translateY(-200%);
+  background: #fff;
+  color: var(--ink);
+  padding: 0.4rem 0.6rem;
+  z-index: 2;
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.ai-label {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.6rem;
+  font-size: 0.9rem;
+}
+
 .error {
   color: #8a2a22;
 }

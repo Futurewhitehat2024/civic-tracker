@@ -40,6 +40,26 @@
       }
     }
     var footer = document.querySelector(".site-footer");
+    if (footer && !footer.querySelector("[data-legal-nav]")) {
+      var nav = document.createElement("nav");
+      nav.setAttribute("aria-label", "Legal");
+      nav.setAttribute("data-legal-nav", "");
+      [
+        ["terms.html", "Terms"],
+        ["privacy.html", "Privacy"],
+        ["acceptable-use.html", "Acceptable use"],
+        ["disclaimer.html", "Disclaimer"],
+        ["dmca.html", "DMCA"],
+        ["accessibility.html", "Accessibility"],
+        ["contact.html", "Contact"],
+      ].forEach(function (pair) {
+        var item = document.createElement("a");
+        item.href = pair[0];
+        item.textContent = pair[1];
+        nav.appendChild(item);
+      });
+      footer.appendChild(nav);
+    }
     if (footer && repository && !footer.querySelector("[data-repository]")) {
       var line = document.createElement("p");
       var link = document.createElement("a");
@@ -111,6 +131,22 @@
     safeUrl: safeUrl,
   };
 
+  function applySkipLink() {
+    var main = document.querySelector("main");
+    if (main && !main.id) {
+      main.id = "content";
+    }
+    if (document.querySelector(".skip-link")) {
+      return;
+    }
+    var link = document.createElement("a");
+    link.className = "skip-link";
+    link.href = "#content";
+    link.textContent = "Skip to main content";
+    document.body.insertBefore(link, document.body.firstChild);
+  }
+
   applyBrand();
   applyConfigLinks();
+  applySkipLink();
 })();
