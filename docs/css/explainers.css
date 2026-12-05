@@ -1,0 +1,132 @@
+/* Vote totals and bill path. A party split or a countdown is not rendered:
+   current records have no byParty counts and no deadline field. */
+
+.tally {
+  margin: 0.9rem 0 0;
+}
+
+.tally-bar {
+  display: flex;
+  height: 0.9rem;
+  overflow: hidden;
+  border: 1px solid var(--gw-ink, var(--ink));
+  background: var(--gw-card, var(--card));
+}
+
+.tally-yea {
+  background: var(--gw-yea, var(--ink));
+}
+
+.tally-nay {
+  background-color: var(--gw-nay, var(--muted));
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 3px,
+    rgba(244, 243, 239, 0.45) 3px,
+    rgba(244, 243, 239, 0.45) 5px
+  );
+}
+
+.tally-nv {
+  background: var(--gw-nv, var(--rule));
+}
+
+.gw-widget[data-theme="dark"] .tally-nay {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 3px,
+    rgba(20, 35, 60, 0.55) 3px,
+    rgba(20, 35, 60, 0.55) 5px
+  );
+}
+
+.tally-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0.45rem 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--gw-ink, var(--ink));
+  font-size: 0.95rem;
+}
+
+.path {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+}
+
+.path li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 0.7rem;
+  margin: 0;
+  padding: 0 0 0.9rem;
+  max-width: none;
+}
+
+.path li::before {
+  content: "";
+  grid-column: 1;
+  grid-row: 1;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-top: 0.22rem;
+  justify-self: center;
+  border: 2px solid var(--gw-ink, var(--ink));
+  border-radius: 50%;
+  background: var(--gw-card, var(--card));
+}
+
+.path li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.15rem;
+  bottom: 0;
+  left: 0.55rem;
+  width: 2px;
+  background: var(--gw-rule, var(--rule));
+}
+
+.path li:last-child {
+  padding-bottom: 0;
+}
+
+.path li.is-known::before {
+  background: var(--gw-ink, var(--ink));
+}
+
+.path-stage,
+.path-state {
+  grid-column: 2;
+  max-width: none;
+}
+
+.path-stage {
+  grid-row: 1;
+  font-weight: 750;
+}
+
+.path-state {
+  grid-row: 2;
+  color: var(--gw-muted, var(--muted));
+}
+
+.deadline {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0.9rem 0 0;
+}
+
+.deadline-count {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 560;
+  line-height: 1;
+}

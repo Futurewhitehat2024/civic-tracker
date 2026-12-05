@@ -1,0 +1,124 @@
+/* Embeddable record skin. Copy this file with the .gw-widget markup.
+   Type faces come from base.css when the page loads it; system fonts are the fallback.
+   Dark skin is opt-in with data-theme="dark". Do not use amber as text. */
+
+.gw-widget {
+  --gw-paper: #f4f3ef;
+  --gw-ink: #1c1b19;
+  --gw-muted: #5e5a54;
+  --gw-rule: #d8d3cb;
+  --gw-navy: #14233c;
+  --gw-accent: #1d4a3c;
+  --gw-card: #fffcf7;
+  --gw-yea: #1c1b19;
+  --gw-nay: #5e5a54;
+  --gw-nv: #d8d3cb;
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 0;
+  padding: 1rem 1.05rem 1.05rem;
+  color: var(--gw-ink);
+  background: var(--gw-card);
+  border: 1px solid var(--gw-rule);
+  border-left: 4px solid var(--gw-navy);
+  font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color-scheme: light;
+}
+
+.gw-widget[data-theme="dark"] {
+  --gw-ink: #f4f3ef;
+  --gw-muted: #d8d3cb;
+  --gw-rule: #8a847b;
+  --gw-accent: #f4f3ef;
+  --gw-card: #14233c;
+  --gw-yea: #f4f3ef;
+  --gw-nay: #c8c4bb;
+  --gw-nv: #5e5a54;
+  color-scheme: dark;
+}
+
+.gw-widget *,
+.gw-widget *::before,
+.gw-widget *::after {
+  box-sizing: border-box;
+}
+
+.gw-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.45rem;
+  color: var(--gw-accent);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.gw-widget[data-theme="dark"] .gw-kicker {
+  color: var(--gw-ink);
+}
+
+.gw-widget .icon {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+}
+
+.gw-widget[data-theme="dark"] .icon {
+  filter: invert(1);
+}
+
+.gw-widget h1,
+.gw-widget h2,
+.gw-title {
+  margin: 0 0 0.45rem;
+  color: var(--gw-ink);
+  font-family: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.gw-widget a {
+  color: var(--gw-accent);
+  text-underline-offset: 0.16em;
+}
+
+.gw-widget a:hover {
+  color: var(--gw-ink);
+}
+
+.gw-meta,
+.gw-asof,
+.gw-source {
+  margin: 0.45rem 0 0;
+  color: var(--gw-muted);
+  font-size: 0.95rem;
+}
+
+.gw-asof time,
+.tally-legend {
+  font-variant-numeric: tabular-nums;
+}
+
+.gw-summary {
+  margin: 0.7rem 0 0;
+}
+
+.gw-disclaimer {
+  margin: 0.85rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--gw-rule);
+  color: var(--gw-ink);
+  font-size: 0.95rem;
+}
+
+.gw-widget :focus-visible {
+  outline: 2px solid var(--gw-ink);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--gw-card);
+}

@@ -15,6 +15,7 @@
 - Draft legal pages carry the Dec 5 counsel text and a DRAFT banner. The drafts are not in effect.
 - A follow on a bill now matches the roll call that names that bill, and a special rule is no longer treated as the bill passing. The public pages are unchanged.
 - Public pages use the light civic publication design: serif headlines, paper and ink colors, a ledger mark, and clearer cards, tables, and filters.
+- Roll 339 and H.J.Res. 210 have record cards with the official source, an as-of date, a vote-total bar or bill path, and a light or dark embed skin.
 
 ## 2026-12-19
 
