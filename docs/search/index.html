@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../r/record.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body data-page-title="Search">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="../r/index.html">Records</a>
+      <a href="index.html" aria-current="page">Search</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main id="content" class="wrap">
+    <h1>Search public records</h1>
+    <p class="lead">Search bills, votes, executive orders, and Federal Register documents in the public feed. Each result opens the record page, which cites the official source.</p>
+    <p id="as-of" class="note">Loading the index…</p>
+    <form id="search-form" class="filters" role="search">
+      <label for="q">Bill number, title, or source
+        <input id="q" type="search" name="q" autocomplete="off">
+      </label>
+    </form>
+    <div id="results" aria-live="polite"></div>
+    <noscript>
+      <p class="empty">JavaScript is required to search. The <a href="../r/index.html">record index</a> lists the newest records without it.</p>
+    </noscript>
+  </main>
+  <footer class="site-footer wrap">
+    <p>Not legal or financial advice. Official public records only. Not affiliated with the U.S. government.</p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="query.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>

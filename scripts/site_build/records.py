@@ -14,6 +14,7 @@ from pathlib import Path
 
 from scripts.site_build.policy import (
     absolute_url,
+    brand_name_from_config,
     load_policy,
     safe_http_url,
     source_enabled,
@@ -141,6 +142,8 @@ def build_record_site(
 
 def build_from_repo(root: Path) -> int:
     policy = load_policy(_POLICY_PATH)
+    config = (root / "docs" / "js" / "config.js").read_text(encoding="utf-8")
+    policy["site_name"] = brand_name_from_config(config)
     federal = _read_feed(root / "docs" / "data" / "federal.json")
     notices = _read_feed(root / "docs" / "data" / "federal-notices.json")
     out_dir = root / "docs" / "r"
@@ -263,6 +266,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
         "in the public feed. Each page names the source, the time it was recorded, "
         "and the official document."
     )
+    search_link = '<p><a href="../search/index.html">Search these records</a></p>'
     list_note = (
         "The list above is the newest 20. "
         "The type menu loads the rest of this snapshot from the catalog."
@@ -270,6 +274,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
     body = "\n".join(
         (
             f'<p class="lead">{lead}</p>',
+            search_link,
             (
                 f'<p class="note">As of <time datetime="{stamped}">'
                 f"{stamped}</time>. {_esc(count_text)}.</p>"
@@ -485,7 +490,7 @@ def _document(
     scripts: tuple[str, ...] = (),
 ) -> str:
     prefix = "../" * depth
-    name = _esc(str(policy.get("site_name") or "Civic Tracker"))
+    name = _esc(str(policy.get("site_name") or "Site"))
     script_srcs = (f"{prefix}js/config.js", f"{prefix}js/common.js", *scripts)
     script_tags = "\n  ".join(f'<script src="{_esc(src)}"></script>' for src in script_srcs)
     head_extra = f"\n  {extra_head}" if extra_head else ""

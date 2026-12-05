@@ -3,12 +3,14 @@
 from pathlib import Path
 
 from scripts.site_build.records import build_from_repo
+from scripts.site_build.search_index import build_search_from_repo
 
 
 def main() -> None:
     root = Path(__file__).resolve().parents[2]
     count = build_from_repo(root)
-    print(f"Wrote {count} record pages")
+    indexed = build_search_from_repo(root)
+    print(f"Wrote {count} record pages and indexed {indexed} records")
 
 
 if __name__ == "__main__":
