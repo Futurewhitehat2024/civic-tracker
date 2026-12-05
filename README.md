@@ -1,6 +1,6 @@
 # Civic Tracker
 
-Nonpartisan static site for federal government actions, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles.
+Nonpartisan static site for federal government actions, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles. The same file holds `repository`, `contactUrl`, and `contactEmail`.
 
 The site is plain HTML, CSS, and vanilla JavaScript. There is no framework and no build step. GitHub Pages should serve the **`/docs`** folder on the `main` branch. The repository root is not the site root.
 
@@ -11,7 +11,10 @@ The site is plain HTML, CSS, and vanilla JavaScript. There is no framework and n
 | `docs/index.html` | Home: short intro and links to the feeds |
 | `docs/federal.html` | Federal actions (bills, votes, executive orders, Federal Register), with search and type filters |
 | `docs/status.html` | Per-scraper last run, records collected, and errors |
-| `docs/about.html` | Nonpartisan statement, official-sources note, methodology, AI and data disclaimer |
+| `docs/about.html` | Nonpartisan statement, sources, and a short methodology |
+| `docs/methodology.html` | How records are cited, and where automated text is labeled |
+| `docs/corrections.html` | Posted corrections and how to report a factual error |
+| `docs/legal/` | Draft terms, privacy, acceptable use, disclaimer, copyright notices, FCRA, accessibility, and contact |
 
 Shared files: `docs/css/site.css`, `docs/js/config.js` (display name), `docs/js/common.js` (branding, fetch, empty state). Each feed has its own script: `federal.js`, `status.js`.
 
@@ -31,7 +34,7 @@ Those files are committed empty and valid:
 }
 ```
 
-When `items` is empty, the feed shows: "No data yet; scrapers not live". Field names are in [`docs/data/SCHEMA.md`](docs/data/SCHEMA.md). API keys are not stored in the repository.
+When `items` is empty, the feed shows: "No records in this feed." Field names are in [`docs/data/SCHEMA.md`](docs/data/SCHEMA.md). API keys are not stored in the repository.
 
 ## Scrapers
 

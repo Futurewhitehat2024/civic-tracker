@@ -21,12 +21,22 @@
     }
   }
 
+  function contactHref(base, current) {
+    var queryAt = String(current || "").indexOf("?");
+    var query = queryAt === -1 ? "" : String(current).slice(queryAt);
+    return String(base || "").split("?")[0] + query;
+  }
+
   function applyConfigLinks() {
     var repository = config.repository || "";
     var contactUrl = config.contactUrl || "";
     var contactEmail = String(config.contactEmail || "").trim();
     fillLinks("[data-repository]", repository);
-    fillLinks("[data-contact-url]", contactUrl);
+    var contactNodes = document.querySelectorAll("[data-contact-url]");
+    for (var c = 0; c < contactNodes.length; c++) {
+      var node = contactNodes[c];
+      node.setAttribute("href", contactHref(contactUrl, node.getAttribute("href")));
+    }
     var mailNodes = document.querySelectorAll("[data-contact-email]");
     for (var i = 0; i < mailNodes.length; i++) {
       var node = mailNodes[i];

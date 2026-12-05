@@ -14,8 +14,8 @@ from pathlib import Path
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 
 BANNED = re.compile(
-    r"\b(coming\s+(soon|later)|planned|in\s+the\s+future|added\s+later|"
-    r"not\s+live|waitlist|teaser|stay\s+tuned|launching\s+soon)\b",
+    r"\b(coming[\s-]+(soon|later)|planned|in\s+the\s+future|added\s+later|"
+    r"not\s+live|waitlist|teaser|stay[\s-]+tuned|launching[\s-]+soon)\b",
     re.IGNORECASE,
 )
 
@@ -47,9 +47,70 @@ class _Refs(HTMLParser):
                 self.refs.append(value)
 
 
+_VISIBLE_ATTRS = {
+    "alt",
+    "aria-label",
+    "content",
+    "placeholder",
+    "title",
+    "value",
+    "data-page-title",
+}
+
+
+class _Visible(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self._skip = 0
+
+    def handle_starttag(self, tag, attrs):  # noqa: ANN001
+        if tag in ("script", "style"):
+            self._skip += 1
+        for key, value in attrs:
+            if value and key in _VISIBLE_ATTRS:
+                self.parts.append(value)
+
+    def handle_endtag(self, tag):  # noqa: ANN001
+        if tag in ("script", "style") and self._skip:
+            self._skip -= 1
+
+    def handle_data(self, data):  # noqa: ANN001
+        if not self._skip:
+            self.parts.append(data)
+
+
 def _visible_text(html: str) -> str:
-    html = re.sub(r"<(script|style)\b.*?</\1>", " ", html, flags=re.S | re.I)
-    return re.sub(r"<[^>]+>", " ", html)
+    parser = _Visible()
+    parser.feed(html)
+    return " ".join(parser.parts)
+
+
+def test_empty_feed_sentence() -> None:
+    js = (DOCS / "js" / "common.js").read_text(encoding="utf-8")
+    assert 'EMPTY: "No records in this feed."' in js
+
+
+def test_teaser_scan_sees_attributes_and_entities() -> None:
+    samples = [
+        '<body data-page-title="Coming soon"></body>',
+        "<p>coming&nbsp;soon</p>",
+        "<p>not&#32;live</p>",
+        '<img alt="stay tuned">',
+        "<p>launching-soon</p>",
+    ]
+    missed = [sample for sample in samples if not BANNED.search(_visible_text(sample))]
+    assert not missed, missed
+
+
+def test_public_files_omit_trade_filings() -> None:
+    hits = []
+    for path in _site_files():
+        raw = path.read_text(encoding="utf-8")
+        text = raw if path.suffix == ".js" else _visible_text(raw)
+        for match in TRADE_FILING.finditer(text):
+            hits.append(f"{path.relative_to(DOCS)}: {match.group(0)!r}")
+    assert not hits, "trade-filing language on public pages:\n" + "\n".join(hits)
 
 
 def test_no_teaser_wording() -> None:
