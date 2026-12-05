@@ -24,6 +24,22 @@ class FollowKind(StrEnum):
     SOURCE = "source"
 
 
+_PROHIBITED = {
+    "donor": "Individual donor follows are not allowed.",
+    "donors": "Individual donor follows are not allowed.",
+    "contributor": "Individual donor follows are not allowed.",
+    "fec": "Individual donor follows are not allowed.",
+    "fec_donor": "Individual donor follows are not allowed.",
+    "individual_donor": "Individual donor follows are not allowed.",
+    "person": "Follows are limited to officials, candidates, and organizations.",
+    "people": "Follows are limited to officials, candidates, and organizations.",
+    "private_individual": "Follows are limited to officials, candidates, and organizations.",
+    "trade": "Congressional stock-trade follows are not allowed.",
+    "trades": "Congressional stock-trade follows are not allowed.",
+    "ticker": "Congressional stock-trade follows are not allowed.",
+}
+
+
 _KIND_ALIASES = {
     "keyword": FollowKind.TOPIC,
     "keywords": FollowKind.TOPIC,
@@ -44,6 +60,8 @@ _KIND_ALIASES = {
 
 def parse_follow_kind(value: str) -> FollowKind:
     key = value.strip().casefold().replace("-", "_").replace(" ", "_")
+    if key in _PROHIBITED:
+        raise ValueError(_PROHIBITED[key])
     if key not in _KIND_ALIASES:
         raise ValueError(f"unknown follow kind {value!r}")
     kind = _KIND_ALIASES[key]

@@ -1,0 +1,68 @@
+{
+  "source": "audit/alerts.json",
+  "note": "Verbatim rows for two prediction ids. Not a rewrite.",
+  "rows": [
+    {
+      "prediction_id": "F-2026-11-24-46",
+      "audit_id": "A-065",
+      "claim": "Jensen Huang testifies in a public Senate Banking Committee hearing on or before December 5, 2026.",
+      "direction": "YES",
+      "confidence": 82,
+      "forecaster_probability": 75,
+      "deadline": "2026-12-05",
+      "evidence_url": "https://www.congress.gov/event/119th-congress/senate-event/338900",
+      "date_sent": "2026-11-24",
+      "batch": "50-84 threshold change"
+    },
+    {
+      "prediction_id": "F-2026-11-25-54",
+      "claim": "ICE Brent front-month settles below $85.00 on at least one trading day on or before December 31, 2026.",
+      "direction": "YES",
+      "confidence": 55,
+      "forecaster_probability": 30,
+      "deadline": "2026-12-31",
+      "evidence_url": "https://finance.yahoo.com/quote/BZ=F/history/",
+      "date_sent": "2026-11-25"
+    },
+    {
+      "prediction_id": "F-2026-11-25-54",
+      "claim": "ICE Brent front-month settles below $85.00 on at least one trading day on or before December 31, 2026.",
+      "direction": "NO",
+      "confidence": 62,
+      "forecaster_probability": 30,
+      "deadline": "2026-12-31",
+      "evidence_url": "https://finance.yahoo.com/quote/BZ=F/history/",
+      "date_sent": "2026-11-26"
+    },
+    {
+      "prediction_id": "F-2026-11-25-54",
+      "claim": "ICE Brent front-month settles below $85.00 on at least one trading day on or before December 31, 2026.",
+      "direction": "NO",
+      "confidence": 80,
+      "forecaster_probability": 30,
+      "deadline": "2026-12-31",
+      "evidence_url": "https://www.morningstar.com/news/dow-jones/202611263738/front-month-ice-brent-crude-rose-207-to-settle-at-9657-data-talk",
+      "date_sent": "2026-11-27"
+    },
+    {
+      "prediction_id": "F-2026-11-25-54",
+      "claim": "ICE Brent front-month settles below $85.00 on at least one trading day on or before December 31, 2026.",
+      "direction": "NO",
+      "confidence": 70,
+      "forecaster_probability": 30,
+      "deadline": "2026-12-31",
+      "evidence_url": "https://finance.yahoo.com/quote/BZG27.NYM/",
+      "date_sent": "2026-11-30"
+    },
+    {
+      "prediction_id": "F-2026-11-24-46",
+      "claim": "Jensen Huang testifies in a public Senate Banking Committee hearing on or before December 5, 2026.",
+      "direction": "YES",
+      "confidence": 97,
+      "forecaster_probability": 75,
+      "deadline": "2026-12-05",
+      "evidence_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "date_sent": "2026-12-03"
+    }
+  ]
+}
