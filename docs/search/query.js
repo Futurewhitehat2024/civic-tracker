@@ -3,7 +3,7 @@
   if (typeof module === "object" && module.exports) {
     module.exports = api;
   } else {
-    root.GovWatcherSearch = api;
+    root.CivicSearch = api;
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   function tokenize(text) {

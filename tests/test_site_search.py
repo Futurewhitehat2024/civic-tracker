@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from scripts.site_build.policy import load_policy
+from scripts.site_build.policy import brand_name_from_config, load_policy
 from scripts.site_build.records import collect_records
 from scripts.site_build.search_index import build_search_index, tokenize
 
@@ -83,6 +83,21 @@ def test_newer_record_is_the_first_doc() -> None:
     index = build_search_index(records)
     assert index["docs"][0]["id"] == "hr-2-119"
     assert index["terms"]["housing"] == [1]
+
+
+def test_brand_comes_only_from_the_site_config() -> None:
+    config = (ROOT / "docs" / "js" / "config.js").read_text(encoding="utf-8")
+    assert brand_name_from_config(config) == "GovWatcher"
+    assert config.count("name:") == 1
+    package = "\n".join(
+        path.read_text(encoding="utf-8") for path in (ROOT / "scripts" / "site_build").rglob("*.py")
+    )
+    page = (ROOT / "docs" / "search" / "index.html").read_text(encoding="utf-8")
+    script = (ROOT / "docs" / "search" / "query.js").read_text(encoding="utf-8")
+    for banned in ("Civic Tracker", "GovWatcher"):
+        assert banned not in package
+        assert banned not in page
+        assert banned not in script
 
 
 def test_search_page_is_a_real_form_without_teaser_copy() -> None:

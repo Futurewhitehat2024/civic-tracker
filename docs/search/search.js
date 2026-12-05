@@ -5,7 +5,7 @@
   var form = document.querySelector("#search-form");
   var index = null;
 
-  if (!input || !results || !window.GovWatcherSearch) {
+  if (!input || !results || !window.CivicSearch) {
     return;
   }
   if (form) {
@@ -29,7 +29,7 @@
       showStatus("Type a bill number, title, or source.");
       return;
     }
-    var hits = window.GovWatcherSearch.search(index, query, 50);
+    var hits = window.CivicSearch.search(index, query, 50);
     if (!hits.length) {
       showStatus("No records match.");
       return;

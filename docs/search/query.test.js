@@ -1,6 +1,14 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const { tokenize, search } = require("./query.js");
+
+test("query script does not hard-code a brand name", function () {
+  const source = fs.readFileSync(path.join(__dirname, "query.js"), "utf8");
+  assert.equal(source.includes("GovWatcher"), false);
+  assert.equal(source.includes("Civic Tracker"), false);
+});
 
 const index = {
   docs: [
