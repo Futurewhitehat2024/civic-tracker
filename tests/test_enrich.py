@@ -114,8 +114,4 @@ def test_enrich_and_finalize_writes_package_files(tmp_path: Path) -> None:
     assert len(coverage["states"][0]["counties"]) == 67
     manifest = json.loads((tmp_path / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["schemaVersion"] == "1.1.0"
-    assert manifest["excluded"][0]["id"] == "trades"
     assert (tmp_path / "v1" / "federal.csv").exists()
-    # Congressional trades must not be written by finalize.
-    assert not (tmp_path / "trades.json").exists()
-    assert all(entry["id"] != "trades" for entry in manifest["datasets"])

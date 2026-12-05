@@ -89,10 +89,6 @@ def coverage_payload(updated: str) -> dict:
             "live": [],
         },
         "notes": {
-            "congressionalTrades": (
-                "Congressional stock-trade filings are collected for the free public "
-                "news page only. They are not included in package exports."
-            ),
             "influencerProgram": (
                 "The influencer referral program is a site and billing feature. "
                 "The scraper does not collect it."
