@@ -1,0 +1,104 @@
+{
+  "source": {
+    "feed": "docs/data/status.json",
+    "before_commit": "5518ee32a1ac02f52d30424e538fcc55e244ba62",
+    "after_commit": "01db96268e5394a5cecce7a70740077d9506489b",
+    "intel_note": "data/data-2026-12-05.md: congress-bills HTTP 502 in the morning run, recovered in the 4:36 p.m. ET run."
+  },
+  "before": {
+    "updated": "2026-12-04T05:37:16-05:00",
+    "items": [
+      {
+        "id": "congress-bills",
+        "name": "Congress.gov bills",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 0,
+        "errors": [
+          "api.congress.gov returned HTTP 502"
+        ]
+      },
+      {
+        "id": "federal-register",
+        "name": "Federal Register",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 112,
+        "errors": []
+      },
+      {
+        "id": "house-ptr",
+        "name": "House periodic transaction reports",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 0,
+        "errors": []
+      },
+      {
+        "id": "house-votes",
+        "name": "House roll-call votes",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 0,
+        "errors": []
+      },
+      {
+        "id": "senate-efd",
+        "name": "Senate eFD links",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 100,
+        "errors": []
+      },
+      {
+        "id": "senate-votes",
+        "name": "Senate roll-call votes",
+        "lastRun": "2026-12-04T05:37:16-05:00",
+        "records": 0,
+        "errors": []
+      }
+    ]
+  },
+  "after": {
+    "updated": "2026-12-04T16:36:24-05:00",
+    "items": [
+      {
+        "id": "congress-bills",
+        "name": "Congress.gov bills",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 262,
+        "errors": []
+      },
+      {
+        "id": "federal-register",
+        "name": "Federal Register",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 112,
+        "errors": []
+      },
+      {
+        "id": "house-ptr",
+        "name": "House periodic transaction reports",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 0,
+        "errors": []
+      },
+      {
+        "id": "house-votes",
+        "name": "House roll-call votes",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 0,
+        "errors": []
+      },
+      {
+        "id": "senate-efd",
+        "name": "Senate eFD links",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 100,
+        "errors": []
+      },
+      {
+        "id": "senate-votes",
+        "name": "Senate roll-call votes",
+        "lastRun": "2026-12-04T16:36:24-05:00",
+        "records": 0,
+        "errors": []
+      }
+    ]
+  }
+}

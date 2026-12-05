@@ -1,0 +1,171 @@
+{
+  "source": {
+    "feed": "docs/data/federal.json",
+    "before_commit": "9573917046fea50c7b109d91b27e17fa0c212077",
+    "after_commit": "5518ee32a1ac02f52d30424e538fcc55e244ba62",
+    "before_updated": "2026-12-02T11:45:17-05:00",
+    "after_updated": "2026-12-04T05:37:16-05:00",
+    "intel_note": "data/data-2026-12-04.md (5,120 to 5,364). Excerpt is the votes and Federal Register items that note names.",
+    "before_count": 5120,
+    "after_count": 5364
+  },
+  "before": [],
+  "after": [
+    {
+      "id": "house-vote-2026-339",
+      "kind": "vote",
+      "title": "On Passage: H R 3495 — Direct Seller and Real Estate Agent Harmonization Act",
+      "date": "2026-12-03",
+      "url": "https://clerk.house.gov/evs/2026/roll339.xml",
+      "source": "House Clerk",
+      "summary": "Passed. yeas 237, nays 180, present 0, not voting 15.",
+      "identifier": "Roll 339",
+      "chamber": "house",
+      "documentType": null
+    },
+    {
+      "id": "house-vote-2026-337",
+      "kind": "vote",
+      "title": "On Passage: H R 5267 — American Franchise Act",
+      "date": "2026-12-02",
+      "url": "https://clerk.house.gov/evs/2026/roll337.xml",
+      "source": "House Clerk",
+      "summary": "Passed. yeas 231, nays 187, present 0, not voting 15.",
+      "identifier": "Roll 337",
+      "chamber": "house",
+      "documentType": null
+    },
+    {
+      "id": "senate-vote-119-2-283",
+      "kind": "vote",
+      "title": "Confirmation: Peter M. Mansfield, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana",
+      "date": "2026-12-02",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.xml",
+      "source": "Senate.gov",
+      "summary": "Nomination Confirmed (56-43)",
+      "identifier": "Vote 283",
+      "chamber": "senate",
+      "documentType": null
+    },
+    {
+      "id": "senate-vote-119-2-284",
+      "kind": "vote",
+      "title": "Confirmation: Jesus A. Osete, of Missouri, to be U.S. District Judge for the Western District of Missouri",
+      "date": "2026-12-02",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.xml",
+      "source": "Senate.gov",
+      "summary": "Nomination Confirmed (52-45)",
+      "identifier": "Vote 284",
+      "chamber": "senate",
+      "documentType": null
+    },
+    {
+      "id": "senate-vote-119-2-291",
+      "kind": "vote",
+      "title": "H.J. Res. 213",
+      "date": "2026-12-03",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.xml",
+      "source": "Senate.gov",
+      "summary": "Joint Resolution Passed (50-39)",
+      "identifier": "Vote 291",
+      "chamber": "senate",
+      "documentType": null
+    },
+    {
+      "id": "senate-vote-119-2-292",
+      "kind": "vote",
+      "title": "Motion to Proceed to S.J. Res. 204",
+      "date": "2026-12-03",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00292.xml",
+      "source": "Senate.gov",
+      "summary": "Motion to Proceed Rejected (36-51)",
+      "identifier": "Vote 292",
+      "chamber": "senate",
+      "documentType": null
+    },
+    {
+      "id": "senate-vote-119-2-293",
+      "kind": "vote",
+      "title": "Motion to Invoke Cloture: S. Res. 979",
+      "date": "2026-12-03",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.xml",
+      "source": "Senate.gov",
+      "summary": "Cloture Motion Agreed to (51-36)",
+      "identifier": "Vote 293",
+      "chamber": "senate",
+      "documentType": null
+    },
+    {
+      "id": "fr-2026-24633",
+      "kind": "federal_register",
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "date": "2026-12-04",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+      "source": "Federal Register",
+      "summary": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to prohibit U.S. financial institutions from opening or maintaining a correspondent account for, or on behalf of, United Bank Limited UAE; require U.S. financial institutions to take reasonable steps not to process a transaction for the correspondent account in the United States of a foreign banking institution if such a transaction involves United Bank Limited UAE; and require U.S. financial institutions to apply special due diligence to foreign correspondent accounts that is reasonably designed to guard against the use of foreign correspondent accounts use to process transactions involving United Bank Limited UAE.",
+      "identifier": "2026-24633",
+      "chamber": null,
+      "documentType": "Proposed Rule"
+    },
+    {
+      "id": "fr-2026-24595",
+      "kind": "federal_register",
+      "title": "Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J",
+      "date": "2026-12-04",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24595/collection-of-checks-and-other-items-by-federal-reserve-banks-and-funds-transfers-through-the",
+      "source": "Federal Register",
+      "summary": "The Board of Governors of the Federal Reserve System (Board) is publishing final amendments to subpart C of Regulation J. The amendments permit FedNow Service participants to use intermediary banks other than Reserve Banks to send funds transfers through the FedNow Service. The amendments align the FedNow Service with the Fedwire Funds Service and will support private-sector innovation by allowing FedNow participants to leverage additional intermediaries to support new use cases.",
+      "identifier": "2026-24595",
+      "chamber": null,
+      "documentType": "Rule"
+    },
+    {
+      "id": "fr-2026-24634",
+      "kind": "federal_register",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes",
+      "date": "2026-12-04",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24634/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "summary": "The FAA is adopting a new airworthiness directive (AD) for all The Boeing Company Model 777-200, -200LR, -300, and -300ER series airplanes. This AD was prompted by a report of corrosion found on a satellite communications (SATCOM) high gain antenna adapter plate. This AD requires repetitive inspections for corrosion of the SATCOM high gain antenna adapter plate and applicable on-condition actions. The FAA is issuing this AD to address the unsafe condition on these products.",
+      "identifier": "2026-24634",
+      "chamber": null,
+      "documentType": "Rule"
+    },
+    {
+      "id": "fr-2026-24601",
+      "kind": "federal_register",
+      "title": "Amendment of Class C Airspace; Indianapolis International Airport, Indianapolis, IN",
+      "date": "2026-12-04",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24601/amendment-of-class-c-airspace-indianapolis-international-airport-indianapolis-in",
+      "source": "Federal Register",
+      "summary": "This action makes administrative amendments to the Indianapolis International Airport, IN, Class C airspace legal description. Specifically, this action updates the geographic coordinates of the airport reference point (ARP) to match the FAA's National Airspace System Resources (NASR) database information. Additionally, this action corrects the header format to conform with current FAA policy. Lastly, this action adds the upper altitude limit of 4,800 feet mean sea level (MSL) within the 10-mile radius to the legal description, correcting its prior omission. This action does not change the lateral boundaries, altitudes, or operating requirements of the Class C airspace area.",
+      "identifier": "2026-24601",
+      "chamber": null,
+      "documentType": "Rule"
+    },
+    {
+      "id": "fr-2026-24614",
+      "kind": "federal_register",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "date": "2026-12-03",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "source": "Federal Register",
+      "summary": null,
+      "identifier": "2026-24614",
+      "chamber": null,
+      "documentType": "Presidential Notice"
+    },
+    {
+      "id": "fr-2026-24609",
+      "kind": "federal_register",
+      "title": "Water Quality Standards To Protect Human Health in Florida",
+      "date": "2026-12-04",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida",
+      "source": "Federal Register",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing new and revised human health criteria (HHC) for certain toxic pollutants in Florida. These new and revised HHC are intended to protect the health of Floridians by improving the quality of the surface waters used as drinking water sources and from which they fish.",
+      "identifier": "2026-24609",
+      "chamber": null,
+      "documentType": "Rule"
+    }
+  ]
+}
