@@ -59,7 +59,7 @@
     table.appendChild(caption);
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Record", "Type", "Agency or industry", "Amount"].forEach(function (label, index) {
+    ["Record", "Type", "Agency or industry", "Amount", "As of"].forEach(function (label, index) {
       var cell = document.createElement("th");
       cell.scope = "col";
       if (index === 3) {
@@ -97,6 +97,9 @@
       amount.className = "num";
       amount.textContent = dollars(item.amount);
       row.appendChild(amount);
+      var asOf = document.createElement("td");
+      asOf.textContent = item.asOf || item.date || "—";
+      row.appendChild(asOf);
       body.appendChild(row);
     });
     table.appendChild(body);
@@ -111,7 +114,7 @@
       updatedEl.textContent =
         "Figures updated " +
         Civic.formatWhen(feed.updated) +
-        ". Source: USAspending. As of the date on each row.";
+        ". Source: USAspending. The As of column is the end of the 12-month window.";
       render();
     })
     .catch(function () {
