@@ -59,9 +59,10 @@ def test_sample_brief_drops_advice_markets_and_trade_filings() -> None:
         "inference",
         "context",
         "forecast",
-        "auditor",
         "source_status",
     ]
+    assert "0.2846" not in blob
+    assert "mean brier" not in blob.lower()
     facts = next(section for section in document["sections"] if section["label"] == "fact")
     assert "cloture" in facts["body"]
     assert "trades.json" not in facts["body"]
@@ -81,6 +82,8 @@ def test_real_briefs_digest_and_lessons_when_mounted() -> None:
         blob = json.dumps(brief)
         assert contains_blocked(blob) is False
         assert "Investing Chief" not in blob
+        assert "scorecard" not in blob.lower()
+        assert "mean brier" not in blob.lower()
         labels = {section["label"] for section in brief["sections"]}
         assert {"summary", "fact", "forecast", "auditor", "source_status"} <= labels
     index = {

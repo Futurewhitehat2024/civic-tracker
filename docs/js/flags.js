@@ -28,5 +28,6 @@ window.GW_FLAGS = {
   "place.licenses": false,
   "place.meetings": false,
   "place.maps": false,
-  "place.permits": false
+  "place.permits": false,
+  "intelProducts": false
 };
