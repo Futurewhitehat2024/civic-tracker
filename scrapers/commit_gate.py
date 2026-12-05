@@ -17,6 +17,7 @@ FEED_PATHS = frozenset(
     }
 )
 STATUS_PATH = "docs/data/status.json"
+REGISTRY_PATH = "scrapers/registry.json"
 
 
 def should_commit(changes: list[tuple[str, object, object]]) -> bool:
@@ -27,6 +28,10 @@ def should_commit(changes: list[tuple[str, object, object]]) -> bool:
                 return True
             continue
         if normalized == STATUS_PATH:
+            continue
+        if normalized == REGISTRY_PATH:
+            if _registry_core(before) != _registry_core(after):
+                return True
             continue
         if normalized.startswith("state/"):
             if _state_core(before) != _state_core(after):
@@ -54,6 +59,19 @@ def _records(payload: object) -> object:
     if isinstance(payload, dict) and isinstance(payload.get("items"), list):
         return payload["items"]
     return payload
+
+
+def _registry_core(payload: object) -> object:
+    """Registry content without the per-run lastUpdated stamp."""
+    if not isinstance(payload, dict):
+        return payload
+    sources = []
+    for source in payload.get("sources") or []:
+        if isinstance(source, dict):
+            sources.append({key: value for key, value in source.items() if key != "lastUpdated"})
+        else:
+            sources.append(source)
+    return {"sources": sources}
 
 
 def _state_core(payload: object) -> object:

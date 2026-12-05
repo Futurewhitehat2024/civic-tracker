@@ -62,13 +62,19 @@ def validate_status(item: dict) -> dict:
     last_run = item.get("lastRun")
     if last_run is not None and not isinstance(last_run, str):
         raise ValueError("lastRun must be a string or null")
-    return {
+    status = {
         "id": _required(item, "id"),
         "name": _required(item, "name"),
         "lastRun": last_run,
         "records": records,
         "errors": errors,
     }
+    if "enabled" in item:
+        enabled = item.get("enabled")
+        if not isinstance(enabled, bool):
+            raise ValueError("enabled must be a boolean")
+        status["enabled"] = enabled
+    return status
 
 
 def _required(item: dict, field: str) -> str:

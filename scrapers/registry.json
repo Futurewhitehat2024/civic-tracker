@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "federal-register",
+      "name": "Federal Register",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Federal Register, National Archives and Records Administration",
+      "termsUrl": "https://www.federalregister.gov/reader-aids/policy/legal-status",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": ["federal_register", "executive_order"],
+      "idPrefixes": ["fr-"],
+      "feeds": ["federal", "notices"]
+    },
+    {
+      "id": "house-votes",
+      "name": "House roll-call votes",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Office of the Clerk, U.S. House of Representatives",
+      "termsUrl": "https://clerk.house.gov/About",
+      "sourceUrl": "https://clerk.house.gov/Votes",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": ["vote"],
+      "idPrefixes": ["house-vote-"],
+      "feeds": ["federal"]
+    },
+    {
+      "id": "senate-votes",
+      "name": "Senate roll-call votes",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Secretary of the Senate, Legislative Information System",
+      "termsUrl": "https://www.senate.gov/general/contact_information/legal.htm",
+      "sourceUrl": "https://www.senate.gov/legislative/common/generic/xml_help.htm",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": ["vote"],
+      "idPrefixes": ["senate-vote-"],
+      "feeds": ["federal"]
+    },
+    {
+      "id": "congress-bills",
+      "name": "Congress.gov bills",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Congress.gov, Library of Congress",
+      "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+      "sourceUrl": "https://api.congress.gov/",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": ["bill"],
+      "idPrefixes": ["hjres-", "sjres-", "hconres-", "sconres-", "hres-", "sres-", "hr-", "s-"],
+      "feeds": ["federal"]
+    },
+    {
+      "id": "house-ptr",
+      "name": "House periodic transaction reports",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Clerk of the House of Representatives, Financial Disclosure",
+      "termsUrl": "https://disclosures-clerk.house.gov/",
+      "sourceUrl": "https://disclosures-clerk.house.gov/",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": [],
+      "idPrefixes": ["house-ptr-"],
+      "feeds": ["trades"]
+    },
+    {
+      "id": "senate-efd",
+      "name": "Senate financial disclosure links",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Secretary of the Senate, Financial Disclosure",
+      "termsUrl": "https://www.senate.gov/legislative/public_disclosure/public_disclosure.htm",
+      "sourceUrl": "https://www.senate.gov/legislative/public_disclosure/public_disclosure.htm",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 36,
+      "kinds": [],
+      "idPrefixes": ["senate-efd-"],
+      "feeds": ["trades"]
+    }
+  ]
+}

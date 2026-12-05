@@ -43,6 +43,18 @@ def test_status_rows_alone_are_not_a_commit() -> None:
     assert should_commit([("docs/data/status.json", before, after)]) is False
 
 
+def test_registry_stamp_alone_is_not_a_commit() -> None:
+    before = {"sources": [{"id": "federal-register", "enabled": True, "lastUpdated": None}]}
+    stamped = {
+        "sources": [
+            {"id": "federal-register", "enabled": True, "lastUpdated": "2026-12-05T08:00:00-05:00"}
+        ]
+    }
+    disabled = {"sources": [{"id": "federal-register", "enabled": False, "lastUpdated": None}]}
+    assert should_commit([("scrapers/registry.json", before, stamped)]) is False
+    assert should_commit([("scrapers/registry.json", before, disabled)]) is True
+
+
 def test_cursor_window_alone_is_not_a_commit() -> None:
     before = {
         "window": ["2026-11-16", "2026-11-17"],
