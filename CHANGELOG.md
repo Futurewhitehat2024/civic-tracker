@@ -33,3 +33,4 @@
 - The alert database script can be run again without failing, and a signed-in account is limited to 25 follows. No messages are sent.
 - The status page names a source that has not completed a run within its freshness window, and a coverage page lists each public source with its terms link and latest record date.
 - When a federal record changes, or a kill switch removes it, the old and new field values are kept in a public revision history.
+- Bill pages list federal and Florida bills with a plain-language summary, status, sponsors, votes, and a link to the official record.

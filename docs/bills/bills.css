@@ -1,0 +1,48 @@
+.skip {
+  position: absolute;
+  left: -999px;
+  background: #fff;
+  color: var(--ink);
+  padding: 0.4rem 0.6rem;
+}
+
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 1;
+}
+
+.filters {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 40rem) {
+  .filters {
+    grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  }
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 0.05rem 0.45rem;
+  font-size: 0.85rem;
+}
+
+.timeline {
+  margin: 0.35rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.timeline time {
+  font-variant-numeric: tabular-nums;
+}
