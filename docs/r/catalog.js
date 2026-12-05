@@ -2,6 +2,7 @@
   var list = document.querySelector("#record-list");
   var kind = document.querySelector("#record-kind");
   var form = document.querySelector("#record-filters");
+  var note = document.querySelector("#record-note");
   if (!list || !kind) {
     return;
   }
@@ -17,11 +18,16 @@
     var selected = kind.value;
     var shown = catalog.filter(function (item) {
       return !selected || item.kind === selected;
-    }).slice(0, 100);
+    });
     list.replaceChildren();
     var heading = document.createElement("h2");
     heading.textContent = selected ? "Matching records" : "Newest records";
     list.appendChild(heading);
+    if (note) {
+      note.textContent = shown.length
+        ? "Showing " + shown.length + " records in this snapshot."
+        : "No records in this snapshot match that type.";
+    }
     if (!shown.length) {
       var empty = document.createElement("p");
       empty.className = "empty";
@@ -44,12 +50,6 @@
       ul.appendChild(li);
     });
     list.appendChild(ul);
-    if (shown.length < catalog.filter(function (item) { return !selected || item.kind === selected; }).length) {
-      var note = document.createElement("p");
-      note.className = "note";
-      note.textContent = "Showing the first 100. Open a record for the source and the official document.";
-      list.appendChild(note);
-    }
   }
 
   kind.addEventListener("change", render);

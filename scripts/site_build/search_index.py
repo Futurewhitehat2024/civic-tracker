@@ -9,11 +9,24 @@ from scripts.site_build.records import Record, collect_records
 
 _TOKEN = re.compile(r"[a-z0-9]+")
 _POLICY_PATH = Path(__file__).with_name("source_policy.json")
+# Longer bill forms first so H.J.Res. is not indexed as H.Res. or H.R.
+_BILL_FORMS = (
+    (re.compile(r"\bh\.?\s*j\.?\s*res\.?\s*(?=\d)"), "hjres "),
+    (re.compile(r"\bs\.?\s*j\.?\s*res\.?\s*(?=\d)"), "sjres "),
+    (re.compile(r"\bh\.?\s*con\.?\s*res\.?\s*(?=\d)"), "hconres "),
+    (re.compile(r"\bs\.?\s*con\.?\s*res\.?\s*(?=\d)"), "sconres "),
+    (re.compile(r"\bh\.?\s*res\.?\s*(?=\d)"), "hres "),
+    (re.compile(r"\bs\.?\s*res\.?\s*(?=\d)"), "sres "),
+    (re.compile(r"\bh\.?\s*r\.?\s*(?=\d)"), "hr "),
+    (re.compile(r"\bs\.\s*(?=\d)"), "s "),
+)
 
 
 def tokenize(text: str) -> list[str]:
-    """Match docs/search/query.js, including H.R. as one token."""
-    normalized = re.sub(r"(?<=[a-z])\.(?=[a-z])", "", text.lower())
+    """Match docs/search/query.js. Bill abbreviations collapse; other dots split."""
+    normalized = text.lower()
+    for pattern, replacement in _BILL_FORMS:
+        normalized = pattern.sub(replacement, normalized)
     return _TOKEN.findall(normalized)
 
 

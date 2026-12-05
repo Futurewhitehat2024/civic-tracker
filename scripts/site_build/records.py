@@ -268,8 +268,8 @@ def render_index_page(records: list[Record], policy: dict) -> str:
     )
     search_link = '<p><a href="../search/index.html">Search these records</a></p>'
     list_note = (
-        "The list above is the newest 20. "
-        "The type menu loads the rest of this snapshot from the catalog."
+        "Without JavaScript, the newest 20 are listed. "
+        "With JavaScript, the type menu lists every record of that type."
     )
     body = "\n".join(
         (
@@ -296,7 +296,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
             items,
             "</ul>",
             "</div>",
-            f'<p class="note">{list_note}</p>',
+            f'<p id="record-note" class="note">{list_note}</p>',
         )
     )
     return _document(
@@ -532,10 +532,12 @@ def _document(
 
 def _nav(prefix: str, depth: int) -> str:
     records_href = "index.html" if depth == 1 else "../index.html"
+    search_href = "../search/index.html" if depth == 1 else "../../search/index.html"
     links = (
         ("Home", f"{prefix}index.html", False),
         ("Federal", f"{prefix}federal.html", False),
         ("Records", records_href, depth == 1),
+        ("Search", search_href, False),
         ("Status", f"{prefix}status.html", False),
         ("About", f"{prefix}about.html", False),
     )
