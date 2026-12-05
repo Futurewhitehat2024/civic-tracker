@@ -38,6 +38,7 @@ Item fields:
 | `identifier` | no | string or `null` | Bill number, vote number, executive-order number, or Federal Register document number. |
 | `chamber` | no | string or `null` | `house`, `senate`, or `null` for executive and register items. |
 | `documentType` | no | string or `null` | Federal Register label such as `Rule`, `Proposed Rule`, `Notice`, `Executive Order`, or `Proclamation`. `null` for bills and votes. Notices live in `federal-notices.json`, which uses this same item shape. |
+| `partyTallies` | no | object | Present on a vote only when the official file breaks the result down by party. Keys are party slugs. Each value counts `yea`, `nay`, `present`, and `notVoting`. Member names are not stored. Omitted when the file has no party breakdown. |
 
 Example item (not committed as data):
 

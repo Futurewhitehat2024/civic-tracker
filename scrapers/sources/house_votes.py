@@ -16,6 +16,7 @@ from scrapers.dates import parse_month_day
 from scrapers.http_client import HttpError
 from scrapers.publish import mark_checked, publish_federal
 from scrapers.store import load_state, save_state
+from scrapers.tallies import house_party_tallies
 from scrapers.windows import resolve_window, window_key
 
 log = logging.getLogger(__name__)
@@ -92,7 +93,7 @@ def parse_house_vote(xml: str, year: int, roll: int) -> dict:
     result = (meta.findtext("vote-result") or "").strip()
     totals = meta.find("vote-totals/totals-by-vote")
     summary = _summary(result, totals)
-    return {
+    item = {
         "id": f"house-vote-{year}-{roll}",
         "kind": "vote",
         "title": title,
@@ -103,6 +104,10 @@ def parse_house_vote(xml: str, year: int, roll: int) -> dict:
         "identifier": f"Roll {roll}",
         "chamber": "house",
     }
+    tallies = house_party_tallies(meta)
+    if tallies:
+        item["partyTallies"] = tallies
+    return item
 
 
 def parse_roll_index(page: str, year: int) -> list[tuple[int, date]]:
