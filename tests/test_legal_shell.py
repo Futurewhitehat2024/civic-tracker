@@ -43,13 +43,39 @@ def test_legal_pages_are_placeholders_with_draft_banner() -> None:
 
 
 def test_disclosure_slots_are_not_the_counsel_short_forms() -> None:
-    home = (DOCS / "index.html").read_text(encoding="utf-8")
-    assert 'data-disclosure="d5"' in home
-    assert "[D5 short form not published.]" in home
-    assert "[D4 short form not published.]" in home
-    assert "[D1 short form not published.]" in home
-    federal = (DOCS / "federal.html").read_text(encoding="utf-8")
-    assert "[D1 micro-banner not published.]" in federal
+    slotted = []
+    for path in _html_files():
+        text = path.read_text(encoding="utf-8")
+        if 'data-disclosure="d5"' in text:
+            slotted.append(path)
+    names = {path.name for path in slotted}
+    assert {
+        "index.html",
+        "federal.html",
+        "status.html",
+        "about.html",
+        "corrections.html",
+        "methodology.html",
+        "terms.html",
+        "privacy.html",
+        "acceptable-use.html",
+        "disclaimer.html",
+        "dmca.html",
+        "fcra.html",
+        "accessibility.html",
+        "contact.html",
+    } <= names
+    for path in slotted:
+        text = path.read_text(encoding="utf-8")
+        assert "[D5 short form not published.]" in text, path.name
+        assert "[D4 short form not published.]" in text, path.name
+        assert "[D1 short form not published.]" in text, path.name
+    for name in ("federal.html", "status.html"):
+        assert "[D1 micro-banner not published.]" in (DOCS / name).read_text(encoding="utf-8")
+    for name in ("corrections.html", "methodology.html"):
+        text = (DOCS / name).read_text(encoding="utf-8")
+        assert "DRAFT, pending licensed Florida attorney review." in text
+        assert PLACEHOLDER in text
 
 
 def test_off_features_are_not_on_the_site() -> None:
