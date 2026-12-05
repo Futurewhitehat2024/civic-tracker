@@ -76,9 +76,23 @@ def test_shared_street_without_a_zip_does_not_guess_a_county() -> None:
 def test_naples_address_is_not_placed_in_lee() -> None:
     index = StreetIndex.load(ROOT / "docs" / "data" / "place" / "streets.bin")
     hit = geocode(index, "101 1st Street, Naples")
+    # Several Naples ZIP codes contain that house number, so the page asks for a ZIP.
     assert hit is None or hit.county_fips == "12021"
-    coral = geocode(index, "500 Coral Dr, Naples, FL")
-    assert coral is None or coral.county_fips == "12021"
+    coral = geocode(index, "500 Coral Dr, Naples, FL 34102")
+    assert coral is not None
+    assert coral.county_fips == "12021"
+
+
+def test_a_different_street_suffix_does_not_match() -> None:
+    index = StreetIndex.load(ROOT / "docs" / "data" / "place" / "streets.bin")
+    assert geocode(index, "100 Estero Bay Ln") is None
+    assert geocode(index, "50 Bald Eagle Ct, Marco Island, FL 34145") is None
+
+
+def test_a_city_with_several_zips_is_not_guessed() -> None:
+    index = StreetIndex.load(ROOT / "docs" / "data" / "place" / "streets.bin")
+    assert geocode(index, "101 1st Street, Fort Myers") is None
+    assert geocode(index, "101 1st St, Cape Coral") is None
 
 
 def test_address_outside_the_pilot_counties_does_not_match() -> None:

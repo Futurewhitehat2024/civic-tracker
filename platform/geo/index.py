@@ -211,14 +211,18 @@ def _lookup(
     return None
 
 
+_DIRECTION_TOKENS = frozenset({"N", "S", "E", "W", "NE", "NW", "SE", "SW"})
+
+
 def _street_names(index: StreetIndex, prefix: str) -> list[str]:
-    """Exact street name, plus the same name with one extra direction token."""
+    """Exact street name, plus the same name with one direction suffix."""
     names: list[str] = []
     if prefix in index.by_name:
         names.append(prefix)
     extension = prefix + " "
     for name in index.by_name:
-        if name.startswith(extension) and " " not in name[len(extension) :]:
+        suffix = name[len(extension) :]
+        if name.startswith(extension) and suffix in _DIRECTION_TOKENS:
             names.append(name)
     return names
 
@@ -250,6 +254,9 @@ def _choose(ranges: list[StreetRange], zip_code: str, city_fips: str | None) -> 
         in_zip = [item for item in viable if item.zip_code == zip_code]
         if in_zip:
             viable = in_zip
+    zips = {item.zip_code for item in viable if item.zip_code}
+    if len(zips) > 1:
+        return None
     counties = {item.county_fips for item in viable}
     if len(counties) != 1:
         return None
