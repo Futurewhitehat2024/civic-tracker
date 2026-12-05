@@ -43,6 +43,43 @@ def _load(name: str) -> dict:
     return json.loads((FIXTURES / name).read_text(encoding="utf-8"))
 
 
+def _raw_amount(value: object) -> Decimal | None:
+    if not isinstance(value, str) or value.strip().lower() in {"", "null"}:
+        return None
+    return Decimal(value)
+
+
+def _raw_sections(rows: list[dict]) -> list[dict]:
+    """Group the recorded statement without using the scraper's own parser."""
+    sections: list[dict] = []
+    current: dict | None = None
+    ordered = sorted(rows, key=lambda row: int(row["src_line_nbr"]))
+    for row in ordered:
+        desc = str(row["classification_desc"]).strip().rstrip(":")
+        receipts = _raw_amount(row["current_month_gross_rcpt_amt"])
+        outlays = _raw_amount(row["current_month_gross_outly_amt"])
+        deficit = _raw_amount(row["current_month_dfct_sur_amt"])
+        if row["record_type_cd"] == "SL" and "year-to-date" in desc.lower():
+            if current is None:
+                raise AssertionError("year-to-date row before a fiscal year")
+            current["ytd"] = row
+            continue
+        if row["record_type_cd"] == "SL" and receipts is None:
+            year = desc.removeprefix("FY").strip()
+            current = {"year": year, "months": [], "ytd": None}
+            sections.append(current)
+            continue
+        if row["record_type_cd"] == "MTH" and None not in {receipts, outlays, deficit}:
+            if current is None:
+                raise AssertionError("month before a fiscal year")
+            current["months"].append(row)
+    return sections
+
+
+def _sum_field(months: list[dict], field: str) -> Decimal:
+    return sum((Decimal(month[field]) for month in months), Decimal("0"))
+
+
 def _debt_routes() -> dict[str, dict]:
     debt = _load("treasury_debt.json")
     mts = _load("treasury_mts.json")
@@ -71,17 +108,24 @@ def test_reconciliation_matches_treasury_totals() -> None:
     assert Decimal(debt_check["expected"]) == total
     assert abs(Decimal(debt_check["difference"])) <= TOLERANCE
 
-    months = [item for item in items if item["kind"] == "treasury-month"]
-    by_year: dict[str, list[dict]] = {}
-    for item in months:
-        by_year.setdefault(item["fiscalYear"], []).append(item)
-    ytd_checks = [item for item in checks if item["check"] == "year-to-date"]
-    assert {item["fiscalYear"] for item in ytd_checks} == set(by_year)
-    for check in ytd_checks:
-        year_months = by_year[check["fiscalYear"]]
-        summed = sum((Decimal(item["outlays"]) for item in year_months), Decimal("0"))
-        assert Decimal(check["actual"]) == summed
-        assert Decimal(check["expected"]) == summed
+    sections = _raw_sections(_load("treasury_mts.json")["data"])
+    assert [section["year"] for section in sections] == ["2026", "2027"]
+    assert sections[0]["ytd"]["src_line_nbr"] == "14"
+    assert sections[1]["ytd"]["src_line_nbr"] == "17"
+    fields = {
+        "year-to-date": "current_month_gross_outly_amt",
+        "year-to-date-receipts": "current_month_gross_rcpt_amt",
+        "year-to-date-deficit": "current_month_dfct_sur_amt",
+    }
+    for section in sections:
+        for check_name, field in fields.items():
+            check = next(
+                item
+                for item in checks
+                if item["check"] == check_name and item["fiscalYear"] == section["year"]
+            )
+            assert Decimal(check["actual"]) == _sum_field(section["months"], field)
+            assert Decimal(check["expected"]) == Decimal(section["ytd"][field])
 
 
 def test_reconciliation_flags_when_debt_components_do_not_add_up() -> None:
@@ -99,14 +143,22 @@ def test_reconciliation_flags_when_debt_components_do_not_add_up() -> None:
     assert debt_check["url"].startswith("https://")
 
 
-def test_month_identity_uses_outlays_minus_receipts() -> None:
+def test_month_identity_uses_the_statement_deficit() -> None:
+    raw = next(
+        row
+        for row in _load("treasury_mts.json")["data"]
+        if row["src_line_nbr"] == "2" and row["classification_desc"] == "October"
+    )
+    assert Decimal(raw["current_month_dfct_sur_amt"]) == Decimal("284332743998.37")
     items = build_treasury_items(_load("treasury_debt.json"), _load("treasury_mts.json"))
     month = next(
         item
         for item in items
         if item["title"].endswith("October") and item["fiscalYear"] == "2026"
     )
-    assert Decimal(month["outlays"]) - Decimal(month["receipts"]) == Decimal(month["deficit"])
+    assert Decimal(month["outlays"]) == Decimal(raw["current_month_gross_outly_amt"])
+    assert Decimal(month["receipts"]) == Decimal(raw["current_month_gross_rcpt_amt"])
+    assert Decimal(month["deficit"]) == Decimal(raw["current_month_dfct_sur_amt"])
     identity = next(
         item
         for item in items
@@ -115,7 +167,41 @@ def test_month_identity_uses_outlays_minus_receipts() -> None:
         and item["fiscalYear"] == "2026"
         and "October" in item["title"]
     )
+    outlays = Decimal(raw["current_month_gross_outly_amt"])
+    receipts = Decimal(raw["current_month_gross_rcpt_amt"])
+    assert Decimal(identity["actual"]) == outlays - receipts
+    assert Decimal(identity["expected"]) == Decimal(raw["current_month_dfct_sur_amt"])
     assert identity["matched"] is True
+
+
+def test_reconciliation_flags_a_bad_year_to_date_and_month_deficit() -> None:
+    mts = json.loads(json.dumps(_load("treasury_mts.json")))
+    ytd = next(row for row in mts["data"] if row["src_line_nbr"] == "14")
+    october = next(row for row in mts["data"] if row["src_line_nbr"] == "2")
+    ytd["current_month_gross_outly_amt"] = str(
+        Decimal(ytd["current_month_gross_outly_amt"]) + Decimal("5.00")
+    )
+    october["current_month_dfct_sur_amt"] = str(
+        Decimal(october["current_month_dfct_sur_amt"]) + Decimal("5.00")
+    )
+    items = build_treasury_items(_load("treasury_debt.json"), mts)
+    checks = [item for item in items if item["kind"] == "reconciliation"]
+    outlays = next(
+        item
+        for item in checks
+        if item["check"] == "year-to-date" and item["fiscalYear"] == "2026"
+    )
+    identity = next(
+        item
+        for item in checks
+        if item["check"] == "month-identity"
+        and item["fiscalYear"] == "2026"
+        and "October" in item["title"]
+    )
+    assert outlays["matched"] is False
+    assert Decimal(outlays["difference"]) == Decimal("-5.00")
+    assert identity["matched"] is False
+    assert Decimal(identity["difference"]) == Decimal("-5.00")
 
 
 def test_run_publishes_spending_feed_and_rerun_replaces(tmp_path, monkeypatch) -> None:
