@@ -21,6 +21,7 @@ REQUIRED = (
     "acceptable-use",
     "disclaimer",
     "dmca",
+    "fcra",
     "accessibility",
     "contact",
 )
@@ -76,7 +77,7 @@ def test_manifest_matches_published_pages() -> None:
 
 def test_acceptance_docs_are_marked() -> None:
     marked = {doc["id"] for doc in _manifest()["documents"] if doc["requiresAcceptance"]}
-    assert marked == {"terms", "privacy", "acceptable-use", "disclaimer"}
+    assert marked == {"terms", "privacy", "acceptable-use", "disclaimer", "fcra"}
 
 
 def test_primary_pages_link_the_legal_nav() -> None:
@@ -84,14 +85,12 @@ def test_primary_pages_link_the_legal_nav() -> None:
         text = (DOCS / name).read_text(encoding="utf-8")
         assert "data-legal-nav" in text
         for doc_id in REQUIRED:
-            filename = "acceptable-use.html" if doc_id == "acceptable-use" else f"{doc_id}.html"
-            assert f'href="{filename}"' in text
+            assert f'href="legal/{doc_id}.html"' in text
 
 
 def test_legal_pages_skip_to_content() -> None:
     for doc_id in REQUIRED:
-        filename = "acceptable-use.html" if doc_id == "acceptable-use" else f"{doc_id}.html"
-        text = (DOCS / filename).read_text(encoding="utf-8")
+        text = (DOCS / "legal" / f"{doc_id}.html").read_text(encoding="utf-8")
         assert 'class="skip-link"' in text
         assert 'id="content"' in text
         assert "trades.html" not in text

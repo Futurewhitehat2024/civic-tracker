@@ -31,7 +31,7 @@ HANDLE = re.compile(
 
 
 def _site_files() -> list[Path]:
-    files = sorted(DOCS.glob("*.html")) + sorted((DOCS / "js").glob("*.js"))
+    files = sorted(DOCS.rglob("*.html")) + sorted((DOCS / "js").glob("*.js"))
     assert files, "no site files found under docs/"
     return files
 
@@ -126,7 +126,7 @@ def test_static_source_link_matches_config() -> None:
 
 def test_internal_links_resolve() -> None:
     missing = []
-    for page in sorted(DOCS.glob("*.html")):
+    for page in sorted(DOCS.rglob("*.html")):
         parser = _Refs()
         parser.feed(page.read_text(encoding="utf-8"))
         for ref in parser.refs:

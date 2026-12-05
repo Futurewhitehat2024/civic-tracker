@@ -7,3 +7,4 @@
 - Terms, privacy, acceptable use, a no-advice disclaimer, copyright notices, an accessibility statement, and a contact page are published, with a version manifest.
 - The corrections page lists posted fixes, and a reader can report a factual error on the public issue tracker.
 - The methodology page states the official sources, how each record is cited, and where text written with automated tools is labeled.
+- The site name comes from one setting. Legal pages show a draft banner, the footer says the site is a private nonpartisan information service, and individual donor names are not published.

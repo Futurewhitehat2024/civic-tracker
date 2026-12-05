@@ -1,15 +1,19 @@
 # Terms of Use
 
-Version: 2026-12-05.1
+Version: 2026-12-05.2
 
-This site publishes public government records and links to the official documents. It is an independent project. It is not part of the U.S. government, and it is not a law firm, broker, or adviser.
+These terms are a draft agreement between you and [OPERATING ENTITY], [ADDRESS]. Contact: [CONTACT EMAIL]. They govern use of this website. This site does not offer account signup, text alerts, or paid plans.
 
-You may read the pages, share links to them, and use the public JSON feeds, including for commercial work, when you follow the law and these terms. Do not present this site as an official government source. Do not strip the source, date, or official link from a record you redistribute.
+A person must be at least 18 years old before an account can exist. This site does not create accounts and does not collect a date of birth. It does not show an age checkbox.
 
-The records can be wrong, incomplete, or out of date. The official government page is the record. The operator does not promise that the site will be available, complete, or fit for a particular purpose. To the extent the law allows, the operator is not liable for decisions you make from these pages.
+You may read the pages and the public JSON feeds. Do not present this site as a government source. Do not strip the source, date, or link from a record you redistribute.
 
-These terms are the version printed on this page. The version manifest lists that version and a sha256 digest of this file. This site does not keep accounts and does not store a separate acceptance record.
+The records can be wrong, incomplete, or out of date. The government page linked from a record is the record. The operator does not promise that the site will be available, complete, or fit for a particular purpose.
 
-The site does not sell subscriptions, and nothing on this site renews automatically. The site does not send marketing email or text messages.
+This site does not sell subscriptions, does not show prices, and nothing on this site renews automatically. The site does not send marketing email or text messages.
+
+Disputes about this site are decided in court. The draft venue is [VENUE COUNTY, FLORIDA]. This draft does not choose a county.
+
+These terms are the version printed on this page. The version manifest lists that version and a sha256 digest of this file. This site does not store an acceptance record.
 
 Questions about these terms go to the contact page.

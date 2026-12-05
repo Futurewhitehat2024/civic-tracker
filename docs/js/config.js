@@ -2,7 +2,7 @@
 // contactEmail stays "" until a monitored mailbox is published.
 // contactUrl is the live contact method.
 window.CIVIC = {
-  name: "Civic Tracker",
+  name: "GovWatcher",
   repository: "https://github.com/Futurewhitehat2024/civic-tracker",
   contactUrl: "https://github.com/Futurewhitehat2024/civic-tracker/issues/new",
   contactEmail: "",

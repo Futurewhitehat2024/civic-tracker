@@ -40,18 +40,28 @@
       }
     }
     var footer = document.querySelector(".site-footer");
+    var inLegal = /\/legal\//.test(window.location.pathname || "");
+    function legalHref(file) {
+      return (inLegal ? "" : "legal/") + file;
+    }
+    function rootHref(file) {
+      return (inLegal ? "../" : "") + file;
+    }
     if (footer && !footer.querySelector("[data-legal-nav]")) {
       var nav = document.createElement("nav");
       nav.setAttribute("aria-label", "Legal");
       nav.setAttribute("data-legal-nav", "");
       [
-        ["terms.html", "Terms"],
-        ["privacy.html", "Privacy"],
-        ["acceptable-use.html", "Acceptable use"],
-        ["disclaimer.html", "Disclaimer"],
-        ["dmca.html", "DMCA"],
-        ["accessibility.html", "Accessibility"],
-        ["contact.html", "Contact"],
+        [legalHref("terms.html"), "Terms"],
+        [legalHref("privacy.html"), "Privacy"],
+        [legalHref("acceptable-use.html"), "Acceptable use"],
+        [legalHref("disclaimer.html"), "Disclaimer"],
+        [legalHref("dmca.html"), "DMCA"],
+        [legalHref("fcra.html"), "FCRA"],
+        [legalHref("accessibility.html"), "Accessibility"],
+        [legalHref("contact.html"), "Contact"],
+        [rootHref("corrections.html"), "Corrections"],
+        [rootHref("methodology.html"), "Our data"],
       ].forEach(function (pair) {
         var item = document.createElement("a");
         item.href = pair[0];
@@ -59,24 +69,6 @@
         nav.appendChild(item);
       });
       footer.appendChild(nav);
-    }
-    if (footer && !footer.querySelector('a[href="corrections.html"]')) {
-      var legalNav = footer.querySelector("[data-legal-nav]");
-      if (legalNav) {
-        var corrections = document.createElement("a");
-        corrections.href = "corrections.html";
-        corrections.textContent = "Corrections";
-        legalNav.appendChild(corrections);
-      }
-    }
-    if (footer && !footer.querySelector('a[href="methodology.html"]')) {
-      var methodNav = footer.querySelector("[data-legal-nav]");
-      if (methodNav) {
-        var method = document.createElement("a");
-        method.href = "methodology.html";
-        method.textContent = "Methodology";
-        methodNav.appendChild(method);
-      }
     }
     if (footer && repository && !footer.querySelector("[data-repository]")) {
       var line = document.createElement("p");

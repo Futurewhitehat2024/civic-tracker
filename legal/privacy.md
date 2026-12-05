@@ -1,6 +1,8 @@
 # Privacy
 
-Version: 2026-12-05.1
+Version: 2026-12-05.2
+
+[OPERATING ENTITY], [ADDRESS] publishes this site. Contact: [CONTACT EMAIL].
 
 This site does not create accounts, does not set cookies, and does not ask you to sign in. It does not sell personal information. It does not send marketing email or text messages.
 
@@ -8,7 +10,7 @@ Pages load JSON files that are already public. Your browser requests those files
 
 Do not send sensitive personal information to the project. A correction report should name a public record, not your private affairs.
 
-Individual campaign-donor records are not published here, are not exported, and are not used for alerts.
+Individual donor names are not published. This site does not show contributor lists, and it does not offer donor search, export, or alerts.
 
 This site does not produce consumer reports about people, and it is not a consumer-reporting agency.
 
