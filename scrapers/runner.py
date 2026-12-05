@@ -30,6 +30,7 @@ from scrapers.sources.treasury import run_treasury
 from scrapers.sources.usaspending import SOURCE_ID as USA_ID
 from scrapers.sources.usaspending import SOURCE_NAME as USA_NAME
 from scrapers.sources.usaspending import run_usaspending
+from scrapers.store import load_feed
 
 log = logging.getLogger(__name__)
 
@@ -112,7 +113,6 @@ def run_sources(ctx: RunContext, source_ids: list[str]) -> list[str]:
             )
             continue
         log.info("starting %s", source_id)
-        finished.append(source_id)
         try:
             outcome = fn(ctx)
         except Exception as exc:
@@ -122,12 +122,18 @@ def run_sources(ctx: RunContext, source_ids: list[str]) -> list[str]:
             outcome = Outcome(records=0, errors=[message], checked=False)
         secrets = list(getattr(ctx.client, "secrets", []) or [])
         errors = [redact(error, secrets) for error in (outcome.errors or [])]
+        # A failed fetch must not look like a fresh run. Keep the previous time.
+        if outcome.checked:
+            finished.append(source_id)
+            last_run = ctx.now
+        else:
+            last_run = _previous_last_run(ctx, source_id)
         publish_status(
             ctx,
             {
                 "id": source_id,
                 "name": name,
-                "lastRun": ctx.now,
+                "lastRun": last_run,
                 "records": outcome.records,
                 "errors": errors,
             },
@@ -135,3 +141,13 @@ def run_sources(ctx: RunContext, source_ids: list[str]) -> list[str]:
         log.info("%s records %s errors %s", source_id, outcome.records, len(errors))
     purge_disabled(ctx, registry)
     return finished
+
+
+def _previous_last_run(ctx: RunContext, source_id: str) -> str | None:
+    if not ctx.status_path.exists():
+        return None
+    for item in load_feed(ctx.status_path)["items"]:
+        if isinstance(item, dict) and item.get("id") == source_id:
+            last_run = item.get("lastRun")
+            return last_run if isinstance(last_run, str) and last_run else None
+    return None

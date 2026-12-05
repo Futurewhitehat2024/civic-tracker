@@ -24,6 +24,17 @@ FEED_PATHS = frozenset(
 )
 STATUS_PATH = "docs/data/status.json"
 REGISTRY_PATH = "scrapers/registry.json"
+# Rewritten every run with a new clock even when the records are unchanged.
+CLOCK_PATHS = frozenset(
+    {
+        "docs/data/deadlines.json",
+        "docs/data/hooks/deadlines.json",
+    }
+)
+CLOCK_PREFIXES = (
+    "docs/data/shards/",
+    "docs/data/feeds/",
+)
 
 
 def should_commit(changes: list[tuple[str, object, object]]) -> bool:
@@ -37,6 +48,10 @@ def should_commit(changes: list[tuple[str, object, object]]) -> bool:
             continue
         if normalized == REGISTRY_PATH:
             if _registry_core(before) != _registry_core(after):
+                return True
+            continue
+        if normalized in CLOCK_PATHS or normalized.startswith(CLOCK_PREFIXES):
+            if _without_clock(before) != _without_clock(after):
                 return True
             continue
         if normalized.startswith("state/"):
@@ -65,6 +80,17 @@ def _records(payload: object) -> object:
     if isinstance(payload, dict) and isinstance(payload.get("items"), list):
         return payload["items"]
     return payload
+
+
+def _without_clock(payload: object) -> object:
+    """Derived feed content, ignoring the rewrite clock."""
+    if not isinstance(payload, dict):
+        return payload
+    body = {key: value for key, value in payload.items() if key != "updated"}
+    source = body.get("source")
+    if isinstance(source, dict):
+        body["source"] = {key: value for key, value in source.items() if key != "asOf"}
+    return body
 
 
 def _registry_core(payload: object) -> object:
