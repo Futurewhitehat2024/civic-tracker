@@ -44,7 +44,13 @@ if (geo.geocode(index, "101 1st Street") !== null) {
 }
 const naples = geo.geocode(index, "101 1st Street, Naples");
 if (naples && naples.countyFips !== "12021") {
-  throw new Error("Naples was placed in " + naples.countyFips);
+  throw new Error("Naples 1st Street was " + JSON.stringify(naples));
+}
+if (geo.geocode(index, "100 Estero Bay Ln") !== null) {
+  throw new Error("Estero Bay Lane matched a different street");
+}
+if (geo.geocode(index, "101 1st Street, Fort Myers") !== null) {
+  throw new Error("Fort Myers 1st Street guessed a ZIP");
 }
 
 const outside = geo.geocode(index, "1600 Pennsylvania Avenue NW, Washington, DC 20500");

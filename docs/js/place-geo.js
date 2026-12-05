@@ -233,6 +233,8 @@
     return "";
   }
 
+  var DIRECTION_TOKENS = { N: true, S: true, E: true, W: true, NE: true, NW: true, SE: true, SW: true };
+
   function streetNames(index, prefix) {
     var names = [];
     if (index.byName.has(prefix)) {
@@ -240,7 +242,7 @@
     }
     var extension = prefix + " ";
     index.byName.forEach(function (_ranges, name) {
-      if (name.indexOf(extension) === 0 && name.indexOf(" ", extension.length) === -1) {
+      if (name.indexOf(extension) === 0 && DIRECTION_TOKENS[name.slice(extension.length)]) {
         names.push(name);
       }
     });
@@ -264,6 +266,15 @@
       if (inZip.length) {
         viable = inZip;
       }
+    }
+    var seenZip = {};
+    viable.forEach(function (item) {
+      if (item.zip) {
+        seenZip[item.zip] = true;
+      }
+    });
+    if (Object.keys(seenZip).length > 1) {
+      return null;
     }
     var county = viable[0].fips;
     for (var i = 1; i < viable.length; i += 1) {
