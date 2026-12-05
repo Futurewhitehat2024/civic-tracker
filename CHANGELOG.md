@@ -9,3 +9,4 @@
 - Text alerts, once a provider exists, stay within 8 a.m. to 8 p.m. Eastern and local time and stop after three a day. Signup requires an 18+ confirmation. No messages are sent.
 - Four federal and Florida bill records now keep a source link on every statement, status event, vote, and sponsor.
 - Public pages use the light civic publication design: serif headlines, paper and ink colors, a ledger mark, and clearer cards, tables, and filters.
+- Roll 339 and H.J.Res. 210 have record cards with the official source, an as-of date, a vote-total bar or bill path, and a light or dark embed skin.
