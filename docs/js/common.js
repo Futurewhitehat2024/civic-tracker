@@ -2,11 +2,29 @@
   var config = window.CIVIC || {};
   var name = config.name || "Site";
 
+  function setMeta(attr, key, value) {
+    var selector = "meta[" + attr + '="' + key + '"]';
+    var meta = document.querySelector(selector);
+    if (!meta) {
+      meta = document.createElement("meta");
+      meta.setAttribute(attr, key);
+      document.head.appendChild(meta);
+    }
+    meta.setAttribute("content", value);
+  }
+
   function applyBrand() {
     var nodes = document.querySelectorAll("[data-site-name]");
     for (var i = 0; i < nodes.length; i++) {
-      nodes[i].textContent = name;
+      var node = nodes[i];
+      if (node.tagName === "META") {
+        node.setAttribute("content", name);
+      } else {
+        node.textContent = name;
+      }
     }
+    setMeta("name", "application-name", name);
+    setMeta("property", "og:site_name", name);
     var page = document.body && document.body.getAttribute("data-page-title");
     document.title = page ? page + " · " + name : name;
   }

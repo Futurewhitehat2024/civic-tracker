@@ -1,0 +1,20 @@
+/* Color, type, and measure tokens for the light civic publication.
+   Amber is only a chip fill behind ink text (new or changed). Never a text color.
+   Party labels share one neutral chip. Do not add red or blue party fills. */
+
+:root {
+  --paper: #f4f3ef;
+  --ink: #1c1b19;
+  --muted: #5e5a54;
+  --rule: #d8d3cb;
+  --navy: #14233c;
+  --accent: #1d4a3c;
+  --amber: #c8962e;
+  --card: #fffcf7;
+  --on-navy: #f4f3ef;
+  --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --wrap: 46rem;
+  --measure: 40rem;
+  --focus: var(--ink);
+}
