@@ -33,6 +33,3 @@ A later collector should use an official bulk file or documented API, identify i
 
 This is a site and billing feature (referral accounts, tracked signups, and payouts). The scraper does not collect it and does not need a source.
 
-## Congressional stock trades
-
-`trades.json` remains on the free public news page only. It is not tagged for packages, not written into `manifest.json` datasets, and not copied into the `v1/` bulk export.

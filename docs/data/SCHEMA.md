@@ -1,6 +1,6 @@
 # Feed JSON schema
 
-The static site reads the original three feed files. Scrapers also write package files used by the data-based GovWatcher tiers. Overwrite files in place. Do not commit API keys or credentials next to them. Congressional stock-trade filings in `trades.json` stay out of every package export.
+The static site reads the original three feed files. Scrapers also write package files used by the data-based GovWatcher tiers. Overwrite files in place. Do not commit API keys or credentials next to them.
 
 Schema version `1.1.0` adds optional package fields (`tags`, `jurisdiction`, `commentsCloseOn`, `effectiveOn`, `agencies`) and the derived files listed at the end of this document.
 
@@ -62,46 +62,6 @@ Example item (not committed as data):
 }
 ```
 
-## `trades.json`
-
-STOCK Act periodic transaction reports, one item per reported transaction. The trades page turns these fields into a short news-style line and links `url`.
-
-| Field | Required | Type | Notes |
-| --- | --- | --- | --- |
-| `id` | yes | string | Stable id, unique within the file. |
-| `member` | yes | string | Member name as on the filing. |
-| `chamber` | yes | string | `house` or `senate`. |
-| `transactionType` | yes | string | `purchase`, `sale`, `exchange`, or another label copied from the filing. |
-| `asset` | yes | string | Asset description as filed. |
-| `amountRange` | yes | string | Amount range as filed, not a computed dollar value. |
-| `filingDate` | yes | string | Date the periodic transaction report was filed. |
-| `url` | yes | string | Official filing or clerk page for that report. |
-| `party` | no | string or `null` | `Democratic`, `Republican`, `Independent`, or another label as reported. `D`, `R`, and `I` are accepted by the page filter. |
-| `state` | no | string or `null` | Postal abbreviation. |
-| `ticker` | no | string or `null` | Ticker when the filing gives one. |
-| `transactionDate` | no | string or `null` | Transaction date when the filing gives one. |
-| `owner` | no | string or `null` | `self`, `spouse`, `dependent`, `joint`, or another label copied from the filing. |
-
-Example item (not committed as data):
-
-```json
-{
-  "id": "ptr-example-1",
-  "member": "Jane Q. Public",
-  "chamber": "house",
-  "party": "Democratic",
-  "state": "CA",
-  "transactionType": "purchase",
-  "asset": "Example Corp",
-  "ticker": "EX",
-  "amountRange": "$1,001 - $15,000",
-  "transactionDate": "2026-02-01",
-  "filingDate": "2026-02-20",
-  "owner": "self",
-  "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/example.pdf"
-}
-```
-
 ## `status.json`
 
 One item per scraper.
@@ -129,7 +89,7 @@ Example item (not committed as data):
 
 ## Package files (schema 1.1.0)
 
-These files support the data-based packages. They are rewritten at the end of each scraper run, including `--finalize-only`. `trades.json` is never copied into them.
+These files support the data-based packages. They are rewritten at the end of each scraper run, including `--finalize-only`.
 
 ### `deadlines.json` and `deadlines.ics`
 
@@ -160,7 +120,7 @@ County meeting records, same item shape as `federal.json` except `kind` is `meet
 
 ### `manifest.json` and `v1/`
 
-`manifest.json` lists each package dataset, its count, `lastUpdated`, `schemaVersion`, and paths to the versioned JSON and CSV copies under `docs/data/v1/`. The manifest also records that `trades` is excluded from the package API.
+`manifest.json` lists each package dataset, its count, `lastUpdated`, `schemaVersion`, and paths to the versioned JSON and CSV copies under `docs/data/v1/`.
 
 ### Not collected by the scraper
 
