@@ -3,7 +3,7 @@
 import json
 from xml.etree import ElementTree
 
-from scrapers.brand import site_name
+from platform.brand import site_name
 from scrapers.deadlines import deadline_items, write_deadlines
 from scrapers.feeds import FEED_SCHEMA, write_kind_feeds
 from scrapers.register_backfill import backfill_register_fields
