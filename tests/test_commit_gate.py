@@ -57,6 +57,36 @@ def test_registry_stamp_alone_is_not_a_commit() -> None:
     assert should_commit([("scrapers/registry.json", before, disabled)]) is True
 
 
+def test_derived_clock_alone_is_not_a_commit() -> None:
+    before = {
+        "updated": "2026-12-01T00:00:00-05:00",
+        "source": {"id": "congress-bills", "asOf": "2026-12-01T00:00:00-05:00"},
+        "items": [{"id": "hr-1-119"}],
+    }
+    clock = {
+        "updated": "2026-12-05T12:00:00-05:00",
+        "source": {"id": "congress-bills", "asOf": "2026-12-05T12:00:00-05:00"},
+        "items": [{"id": "hr-1-119"}],
+    }
+    changed = {
+        "updated": "2026-12-05T12:00:00-05:00",
+        "source": {"id": "congress-bills", "asOf": "2026-12-05T12:00:00-05:00"},
+        "items": [{"id": "hr-2-119"}],
+    }
+    shard = "docs/data/shards/bill/2026-11.json"
+    assert should_commit([(shard, before, clock)]) is False
+    assert should_commit([(shard, before, changed)]) is True
+    assert should_commit([("docs/data/feeds/bill.json", before, clock)]) is False
+    deadlines = "docs/data/deadlines.json"
+    empty_before = {"updated": "a", "items": []}
+    empty_after = {"updated": "b", "items": []}
+    assert should_commit([(deadlines, empty_before, empty_after)]) is False
+    added = {"updated": "b", "items": [{"id": "fr-1-comment-due"}]}
+    assert should_commit([(deadlines, empty_before, added)]) is True
+    hook = "docs/data/hooks/deadlines.json"
+    assert should_commit([(hook, empty_before, empty_after)]) is False
+
+
 def test_cursor_window_alone_is_not_a_commit() -> None:
     before = {
         "window": ["2026-11-16", "2026-11-17"],

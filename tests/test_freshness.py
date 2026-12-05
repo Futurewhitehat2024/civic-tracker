@@ -2,8 +2,11 @@
 
 import json
 
+import scrapers.runner as runner
+from scrapers.context import Outcome
 from scrapers.freshness import apply_freshness
 from scrapers.registry import load_registry
+from scrapers.runner import run_sources
 from scrapers.store import load_feed, save_json
 from tests.support import make_context
 from tests.test_federal import RouteClient
@@ -95,6 +98,39 @@ def test_disabled_source_is_not_a_staleness_alarm(tmp_path) -> None:
     assert row["stale"] is False
     assert row["alarm"] is None
     assert row["latestRecordDate"] is None
+
+
+def test_failed_fetch_keeps_the_previous_run_and_stays_stale(tmp_path, monkeypatch) -> None:
+    def failed(ctx):
+        return Outcome(records=0, errors=["Federal Register timed out"], checked=False)
+
+    monkeypatch.setattr(
+        runner,
+        "SOURCES",
+        [("federal-register", "Federal Register", failed)],
+    )
+    ctx = make_context(tmp_path, RouteClient({}), now="2026-12-05T12:00:00-05:00")
+    _write_status(
+        ctx,
+        [
+            {
+                "id": "federal-register",
+                "name": "Federal Register",
+                "lastRun": "2026-12-01T12:00:00-05:00",
+                "records": 4,
+                "errors": [],
+            }
+        ],
+    )
+    finished = run_sources(ctx, ["federal-register"])
+    coverage = apply_freshness(ctx, load_registry())
+    row = next(item for item in coverage["sources"] if item["id"] == "federal-register")
+    status = load_feed(ctx.status_path)["items"][0]
+    assert finished == []
+    assert status["lastRun"] == "2026-12-01T12:00:00-05:00"
+    assert "timed out" in status["errors"][0]
+    assert row["stale"] is True
+    assert row["lastRun"] == "2026-12-01T12:00:00-05:00"
 
 
 def test_public_coverage_omits_trade_only_sources_and_does_not_invent_dates(tmp_path) -> None:
