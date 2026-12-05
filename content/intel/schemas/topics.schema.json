@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Topic briefs",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "topics"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "framing", "entries"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "framing": { "type": "string" },
+          "entries": { "type": "array" }
+        }
+      }
+    }
+  }
+}

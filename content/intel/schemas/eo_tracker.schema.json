@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Executive-order implementation tracker",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "as_of", "gap_rule", "orders"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "as_of": { "type": ["string", "null"] },
+    "gap_rule": { "type": "string", "minLength": 1 },
+    "orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["identifier", "title", "date", "url", "source", "status", "later_items", "label"],
+        "properties": {
+          "identifier": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "date": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "source": { "type": ["string", "null"] },
+          "status": { "enum": ["later_official_items", "no_later_official_item_found"] },
+          "later_items": { "type": "array" },
+          "label": { "const": "fact" }
+        }
+      }
+    }
+  }
+}
