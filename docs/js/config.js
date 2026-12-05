@@ -1,4 +1,4 @@
-// Single display name for the site. Rename here only.
+// The only site name. Pages, titles, and meta read this value.
 window.CIVIC = {
-  name: "Civic Tracker",
+  name: "GovWatcher",
 };
