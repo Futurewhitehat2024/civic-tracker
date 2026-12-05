@@ -9,7 +9,8 @@ import re
 _DROP = re.compile(
     r"polymarket|kalshi|/workspace/|trades\.json|congressional trade|"
     r"investing chief|preston|rasheed|wellesley|london foster|south cap|"
-    r"estmere|stock act|house-ptr|house ptr|dip-buying|buy on hold",
+    r"estmere|stock act|house-ptr|house ptr|senate-efd|efdsearch|"
+    r"dip-buying|buy on hold",
     re.IGNORECASE,
 )
 

@@ -9,3 +9,4 @@
 - Text alerts, once a provider exists, stay within 8 a.m. to 8 p.m. Eastern and local time and stop after three a day. Signup requires an 18+ confirmation. No messages are sent.
 - Four federal and Florida bill records now keep a source link on every statement, status event, vote, and sponsor.
 - Repository-only: added a versioned contract for Intel briefs and forecasts. The public site is unchanged.
+- Repository-only: Intel briefs, the overnight federal digest, and the Auditor's lessons can be imported. They are not on the public site yet.
