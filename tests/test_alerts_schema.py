@@ -34,3 +34,4 @@ def test_edge_function_does_not_send_or_fetch_trades() -> None:
     assert "sb_publishable" not in source
     assert "federal.json" in source
     assert "status.json" in source
+    assert "digest job failed" in source

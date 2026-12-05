@@ -43,7 +43,7 @@ Deno.serve(async (request: Request) => {
       return json({ ok: false, sends: "off", feed: name }, 502);
     }
   }
-  await fetch(`${url}/rest/v1/rpc/run_scheduled_digests`, {
+  const scheduled = await fetch(`${url}/rest/v1/rpc/run_scheduled_digests`, {
     method: "POST",
     headers: {
       "content-type": "application/json",
@@ -52,5 +52,8 @@ Deno.serve(async (request: Request) => {
     },
     body: "{}",
   });
+  if (!scheduled.ok) {
+    return json({ ok: false, sends: "off", reason: "digest job failed" }, 502);
+  }
   return json({ ok: true, sends: "off" }, 200);
 });
