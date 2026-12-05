@@ -1,6 +1,6 @@
 """Contract and grant awards from USAspending. No API key.
 
-Rows are organizations, agencies, and industries. A recipient name that does
+Rows are organizations, agencies, and NAICS sectors. A recipient name that does
 not look like an organization is left out, so this feed is not a person list.
 """
 

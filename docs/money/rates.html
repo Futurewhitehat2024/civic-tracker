@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interest rates</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="money.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body class="wide" data-page-title="Interest rates" data-flag="money.rates" data-feed="../data/rates.json">
+  <a class="skip-link" href="#content">Skip to main content</a>
+  <header class="site-header wrap">
+    <a class="site-name" href="../index.html" data-site-name></a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../federal.html">Federal</a>
+      <a href="index.html">Money</a>
+      <a href="spending.html">Spending</a>
+      <a href="awards.html">Awards</a>
+      <a href="rates.html" aria-current="page">Rates</a>
+      <a href="../status.html">Status</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main id="content" class="wrap">
+    <noscript><p class="empty">JavaScript is required to load interest rates.</p></noscript>
+    <div id="dashboard">
+      <h1>Interest rates</h1>
+      <p class="lead">Average rates on marketable Treasury securities, plus the Secured Overnight Financing Rate and the effective federal funds rate. These are the rates the sources published for the date shown.</p>
+      <p class="note">Source: Treasury Fiscal Data and the Federal Reserve Bank of New York. Information only. It may be delayed or wrong. Verify at the source. Not legal, financial, or investment advice.</p>
+      <p id="updated" class="note"></p>
+      <div id="feed" class="table-scroll" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p data-disclosure="d5"><span data-site-name></span> is a private service. It is not affiliated with, operated by or endorsed by any government agency.</p>
+    <p data-disclosure="d4"><span data-site-name></span> is nonpartisan and independent. It does not endorse or oppose any candidate, party, measure, or official.</p>
+    <p data-disclosure="d1">Information only. Not legal, financial, tax, insurance or investment advice. Data may be delayed or wrong; verify at the official source.</p>
+    <nav aria-label="Legal" data-legal-nav>
+      <a href="../legal/terms.html">Terms</a>
+      <a href="../legal/privacy.html">Privacy</a>
+      <a href="../legal/acceptable-use.html">Acceptable use</a>
+      <a href="../legal/disclaimer.html">Disclaimer</a>
+      <a href="../legal/dmca.html">DMCA</a>
+      <a href="../legal/fcra.html">FCRA</a>
+      <a href="../legal/accessibility.html">Accessibility</a>
+      <a href="../legal/contact.html">Contact</a>
+      <a href="../corrections.html">Corrections</a>
+      <a href="../methodology.html">Our data</a>
+    </nav>
+    <p><a data-repository href="https://github.com/Futurewhitehat2024/civic-tracker">Source code</a></p>
+  </footer>
+  <script src="../js/config.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="../js/flags.js"></script>
+  <script src="rates.js"></script>
+</body>
+</html>

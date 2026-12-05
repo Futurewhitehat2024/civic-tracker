@@ -2,6 +2,7 @@
 window.GW_FLAGS = {
   "money.spending": true,
   "money.awards": true,
+  "money.rates": true,
   "alerts.email": false,
   "alerts.sms": false,
   "alerts.push": false,

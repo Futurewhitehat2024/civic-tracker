@@ -1,4 +1,4 @@
-"""USAspending contracts and grants for organizations, agencies, and industries."""
+"""USAspending contracts and grants for organizations, agencies, and NAICS sectors."""
 
 import json
 from datetime import date
@@ -35,9 +35,9 @@ def test_individual_recipient_names_are_not_published() -> None:
     agency = next(item for item in items if item["kind"] == "agency")
     assert agency["agency"] == "Department of Health and Human Services"
     assert agency["url"].startswith("https://www.usaspending.gov/agency/")
-    industry = next(item for item in items if item["kind"] == "naics")
-    assert industry["naics"] == "336411"
-    assert industry["source"] == "USAspending"
+    sector = next(item for item in items if item["kind"] == "naics")
+    assert sector["naics"] == "336411"
+    assert sector["source"] == "USAspending"
 
 
 class RouteClient:

@@ -9,7 +9,7 @@
 ## 2026-12-05
 
 - The header name is GovWatcher, read from one site setting, and a federal spending page shows Treasury receipts, outlays, deficit, and debt, flagging when those components do not add up to the published totals.
-- Contract and grant awards can be filtered by organization, agency, or industry, using USAspending totals. Individual recipients are not listed.
+- Contract and grant awards can be filtered by organization, agency, or NAICS sector, using USAspending totals. Individual recipients are not listed.
 - A followed bill, agency, or keyword can be matched to an official change, with a plain-English line quoting what changed. The public pages are unchanged.
 - Daily and weekly digests can list those changes. Forecast lines stay off, and no score or track record is published.
 - Text alerts, once a provider exists, stay within 8 a.m. to 8 p.m. Eastern and local time and stop after three a day. Signup requires an 18+ confirmation. No messages are sent.
@@ -35,3 +35,4 @@
 - The status page names a source that has not completed a run within its freshness window, and a coverage page lists each public source with its terms link and latest record date.
 - When a federal record changes, or a kill switch removes it, the old and new field values are kept in a public revision history.
 - Bill pages list federal and Florida bills with a plain-language summary, status, sponsors, votes, and a link to the official record. H.R. 997 shows the Congress.gov sponsor, House vote, and Senate action.
+- Interest rates page shows the published Treasury average rates, SOFR, and the effective federal funds rate for the date on each row.

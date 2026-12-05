@@ -10,11 +10,21 @@ from scrapers.store import quarantine, upsert_items
 
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _MONEY = re.compile(r"^-?\d+\.\d{2}$")
+_RATE = re.compile(r"^-?\d+\.\d{1,3}$")
 _YEAR = re.compile(r"^\d{4}$")
 _NAICS = re.compile(r"^\d{2,6}$")
 
 KINDS = frozenset(
-    {"debt", "treasury-month", "reconciliation", "award", "grant", "agency", "naics"}
+    {
+        "debt",
+        "treasury-month",
+        "reconciliation",
+        "award",
+        "grant",
+        "agency",
+        "naics",
+        "rate",
+    }
 )
 CHECKS = frozenset(
     {
@@ -119,6 +129,12 @@ def validate_record(item: dict) -> dict:
         record["naics"] = _naics(item.get("naics"))
         record["amount"] = _money(item.get("amount"), "amount")
         record["unit"] = _usd(item)
+    elif kind == "rate":
+        record["amount"] = _rate(item.get("amount"))
+        unit = _required(item, "unit")
+        if unit != "percent":
+            raise ValueError("rate unit must be percent")
+        record["unit"] = unit
     else:
         raise ValueError(f"kind {kind!r} is not a money feed kind")
     return record
@@ -150,6 +166,12 @@ def _money(value: object, field: str) -> str:
         Decimal(value)
     except InvalidOperation as exc:
         raise ValueError(f"{field} must be a dollar amount with cents") from exc
+    return value
+
+
+def _rate(value: object) -> str:
+    if not isinstance(value, str) or not _RATE.match(value):
+        raise ValueError("amount must be a percent with 1 to 3 decimal places")
     return value
 
 
