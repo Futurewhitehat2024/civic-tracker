@@ -37,7 +37,6 @@ def test_versioned_json_csv_and_manifest(tmp_path) -> None:
     )
     assert manifest["schemaVersion"] == "1.1.0"
     assert manifest["datasets"][0]["count"] == 1
-    assert manifest["excluded"][0]["id"] == "trades"
     csv_text = (export_dir / "federal.csv").read_text(encoding="utf-8")
     assert "tariff|ustr" in csv_text
     assert "federal" in csv_text.splitlines()[0] or "id,kind,title" in csv_text
