@@ -1,0 +1,82 @@
+{
+  "updated": "2026-12-05T08:48:50-05:00",
+  "sources": [
+    {
+      "id": "federal-register",
+      "name": "Federal Register",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Federal Register, National Archives and Records Administration",
+      "termsUrl": "https://www.federalregister.gov/reader-aids/policy/legal-status",
+      "sourceUrl": "https://www.federalregister.gov/",
+      "enabled": true,
+      "lastRun": "2026-12-04T16:36:24-05:00",
+      "lastUpdated": "2026-12-04T16:36:24-05:00",
+      "latestRecordDate": "2026-12-04",
+      "recordCount": 1534,
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "kinds": [
+        "federal_register",
+        "executive_order"
+      ]
+    },
+    {
+      "id": "house-votes",
+      "name": "House roll-call votes",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Office of the Clerk, U.S. House of Representatives",
+      "termsUrl": "https://clerk.house.gov/About",
+      "sourceUrl": "https://clerk.house.gov/Votes",
+      "enabled": true,
+      "lastRun": "2026-12-04T16:36:24-05:00",
+      "lastUpdated": "2026-12-04T16:36:24-05:00",
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 24,
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "kinds": [
+        "vote"
+      ]
+    },
+    {
+      "id": "senate-votes",
+      "name": "Senate roll-call votes",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Secretary of the Senate, Legislative Information System",
+      "termsUrl": "https://www.senate.gov/general/contact_information/legal.htm",
+      "sourceUrl": "https://www.senate.gov/legislative/common/generic/xml_help.htm",
+      "enabled": true,
+      "lastRun": "2026-12-04T16:36:24-05:00",
+      "lastUpdated": "2026-12-04T16:36:24-05:00",
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 37,
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "kinds": [
+        "vote"
+      ]
+    },
+    {
+      "id": "congress-bills",
+      "name": "Congress.gov bills",
+      "license": "Public domain. U.S. government work.",
+      "attribution": "Congress.gov, Library of Congress",
+      "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+      "sourceUrl": "https://api.congress.gov/",
+      "enabled": true,
+      "lastRun": "2026-12-04T16:36:24-05:00",
+      "lastUpdated": "2026-12-04T16:36:24-05:00",
+      "latestRecordDate": "2026-12-03",
+      "recordCount": 4735,
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "kinds": [
+        "bill"
+      ]
+    }
+  ]
+}

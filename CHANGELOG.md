@@ -3,3 +3,4 @@
 ## 2026-12-05
 
 - Each official source now has a public license, attribution line, terms link, and a kill switch. Turning a source off removes its records from the published feeds.
+- The status page names a source that has not completed a run within its freshness window, and a coverage page lists each public source with its terms link and latest record date.
