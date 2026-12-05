@@ -121,3 +121,7 @@ Each source object copies `id`, `name`, `license`, `attribution`, `termsUrl`, `s
 ## `revisions/index.json`
 
 Public trust layer for federal records. `items` lists each record that has changed since revision history started. The `path` field points at `revisions/records/<id>.json`, whose `revisions` array has `action` (`added`, `changed`, or `removed`), `hash`, `previousHash`, and `fields` with the previous and next value of each changed field. An identical republish does not add a revision.
+
+## Monthly shards and the feed envelope
+
+`shards/<kind>/<YYYY-MM>.json` uses schema `govwatcher.feed.v1`. The month is the record's official `date`. Kinds are `bill`, `vote`, `executive_order`, and `federal_register`. The envelope is an object with `schema`, `kind`, `updated`, `source` (`id`, `name`, `attribution`, `termsUrl`, `asOf`), and `items`. Each item keeps `id`, `kind`, `title`, `date`, `url`, and `source`. The same envelope is the layout for any later official series file. This pipeline does not fill a series the source did not publish.
