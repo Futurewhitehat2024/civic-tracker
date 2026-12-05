@@ -1,0 +1,100 @@
+"""Schema checks for sourced bill records."""
+
+from pathlib import Path
+
+import pytest
+
+from content.civic.publish import build_bill_feed
+from content.civic.validate import CivicRecordError, validate_bill
+
+ROOT = Path(__file__).resolve().parents[1]
+BILLS = ROOT / "content" / "civic" / "bills"
+
+
+def _bill(**overrides) -> dict:
+    record = {
+        "id": "us-119-hr1",
+        "title": "Example Act",
+        "plain_summary": "Congress.gov shows this title.",
+        "who_affected": [
+            {
+                "text": "The official title does not name a person.",
+                "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+            }
+        ],
+        "what_changes": [
+            {
+                "text": "Latest action is introduction.",
+                "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+            }
+        ],
+        "fiscal": None,
+        "impact_tags": [],
+        "status_timeline": [
+            {
+                "date": "2026-01-03",
+                "event": "Introduced.",
+                "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+            }
+        ],
+        "votes": [],
+        "sponsors": [
+            {
+                "name": "Example Sponsor",
+                "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+            }
+        ],
+        "sources": [
+            {
+                "label": "Congress.gov",
+                "url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+                "retrieved": "2026-12-05",
+            }
+        ],
+    }
+    record.update(overrides)
+    return record
+
+
+def test_rejects_bill_without_a_source_url():
+    record = _bill()
+    record["sources"] = []
+    with pytest.raises(CivicRecordError, match="source"):
+        validate_bill(record)
+
+
+def test_rejects_unknown_impact_tag():
+    with pytest.raises(CivicRecordError, match="impact_tags"):
+        validate_bill(_bill(impact_tags=["endorsed"]))
+
+
+def test_rejects_unsourced_claim_and_bad_url():
+    record = _bill()
+    record["what_changes"] = [{"text": "Raises a rate.", "source_url": "javascript:alert(1)"}]
+    with pytest.raises(CivicRecordError, match="source_url"):
+        validate_bill(record)
+
+
+def test_id_must_match_jurisdiction_session_and_number():
+    validated = validate_bill(_bill())
+    assert validated["jurisdiction"] == "us"
+    assert validated["session"] == "119"
+    assert validated["number"] == "hr1"
+    with pytest.raises(CivicRecordError, match="id"):
+        validate_bill(_bill(id="not-a-bill-id"))
+
+
+def test_committed_bills_match_the_published_feed():
+    feed = build_bill_feed(BILLS)
+    ids = {item["id"] for item in feed["items"]}
+    assert "us-119-hr8552" in ids
+    assert "fl-2026-sb100" in ids
+    for item in feed["items"]:
+        assert item["sources"]
+        assert item["status_timeline"]
+        for claim in item["who_affected"] + item["what_changes"]:
+            assert claim["source_url"].startswith("https://")
+    by_id = {item["id"]: item for item in feed["items"]}
+    assert by_id["us-119-hr997"]["impact_tags"] == ["taxes"]
+    assert by_id["us-119-hr8552"]["fiscal"] is None
+    assert by_id["us-119-hr8552"]["votes"]
