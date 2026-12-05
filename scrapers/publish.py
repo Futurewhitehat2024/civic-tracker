@@ -1,7 +1,8 @@
 """Validate records and merge them into a feed. Invalid ones are quarantined."""
 
 from scrapers.context import RunContext
-from scrapers.store import quarantine, touch_feed, upsert_items, upsert_status
+from scrapers.revisions import note_changes
+from scrapers.store import load_feed, quarantine, touch_feed, upsert_items, upsert_status
 from scrapers.validate import validate_federal, validate_status, validate_trade
 
 
@@ -19,6 +20,7 @@ def publish_federal(
         validate_federal,
         path or ctx.federal_path,
         "date",
+        history=True,
     )
 
 
@@ -67,7 +69,9 @@ def _publish(
     *,
     replace_prefix: str | None = None,
     drop_id: str | None = None,
+    history: bool = False,
 ) -> tuple[int, list[str]]:
+    before = _existing_items(path) if history else []
     good: list[dict] = []
     errors: list[str] = []
     for item in items:
@@ -85,9 +89,17 @@ def _publish(
             replace_prefix=replace_prefix,
             drop_id=drop_id,
         )
+    if history and good:
+        note_changes(ctx, before, good)
     if len(good) != len(items):
         failed = len(items) - len(good)
         errors.append(
             f"{failed} {source_id} records failed validation and were quarantined."
         )
     return len(good), errors
+
+
+def _existing_items(path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [item for item in load_feed(path)["items"] if isinstance(item, dict)]
