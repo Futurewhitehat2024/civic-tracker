@@ -5,6 +5,7 @@ from pathlib import Path
 from scripts.site_build.feeds import build_feeds_from_repo
 from scripts.site_build.records import build_from_repo
 from scripts.site_build.search_index import build_search_from_repo
+from scripts.site_build.stories import build_stories_from_repo
 from scripts.site_build.widgets import build_widgets_from_repo
 
 
@@ -14,6 +15,7 @@ def main() -> None:
     indexed = build_search_from_repo(root)
     widgets = build_widgets_from_repo(root)
     build_feeds_from_repo(root)
+    build_stories_from_repo(root)
     print(f"Wrote {count} record pages, indexed {indexed}, widgets {widgets}")
 
 

@@ -7,3 +7,4 @@
 - The site name is set in one place and shown as GovWatcher.
 - Embeddable widgets for the latest votes, final rules, and comment deadlines, each with a credit link.
 - RSS, JSON, and calendar feeds for the public federal records.
+- Story pages that count the votes and bills in the public feed and list stated comment deadlines.
