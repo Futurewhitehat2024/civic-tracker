@@ -8,3 +8,4 @@
 - Daily and weekly digests can list those changes. Forecast lines stay off, and no score or track record is published.
 - Text alerts, once a provider exists, stay within 8 a.m. to 8 p.m. Eastern and local time and stop after three a day. Signup requires an 18+ confirmation. No messages are sent.
 - Four federal and Florida bill records now keep a source link on every statement, status event, vote, and sponsor.
+- Each official source now has a public license, attribution line, terms link, and a kill switch. Turning a source off removes its records from the published feeds.

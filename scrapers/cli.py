@@ -15,6 +15,7 @@ from scrapers.config import (
 from scrapers.context import RunContext
 from scrapers.dates import now_iso, parse_cli_date, today_et
 from scrapers.http_client import PoliteClient
+from scrapers.registry import REGISTRY_PATH, stamp_last_updated
 from scrapers.runner import parse_sources, run_sources
 
 
@@ -67,5 +68,6 @@ def main(argv: list[str] | None = None) -> int:
             now=now_iso(),
             data_dir=DATA_DIR,
         )
-        run_sources(ctx, source_ids)
+        finished = run_sources(ctx, source_ids)
+        stamp_last_updated(REGISTRY_PATH, finished, ctx.now)
     return 0
