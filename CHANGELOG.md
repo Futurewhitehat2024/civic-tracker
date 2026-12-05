@@ -14,3 +14,4 @@
 - Award pages name NAICS sectors, money pages carry the same footer slots as the other pages, and the old trades address is gone.
 - Draft legal pages carry the Dec 5 counsel text and a DRAFT banner. The drafts are not in effect.
 - A follow on a bill now matches the roll call that names that bill, and a special rule is no longer treated as the bill passing. The public pages are unchanged.
+- Public pages use the light civic publication design: serif headlines, paper and ink colors, a ledger mark, and clearer cards, tables, and filters.

@@ -1,0 +1,220 @@
+/* Cards, tables, filters, empty states, neutral party labels, and record notes.
+   D, R, and I chips are one rule so they stay equal weight. */
+
+.card,
+.empty {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  margin: 0.75rem 0;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.card {
+  border-left: 4px solid var(--navy);
+}
+
+.card h2 {
+  margin: 0 0 0.35rem;
+}
+
+.card h2 a {
+  font-family: var(--serif);
+  font-weight: 560;
+  text-decoration-thickness: 1px;
+}
+
+.empty {
+  border-style: dashed;
+  border-color: var(--muted);
+  color: var(--ink);
+}
+
+.empty p {
+  margin: 0;
+}
+
+.filters {
+  display: grid;
+  gap: 0.85rem 1rem;
+  margin: 1.1rem 0;
+  padding: 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--navy);
+}
+
+@media (min-width: 40rem) {
+  .filters.cols-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+label,
+.field {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  color: var(--ink);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--muted);
+  border-radius: 0;
+  background: var(--card);
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.link-list {
+  padding-left: 1.2rem;
+  max-width: var(--measure);
+}
+
+.link-list li {
+  margin: 0.35rem 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0.5rem 0 1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  font-size: 0.98rem;
+}
+
+caption {
+  padding: 0.65rem 0.7rem 0.2rem;
+  text-align: left;
+  font-weight: 700;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.65rem 0.7rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+th {
+  background: var(--navy);
+  color: var(--on-navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+tbody tr:hover td {
+  background: #efece6;
+}
+
+.party,
+.party-d,
+.party-r,
+.party-i {
+  display: inline-block;
+  padding: 0.08rem 0.4rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+.signal {
+  display: inline-block;
+  padding: 0.08rem 0.42rem;
+  background: var(--amber);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.kicker {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.source-line,
+.asof {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.asof time {
+  font-variant-numeric: tabular-nums;
+}
+
+.disclaimer {
+  margin: 0.8rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.delayed {
+  display: inline-block;
+  margin-inline-start: 0.35rem;
+  padding: 0.08rem 0.42rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+@media print {
+  th {
+    background: #fff;
+    color: #000;
+  }
+
+  .card,
+  .empty,
+  .filters,
+  .table-scroll {
+    break-inside: avoid;
+  }
+}
