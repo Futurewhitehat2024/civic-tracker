@@ -39,3 +39,4 @@
 - Interest rates page shows the published Treasury average rates, SOFR, and the effective federal funds rate for the date on each row.
 - Federal records are also filed by kind and month, using each record's official date. A record with no valid date is left out of those files.
 - House and Senate roll-call pages show the official yea, nay, present, and not-voting counts for each party when the vote file includes that breakdown.
+- Repository-only: added a versioned contract for Intel briefs and forecasts. The public site is unchanged.

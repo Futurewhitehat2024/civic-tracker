@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://futurewhitehat2024.github.io/civic-tracker/content/intel/schemas/ledger.schema.json",
+  "title": "Public forecast ledger",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "published",
+    "as_of",
+    "auditor",
+    "probability_rule",
+    "timezone",
+    "official_probability",
+    "official_grade",
+    "items"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "published": { "type": "boolean" },
+    "as_of": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "auditor": { "type": "string", "minLength": 1 },
+    "probability_rule": { "type": "string", "minLength": 1 },
+    "timezone": { "const": "America/New_York" },
+    "official_probability": { "const": "first_saved" },
+    "official_grade": { "const": "auditor" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "audit_id",
+          "source_ids",
+          "claim",
+          "category",
+          "probability",
+          "revisions",
+          "made_on",
+          "resolve_by",
+          "verdict",
+          "resolved_on",
+          "brier",
+          "evidence_url",
+          "forecaster_self_grade",
+          "disagreement",
+          "flags",
+          "bill_numbers",
+          "label"
+        ],
+        "properties": {
+          "audit_id": { "type": "string", "pattern": "^A-\\d{3}$" },
+          "source_ids": { "type": "array", "items": { "type": "string" } },
+          "claim": { "type": "string", "minLength": 1 },
+          "category": {
+            "enum": [
+              "policy",
+              "markets/rates",
+              "geopolitics",
+              "tech/AI",
+              "legal/enforcement",
+              "other"
+            ]
+          },
+          "probability": { "type": "number", "minimum": 0, "maximum": 1 },
+          "revisions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["probability", "at"],
+              "properties": {
+                "probability": { "type": "number", "minimum": 0, "maximum": 1 },
+                "at": { "type": "string", "minLength": 10 }
+              }
+            }
+          },
+          "made_on": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "resolve_by": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "resolution_criteria": { "type": "string" },
+          "verdict": { "enum": ["open", "YES", "NO", "void"] },
+          "resolved_on": { "type": ["string", "null"] },
+          "brier": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+          "evidence_url": { "type": ["string", "null"] },
+          "expected_direction": { "enum": ["YES", "NO"] },
+          "forecaster_self_grade": { "type": ["string", "null"] },
+          "disagreement": { "type": "boolean" },
+          "flags": { "type": "array", "items": { "type": "string" } },
+          "bill_numbers": { "type": "array", "items": { "type": "string" } },
+          "notes": { "type": "string" },
+          "label": { "const": "forecast" }
+        }
+      }
+    }
+  }
+}
