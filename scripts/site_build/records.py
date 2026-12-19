@@ -493,10 +493,6 @@ def _document(
     head_extra = f"\n  {extra_head}" if extra_head else ""
     nav = _nav(prefix, depth)
     script_block = f"\n  {script_tags}" if script_tags else ""
-    footer = (
-        "Not legal or financial advice. Official public records only. "
-        "Not affiliated with the U.S. government."
-    )
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -510,7 +506,7 @@ def _document(
   <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">{head_extra}
 </head>
 <body data-page-title="{_esc(page_title)}">
-  <a class="skip" href="#content">Skip to content</a>
+  <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="{prefix}index.html" data-site-name></a>
     {nav}
@@ -520,7 +516,22 @@ def _document(
     {body}
   </main>
   <footer class="site-footer wrap">
-    <p>{footer}</p>
+    <p data-disclosure="d5"><span data-site-name></span> is a private service. It is not affiliated with, operated by or endorsed by any government agency.</p>
+    <p data-disclosure="d4"><span data-site-name></span> is nonpartisan and independent. It does not endorse or oppose any candidate, party, measure, or official.</p>
+    <p data-disclosure="d1">Information only. Not legal, financial, tax, insurance or investment advice. Data may be delayed or wrong; verify at the official source.</p>
+    <nav aria-label="Legal" data-legal-nav>
+      <a href="{prefix}legal/terms.html">Terms</a>
+      <a href="{prefix}legal/privacy.html">Privacy</a>
+      <a href="{prefix}legal/acceptable-use.html">Acceptable use</a>
+      <a href="{prefix}legal/disclaimer.html">Disclaimer</a>
+      <a href="{prefix}legal/dmca.html">DMCA</a>
+      <a href="{prefix}legal/fcra.html">FCRA</a>
+      <a href="{prefix}legal/accessibility.html">Accessibility</a>
+      <a href="{prefix}legal/contact.html">Contact</a>
+      <a href="{prefix}corrections.html">Corrections</a>
+      <a href="{prefix}methodology.html">Our data</a>
+    </nav>
+    <p><a data-repository href="https://github.com/Futurewhitehat2024/civic-tracker">Source code</a></p>
   </footer>{script_block}
 </body>
 </html>
@@ -532,6 +543,7 @@ def _nav(prefix: str, depth: int) -> str:
     links = (
         ("Home", f"{prefix}index.html", False),
         ("Federal", f"{prefix}federal.html", False),
+        ("Money", f"{prefix}money/index.html", False),
         ("Records", records_href, depth == 1),
         ("Status", f"{prefix}status.html", False),
         ("About", f"{prefix}about.html", False),

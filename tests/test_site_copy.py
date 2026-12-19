@@ -62,6 +62,11 @@ def _visible(html: str) -> str:
     return " ".join(_parse(html).parts)
 
 
+def _quoted_record(path: Path) -> bool:
+    """Record pages quote official titles. Those words are not site copy."""
+    return path.suffix == ".html" and "r" in path.relative_to(DOCS).parts[:1]
+
+
 def _site_files() -> list[Path]:
     files = sorted(DOCS.rglob("*.html")) + sorted(DOCS.rglob("*.js")) + sorted(DOCS.rglob("*.css"))
     for path in sorted((DOCS / "data").glob("*.json")):
@@ -73,6 +78,8 @@ def _site_files() -> list[Path]:
 def test_no_teaser_wording() -> None:
     hits = []
     for path in sorted(DOCS.rglob("*.html")) + sorted((DOCS / "js").glob("*.js")):
+        if _quoted_record(path):
+            continue
         raw = path.read_text(encoding="utf-8")
         text = raw if path.suffix == ".js" else _visible(raw)
         for match in BANNED.finditer(text):
@@ -97,6 +104,8 @@ def test_no_congressional_trade_features() -> None:
     assert not (DOCS / "data" / "trades.json").exists()
     hits = []
     for path in sorted(DOCS.rglob("*.html")):
+        if _quoted_record(path):
+            continue
         raw = path.read_text(encoding="utf-8")
         text = _visible(raw) + " " + " ".join(_parse(raw).links)
         for match in TRADE.finditer(text):
@@ -107,6 +116,8 @@ def test_no_congressional_trade_features() -> None:
 def test_no_industry_wording_in_site_copy() -> None:
     hits = []
     for path in _site_files():
+        if _quoted_record(path):
+            continue
         text = path.read_text(encoding="utf-8")
         if path.suffix == ".html":
             text = _visible(text)

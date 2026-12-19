@@ -41,5 +41,13 @@ jobs:
             echo "Record pages already match the feed"
           else
             git commit -m "Publish federal record pages"
-            git push
+            for attempt in 1 2 3 4; do
+              git pull --rebase origin main
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 4))
+            done
+            echo "Could not push published record pages"
+            exit 1
           fi

@@ -65,7 +65,11 @@ def test_off_features_are_not_on_the_site() -> None:
         assert re.search(rf"{flag}:\s*false", config), flag
     assert not (DOCS / "legal" / "sms.html").exists()
     assert not (DOCS / "legal" / "billing.html").exists()
-    blob = "\n".join(path.read_text(encoding="utf-8") for path in _html_files())
+    blob = "\n".join(
+        path.read_text(encoding="utf-8")
+        for path in _html_files()
+        if "r" not in path.relative_to(DOCS).parts[:1]
+    )
     blob += (DOCS / "js" / "config.js").read_text(encoding="utf-8")
     blob += (DOCS / "js" / "common.js").read_text(encoding="utf-8")
     assert "Census geocoder" not in blob

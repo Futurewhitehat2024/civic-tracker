@@ -127,7 +127,9 @@ def test_page_cites_source_escapes_text_and_has_share_card() -> None:
     assert "https://futurewhitehat2024.github.io/civic-tracker/r/bill/hr-1-119.html" in page
     assert 'property="og:title"' in page
     assert 'rel="canonical"' in page
-    assert "Not legal or financial advice" in page
+    assert "Not legal, financial, tax, insurance or investment advice" in page
+    assert 'href="../../legal/terms.html"' in page
+    assert 'href="../../money/index.html"' in page
     assert "U.S. government work" in page
     assert "Permanent link" in page
     assert "../../css/site.css" in page
