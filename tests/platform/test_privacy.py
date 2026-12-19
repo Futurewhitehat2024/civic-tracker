@@ -140,11 +140,12 @@ def test_breach_plan_does_not_send_and_sms_respects_both_clocks() -> None:
             encryption_key_exposed=False,
             extension_requested=False,
             harm_unlikely_documented=False,
-            third_party_agent=False,
+            third_party_agent=True,
             encrypted=True,
         )
     )
     assert sealed.personal_information is False
+    assert sealed.steps == ()
     pending = record_sms_consent(
         affirmative=True,
         prechecked=False,

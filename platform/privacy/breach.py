@@ -40,10 +40,10 @@ def plan_breach(intake: BreachIntake) -> BreachPlan:
     steps: list[NoticeStep] = []
     retain_until = None
     due = intake.determined_on
+    if kind is False:
+        return BreachPlan(False, (), None, False)
     if intake.third_party_agent:
         steps.append(NoticeStep("third_party_to_covered_entity", due + timedelta(days=10), False))
-    if kind is False:
-        return BreachPlan(False, tuple(steps), None, False)
     conditional = kind is None
     if intake.harm_unlikely_documented:
         steps.append(NoticeStep("department_determination", due + timedelta(days=30), conditional))
