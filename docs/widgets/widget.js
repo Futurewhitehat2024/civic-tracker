@@ -27,6 +27,8 @@
       var row = document.createElement("li");
       var link = document.createElement("a");
       link.href = item.href;
+      link.target = "_top";
+      link.rel = "noopener";
       link.textContent = item.title || "Untitled";
       row.appendChild(link);
       var bits = [item.identifier, item.date, item.source];
@@ -37,6 +39,8 @@
       if (item.url && /^https?:\/\//i.test(item.url)) {
         var official = document.createElement("a");
         official.href = item.url;
+        official.target = "_blank";
+        official.rel = "noopener";
         official.textContent = "Official document";
         row.appendChild(document.createTextNode(" "));
         row.appendChild(official);

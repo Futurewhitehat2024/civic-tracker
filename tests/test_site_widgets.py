@@ -123,3 +123,7 @@ def test_widget_pages_credit_the_site_and_embed() -> None:
     votes = (ROOT / "docs" / "widgets" / "votes.html").read_text(encoding="utf-8")
     assert 'href="../index.html"' in votes
     assert "data-credit" in votes
+    assert 'target="_top"' in votes
+    headers = (ROOT / "docs" / "_headers").read_text(encoding="utf-8")
+    assert "/widgets/votes.html" in headers
+    assert "frame-ancestors *" in headers
