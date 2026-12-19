@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape
 from scrapers.registry import load_registry, owning_source
 from scrapers.store import load_feed, save_json, sort_items
 
-FEED_SCHEMA = "record-feed.v1"
+FEED_SCHEMA = "govwatcher.feed.v1"
 SITE = "https://futurewhitehat2024.github.io/civic-tracker/"
 KIND_LABELS = {
     "bill": "Bills",
