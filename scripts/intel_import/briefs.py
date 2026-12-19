@@ -33,10 +33,8 @@ def parse_brief(text: str, brief_id: str) -> dict:
         label = _label(heading)
         if label is None:
             continue
-        cleaned = redact_text(body)
-        if label == "forecast":
-            cleaned = _drop_market_column(cleaned)
-            cleaned = redact_text(cleaned)
+        source = _drop_market_column(body) if label == "forecast" else body
+        cleaned = redact_text(source)
         if not cleaned:
             continue
         section = {"heading": _public_heading(label), "label": label, "body": cleaned}
