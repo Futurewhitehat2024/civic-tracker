@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25343",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "e8a4dbb388554f22d1649be118efb90adc49707a25922284609e6f931f67aa0f",
+      "previousHash": "e7537a3518de39bf9b526ad12dbd54a9b75033599175bd8549b6109b091418f1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Consumer Product Safety Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "consumer-product-safety-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CPSC-2010-0028-0110"
+        }
+      }
+    }
+  ]
+}

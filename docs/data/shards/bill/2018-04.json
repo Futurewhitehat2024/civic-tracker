@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "hr-5447-115",
+      "kind": "bill",
+      "title": "Music Modernization Act",
+      "date": "2018-04-26",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/5447",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 5447",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

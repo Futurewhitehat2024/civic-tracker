@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25761",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "bcceff53d0286cc02027f6330378f7cd40f27c3b75cd1c59556af5e0e3da0845",
+      "previousHash": "bec33242dae3ec41d48af499d94ac4d1b4aff90812a847f652ed7afac2cfaaac",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Natural Resources Revenue Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "natural-resources-revenue-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ONRR-2011-0019-0016"
+        }
+      }
+    }
+  ]
+}

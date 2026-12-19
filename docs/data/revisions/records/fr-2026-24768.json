@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24768",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "373ce0ddc6fe66c3cde7d155420b2b6965c62b39e08757b2831b78dd8dcb16f6",
+      "previousHash": "88011101bd0dbbc17cdec1d1af7c159cdf5ceb8a7d77ab5edaa6fe47b99404a4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-07"
+        }
+      }
+    }
+  ]
+}

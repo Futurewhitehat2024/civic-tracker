@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "hr-1831-114",
+      "kind": "bill",
+      "title": "Evidence-Based Policymaking Commission Act of 2016",
+      "date": "2016-03-30",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1831",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No: 114-140.",
+      "identifier": "H.R. 1831",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25215",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "cabd7389ef90e66a409e7d2fef6216375306e0349161456d1160d7052ae4bf59",
+      "previousHash": "4a6619d87239383023a1d7c768df1a160fab067b2791968197c9e4899c2bfc71",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "national-oceanic-and-atmospheric-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NOAA-NMFS-2025-1296-0001"
+        }
+      }
+    }
+  ]
+}

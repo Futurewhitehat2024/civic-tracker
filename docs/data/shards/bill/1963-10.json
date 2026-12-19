@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "hr-5555-88",
+      "kind": "bill",
+      "title": "An Act to amend title 37, United States Code, to increase the rates of basic pay for members of the uniformed services, and for other purposes",
+      "date": "1963-10-02",
+      "url": "https://www.congress.gov/bill/88th-congress/house-bill/5555",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No. 88-132",
+      "identifier": "H.R. 5555",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-318",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "9b2c01ad78400229b1bb84f47a035186f2ec57be90b6262401b323c63329c05d",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-318"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 318"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 44,
+              "present": 0,
+              "notVoting": 2
+            },
+            "republican": {
+              "yea": 52,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 0
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 2,
+              "present": 0,
+              "notVoting": 0
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Cloture Motion Agreed to (52-46)"
+        },
+        "title": {
+          "from": null,
+          "to": "Motion to Invoke Cloture: Joseph Patrick Falvey to be U.S. District Judge for the Northern District of Indiana"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00318.xml"
+        }
+      }
+    }
+  ]
+}

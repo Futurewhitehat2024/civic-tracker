@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-25841",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "b1f604aa9a6080336fd3a63460bfe5a268e706bcd13e0de758b2de998eef4929",
+      "previousHash": "ecde09c17714566d26d03f90de661388151a5641ea1d9623807b3a8eda6c5ecc",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Health Resources and Services Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "health-resources-and-services-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/HRSA-2026-0067-0001"
+        }
+      }
+    }
+  ]
+}

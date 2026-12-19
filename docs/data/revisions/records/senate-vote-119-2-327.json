@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-327",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "28591e031fad85d3f21092dd8dfbb5de2efd91cc808356de7ca7ae60e1893bf6",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-327"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 327"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 43,
+              "present": 0,
+              "notVoting": 3
+            },
+            "republican": {
+              "yea": 51,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Cloture Motion Agreed to (51-44)"
+        },
+        "title": {
+          "from": null,
+          "to": "Motion to Invoke Cloture: Brian S. Meyers to be U.S. District Judge for the Eastern District of North Carolina"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00327.xml"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24738",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "1eb321a4d01bf3013fa1eb3ea1e1216f10596bfcbb854a40d99a1b4401d71b46",
+      "previousHash": "e894601d19a119434c10152108a57eb83e8485b8719750bf17d136995bfd941c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Alcohol and Tobacco Tax and Trade Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "alcohol-and-tobacco-tax-and-trade-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-06"
+        }
+      }
+    }
+  ]
+}

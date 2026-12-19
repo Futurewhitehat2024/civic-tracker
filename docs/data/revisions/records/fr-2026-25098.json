@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25098",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "809214d505ac2d5d6bb00fa390f248976b8cf9f682d5a2f0bd656047a78c18ab",
+      "previousHash": "325d136727070f358a60cdb8f9e4bb1684e148d9a70852dd9e195d0532d55363",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "national-oceanic-and-atmospheric-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-10"
+        }
+      }
+    }
+  ]
+}

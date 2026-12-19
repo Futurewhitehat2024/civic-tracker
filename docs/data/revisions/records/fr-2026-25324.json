@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25324",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "0bf0a7c740331cf3a8277b50b76272c39701b6420a56762db1a3c6ddc56c6269",
+      "previousHash": "8983f3ed43fd12af3cc6f800e41d2c9ad68e66d2069d0c9b5f3362ae55238c8f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Pipeline and Hazardous Materials Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "pipeline-and-hazardous-materials-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/PHMSA-2019-0091-7651"
+        }
+      }
+    }
+  ]
+}

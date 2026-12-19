@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24939",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "75fc195f9adb2db81c3c5226228129163b297c6acde53920f40769c8bbe33722",
+      "previousHash": "9ce624adfc2db29ac19e4323be97fe307a82fddd0f2c2cea2942f13d3c78b24f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-08"
+        }
+      }
+    }
+  ]
+}

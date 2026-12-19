@@ -1,0 +1,68 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "s-2654-116",
+      "kind": "bill",
+      "title": "Trump’s Heist Undermines the G7 Act",
+      "date": "2019-10-21",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2654",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Foreign Relations.",
+      "identifier": "S. 2654",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4744-116",
+      "kind": "bill",
+      "title": "THUG Act",
+      "date": "2019-10-18",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/4744",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Reform, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 4744",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4721-116",
+      "kind": "bill",
+      "title": "No Russia in G7 Act",
+      "date": "2019-10-17",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/4721",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.R. 4721",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.1.0",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "datasets": [
+    {
+      "id": "federal",
+      "title": "Federal actions",
+      "json": "v1/federal.json",
+      "csv": "v1/federal.csv",
+      "count": 8490,
+      "lastUpdated": "2026-12-19T02:46:02-05:00",
+      "schemaVersion": "1.1.0"
+    },
+    {
+      "id": "federal-notices",
+      "title": "Federal Register notices",
+      "json": "v1/federal-notices.json",
+      "csv": "v1/federal-notices.csv",
+      "count": 1819,
+      "lastUpdated": "2026-12-19T02:46:02-05:00",
+      "schemaVersion": "1.1.0"
+    },
+    {
+      "id": "deadlines",
+      "title": "Comment deadlines and effective dates",
+      "json": "v1/deadlines.json",
+      "csv": "v1/deadlines.csv",
+      "count": 250,
+      "lastUpdated": "2026-12-19T02:46:02-05:00",
+      "schemaVersion": "1.1.0"
+    },
+    {
+      "id": "counties",
+      "title": "Florida county meetings",
+      "json": "v1/counties.json",
+      "csv": "v1/counties.csv",
+      "count": 0,
+      "lastUpdated": "2026-12-19T02:46:02-05:00",
+      "schemaVersion": "1.1.0"
+    }
+  ]
+}

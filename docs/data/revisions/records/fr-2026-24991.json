@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24991",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "ac67b87af82cdc728f5adf70670e3b7e65f67a7891e67aea6f125dc7e345040d",
+      "previousHash": "89e90e0576ea4db11ccf93fbc8d57d7e8b14c6da5783c01c6ac32f3956127a0b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Equal Employment Opportunity Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "equal-employment-opportunity-commission"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-04-08"
+        }
+      }
+    }
+  ]
+}

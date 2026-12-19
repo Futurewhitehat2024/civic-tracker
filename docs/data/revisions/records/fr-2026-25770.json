@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25770",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "c81ea2530a2e72da83d2c593154ec2f392250bec2b4a34de7fa053cd7786ca50",
+      "previousHash": "743e7e2a055b3bd8fbc011c405609a23bc544dfb77981afa21f1e8d74d301ba8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Communications Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-communications-commission"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-19"
+        }
+      }
+    }
+  ]
+}

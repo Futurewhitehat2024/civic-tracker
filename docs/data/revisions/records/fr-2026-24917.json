@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24917",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "be5554c7f8809e6c03f23996c8865db51ead9c996934ce0fae07d921bfc110ce",
+      "previousHash": "e29ce0a6c1da83d2ee7c0c34e0d0a17f99267c200cb0197d201e1a91ca1614ae",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Aviation Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-aviation-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAA-2025-0349-0014"
+        }
+      }
+    }
+  ]
+}

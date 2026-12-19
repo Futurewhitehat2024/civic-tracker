@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-321",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "07cd6f4dad09481fd7ba5f50c99e3b1c03ca2b6371d53cc3a0abe42d9a00d433",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-321"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 321"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 44,
+              "present": 0,
+              "notVoting": 2
+            },
+            "republican": {
+              "yea": 49,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 3
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Nomination Confirmed (49-45)"
+        },
+        "title": {
+          "from": null,
+          "to": "Confirmation: Eric James Hamilton, of Nebraska, to be U.S. District Judge for the District of Nebraska"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00321.xml"
+        }
+      }
+    }
+  ]
+}

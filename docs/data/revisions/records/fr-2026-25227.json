@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25227",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "22ccf895f98f8c185273e60223430920670b43d265cfb14d2d913cec6d2161ca",
+      "previousHash": "5ad6a5c0324f925363947aff0c67d42ac57c5befdb8106018c545105b66611c4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Railroad Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-railroad-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-02-09"
+        }
+      }
+    }
+  ]
+}

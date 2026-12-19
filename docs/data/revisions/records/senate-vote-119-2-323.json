@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-323",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "21d64976c3e7fb5ee174f8179a0573426ecb6bfca3652c893d7e6d831c10fa47",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-323"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 323"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 38,
+              "present": 0,
+              "notVoting": 8
+            },
+            "republican": {
+              "yea": 50,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 2
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Nomination Confirmed (50-39)"
+        },
+        "title": {
+          "from": null,
+          "to": "Confirmation: Philip Lawrence Aubart, of North Carolina, to be U.S. District Judge for the Middle District of North Carolina"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00323.xml"
+        }
+      }
+    }
+  ]
+}

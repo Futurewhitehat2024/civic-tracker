@@ -1,0 +1,44 @@
+{
+  "id": "fr-2026-25257",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "6709ff77d6d10f63c65274bdde722ccad7212372d374d0d6ce29899a30548465",
+      "previousHash": "5bc6fa4587638f78f5106b17099e1481fe1af366af53d99a64937c957aba913a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Labor Department",
+            "Employment and Training Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "labor-department",
+            "employment-and-training-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-10"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ETA-2026-0199-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25927",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "186444ee1bac87f801679efeef2da71266aa05046bbd14ffcf4c99b61dd8a01e",
+      "previousHash": "d5876c3e7f3bdf2f8b33011f6b412731c48051cc15be78c3faa242f4f63714eb",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Internal Revenue Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "internal-revenue-service"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/IRS-2026-1321-0206"
+        }
+      }
+    }
+  ]
+}

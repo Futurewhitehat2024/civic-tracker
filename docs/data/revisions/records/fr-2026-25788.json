@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-25788",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "ce9e102c5956bab4c3036bc9fda67863a8ad9e2714f7f4a367b5656a307cc87d",
+      "previousHash": "6d45e824cbe6f6ace174d64528219293ab22bd6c8f60d8aae348654cae3a0796",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Fish and Wildlife Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "fish-and-wildlife-service"
+          ]
+        }
+      }
+    }
+  ]
+}

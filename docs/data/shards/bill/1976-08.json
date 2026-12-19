@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "s-391-94",
+      "kind": "bill",
+      "title": "Federal Coal Leasing Amendments Act of 1975",
+      "date": "1976-08-04",
+      "url": "https://www.congress.gov/bill/94th-congress/senate-bill/391",
+      "source": "Congress.gov",
+      "summary": "Public law 94-377.",
+      "identifier": "S. 391",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

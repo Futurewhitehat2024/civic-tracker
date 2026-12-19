@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25153",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "be1896e4f4511aca80e3eda4377e86295d4c0390c91356794b2c41c298b08b73",
+      "previousHash": "2fb476436d98a0496da7c960a4d423e1a19d65c84bf6c53fb4c7736b2614ac3c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Agricultural Marketing Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "agricultural-marketing-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/AMS_FRDOC_0001-2787"
+        }
+      }
+    }
+  ]
+}

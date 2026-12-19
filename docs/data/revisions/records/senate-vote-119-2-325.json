@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-325",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "1c98b21aa37e4f505f0fb0077ff0f996fe517e3b374aec8c125e42bc368ff245",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-325"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 325"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 43,
+              "present": 0,
+              "notVoting": 3
+            },
+            "republican": {
+              "yea": 49,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 3
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Nomination Confirmed (49-44)"
+        },
+        "title": {
+          "from": null,
+          "to": "Confirmation: Bradford J. Kelley, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00325.xml"
+        }
+      }
+    }
+  ]
+}

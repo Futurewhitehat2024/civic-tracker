@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25812",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "f4b454f49595e34c25e474324fa5efea32edef414e034c05f7f1e8776008f359",
+      "previousHash": "5f84d384d7da73755d3599d205afd471f4a5cbbf01bc10f1ac318c73cbd2faee",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Consumer Product Safety Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "consumer-product-safety-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CPSC-2026-0727-0001"
+        }
+      }
+    }
+  ]
+}

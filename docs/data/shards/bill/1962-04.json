@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "hr-9751-87",
+      "kind": "bill",
+      "title": "An Act to authorize appropriations during fiscal year 1963 for aircraft, missiles, and naval vessels for the Armed Forces, and for other purposes",
+      "date": "1962-04-27",
+      "url": "https://www.congress.gov/bill/87th-congress/house-bill/9751",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No. 87-436",
+      "identifier": "H.R. 9751",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

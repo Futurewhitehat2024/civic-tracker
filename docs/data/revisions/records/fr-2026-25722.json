@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25722",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "569682caf571c5b623955a720550eceb7e6a8cae4f4c96c67f03b754dea59a4d",
+      "previousHash": "f820d9367747432b2609948ec9af521f22a47176d067494c9eb808c55389e65c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Reserve System"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-reserve-system"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-17"
+        }
+      }
+    }
+  ]
+}

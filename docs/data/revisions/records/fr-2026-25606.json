@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25606",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "bc95040591c308b8b6440cc1a620fedf48d308c402cddfab59dffd3e61f480fb",
+      "previousHash": "0d7bbfdeb57561a84775205a21073c36d738ebe47f7ff307a319dec556f5cb8d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Securities and Exchange Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "securities-and-exchange-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        }
+      }
+    }
+  ]
+}

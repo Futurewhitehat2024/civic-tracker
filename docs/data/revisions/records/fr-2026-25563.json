@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25563",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "cd10639e869d509cf4e8b6ac415007c98023f65261b82b167156c0af2276fd0c",
+      "previousHash": "7ee8d24e61efdcd812b5c3285536e2e62f3b3dd24ff578d2324d0af0fef4cc34",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Alcohol and Tobacco Tax and Trade Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "alcohol-and-tobacco-tax-and-trade-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/TTB-2026-0009-0001"
+        }
+      }
+    }
+  ]
+}

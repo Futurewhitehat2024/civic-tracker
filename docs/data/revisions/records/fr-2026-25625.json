@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25625",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "c277c6ccf6b622842115a8e4a952c3b53a0500e070e4334dee890cc4cd072867",
+      "previousHash": "587bad35e3286c2ae43302a885aa95f3ad59aec522426c407909dcd09a94ef31",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R04-OAR-2026-0893-0001"
+        }
+      }
+    }
+  ]
+}

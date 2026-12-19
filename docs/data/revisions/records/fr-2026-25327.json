@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25327",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "e96e484667014b4a73f62d8b1a569399b34fb28cb749a70d0fb9b7024ee66089",
+      "previousHash": "09ab9399a7546e4b3bdf0946d50cea41188dad1f93af3b347a658c342060a1a8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R08-OAR-2026-1453-0002"
+        }
+      }
+    }
+  ]
+}

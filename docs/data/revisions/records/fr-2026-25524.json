@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25524",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "8f47be786a2cacced4b47d750d6fed77709a416fdb27ef8205b8f6572e031c53",
+      "previousHash": "41aa3ad09ef0c3ab03b679a6964a133a32d262f4a9674a043d0af782b2695eeb",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Financial Stability Oversight Council"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "financial-stability-oversight-council"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-14"
+        }
+      }
+    }
+  ]
+}

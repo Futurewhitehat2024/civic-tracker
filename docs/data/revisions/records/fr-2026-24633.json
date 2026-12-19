@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24633",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "abf98e38fd45833ea9d7c8e5206d0931d1d88dbc356fa5d20f289df5ebf3ec5b",
+      "previousHash": "b55f92b057c58fea7b130152ea4d95ebb9962bcdac706addacd73088e7fa5162",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Financial Crimes Enforcement Network"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "financial-crimes-enforcement-network"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FINCEN-2026-0331-0001"
+        }
+      }
+    }
+  ]
+}

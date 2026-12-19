@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24845",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "38227d5c4b1d8f573e65c8b82140ddcfbf5ecc044b6a1862b67ba17eac2bf42f",
+      "previousHash": "4932831660c4faf4c0089423631d89baaf27a7eb66b4463e1c6f18e12f3ac14f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Acquisition Security Council"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-acquisition-security-council"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-07"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OMB-2026-0133-0001"
+        }
+      }
+    }
+  ]
+}

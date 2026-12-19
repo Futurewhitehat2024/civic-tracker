@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24780",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "fd08532800ced651e6f0f89a370307077dfb992dd7bbd71e9c415c0ce252712b",
+      "previousHash": "0a10d4bc28ac95bbdc54b9443a82437059c7e1822ed56028e9327029e556c62f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Engineers Corps"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "engineers-corps"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-06"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/COE-2026-0100-0001"
+        }
+      }
+    }
+  ]
+}

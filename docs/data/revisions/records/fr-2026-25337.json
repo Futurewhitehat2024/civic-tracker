@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25337",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "970b518fbb852ed4be2f7385114c17e5899c7534deeb402af2a456cc5ce70dd1",
+      "previousHash": "1c324280f5136a18a743ece20afdb595145aa63b2c604e1be74ec132feed25d7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R06-OAR-2025-0681-0001"
+        }
+      }
+    }
+  ]
+}

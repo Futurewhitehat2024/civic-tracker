@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25554",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "764dd22d51ae860795478e0750104dfacca4f40ad9e59721bc5e1e6ff742daa8",
+      "previousHash": "f581d41ea7753a2de54eddaf858f79d6dc39edee83c7beefea6330745e39b181",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Trade Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-trade-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FTC-2026-1915-0001"
+        }
+      }
+    }
+  ]
+}

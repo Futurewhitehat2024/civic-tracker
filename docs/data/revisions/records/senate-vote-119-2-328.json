@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-328",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "added",
+      "hash": "22d1a65a24f88606c66ac4de96fc2cfaf2e6502947038c3c082a221b38b6edf6",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-18"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-328"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 328"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 43,
+              "present": 0,
+              "notVoting": 3
+            },
+            "republican": {
+              "yea": 51,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Cloture Motion Agreed to (51-44)"
+        },
+        "title": {
+          "from": null,
+          "to": "Motion to Invoke Cloture: En Bloc Nominations Provided for Under the Provisions of S.Res. 979"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00328.xml"
+        }
+      }
+    }
+  ]
+}

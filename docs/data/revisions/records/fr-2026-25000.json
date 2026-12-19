@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25000",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "5391dfd5c876f8dad64c495b5ec83c6da1c3a5308fcf7d933e28ae4c46ddbae6",
+      "previousHash": "9e88b7804c5c82ada419cb8506892b95a9cce2c99d72d2bdd762f64ab7221e58",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commodity Futures Trading Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commodity-futures-trading-commission"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-02-08"
+        }
+      }
+    }
+  ]
+}

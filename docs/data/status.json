@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T17:23:11-05:00",
+  "updated": "2026-12-19T02:46:02-05:00",
   "items": [
     {
       "id": "congress-bills",
       "name": "Congress.gov bills",
-      "lastRun": "2026-12-18T17:23:11-05:00",
-      "records": 547,
+      "lastRun": "2026-12-19T02:46:02-05:00",
+      "records": 927,
       "errors": [],
       "stale": false,
       "staleAfterHours": 36,
       "alarm": null,
       "latestRecordDate": "2026-12-17",
-      "recordCount": 7338
+      "recordCount": 7519
     },
     {
       "id": "federal-register",
       "name": "Federal Register",
-      "lastRun": "2026-12-18T17:23:11-05:00",
+      "lastRun": "2026-12-19T02:46:02-05:00",
       "records": 104,
       "errors": [],
       "stale": false,
@@ -28,7 +28,7 @@
     {
       "id": "house-votes",
       "name": "House roll-call votes",
-      "lastRun": "2026-12-18T17:23:11-05:00",
+      "lastRun": "2026-12-19T02:46:02-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -38,28 +38,35 @@
       "recordCount": 63
     },
     {
+      "id": "rates",
+      "name": "Interest rates",
+      "lastRun": "2026-12-19T02:46:02-05:00",
+      "records": 9,
+      "errors": []
+    },
+    {
       "id": "senate-votes",
       "name": "Senate roll-call votes",
-      "lastRun": "2026-12-18T17:23:11-05:00",
-      "records": 0,
+      "lastRun": "2026-12-19T02:46:02-05:00",
+      "records": 12,
       "errors": [],
       "stale": false,
       "staleAfterHours": 36,
       "alarm": null,
-      "latestRecordDate": "2026-12-17",
-      "recordCount": 60
+      "latestRecordDate": "2026-12-18",
+      "recordCount": 72
     },
     {
       "id": "treasury",
       "name": "Treasury Fiscal Data",
-      "lastRun": "2026-12-18T17:23:11-05:00",
+      "lastRun": "2026-12-19T02:46:02-05:00",
       "records": 38,
       "errors": []
     },
     {
       "id": "usaspending",
       "name": "USAspending",
-      "lastRun": "2026-12-18T17:23:11-05:00",
+      "lastRun": "2026-12-19T02:46:02-05:00",
       "records": 22,
       "errors": []
     }

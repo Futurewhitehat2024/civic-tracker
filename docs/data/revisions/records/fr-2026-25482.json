@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25482",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "7ee094a30b3593ff329cf0bdc002aa50534e9405e7909fda7990e2761862d3b9",
+      "previousHash": "1b076d28ece0ee35c090b8a5bf23fdded7db9700df6eb4b17f467ccf0eaf91b3",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2026-0562-0001"
+        }
+      }
+    }
+  ]
+}

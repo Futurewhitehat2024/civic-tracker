@@ -1,0 +1,32 @@
+{
+  "schema": "govwatcher.feed.v1",
+  "kind": "bill",
+  "updated": "2026-12-19T02:46:02-05:00",
+  "source": {
+    "id": "congress-bills",
+    "name": "Congress.gov bills",
+    "attribution": "Congress.gov, Library of Congress",
+    "termsUrl": "https://www.congress.gov/help/using-data-offsite",
+    "asOf": "2026-12-19T02:46:02-05:00"
+  },
+  "items": [
+    {
+      "id": "hr-1527-114",
+      "kind": "bill",
+      "title": "Slain Officer Family Support Act of 2015",
+      "date": "2015-04-01",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1527",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No: 114-7.",
+      "identifier": "H.R. 1527",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    }
+  ]
+}

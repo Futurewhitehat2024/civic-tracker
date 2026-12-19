@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25802",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "d96c7669c7590ea5934d08a36dfca2aff4a9792528c0e7b3abeae43291ea59a3",
+      "previousHash": "da8a3489969babfe62c2fd7e6512b91f3c333500fe3cc03c48b20d40a51e8dc9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Maritime Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "maritime-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/MARAD-2026-2017-0001"
+        }
+      }
+    }
+  ]
+}

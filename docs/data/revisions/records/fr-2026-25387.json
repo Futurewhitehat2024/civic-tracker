@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25387",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "b80dd6084b4095fc755abf5049dc539790cd09653e2cd537f23a0fe69db7cfad",
+      "previousHash": "3b52ff645ad329e8046e567ccacec18e7908228f3d5068d6d708aed1ff400574",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Consumer Financial Protection Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "consumer-financial-protection-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-03-01"
+        }
+      }
+    }
+  ]
+}

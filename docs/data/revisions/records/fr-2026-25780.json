@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25780",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "98042114e2b1879e569cdc6f0d2dabc35918752e3709848bc6f9251bcf57e1e2",
+      "previousHash": "34535e96c99c94b6e3826d914b5c1e499b04990d9eab45513123819f2a0342e4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "National Institute of Food and Agriculture"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "national-institute-of-food-and-agriculture"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USDA-2026-0232-0001"
+        }
+      }
+    }
+  ]
+}

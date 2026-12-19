@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24827",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T02:46:02-05:00",
+      "action": "changed",
+      "hash": "8388c58fcdb1b78617bec5cc553ad9b769088e37fa1c62e232e037a8a74dcc35",
+      "previousHash": "a65b223f90a6e7ec97fb88b87a28b4b575231222d3931c92a94610c41e357f8b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Agricultural Marketing Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "agricultural-marketing-service"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-07"
+        }
+      }
+    }
+  ]
+}
