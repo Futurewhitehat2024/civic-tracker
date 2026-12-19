@@ -6,6 +6,7 @@
 - Account signup stays off. The local account mock accepts only people 18 or older, and the site config names the hosted project.
 - Saved access rules reject individual donor files and PACER, and a deletion removes the account while keeping an anonymous terms receipt. Text alerts are not sent.
 - Signed-in search, saved searches, and API keys stay off. Donor names and private individuals are not indexed, and prices are not shown.
+- Hosted account and tier adapters read the project URL and publishable key from the environment. Signup stays off, and the schema is not applied from the app.
 
 ## 2026-12-05
 
