@@ -14,6 +14,7 @@ FEED_PATHS = frozenset(
     {
         "docs/data/federal.json",
         "docs/data/federal-notices.json",
+        "docs/data/counties.json",
         "docs/data/spending.json",
         "docs/data/awards.json",
         "docs/data/rates.json",
@@ -30,6 +31,7 @@ CLOCK_PATHS = frozenset(
         "docs/data/deadlines.json",
         "docs/data/hooks/deadlines.json",
         "docs/data/manifest.json",
+        "docs/data/county-coverage.json",
     }
 )
 CLOCK_PREFIXES = (

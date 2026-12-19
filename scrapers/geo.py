@@ -1,12 +1,24 @@
-"""Jurisdiction fields for published civic records."""
+"""Jurisdiction fields and the Florida county coverage registry."""
 
 from __future__ import annotations
+
+import json
+from pathlib import Path
+
+DATA_PATH = Path(__file__).resolve().parent / "data" / "fl_counties.json"
 
 FEDERAL_JURISDICTION = {
     "level": "federal",
     "state": None,
     "countyFips": None,
 }
+
+
+def load_florida_counties() -> dict:
+    payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+    if not isinstance(payload, dict) or not isinstance(payload.get("counties"), list):
+        raise ValueError("fl_counties.json must include a counties array")
+    return payload
 
 
 def federal_jurisdiction() -> dict:
@@ -39,6 +51,61 @@ def county_jurisdiction(state: str, county_fips: str) -> dict:
     return normalize_jurisdiction(
         {"level": "county", "state": state, "countyFips": county_fips}
     )
+
+
+def coverage_payload(updated: str) -> dict:
+    registry = load_florida_counties()
+    counties = []
+    for raw in registry["counties"]:
+        counties.append(
+            {
+                "name": raw["name"],
+                "fullName": raw["fullName"],
+                "fips": raw["fips"],
+                "status": raw["status"],
+                "borders": list(raw["borders"]),
+                "pack": list(raw["pack"]),
+                "sources": list(raw.get("sources") or []),
+            }
+        )
+    in_test = [row["fips"] for row in counties if row["status"] == "in_test"]
+    listed = [row["fips"] for row in counties if row["status"] == "listed"]
+    return {
+        "updated": updated,
+        "schemaVersion": "1.1.0",
+        "states": [
+            {
+                "code": "FL",
+                "name": "Florida",
+                "status": "in_test",
+                "counties": counties,
+            }
+        ],
+        "summary": {
+            "inTest": in_test,
+            "listed": listed,
+            "live": [],
+        },
+    }
+
+
+def county_pack(fips: str) -> list[str]:
+    registry = load_florida_counties()
+    for row in registry["counties"]:
+        if row["fips"] == fips:
+            return list(row["pack"])
+    raise KeyError(f"unknown Florida county FIPS {fips}")
+
+
+def coverage_rows(payload: dict) -> list[dict]:
+    rows: list[dict] = []
+    for state in payload.get("states") or []:
+        code = state.get("code")
+        for county in state.get("counties") or []:
+            row = dict(county)
+            row["state"] = code
+            rows.append(row)
+    return rows
 
 
 def _optional_state(value: object) -> str | None:

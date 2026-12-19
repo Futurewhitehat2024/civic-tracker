@@ -7,11 +7,11 @@ from __future__ import annotations
 
 import logging
 
-from scrapers.export import DEADLINE_COLUMNS, FEDERAL_COLUMNS, write_exports
-from scrapers.geo import federal_jurisdiction, jurisdiction_for
+from scrapers.export import COUNTY_COLUMNS, DEADLINE_COLUMNS, FEDERAL_COLUMNS, write_exports
+from scrapers.geo import coverage_payload, federal_jurisdiction, jurisdiction_for
 from scrapers.store import load_feed, save_json, sort_items
 from scrapers.tags import merge_agency_names, tag_tariff
-from scrapers.validate import validate_federal
+from scrapers.validate import validate_county, validate_federal
 
 log = logging.getLogger(__name__)
 
@@ -24,6 +24,9 @@ def enrich_published_feeds(ctx) -> None:
     notices_path = ctx.federal_path.with_name("federal-notices.json")
     if notices_path.exists():
         _rewrite_feed(notices_path, ctx.now)
+    counties_path = ctx.federal_path.with_name("counties.json")
+    if counties_path.exists():
+        _rewrite_county_feed(counties_path, ctx.now)
 
 
 def write_package_exports(ctx) -> None:
@@ -34,6 +37,10 @@ def write_package_exports(ctx) -> None:
     notices = _items(notices_path) if notices_path.exists() else []
     deadlines_path = data_dir / "deadlines.json"
     deadlines = _items(deadlines_path) if deadlines_path.exists() else []
+    counties_path = ctx.federal_path.with_name("counties.json")
+    counties = _items(counties_path) if counties_path.exists() else []
+    coverage = coverage_payload(ctx.now)
+    save_json(data_dir / "county-coverage.json", coverage)
     write_exports(
         data_dir / "v1",
         updated=ctx.now,
@@ -66,6 +73,15 @@ def write_package_exports(ctx) -> None:
                 "items": deadlines,
                 "lastUpdated": ctx.now,
             },
+            {
+                "id": "counties",
+                "title": "Florida county meetings",
+                "json_name": "counties.json",
+                "csv_name": "counties.csv",
+                "columns": COUNTY_COLUMNS,
+                "items": counties,
+                "lastUpdated": ctx.now,
+            },
         ],
     )
     log.info(
@@ -75,6 +91,13 @@ def write_package_exports(ctx) -> None:
         len(notices),
         len(deadlines),
     )
+
+
+def enrich_county_record(item: dict) -> dict:
+    record = dict(item)
+    record["jurisdiction"] = jurisdiction_for(record)
+    record["tags"] = list(record.get("tags") or [])
+    return validate_county(record)
 
 
 def enrich_record(item: dict) -> dict:
@@ -98,6 +121,16 @@ def _rewrite_feed(path, updated: str) -> None:
         if not isinstance(raw, dict) or not raw.get("id"):
             continue
         items.append(enrich_record(raw))
+    save_json(path, {"updated": updated, "items": sort_items(items, "date")})
+
+
+def _rewrite_county_feed(path, updated: str) -> None:
+    feed = load_feed(path)
+    items: list[dict] = []
+    for raw in feed.get("items") or []:
+        if not isinstance(raw, dict) or not raw.get("id"):
+            continue
+        items.append(enrich_county_record(raw))
     save_json(path, {"updated": updated, "items": sort_items(items, "date")})
 
 

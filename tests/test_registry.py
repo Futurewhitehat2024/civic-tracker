@@ -46,6 +46,8 @@ def test_registry_has_one_auditable_entry_per_source() -> None:
         "congress-bills",
         "house-ptr",
         "senate-efd",
+        "collier-meetings",
+        "lee-meetings",
     ]
     assert len(ids) == len(set(ids))
     for source in registry["sources"]:

@@ -46,6 +46,32 @@ def validate_federal(item: dict) -> dict:
     return record
 
 
+def validate_county(item: dict) -> dict:
+    kind = _required(item, "kind")
+    if kind != "meeting":
+        raise ValueError(f"kind {kind!r} is not a county meeting kind")
+    record = {
+        "id": _required(item, "id"),
+        "kind": kind,
+        "title": _required(item, "title"),
+        "date": _date(item.get("date"), "date"),
+        "url": _url(item.get("url")),
+        "source": _required(item, "source"),
+        "summary": _optional_text(item.get("summary")),
+        "identifier": _optional_text(item.get("identifier")),
+        "chamber": None,
+        "documentType": _optional_text(item.get("documentType")),
+        "tags": _string_list(item.get("tags"), "tags"),
+    }
+    jurisdiction = item.get("jurisdiction")
+    if not isinstance(jurisdiction, dict):
+        raise ValueError("county meetings require county jurisdiction")
+    record["jurisdiction"] = normalize_jurisdiction(jurisdiction)
+    if record["jurisdiction"]["level"] != "county":
+        raise ValueError("county meetings require county jurisdiction")
+    return record
+
+
 def validate_trade(item: dict) -> dict:
     chamber = _required(item, "chamber")
     if chamber not in CHAMBERS:

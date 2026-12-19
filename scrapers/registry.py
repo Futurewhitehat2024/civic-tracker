@@ -105,6 +105,7 @@ def _feed_paths(ctx) -> list[tuple[Path, str]]:
     return [
         (federal, "date"),
         (federal.with_name("federal-notices.json"), "date"),
+        (federal.with_name("counties.json"), "date"),
         (ctx.trades_path, "filingDate"),
     ]
 

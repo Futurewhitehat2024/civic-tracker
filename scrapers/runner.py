@@ -9,6 +9,7 @@ from scrapers.registry import disabled_ids, load_registry, purge_disabled
 from scrapers.sources.congress_bills import SOURCE_ID as BILLS_ID
 from scrapers.sources.congress_bills import SOURCE_NAME as BILLS_NAME
 from scrapers.sources.congress_bills import run_congress_bills
+from scrapers.sources.county_meetings import COLLIER, LEE, run_collier_meetings, run_lee_meetings
 from scrapers.sources.federal_register import SOURCE_ID as REGISTER_ID
 from scrapers.sources.federal_register import SOURCE_NAME as REGISTER_NAME
 from scrapers.sources.federal_register import run_federal_register
@@ -47,24 +48,34 @@ SOURCES: list[tuple[str, str, object]] = [
     (TREASURY_ID, TREASURY_NAME, run_treasury),
     (USA_ID, USA_NAME, run_usaspending),
     (RATES_ID, RATES_NAME, run_rates),
+    (COLLIER["id"], COLLIER["name"], run_collier_meetings),
+    (LEE["id"], LEE["name"], run_lee_meetings),
 ]
 
 FEDERAL_IDS = [REGISTER_ID, HOUSE_ID, SENATE_ID, BILLS_ID]
 TRADE_IDS = [PTR_ID, EFD_ID]
 MONEY_IDS = [TREASURY_ID, USA_ID, RATES_ID]
+COUNTY_IDS = [COLLIER["id"], LEE["id"]]
 
 
 def parse_sources(raw: str | None) -> list[str]:
     text = (raw or "all").strip().lower()
     known = {source_id for source_id, _name, _fn in SOURCES}
     if text in {"", "all"}:
-        return [source_id for source_id, _name, _fn in SOURCES]
+        # County collectors stay opt-in until a county is marked live.
+        return [
+            source_id
+            for source_id, _name, _fn in SOURCES
+            if source_id not in COUNTY_IDS
+        ]
     if text == "federal":
         return list(FEDERAL_IDS)
     if text == "trades":
         return list(TRADE_IDS)
     if text == "money":
         return list(MONEY_IDS)
+    if text == "counties":
+        return list(COUNTY_IDS)
     selected: list[str] = []
     for part in text.split(","):
         name = part.strip().lower()
@@ -80,8 +91,15 @@ def parse_sources(raw: str | None) -> list[str]:
                 if source_id not in selected:
                     selected.append(source_id)
             continue
+        if name == "counties":
+            for source_id in COUNTY_IDS:
+                if source_id not in selected:
+                    selected.append(source_id)
+            continue
         if name not in known:
-            known_list = ", ".join(sorted(known | {"all", "federal", "trades", "money"}))
+            known_list = ", ".join(
+                sorted(known | {"all", "federal", "trades", "money", "counties"})
+            )
             raise SystemExit(f"Unknown source {name!r}. Choose from: {known_list}")
         if name not in selected:
             selected.append(name)

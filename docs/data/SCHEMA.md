@@ -44,6 +44,10 @@ Item fields:
 
 `manifest.json` lists the versioned packages under `v1/`. Each package has a JSON file and a CSV file. The pipeline writes those files. They are not edited by hand.
 
+## `counties.json`
+
+County meeting records use the federal item shape plus `kind` `meeting` and a county `jurisdiction`. `county-coverage.json` lists Florida counties and whether a collector is in test. These files stay off the public coverage map until a county is marked live.
+
 Example item (not committed as data):
 
 ```json
