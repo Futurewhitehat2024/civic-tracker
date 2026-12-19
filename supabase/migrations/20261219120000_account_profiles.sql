@@ -70,6 +70,13 @@ alter table public.terms_documents enable row level security;
 alter table public.terms_acceptances enable row level security;
 alter table public.terms_acceptance_receipts enable row level security;
 
+revoke all on public.account_profiles from anon, authenticated;
+revoke all on public.account_entitlements from anon, authenticated;
+revoke all on public.terms_documents from anon, authenticated;
+revoke all on public.terms_acceptances from anon, authenticated;
+revoke all on public.terms_acceptance_receipts from anon, authenticated;
+
+drop policy if exists account_profiles_own on public.account_profiles;
 drop policy if exists account_profiles_read on public.account_profiles;
 create policy account_profiles_read on public.account_profiles
   for select to authenticated
@@ -80,6 +87,7 @@ create policy account_profiles_insert on public.account_profiles
   for insert to authenticated
   with check (id = (select auth.uid()) and age_band = 'adult');
 
+drop policy if exists account_entitlements_own on public.account_entitlements;
 drop policy if exists account_entitlements_read on public.account_entitlements;
 create policy account_entitlements_read on public.account_entitlements
   for select to authenticated
