@@ -126,4 +126,6 @@ def test_widget_pages_credit_the_site_and_embed() -> None:
     assert 'target="_top"' in votes
     headers = (ROOT / "docs" / "_headers").read_text(encoding="utf-8")
     assert "/widgets/votes.html" in headers
+    assert "/widgets/votes\n" in headers
+    assert "this site" in votes
     assert "frame-ancestors *" in headers
