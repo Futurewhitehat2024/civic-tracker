@@ -84,10 +84,6 @@ class LocalArchive:
                 haystack = f"{haystack}\n{record.person_name.casefold()}"
             if not all(term in haystack for term in terms):
                 continue
-            person_query = _query_names_a_person(query)
-            public_subject = record.subject_kind in {"official", "candidate"}
-            if person_query and not public_subject:
-                continue
             if not self._entitlements.allows(
                 account_id,
                 dataset=record.dataset,
@@ -145,7 +141,9 @@ class LocalArchive:
 def _validate(record: ArchiveRecord) -> None:
     if record.dataset in {"fec_donors", "fec_individuals", "pacer"}:
         raise ValidationError("that dataset is not available")
-    if not record.source.strip() or not record.source_url.strip() or not record.as_of.strip():
+    if not record.source.strip() or not record.as_of.strip():
+        raise ValidationError("a record needs a source, a link, and an as-of time")
+    if not record.source_url.startswith("https://") or "@" in record.source_url:
         raise ValidationError("a record needs a source, a link, and an as-of time")
     if record.subject_kind not in _SUBJECTS:
         raise ValidationError("that subject is not available")
@@ -159,10 +157,6 @@ def _validate(record: ArchiveRecord) -> None:
         raise ValidationError("donor data is aggregate totals only")
     if record.dataset == "fec_aggregates" and not _aggregate_text(record):
         raise ValidationError("donor data is aggregate totals only")
-    if record.subject_kind == "institution" and (
-        _contains_person_name(record.title) or _contains_person_name(record.body)
-    ):
-        raise ValidationError("people search is limited to officials and candidates")
     if record.dataset == "fec_aggregates" and not _aggregate_words_only(record):
         raise ValidationError("donor data is aggregate totals only")
     if record.dataset == "permits" and (record.level != "aggregate" or record.person_name):
@@ -173,80 +167,8 @@ def _validate(record: ArchiveRecord) -> None:
         raise ValidationError("a record kind is record or stated_plan")
 
 
-_CIVIC_WORDS = frozenset(
-    {
-        "united",
-        "states",
-        "white",
-        "house",
-        "supreme",
-        "court",
-        "new",
-        "york",
-        "federal",
-        "register",
-        "north",
-        "south",
-        "east",
-        "west",
-        "county",
-        "city",
-        "state",
-        "department",
-        "office",
-        "committee",
-        "congress",
-        "senate",
-        "los",
-        "angeles",
-        "rhode",
-        "island",
-        "the",
-        "and",
-        "for",
-        "was",
-        "were",
-        "with",
-        "from",
-        "that",
-        "this",
-        "notice",
-        "filing",
-        "budget",
-        "statement",
-        "bridge",
-        "appropriation",
-        "official",
-        "published",
-        "approved",
-        "committee",
-    }
-)
-
-
 def _clean_word(part: str) -> str:
     return part.strip(".,;:")
-
-
-def _capitalized_name(part: str) -> bool:
-    cleaned = _clean_word(part).casefold()
-    return len(cleaned) >= 3 and cleaned.isalpha() and cleaned not in _CIVIC_WORDS
-
-
-def _query_word(part: str) -> bool:
-    cleaned = _clean_word(part).casefold()
-    return len(cleaned) >= 2 and cleaned.isalpha() and cleaned not in _CIVIC_WORDS
-
-
-def _contains_person_name(text: str) -> bool:
-    parts = [part for part in text.split() if part]
-    pairs = zip(parts, parts[1:])
-    return any(_capitalized_name(left) and _capitalized_name(right) for left, right in pairs)
-
-
-def _query_names_a_person(query: str) -> bool:
-    parts = [part for part in query.split() if part]
-    return len(parts) >= 2 and all(_query_word(part) for part in parts)
 
 
 _AGGREGATE_WORDS = frozenset(

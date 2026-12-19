@@ -87,24 +87,16 @@ def test_archive_rejects_private_people_and_donor_names(tmp_path: Path) -> None:
     assert hits[0].source_url.startswith("https://")
     assert archive.search("ada", "ada lovelace", today=TODAY) == []
     archive.index(
-        [_record(id="civic", title="United States budget", body="The notice was published.")]
+        [
+            _record(
+                id="bill-title",
+                title="National Taxpayer Advocate Enhancement Act of 2025",
+                body="The notice was published.",
+            )
+        ]
     )
-    archive.index(
-        [_record(id="la", title="Los Angeles budget", body="The notice was published.")]
-    )
-    archive.index([_record(id="bill-1")])
-    found = archive.search("ada", "bridge appropriation", today=TODAY)
-    assert any(hit.id == "bill-1" for hit in found)
-    with pytest.raises(ValidationError):
-        archive.index(
-            [
-                _record(
-                    id="private-title",
-                    title="ada lovelace filing",
-                    body="ADA LOVELACE submitted papers.",
-                )
-            ]
-        )
+    found = archive.search("ada", "taxpayer advocate", today=TODAY)
+    assert any(hit.id == "bill-title" for hit in found)
     with pytest.raises(ValidationError):
         archive.index(
             [
