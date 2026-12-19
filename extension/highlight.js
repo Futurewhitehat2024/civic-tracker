@@ -12,7 +12,7 @@
       "H\\.?\\s*Res\\.?|S\\.?\\s*Res\\.?|H\\.?\\s*R\\.?|S\\.)\\s*(\\d{1,5})\\b",
     "gi"
   );
-  var SKIP = /^(A|SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|BUTTON)$/;
+  var SKIP = /^(A|SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|BUTTON|CODE|PRE)$/;
 
   function billKey(raw) {
     var compact = String(raw || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -46,12 +46,16 @@
       if (!official || !official.name || official.name.length < 5) {
         return;
       }
-      var pattern = new RegExp("\\b" + escapeRegExp(official.name) + "\\b", "g");
+      var pattern = new RegExp(
+        "(^|[^A-Za-z0-9])" + escapeRegExp(official.name) + "(?![A-Za-z0-9])",
+        "g"
+      );
       var nameMatch;
       while ((nameMatch = pattern.exec(text))) {
+        var start = nameMatch.index + nameMatch[1].length;
         found.push({
-          start: nameMatch.index,
-          end: nameMatch.index + official.name.length,
+          start: start,
+          end: start + official.name.length,
           href: official.href,
           label: official.name,
         });

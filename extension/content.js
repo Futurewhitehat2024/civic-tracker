@@ -33,7 +33,7 @@
         }
         var parent = node.parentNode;
         while (parent && parent.nodeType === 1) {
-          if (finder.shouldSkip(parent.nodeName)) {
+          if (finder.shouldSkip(parent.nodeName) || parent.isContentEditable) {
             return NodeFilter.FILTER_REJECT;
           }
           parent = parent.parentNode;

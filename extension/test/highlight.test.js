@@ -60,5 +60,17 @@ test("overlapping matches keep the earlier span", function () {
 test("controls and links are not rewritten", function () {
   assert.equal(shouldSkip("A"), true);
   assert.equal(shouldSkip("SCRIPT"), true);
+  assert.equal(shouldSkip("CODE"), true);
+  assert.equal(shouldSkip("PRE"), true);
   assert.equal(shouldSkip("P"), false);
+});
+
+test("a name that ends in a period still matches", function () {
+  const named = {
+    bills: {},
+    officials: [{ name: "Henry C. Johnson Jr.", href: "https://example.test/r/official/J000288.html" }],
+  };
+  const spans = findSpans("Henry C. Johnson Jr. spoke.", named);
+  assert.equal(spans.length, 1);
+  assert.equal(spans[0].label, "Henry C. Johnson Jr.");
 });

@@ -132,7 +132,7 @@ def render_official_page(official: dict, policy: dict) -> str:
         description=f"{official['name']}, {official.get('chamber') or 'official'}",
         canonical=absolute_url(policy, "r", "official", f"{official['id']}.html"),
         extra_head=_og_tags(
-            official["name"],
+            html.escape(official["name"]),
             f"{official['name']}, {official.get('chamber') or 'official'}",
             absolute_url(policy, "r", "official", f"{official['id']}.html"),
             absolute_url(policy, "r", "og-card.png"),
