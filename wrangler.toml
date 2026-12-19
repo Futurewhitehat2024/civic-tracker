@@ -1,0 +1,11 @@
+# Cloudflare Pages project for GovWatcher. Free plan only.
+# Static files are published from docs/ at the site root on *.pages.dev.
+name = "govwatcher"
+pages_build_output_dir = "docs"
+compatibility_date = "2026-12-19"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
