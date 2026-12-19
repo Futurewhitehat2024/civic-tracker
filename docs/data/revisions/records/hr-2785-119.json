@@ -1,0 +1,40 @@
+{
+  "id": "hr-2785-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "c9ca54f2c6d0746228c1e41362c5f214cc2a43ad46ebe02f109a862174e00ff0",
+      "previousHash": "3ee3aedb7908ee2cadb08bd08bcefae3c28d0c19ca320978ae9bba93b4fcfc3c",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-15",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Message on Senate action sent to the House.",
+          "to": "Presented to President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

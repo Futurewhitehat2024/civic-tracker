@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/2571"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "96a7e8c23c09d080fdf3cf8802f384b18c008f2c7018b449ef4df1a982168516",
+      "previousHash": "332cde37afd7c00953566d2db1ba282a60004be70e80c53101a766fb645ac34f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

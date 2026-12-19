@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23777",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "1c4bd9f1200582f24a4f7ae3a11041a6c0053c1df87483bb39391e1ab668ec39",
+      "previousHash": "a427bb4b968faa1742c2b4801b9d48c54efab9bcfd36721ce16fcace53357cea",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Wage and Hour Division"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "wage-and-hour-division"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-22"
+        }
+      }
+    }
+  ]
+}

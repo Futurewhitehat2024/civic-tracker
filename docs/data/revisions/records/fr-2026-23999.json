@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23999",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "fd609a5315474f845cf5ae183ff277afa9da9fece6b909b64061bab06d74e82d",
+      "previousHash": "8e03b5dc1f618d0e5d0e66cc80f5f9d72d5b8525609c9e0b4edc69c556cd9614",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Industry and Security Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "industry-and-security-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-23"
+        }
+      }
+    }
+  ]
+}

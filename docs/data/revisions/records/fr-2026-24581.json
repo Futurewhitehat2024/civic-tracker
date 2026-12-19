@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24581",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "2cca7e34e5592af71116fc39c146b3547dc3adcdbbd61c54e7c14d345da33f8c",
+      "previousHash": "6de0ffd28280af8e15b4e94a6741d0ea0cd1d0b6cff46afa382225bb5176c8c5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOJ-OAG-2026-0232-0001"
+        }
+      }
+    }
+  ]
+}

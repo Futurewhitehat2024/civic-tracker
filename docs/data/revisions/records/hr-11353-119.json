@@ -16,6 +16,31 @@
           "to": "Summer Meals Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "2799a25008f9c370df76dc8d4bd4c11ed87bd7e3fa8cc4bb80e9e36262e15ade",
+      "previousHash": "54b7dd7e6b2111f1376b0dd4e9c3d3fa13d49612709067a2164cb20c0a3b591c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

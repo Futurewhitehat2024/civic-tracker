@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/527"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "d7fb5889a7fa6ae4398642551603624fe5da117bb673ab744061e8aecc476cc2",
+      "previousHash": "1409352910c8778207f4118bcd87f77838574d8a5e49a54b726829b5eca4eae0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

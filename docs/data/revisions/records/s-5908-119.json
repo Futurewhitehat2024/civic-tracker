@@ -16,6 +16,31 @@
           "to": "National Wildlife Refuge System Invasive Species Strike Team Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "d3eb6c326f8152b912d722946d52c9558074475f5d5d523a7fd67e95cef0586d",
+      "previousHash": "5dba3add349aa42ea5ab78994c9d29d452b9117781c941b666788ac30805c789",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

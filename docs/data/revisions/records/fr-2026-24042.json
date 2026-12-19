@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24042",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "b491e2d4ca81fe19f0f7d6ad16dc10a26fe8ddfd1bbedfd8e116d428f15e75d2",
+      "previousHash": "0c7e1cfca78b5b83ba9b8f8452091a2b69692d8bf474d13d5e353fe2cc65fd34",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R03-OAR-2018-0042-0020"
+        }
+      }
+    }
+  ]
+}

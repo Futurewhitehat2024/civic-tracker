@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24689",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "7ff2f8e5a45d2a56140676985fa2e564ff35df49cf40a7aa81f3c52421ef155b",
+      "previousHash": "a18f6b390a446a1cacb6da94ff76c785c242db1603e803a58420ffe18c136eb6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R07-OAR-2026-8054-0001"
+        }
+      }
+    }
+  ]
+}

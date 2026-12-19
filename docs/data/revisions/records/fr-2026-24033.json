@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24033",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "96219926b415dbefc5c16c5e518dc4576215ca051be466e32acc8ab022078e09",
+      "previousHash": "28f9896bec0eb77a5bf53c8e12178ef8d4745bede1a04d2d85a79a6f850472cf",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R06-OAR-2024-0069-0001"
+        }
+      }
+    }
+  ]
+}

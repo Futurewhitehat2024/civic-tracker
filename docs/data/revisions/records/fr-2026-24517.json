@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-24517",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "ffe4a5ea71fed61207005723afd226243253242d244d8c6483f58a5221e8d3dd",
+      "previousHash": "e333eab2abef3c9f16f198d4a29bcca0eaf28b1980b2875a8708a37e714649a2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-03"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2000-N-0011-0035"
+        }
+      }
+    }
+  ]
+}

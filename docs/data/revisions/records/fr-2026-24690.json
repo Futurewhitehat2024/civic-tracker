@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24690",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "d3b65e3f412eb7956c48261b55e93be4f7661211f2afb75b43e8394950b6ef64",
+      "previousHash": "5fdf3d7dd3f63e5c50431a4d6189d216ce2af5255af1f4676b073faefa03c35f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R05-OAR-2025-4182-0001"
+        }
+      }
+    }
+  ]
+}

@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/4238"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "e2889f9c5bfa004ac347a64ead08069bb1945c654441f7c1647a3e6a9625fb1e",
+      "previousHash": "bab873d597946f461f038259d0125552bb4c20319cda142171129cce808dc272",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

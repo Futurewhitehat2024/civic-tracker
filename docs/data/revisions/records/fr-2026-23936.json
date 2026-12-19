@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23936",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "743fb79281dec89e710ef4904c542f3354df9ac8c3b6ed6f1403da61bf6ed7ee",
+      "previousHash": "c075d3bcbc68d09d908b235eb10bc7433d33645964d2240faab0c7fae23489ca",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Employee Benefits Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "employee-benefits-security-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EBSA-2026-0463-0001"
+        }
+      }
+    }
+  ]
+}

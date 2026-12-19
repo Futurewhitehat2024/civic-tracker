@@ -1,0 +1,45 @@
+{
+  "id": "fr-2026-24452",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "e4e9a1a2648087d69616a864178111c0f84b61b880a47aab7050f7dbc740b3ca",
+      "previousHash": "03f8eff932d0a9f52f453deb84c168be3aafac3d8da8eb07da50b85d55c234f8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Personnel Management Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "personnel-management-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OPM-2026-0465-0001"
+        }
+      }
+    }
+  ]
+}

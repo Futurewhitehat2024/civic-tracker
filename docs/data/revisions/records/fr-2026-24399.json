@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24399",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "08a9b0970c9d8ad753f535a8e094144ed27be4c1897d99cf299b2f3e5cc62c95",
+      "previousHash": "b1439628de5ba6a0c34c703bf851ed8b339be8c525a592ed279b1f6fb36c7424",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "national-oceanic-and-atmospheric-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NOAA-NMFS-2026-2278-0001"
+        }
+      }
+    }
+  ]
+}

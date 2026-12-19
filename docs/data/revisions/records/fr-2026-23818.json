@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23818",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "8152af98eeb622de832ef029e1d0d57dfe4034fd5e183308551730ca1649250e",
+      "previousHash": "e989fd29bed43bb35ce531c72cbf120dde7419d5d77060fa0ce2006a0304dff1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Animal and Plant Health Inspection Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "animal-and-plant-health-inspection-service"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2025-02-01"
+        }
+      }
+    }
+  ]
+}

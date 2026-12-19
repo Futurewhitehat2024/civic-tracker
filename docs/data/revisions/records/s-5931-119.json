@@ -16,6 +16,31 @@
           "to": "Wildland Firefighter Family Benefits Fund Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "9dbc379be928c46df24c0e53e7248077da6ee8815d0be4bb31dffe472e3327cd",
+      "previousHash": "62d6fa2cee567e31c78603b320c10598006595bd41f638cd5aa248b928f145f4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

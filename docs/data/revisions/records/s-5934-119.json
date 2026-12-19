@@ -16,6 +16,31 @@
           "to": "GREEN Communications Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "33a250fd64e8b2ac9adc8416faa9cdbba0c4576fadeab5fab30882ed7b1fd891",
+      "previousHash": "a54466df83db214e127a6563f2cfbcc602ee5f2f7abe8c7aafb00f2cac9a8f49",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

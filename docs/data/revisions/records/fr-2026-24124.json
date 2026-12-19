@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24124",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "aa2e27f171740a29efdcd946c9303388f1feff32884e1df18f3cb0438708cb2a",
+      "previousHash": "d712f6f0199020ad2550f41a3e243d4a488cd8c023f4d7635b4f7833d5e542bc",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Library of Congress",
+            "Copyright Royalty Board"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "library-of-congress",
+            "copyright-royalty-board"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-27"
+        }
+      }
+    }
+  ]
+}

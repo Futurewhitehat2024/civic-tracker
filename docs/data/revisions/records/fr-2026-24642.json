@@ -1,0 +1,46 @@
+{
+  "id": "fr-2026-24642",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "fd51bd7fbef86950caa704162f46a6ba27b8beb27dd8c80e2b3093a7e307a297",
+      "previousHash": "ccaa9bf88d9052d6e9e18adecbd6b21bd5d9154a2b452687de4b196813c0647f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-02"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOI-2026-0364-0001"
+        }
+      }
+    }
+  ]
+}

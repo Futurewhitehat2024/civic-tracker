@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23415",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "fee502ca2f27ccb753baed15e0cf842812d2f6d6cbcc630331539609a3721643",
+      "previousHash": "9f9af18e9657bdea74ba1bb8fe4013f2cc207fb47288829d044c133534b668bb",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Library of Congress",
+            "Copyright Office, Library of Congress"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "library-of-congress",
+            "copyright-office-library-of-congress"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-05"
+        }
+      }
+    }
+  ]
+}

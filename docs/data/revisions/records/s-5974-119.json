@@ -16,6 +16,31 @@
           "to": "Student Civic Participation Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "833112e0279c26c3e621c78f5af0f11c61644ade954997c4336f159338da31d1",
+      "previousHash": "a329f2758737da639084324cbf2407db8cd69b56f1c1c1c41885062047b0a978",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

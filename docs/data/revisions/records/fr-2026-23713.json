@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23713",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "7d987c194871a885cc7460feedc16ef719188ed603f84f8c5170143b6bbad807",
+      "previousHash": "55b8df66285a20c3ada4f8fb76ab167a5bc71fb0ec4c00a9abdea958921bbca0",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DHS-2024-0010-0001"
+        }
+      }
+    }
+  ]
+}

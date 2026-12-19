@@ -16,6 +16,31 @@
           "to": "Data Center Tax Abuse Prevention Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "955a09cf6d5c37c37f7a7a3ac1dc236e24a423a5a3163bc8a669c86a1c79849e",
+      "previousHash": "3e35987f85162f0bcdd021e4990e031760cbda1e75e1d7c1dd1cd63886a0562f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

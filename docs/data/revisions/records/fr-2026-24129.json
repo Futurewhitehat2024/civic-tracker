@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24129",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "fe0346628e1a64a2439622cc9b717aa0d5553ceac9cfa9108be349c1e7199a6e",
+      "previousHash": "3190f997c32d777b078b891e6cf6a0894d16e9c7195a0c78f1191221432c3584",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Forest Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "forest-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-11"
+        }
+      }
+    }
+  ]
+}

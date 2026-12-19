@@ -1,0 +1,41 @@
+{
+  "id": "fr-2026-24344",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "ebeacbab7728396b54e2532c2657927e263ab6c8c7ab210a3a9f70894c411ae6",
+      "previousHash": "669fac2d4c1886b913c8210662b9eea82368713b5a40792c3a7ee9d1e5132185",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Comptroller of the Currency",
+            "Federal Reserve System",
+            "Consumer Financial Protection Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "comptroller-of-the-currency",
+            "federal-reserve-system",
+            "consumer-financial-protection-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-01"
+        }
+      }
+    }
+  ]
+}

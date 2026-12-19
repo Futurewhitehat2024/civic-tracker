@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24659",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "34422a26c5097c00511a61d802d1676df49423e92c6158cadf4ad4dd667f9cf7",
+      "previousHash": "f8a4ad012e384cd6e9f9694df1369e8f1ac4a559e3cfc37c31dc8b01d7541bf2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-02"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-3565-0001"
+        }
+      }
+    }
+  ]
+}

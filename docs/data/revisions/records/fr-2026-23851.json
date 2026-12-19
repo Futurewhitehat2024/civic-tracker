@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-23851",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "5c56aab39c3bf37e179c3ec25fbb924a892500ad96c991feaf1a20652da49e8a",
+      "previousHash": "11fd6423346c8271518507d2cac5dceb2dd4768433bcbc2755fa2f74e31f80d6",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Comptroller of the Currency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "comptroller-of-the-currency"
+          ]
+        }
+      }
+    }
+  ]
+}

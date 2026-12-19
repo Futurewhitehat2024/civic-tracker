@@ -1,0 +1,45 @@
+{
+  "id": "fr-2026-24692",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "328a4cf054eb6d26be23c666f0fc4db4202236e7f3e37268810169092adf1ea3",
+      "previousHash": "1a7a77fa303d0766f4cdeeb7d5ac6eb45c77a09c917419cf2d1584bb49116978",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R03-OAR-2026-1024-0004"
+        }
+      }
+    }
+  ]
+}

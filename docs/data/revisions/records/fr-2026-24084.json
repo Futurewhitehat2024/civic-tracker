@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24084",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "270a487bf3c14694012dfce068828d672b489119d7699d7e5200842821bb8848",
+      "previousHash": "15333f0a5ffd273587888db8ba15b335237614eb512bc7a282ca8c474aaffa5d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OLEM-2024-0124-0001"
+        }
+      }
+    }
+  ]
+}

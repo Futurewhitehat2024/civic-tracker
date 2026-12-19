@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-24149",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "d15e5f6eaa09fb54117f774ebbc64e40ff0ba69595e06cb2231aabdd96b66cfb",
+      "previousHash": "663f20e7f459dc9b7c487a850ffd7b66a2f7c98b18b7d4f6fab12c0a25a83fa9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Customs and Border Protection"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-customs-and-border-protection"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-09-02"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCBP-2026-1058-0113"
+        }
+      }
+    }
+  ]
+}

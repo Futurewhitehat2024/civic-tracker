@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24345",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "257038223fdfdc4b31d15a82ee94816450ca1ec7084169c03c99099aba8f634a",
+      "previousHash": "2864b9d4f6022a1205a29051830c9b7fbc78c6930c0fcd5140c574436fd8efce",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Reserve System",
+            "Consumer Financial Protection Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-reserve-system",
+            "consumer-financial-protection-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-01"
+        }
+      }
+    }
+  ]
+}

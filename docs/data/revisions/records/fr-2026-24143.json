@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24143",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "f93c1b314e914c6ed8475bbb554031be40c36d213922699115b63c401d8a4698",
+      "previousHash": "32ab26985e6073de3bef0232829ed1aab25ad2c651b28731f073bd8bb0ab902a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-11"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-06-25"
+        }
+      }
+    }
+  ]
+}

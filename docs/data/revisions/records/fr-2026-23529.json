@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-23529",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "d210fa003ad7a89b84887bb47dfceccabc47eefe5ca3e4ad33d00da1ca16341b",
+      "previousHash": "8dddf3e5cf4d05c67190fc0c7ec1508764f1ba0c89a23fb360a9fe30ff9d5493",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Industry and Security Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "industry-and-security-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/BIS-2026-0628-0001"
+        }
+      }
+    }
+  ]
+}

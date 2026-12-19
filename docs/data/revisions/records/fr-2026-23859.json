@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23859",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "341d27655b2211add363394f2b9834d3059fb5ec4dd272c6e89554177dee8127",
+      "previousHash": "fd736e76b5885db0045acd057d2a5276a7f0dacb64593890b8d98d7dce76a340",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Safety and Environmental Enforcement Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "safety-and-environmental-enforcement-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-24"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/MMA-2026-0166-0001"
+        }
+      }
+    }
+  ]
+}

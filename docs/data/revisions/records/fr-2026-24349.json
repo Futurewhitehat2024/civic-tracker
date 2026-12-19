@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24349",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "a0af8c61971e4065886f98817019789640ceab177ba0e602d20215005c3b446c",
+      "previousHash": "0dafeaccef833a51d85dc21cefbbd86e5471ebc7c644a8ed3f3e43ab2d151c24",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department",
+            "Alcohol, Tobacco, Firearms, and Explosives Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department",
+            "alcohol-tobacco-firearms-and-explosives-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-03-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ATF-2026-0430-0001"
+        }
+      }
+    }
+  ]
+}

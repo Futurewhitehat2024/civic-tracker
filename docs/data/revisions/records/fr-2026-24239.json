@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24239",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "afe470e6241e625e1d7548176e329b1e21d800e7c1e3c83be5f7b381972a6196",
+      "previousHash": "49adee25cda3b2f5548597a8523c0c8c0b0e406fa20fdb91e342fa74eb606140",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Children and Families Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "children-and-families-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-30"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ACF-2026-0793-0001"
+        }
+      }
+    }
+  ]
+}

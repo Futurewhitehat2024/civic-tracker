@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23571",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "814da29fb1904d114ab7be77fe34721850fec04c24780e36750f1e2d61be8cb4",
+      "previousHash": "6e28eedd41a2d2952e6a024cde4492d356dadcb6a6072edcf8679c20811573db",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Veterans Affairs Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "veterans-affairs-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/VA-2026-VBA-0463-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23614",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "8130f757daa87692612a85083e6a1ecbfa63e363b2cf575cc5448609cbbc6688",
+      "previousHash": "c19e74d1ff7a08c955d59c4ce265253a50e478d54cf998de7997dabaae203be6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Financial Crimes Enforcement Network"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "financial-crimes-enforcement-network"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FINCEN-2026-0298-0001"
+        }
+      }
+    }
+  ]
+}

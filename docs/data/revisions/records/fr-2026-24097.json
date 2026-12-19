@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24097",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T05:15:53-05:00",
+      "action": "changed",
+      "hash": "ca65720571e91c567e63e1035ed381cbe5c6e9f7b98c0555db1ffb0777993b10",
+      "previousHash": "714317ee6b1a4eca062de89428cdbf166cff9318fbf96e98df8c9a516f37e74d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Fish and Wildlife Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "fish-and-wildlife-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FWS-R4-ES-2026-0892-0001"
+        }
+      }
+    }
+  ]
+}
