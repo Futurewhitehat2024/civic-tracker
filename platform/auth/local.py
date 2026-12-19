@@ -175,6 +175,7 @@ class LocalAuthProvider:
         return Session(token=token, account_id=account_id, age_band=band, expires_at=expires)
 
     def _load(self) -> dict[str, Any]:
+        assert_outside_repo(self._path)
         loaded = load_json(
             self._path,
             {"version": 1, "accounts_by_index": {}, "accounts": {}, "sessions": {}},
