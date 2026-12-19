@@ -18,6 +18,13 @@ create table if not exists public.account_entitlements (
   primary key (account_id, tier)
 );
 
+create table if not exists public.terms_documents (
+  document_id text not null,
+  version text not null,
+  body_sha256 text not null,
+  primary key (document_id, version)
+);
+
 create table if not exists public.terms_acceptances (
   id uuid primary key default gen_random_uuid(),
   account_id uuid not null references auth.users (id) on delete cascade,
@@ -27,9 +34,41 @@ create table if not exists public.terms_acceptances (
   accepted_at timestamptz not null default now()
 );
 
+create table if not exists public.terms_acceptance_receipts (
+  id uuid primary key default gen_random_uuid(),
+  document_id text not null,
+  version text not null,
+  body_sha256 text not null,
+  accepted_at timestamptz not null
+);
+
+create or replace function public.keep_terms_receipt()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  insert into public.terms_acceptance_receipts (
+    document_id, version, body_sha256, accepted_at
+  ) values (
+    old.document_id, old.version, old.body_sha256, old.accepted_at
+  );
+  return old;
+end;
+$$;
+
+drop trigger if exists terms_acceptance_receipt on public.terms_acceptances;
+create trigger terms_acceptance_receipt
+before delete on public.terms_acceptances
+for each row
+execute function public.keep_terms_receipt();
+
 alter table public.account_profiles enable row level security;
 alter table public.account_entitlements enable row level security;
+alter table public.terms_documents enable row level security;
 alter table public.terms_acceptances enable row level security;
+alter table public.terms_acceptance_receipts enable row level security;
 
 drop policy if exists account_profiles_own on public.account_profiles;
 create policy account_profiles_own on public.account_profiles
@@ -37,18 +76,32 @@ create policy account_profiles_own on public.account_profiles
   using (id = (select auth.uid()))
   with check (id = (select auth.uid()));
 
-drop policy if exists account_entitlements_own on public.account_entitlements;
-create policy account_entitlements_own on public.account_entitlements
-  for all to authenticated
-  using (account_id = (select auth.uid()))
-  with check (account_id = (select auth.uid()));
+drop policy if exists account_entitlements_read on public.account_entitlements;
+create policy account_entitlements_read on public.account_entitlements
+  for select to authenticated
+  using (account_id = (select auth.uid()));
+
+drop policy if exists account_entitlements_public on public.account_entitlements;
+create policy account_entitlements_public on public.account_entitlements
+  for insert to authenticated
+  with check (account_id = (select auth.uid()) and tier = 'public');
+
+drop policy if exists terms_documents_read on public.terms_documents;
+create policy terms_documents_read on public.terms_documents
+  for select to authenticated
+  using (true);
 
 drop policy if exists terms_acceptances_own on public.terms_acceptances;
 create policy terms_acceptances_own on public.terms_acceptances
-  for all to authenticated
-  using (account_id = (select auth.uid()))
+  for select to authenticated
+  using (account_id = (select auth.uid()));
+
+drop policy if exists terms_acceptances_insert on public.terms_acceptances;
+create policy terms_acceptances_insert on public.terms_acceptances
+  for insert to authenticated
   with check (account_id = (select auth.uid()));
 
 grant select, insert, update, delete on public.account_profiles to authenticated;
-grant select, insert, update, delete on public.account_entitlements to authenticated;
+grant select, insert on public.account_entitlements to authenticated;
+grant select on public.terms_documents to authenticated;
 grant select, insert on public.terms_acceptances to authenticated;

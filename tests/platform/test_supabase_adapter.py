@@ -6,7 +6,7 @@ import pytest
 
 from platform.auth.supabase import SupabaseAuthProvider, register_with_supabase
 from platform.entitlements.supabase import SupabaseEntitlements
-from platform.errors import AgeGateError, FeatureDisabledError, ValidationError
+from platform.errors import AgeGateError, EntitlementError, FeatureDisabledError, ValidationError
 from platform.supabase_env import supabase_settings
 
 NOW = datetime(2026, 12, 5, 18, 0, tzinfo=UTC)
@@ -17,7 +17,12 @@ def test_settings_come_from_the_environment(monkeypatch: pytest.MonkeyPatch) -> 
     monkeypatch.setenv("SUPABASE_URL", "https://example.supabase.co/")
     monkeypatch.setenv("SUPABASE_ANON_KEY", "publishable-test-key")
     assert supabase_settings() == ("https://example.supabase.co", "publishable-test-key")
-    monkeypatch.setenv("SUPABASE_ANON_KEY", "service_role-test")
+    monkeypatch.setenv("SUPABASE_ANON_KEY", "sb_secret_test")
+    with pytest.raises(ValidationError):
+        supabase_settings()
+    header = "eyJhbGciOiJub25lIn0"
+    payload = "eyJyb2xlIjoic2VydmljZV9yb2xlIn0"
+    monkeypatch.setenv("SUPABASE_ANON_KEY", f"{header}.{payload}.sig")
     with pytest.raises(ValidationError):
         supabase_settings()
 
@@ -108,6 +113,8 @@ def test_supabase_entitlements_default_to_the_public_tier() -> None:
         record_date=date(2026, 12, 1),
         today=date(2026, 12, 5),
     )
+    with pytest.raises(EntitlementError):
+        access.grant("user-1", "legal")
 
 
 def test_provider_rejects_a_service_role_key(master_key: bytes) -> None:

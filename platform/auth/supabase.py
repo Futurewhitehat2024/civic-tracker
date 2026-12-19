@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 from datetime import date, datetime
 from typing import Any
 
@@ -14,7 +15,7 @@ from platform.auth.provider import Account, Principal, Registration, Session
 from platform.crypto import FieldCipher
 from platform.errors import AuthenticationError, ValidationError
 from platform.flags import Flag, require
-from platform.supabase_env import supabase_settings
+from platform.supabase_env import reject_service_role, supabase_settings
 
 _SIGNUP_FAILED = "account could not be created"
 _AUTH_FAILURE = "email or password is wrong"
@@ -31,8 +32,7 @@ class SupabaseAuthProvider:
     ) -> None:
         if not url or not anon_key:
             raise ValidationError("SUPABASE_URL and SUPABASE_ANON_KEY are required")
-        if "service_role" in anon_key:
-            raise ValidationError("a service-role key cannot be used here")
+        reject_service_role(anon_key)
         self._url = url.rstrip("/")
         self._anon_key = anon_key
         self._cipher = FieldCipher(master_key)
@@ -101,7 +101,12 @@ class SupabaseAuthProvider:
         user_id = str(user.get("id") or "")
         if not token or not user_id:
             raise AuthenticationError(_AUTH_FAILURE)
-        return Session(token=token, account_id=user_id, age_band="adult", expires_at="")
+        return Session(
+            token=token,
+            account_id=user_id,
+            age_band=self._age_band(token, user_id),
+            expires_at="",
+        )
 
     def resume(self, token: str, *, now: datetime) -> Principal:
         require_aware(now)
@@ -115,7 +120,11 @@ class SupabaseAuthProvider:
         user_id = str(payload.get("id") or "")
         if not user_id:
             raise AuthenticationError("session is not valid")
-        return Principal(account_id=user_id, age_band="adult", expires_at="")
+        return Principal(
+            account_id=user_id,
+            age_band=self._age_band(token, user_id),
+            expires_at="",
+        )
 
     def revoke(self, token: str) -> None:
         self._client.post(
@@ -150,8 +159,21 @@ class SupabaseAuthProvider:
         account_id: str,
         document_id: str,
         version: str,
-        body_sha256: str,
+        body: str,
     ) -> None:
+        body_sha256 = hashlib.sha256(body.encode("utf-8")).hexdigest()
+        published = self._client.get(
+            f"{self._url}/rest/v1/terms_documents",
+            headers={**self._anon_headers(), "Authorization": f"Bearer {access_token}"},
+            params={
+                "document_id": f"eq.{document_id}",
+                "version": f"eq.{version}",
+                "select": "body_sha256",
+            },
+        )
+        rows = published.json() if published.status_code < 400 else []
+        if not rows or rows[0].get("body_sha256") != body_sha256:
+            raise ValidationError("that document version is not current")
         response = self._client.post(
             f"{self._url}/rest/v1/terms_acceptances",
             headers={
@@ -196,6 +218,17 @@ class SupabaseAuthProvider:
         )
         if response.status_code >= 400:
             raise AuthenticationError(_SIGNUP_FAILED)
+
+    def _age_band(self, token: str, user_id: str) -> str:
+        response = self._client.get(
+            f"{self._url}/rest/v1/account_profiles",
+            headers={**self._anon_headers(), "Authorization": f"Bearer {token}"},
+            params={"id": f"eq.{user_id}", "select": "age_band"},
+        )
+        rows = response.json() if response.status_code < 400 else []
+        if not rows or rows[0].get("age_band") != "adult":
+            raise AuthenticationError("session is not valid")
+        return "adult"
 
     def _anon_headers(self) -> dict[str, str]:
         return {"apikey": self._anon_key, "Authorization": f"Bearer {self._anon_key}"}

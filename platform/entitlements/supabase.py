@@ -9,16 +9,18 @@ import httpx
 
 from platform.entitlements.catalog import BLOCKED_DATASETS, Grant, tier_template
 from platform.entitlements.provider import ResolvedAccess
-from platform.errors import EntitlementError, ExportForbidden
-from platform.supabase_env import supabase_settings
+from platform.errors import EntitlementError, ExportForbidden, ValidationError
+from platform.supabase_env import reject_service_role, supabase_settings
 
 
 class SupabaseEntitlements:
     def __init__(self, *, url: str, anon_key: str, access_token: str, client: httpx.Client) -> None:
         if not url or not anon_key or not access_token:
             raise EntitlementError("SUPABASE_URL, SUPABASE_ANON_KEY, and a session are required")
-        if "service_role" in anon_key:
-            raise EntitlementError("a service-role key cannot be used here")
+        try:
+            reject_service_role(anon_key)
+        except ValidationError as exc:
+            raise EntitlementError("a service-role key cannot be used here") from exc
         self._url = url.rstrip("/")
         self._anon_key = anon_key
         self._token = access_token
@@ -30,6 +32,8 @@ class SupabaseEntitlements:
         return cls(url=url, anon_key=anon_key, access_token=access_token, client=client)
 
     def grant(self, account_id: str, tier: str) -> Grant:
+        if tier != "public":
+            raise EntitlementError("a signed-in account cannot grant itself a paid tier")
         template = tier_template(tier)
         response = self._client.post(
             f"{self._url}/rest/v1/account_entitlements",
