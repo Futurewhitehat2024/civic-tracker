@@ -48,6 +48,7 @@ alter table alerts.follows
     kind <> 'address_radius'
     or (
       target_id = 'saved-location'
+      and label = 'Saved location'
       and latitude is not null
       and longitude is not null
       and radius_miles is not null

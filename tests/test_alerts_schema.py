@@ -42,6 +42,7 @@ def test_follow_up_schema_is_idempotent_and_limits_the_public_tier() -> None:
     assert "on conflict (id) do update" in lowered
     assert "follow limit reached" in lowered
     assert "target_id = 'saved-location'" in lowered
+    assert "label = 'saved location'" in lowered
     assert "subscriber_id = auth.uid()" in lowered
     assert "raise exception 'sms sends are off'" not in lowered
     for banned in ("sb_publishable", "twilio", "sendgrid", "mailgun", "trades.json"):
