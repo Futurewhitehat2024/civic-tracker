@@ -6,7 +6,7 @@
 
 create schema if not exists alerts;
 
-create table alerts.subscribers (
+create table if not exists alerts.subscribers (
   id uuid primary key,
   age_18_confirmed boolean not null,
   age_confirmed_at timestamptz not null,
@@ -15,7 +15,7 @@ create table alerts.subscribers (
   constraint subscribers_are_adults check (age_18_confirmed)
 );
 
-create table alerts.follows (
+create table if not exists alerts.follows (
   id uuid primary key default gen_random_uuid(),
   subscriber_id uuid not null references alerts.subscribers (id),
   kind text not null,
@@ -42,7 +42,7 @@ create table alerts.follows (
   constraint follows_unique unique (subscriber_id, kind, target_id)
 );
 
-create table alerts.rules (
+create table if not exists alerts.rules (
   subscriber_id uuid primary key references alerts.subscribers (id),
   cadence text not null default 'off',
   email_enabled boolean not null default false,
@@ -53,7 +53,7 @@ create table alerts.rules (
   constraint rules_cadence check (cadence in ('instant', 'daily', 'weekly', 'off'))
 );
 
-create table alerts.consent_log (
+create table if not exists alerts.consent_log (
   id uuid primary key default gen_random_uuid(),
   subscriber_id uuid not null references alerts.subscribers (id),
   channel text not null,
@@ -84,7 +84,7 @@ create table alerts.consent_log (
   )
 );
 
-create table alerts.sms_sends (
+create table if not exists alerts.sms_sends (
   id uuid primary key default gen_random_uuid(),
   subscriber_id uuid not null references alerts.subscribers (id),
   sent_at timestamptz not null,
@@ -92,7 +92,7 @@ create table alerts.sms_sends (
   constraint sms_purpose check (purpose in ('alert', 'confirmation'))
 );
 
-create table alerts.digest_state (
+create table if not exists alerts.digest_state (
   id uuid primary key default gen_random_uuid(),
   subscriber_id uuid not null references alerts.subscribers (id),
   cadence text not null,
@@ -107,7 +107,7 @@ create table alerts.digest_state (
   constraint digest_once unique (subscriber_id, cadence, period_end)
 );
 
-create table alerts.feed_snapshots (
+create table if not exists alerts.feed_snapshots (
   id uuid primary key default gen_random_uuid(),
   feed text not null,
   body jsonb not null,
@@ -115,7 +115,7 @@ create table alerts.feed_snapshots (
   constraint snapshot_feed check (feed in ('federal', 'status'))
 );
 
-create table alerts.unsubscribe_tokens (
+create table if not exists alerts.unsubscribe_tokens (
   token_hash text primary key,
   subscriber_id uuid not null references alerts.subscribers (id),
   created_at timestamptz not null default now(),
@@ -273,11 +273,15 @@ do $$
 begin
   if exists (select 1 from pg_available_extensions where name = 'pg_cron') then
     create extension if not exists pg_cron;
-    perform cron.schedule(
-      'alerts-build-digests',
-      '15 * * * *',
-      'select alerts.run_scheduled_digests()'
-    );
+    if not exists (
+      select 1 from cron.job where jobname = 'alerts-build-digests'
+    ) then
+      perform cron.schedule(
+        'alerts-build-digests',
+        '15 * * * *',
+        'select alerts.run_scheduled_digests()'
+      );
+    end if;
   end if;
 end;
 $$;
