@@ -54,6 +54,7 @@ body {
   font-family: var(--sans);
   font-size: 1.0625rem;
   line-height: 1.55;
+  font-variant-numeric: tabular-nums;
   color-scheme: light;
 }
 
@@ -204,6 +205,14 @@ main li {
 .note,
 .meta {
   max-width: var(--measure);
+}
+
+code,
+.mono,
+.num,
+time {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
 }
 
 code {

@@ -107,5 +107,129 @@
     }
   }
 
+  function formatStamp(value) {
+    if (!value || String(value).indexOf("T") === -1) {
+      return null;
+    }
+    var date = new Date(value);
+    if (Number.isNaN(date.getTime())) {
+      return null;
+    }
+    return date.toLocaleString(undefined, {
+      dateStyle: "medium",
+      timeStyle: "short",
+    });
+  }
+
+  function formatTimes() {
+    var nodes = document.querySelectorAll("time[datetime]");
+    for (var i = 0; i < nodes.length; i++) {
+      var node = nodes[i];
+      var raw = node.getAttribute("datetime");
+      var formatted = formatStamp(raw);
+      if (!formatted) {
+        continue;
+      }
+      if (!node.getAttribute("title")) {
+        node.setAttribute("title", raw);
+      }
+      node.textContent = formatted;
+    }
+  }
+
+  function parseVote(summary) {
+    if (!summary) {
+      return null;
+    }
+    var house = summary.match(/yeas?\s+(\d+).*nays?\s+(\d+).*present\s+(\d+).*not voting\s+(\d+)/i);
+    if (house) {
+      return {
+        yea: Number(house[1]),
+        nay: Number(house[2]),
+        present: Number(house[3]),
+        notVoting: Number(house[4]),
+      };
+    }
+    var senate = summary.match(/\((\d{1,3})\s*-\s*(\d{1,3})(?:,|\))/);
+    if (senate) {
+      return { yea: Number(senate[1]), nay: Number(senate[2]), present: 0, notVoting: 0, senate: true };
+    }
+    return null;
+  }
+
+  function voteFigure(totals) {
+    var figure = document.createElement("figure");
+    figure.className = "vote-split";
+    var label = totals.senate
+      ? "Published vote split " + totals.yea + " to " + totals.nay
+      : "Yea " + totals.yea + ", nay " + totals.nay + ", present " + totals.present + ", not voting " + totals.notVoting;
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 8");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", label);
+    var parts = totals.senate
+      ? [[totals.yea, "#1c1b19"], [totals.nay, "#5e5a54"]]
+      : [[totals.yea, "#1c1b19"], [totals.nay, "#5e5a54"], [totals.present, "#1d4a3c"], [totals.notVoting, "#6f6a62"]];
+    var sum = parts.reduce(function (acc, part) {
+      return acc + part[0];
+    }, 0) || 1;
+    var x = 0;
+    parts.forEach(function (part) {
+      if (!part[0]) {
+        return;
+      }
+      var width = (part[0] / sum) * 100;
+      var rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+      rect.setAttribute("x", String(x));
+      rect.setAttribute("y", "0");
+      rect.setAttribute("width", String(Math.max(width - 0.6, 0.4)));
+      rect.setAttribute("height", "8");
+      rect.setAttribute("fill", part[1]);
+      svg.appendChild(rect);
+      x += width;
+    });
+    var caption = document.createElement("figcaption");
+    caption.textContent = label;
+    figure.appendChild(svg);
+    figure.appendChild(caption);
+    return figure;
+  }
+
+  function polishRecord() {
+    var meta = document.querySelector("main > p.meta");
+    var isVote = Boolean(meta && meta.textContent.indexOf("Vote") === 0);
+    if (meta && !meta.querySelector(".meta-pill")) {
+      var bits = meta.textContent.split(" · ").filter(Boolean);
+      if (bits.length > 1) {
+        meta.classList.add("meta-pills");
+        meta.replaceChildren();
+        bits.forEach(function (bit) {
+          var pill = document.createElement("span");
+          pill.className = "meta-pill";
+          pill.textContent = bit;
+          meta.appendChild(pill);
+        });
+      }
+    }
+    if (!isVote || document.querySelector(".vote-split")) {
+      return;
+    }
+    var summaryHeading = null;
+    var headings = document.querySelectorAll("main h2");
+    for (var h = 0; h < headings.length; h++) {
+      if (headings[h].textContent === "Summary from the source") {
+        summaryHeading = headings[h];
+      }
+    }
+    var summaryNode = summaryHeading && summaryHeading.nextElementSibling;
+    var totals = parseVote(summaryNode ? summaryNode.textContent : "");
+    var section = summaryHeading && summaryHeading.parentNode;
+    if (totals && section && section.parentNode) {
+      section.parentNode.insertBefore(voteFigure(totals), section.nextSibling);
+    }
+  }
+
   applyBrand();
+  formatTimes();
+  polishRecord();
 })();
