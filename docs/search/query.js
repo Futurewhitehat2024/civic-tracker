@@ -9,7 +9,14 @@
   function tokenize(text) {
     var normalized = String(text || "")
       .toLowerCase()
-      .replace(/([a-z])\.(?=[a-z])/g, "$1");
+      .replace(/([a-z])\.(?=[a-z])/g, "$1")
+      .replace(/\bh\s+r\b/g, "hr")
+      .replace(/\bh\s+j\s+res\b/g, "hjres")
+      .replace(/\bs\s+j\s+res\b/g, "sjres")
+      .replace(/\bh\s+con\s+res\b/g, "hconres")
+      .replace(/\bs\s+con\s+res\b/g, "sconres")
+      .replace(/\bh\s+res\b/g, "hres")
+      .replace(/\bs\s+res\b/g, "sres");
     return normalized.match(/[a-z0-9]+/g) || [];
   }
 

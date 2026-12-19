@@ -14,6 +14,16 @@ _POLICY_PATH = Path(__file__).with_name("source_policy.json")
 def tokenize(text: str) -> list[str]:
     """Match docs/search/query.js, including H.R. as one token."""
     normalized = re.sub(r"(?<=[a-z])\.(?=[a-z])", "", text.lower())
+    for pattern, replacement in (
+        (r"\bh\s+r\b", "hr"),
+        (r"\bh\s+j\s+res\b", "hjres"),
+        (r"\bs\s+j\s+res\b", "sjres"),
+        (r"\bh\s+con\s+res\b", "hconres"),
+        (r"\bs\s+con\s+res\b", "sconres"),
+        (r"\bh\s+res\b", "hres"),
+        (r"\bs\s+res\b", "sres"),
+    ):
+        normalized = re.sub(pattern, replacement, normalized)
     return _TOKEN.findall(normalized)
 
 

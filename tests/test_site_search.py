@@ -37,6 +37,7 @@ def _feed(*items: dict) -> dict:
 
 def test_tokenize_matches_the_browser_rules() -> None:
     assert tokenize("H.R. 3495") == ["hr", "3495"]
+    assert tokenize("H R 3495") == ["hr", "3495"]
     assert tokenize("") == []
 
 
