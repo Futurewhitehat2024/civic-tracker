@@ -21,6 +21,7 @@ from __future__ import annotations
 import struct
 from dataclasses import dataclass
 from pathlib import Path
+
 from platform.geo.normalize import normalize_address, street_variants
 
 _HEADER = struct.Struct("<4sBBHI")

@@ -10,6 +10,7 @@ import argparse
 import struct
 import zipfile
 from pathlib import Path
+
 from platform.geo.index import StreetIndex, StreetRange, pack_index
 from platform.geo.normalize import normalize_street_name
 
