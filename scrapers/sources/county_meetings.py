@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import logging
 from datetime import date, timedelta
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 
 from scrapers.config import DEFAULT_LOOKBACK_DAYS
 from scrapers.context import Outcome, RunContext
@@ -189,27 +189,56 @@ def _window(ctx: RunContext, state: dict) -> tuple[date, date]:
 
 def _fetch_events(ctx: RunContext, api: str, start: date, end: date) -> list[dict]:
     events: list[dict] = []
+    seen: set[object] = set()
     skip = 0
-    while True:
-        filt = (
-            f"startDateTime ge {start.isoformat()}T00:00:00Z and "
-            f"startDateTime le {end.isoformat()}T23:59:59Z"
-        )
-        params = {
-            "$filter": filt,
-            "$orderby": "startDateTime",
-            "$top": str(PAGE_SIZE),
-            "$skip": str(skip),
-        }
-        url = f"{api}?{urlencode(params)}"
+    url = _events_url(api, start, end, skip)
+    pages = 0
+    while url:
+        pages += 1
+        if pages > 40:
+            raise HttpError(f"{api} county meeting paging did not finish")
         payload = ctx.client.get_json(url)
         rows = payload.get("value") if isinstance(payload, dict) else None
         if not isinstance(rows, list):
             raise HttpError(f"{api} did not return an OData value array")
+        added = 0
         for row in rows:
-            if isinstance(row, dict):
-                events.append(row)
-        if len(rows) < PAGE_SIZE:
+            if not isinstance(row, dict):
+                continue
+            event_id = row.get("id")
+            if event_id in seen:
+                continue
+            seen.add(event_id)
+            events.append(row)
+            added += 1
+        next_link = payload.get("@odata.nextLink") if isinstance(payload, dict) else None
+        if isinstance(next_link, str) and next_link.strip():
+            url = _same_host_link(api, next_link.strip())
+            continue
+        if not rows or added == 0:
             break
-        skip += PAGE_SIZE
+        skip += len(rows)
+        url = _events_url(api, start, end, skip)
     return events
+
+
+def _events_url(api: str, start: date, end: date, skip: int) -> str:
+    filt = (
+        f"startDateTime ge {start.isoformat()}T00:00:00Z and "
+        f"startDateTime le {end.isoformat()}T23:59:59Z"
+    )
+    params = {
+        "$filter": filt,
+        "$orderby": "startDateTime",
+        "$top": str(PAGE_SIZE),
+        "$skip": str(skip),
+    }
+    return f"{api}?{urlencode(params)}"
+
+
+def _same_host_link(api: str, link: str) -> str:
+    api_host = urlsplit(api).netloc
+    link_parts = urlsplit(link)
+    if link_parts.scheme != "https" or link_parts.netloc != api_host:
+        raise HttpError(f"{api} returned a next link for another host")
+    return link

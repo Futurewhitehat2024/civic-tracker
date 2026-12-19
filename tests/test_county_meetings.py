@@ -129,3 +129,52 @@ def test_county_collector_publishes_meetings(tmp_path) -> None:
     assert again.checked is True
     assert "2026-11-15" in client.urls[-1]
     assert "2027-02-14" in client.urls[-1]
+
+
+class PagingClient:
+    def __init__(self) -> None:
+        self.urls: list[str] = []
+
+    def get_json(self, url: str, *, params=None, headers=None) -> dict:
+        self.urls.append(url)
+        if "skiptoken" in url or "$skip=15" in url:
+            return {
+                "value": [
+                    {
+                        "id": 16,
+                        "eventName": "Second page meeting",
+                        "startDateTime": "2026-11-21T14:00:00Z",
+                        "isPublished": "Published",
+                        "isDeleted": False,
+                    }
+                ]
+            }
+        return {
+            "@odata.nextLink": (
+                "https://colliercofl.api.civicclerk.com/v1/Events?$skiptoken=page-2"
+            ),
+            "value": [
+                {
+                    "id": number,
+                    "eventName": f"Meeting {number}",
+                    "startDateTime": "2026-11-20T14:00:00Z",
+                    "isPublished": "Published",
+                    "isDeleted": False,
+                }
+                for number in range(1, 16)
+            ],
+        }
+
+
+def test_county_collector_follows_civicclerk_next_link(tmp_path) -> None:
+    client = PagingClient()
+    ctx = make_context(tmp_path, client, cli_start=None, cli_end=None)
+    outcome = run_county_meetings(ctx, COLLIER)
+    assert outcome.records == 16
+    assert outcome.errors == []
+    feed = load_feed(tmp_path / "counties.json")
+    assert {item["id"] for item in feed["items"]} == {
+        *(f"fl-collier-{number}" for number in range(1, 16)),
+        "fl-collier-16",
+    }
+    assert any("skiptoken=page-2" in url for url in client.urls)
