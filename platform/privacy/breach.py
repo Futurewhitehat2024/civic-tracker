@@ -78,7 +78,7 @@ _NAME_ELEMENTS = frozenset(
 def _classify(intake: BreachIntake) -> bool | None:
     fields = intake.fields
     key_exposed = intake.encryption_key_exposed or "encryption_key" in fields
-    if intake.encrypted and not key_exposed and "password" not in fields:
+    if intake.encrypted and not key_exposed:
         return False
     if "name" in fields and fields & _NAME_ELEMENTS:
         return True
