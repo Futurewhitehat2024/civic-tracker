@@ -85,7 +85,9 @@ def classify(record: GovernmentRecord) -> ClassifiedEvent:
         return ClassifiedEvent(EventClass.PROCEDURAL_VOTE, FactStatus.PROCEDURAL, 10, True)
     if "providing for consideration" in title_key:
         return ClassifiedEvent(EventClass.PROCEDURAL_VOTE, FactStatus.PROCEDURAL, 10, True)
-    if "cloture" in blob and ("not invoked" in blob or summary_key.startswith("failed")):
+    if "cloture" in blob and (
+        "not invoked" in blob or "rejected" in blob or summary_key.startswith("failed")
+    ):
         return ClassifiedEvent(EventClass.VOTE_REJECTED, FactStatus.DONE, 35, False)
     if "cloture" in blob:
         return ClassifiedEvent(EventClass.CLOTURE, FactStatus.PROCEDURAL, 40, False)

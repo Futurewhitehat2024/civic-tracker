@@ -47,10 +47,14 @@ def _bill_matches(target: str, record: GovernmentRecord) -> bool:
     ident = bill_key(record.identifier or "")
     if key == ident or key == bill_key(record.id):
         return True
-    special = "providing for consideration" in record.title.casefold()
-    return any(
-        bill_key(cite) == key for cite in _citations(record.title, special_rule=special)
-    )
+    if "providing for consideration" in record.title.casefold():
+        if not re.search(r"\s+[—–-]\s+", record.title):
+            return False
+        return any(
+            bill_key(cite) == key
+            for cite in _citations(record.title, special_rule=True)
+        )
+    return any(bill_key(cite) == key for cite in _citations(record.title, special_rule=False))
 
 
 def follow_matches(

@@ -50,11 +50,22 @@ def test_bill_follow_matches_the_vote_that_names_the_bill() -> None:
     assert follow_matches(follow, concur, classify(concur))
 
 
+def test_special_rule_bill_matches_the_resolution_not_the_bill_it_names() -> None:
+    rule = _record("hres-1678-119")
+    event = classify(rule)
+    assert follow_matches(_follow("bill", "H.Res. 1678"), rule, event)
+    assert follow_matches(_follow("bill", "H.R. 2347"), rule, event) is False
+
+
 def test_failed_cloture_is_not_a_national_cloture_event() -> None:
     bill = _record("hr-7008-119")
     event = classify(bill)
     assert event.event_class is EventClass.VOTE_REJECTED
     assert event.rank < 40
+    vote = _record("senate-vote-119-2-300")
+    vote_event = classify(vote)
+    assert vote_event.event_class is EventClass.VOTE_REJECTED
+    assert vote_event.rank < 40
 
 
 def test_keyword_does_not_match_a_longer_bill_number() -> None:
