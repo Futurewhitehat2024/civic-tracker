@@ -39,6 +39,10 @@ Item fields:
 | `chamber` | no | string or `null` | `house`, `senate`, or `null` for executive and register items. |
 | `documentType` | no | string or `null` | Federal Register label such as `Rule`, `Proposed Rule`, `Notice`, `Executive Order`, or `Proclamation`. `null` for bills and votes. Notices live in `federal-notices.json`, which uses this same item shape. |
 | `partyTallies` | no | object | Present on a vote only when the official file breaks the result down by party. Keys are party slugs. Each value counts `yea`, `nay`, `present`, and `notVoting`. Member names are not stored. Omitted when the file has no party breakdown. |
+| `tags` | no | array of strings | Tariff topic tags on Federal Register documents and executive orders. Bills and votes stay untagged. |
+| `jurisdiction` | no | object | `level` is `federal`, `state`, or `county`. Federal records use `state` and `countyFips` of `null`. |
+
+`manifest.json` lists the versioned packages under `v1/`. Each package has a JSON file and a CSV file. The pipeline writes those files. They are not edited by hand.
 
 Example item (not committed as data):
 

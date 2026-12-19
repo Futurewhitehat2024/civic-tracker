@@ -4,6 +4,7 @@ import re
 from urllib.parse import urlsplit
 
 from scrapers.feeds import official_day
+from scrapers.geo import normalize_jurisdiction
 from scrapers.redact import strip_api_key
 from scrapers.register_fields import regulations_gov_link
 
@@ -35,6 +36,13 @@ def validate_federal(item: dict) -> dict:
     if "partyTallies" in item:
         record["partyTallies"] = _party_tallies(item.get("partyTallies"))
     _copy_register_fields(item, record)
+    if "tags" in item:
+        record["tags"] = _string_list(item.get("tags"), "tags")
+    if "jurisdiction" in item:
+        jurisdiction = item.get("jurisdiction")
+        if not isinstance(jurisdiction, dict):
+            raise ValueError("jurisdiction must be an object")
+        record["jurisdiction"] = normalize_jurisdiction(jurisdiction)
     return record
 
 

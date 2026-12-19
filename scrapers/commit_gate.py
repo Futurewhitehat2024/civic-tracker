@@ -29,11 +29,13 @@ CLOCK_PATHS = frozenset(
     {
         "docs/data/deadlines.json",
         "docs/data/hooks/deadlines.json",
+        "docs/data/manifest.json",
     }
 )
 CLOCK_PREFIXES = (
     "docs/data/shards/",
     "docs/data/feeds/",
+    "docs/data/v1/",
 )
 
 
@@ -113,6 +115,14 @@ def _without_clock(payload: object) -> object:
     source = body.get("source")
     if isinstance(source, dict):
         body["source"] = {key: value for key, value in source.items() if key != "asOf"}
+    datasets = body.get("datasets")
+    if isinstance(datasets, list):
+        body["datasets"] = [
+            {key: value for key, value in row.items() if key != "lastUpdated"}
+            if isinstance(row, dict)
+            else row
+            for row in datasets
+        ]
     return body
 
 
