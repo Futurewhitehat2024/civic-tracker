@@ -1,5 +1,6 @@
 """Reject record pages that publish restricted data or skip the site config."""
 
+import re
 from pathlib import Path
 
 # Official bill titles may contain the word "trade". These are structure we add,
@@ -11,8 +12,9 @@ BANNED = (
     "individual donor",
     "coming soon",
     "sign up",
-    "subscribe",
 )
+# Whole word only, so an official title that says "subscriber" still publishes.
+BANNED_WORDS = (re.compile(r"\bsubscribe\b", re.IGNORECASE),)
 OFF_FLAG_MARKERS = ("data-flag-off", "data-cta")
 
 
@@ -27,6 +29,9 @@ def guard_record_pages(pages: Path) -> None:
         for banned in BANNED:
             if banned.lower() in lowered:
                 raise SystemExit(f"{path} contains restricted or teaser text: {banned}")
+        for pattern in BANNED_WORDS:
+            if pattern.search(text):
+                raise SystemExit(f"{path} contains restricted or teaser text: subscribe")
         if "js/config.js" not in text:
             raise SystemExit(f"{path} does not load docs/js/config.js")
         for marker in OFF_FLAG_MARKERS:

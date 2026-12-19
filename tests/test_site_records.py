@@ -312,6 +312,22 @@ def test_live_pages_omit_restricted_data_and_read_the_brand(tmp_path: Path) -> N
     assert "data-site-name></a>" in text
 
 
+def test_guard_allows_subscriber_and_rejects_a_subscribe_control(tmp_path: Path) -> None:
+    page = tmp_path / "bill"
+    page.mkdir()
+    (page / "ok.html").write_text(
+        '<script src="js/config.js"></script><p>A subscriber notice.</p>',
+        encoding="utf-8",
+    )
+    guard_record_pages(tmp_path)
+    (page / "bad.html").write_text(
+        '<script src="js/config.js"></script><button>Subscribe</button>',
+        encoding="utf-8",
+    )
+    with pytest.raises(SystemExit):
+        guard_record_pages(tmp_path)
+
+
 def test_builder_source_does_not_name_trade_files() -> None:
     package = ROOT / "scripts" / "site_build"
     names = ("records.py", "policy.py", "__main__.py")
