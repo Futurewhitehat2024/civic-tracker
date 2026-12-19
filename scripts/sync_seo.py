@@ -36,6 +36,7 @@ DESCRIPTIONS = {
     "widgets/votes.html": "Latest House and Senate votes, each linked to its record page.",
     "widgets/rules.html": "Latest final rules, each linked to its record page.",
     "widgets/deadlines.html": "Open comment deadlines from the official close date.",
+    "offline.html": "Record pages already opened in this browser, available without the network.",
     "legal/terms.html": "Draft terms of use, pending attorney review.",
     "legal/privacy.html": "Draft privacy policy, pending attorney review.",
     "legal/acceptable-use.html": "Draft acceptable use policy, pending attorney review.",

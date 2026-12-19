@@ -2,6 +2,7 @@
 
 ## 2026-12-19
 
+- Record pages already opened can be read offline, and the site can be installed from the browser.
 - RSS, JSON Feed, and a comment-deadline calendar list the newest public federal records and link to each record page.
 - Votes, rules, and open comment deadlines can be embedded, and each widget credits this site.
 - Story pages count votes, bills, and official comment deadlines in the public feed. They do not predict outcomes.
