@@ -51,6 +51,7 @@ class SearchHit:
     subject_kind: str
     ai_written: bool
     disclaimer: str | None
+    person_name: str | None
 
 
 class LocalArchive:
@@ -79,7 +80,11 @@ class LocalArchive:
         for raw in self._load()["records"].values():
             record = _load_record(raw)
             haystack = f"{record.title}\n{record.body}".casefold()
+            if record.subject_kind in {"official", "candidate"} and record.person_name:
+                haystack = f"{haystack}\n{record.person_name.casefold()}"
             if not all(term in haystack for term in terms):
+                continue
+            if _person_query(query) and record.subject_kind not in {"official", "candidate"}:
                 continue
             if not self._entitlements.allows(
                 account_id,
@@ -101,6 +106,9 @@ class LocalArchive:
                     subject_kind=record.subject_kind,
                     ai_written=record.ai_written,
                     disclaimer=record.disclaimer,
+                    person_name=record.person_name
+                    if record.subject_kind in {"official", "candidate"}
+                    else None,
                 )
             )
         return hits
@@ -135,7 +143,7 @@ class LocalArchive:
 def _validate(record: ArchiveRecord) -> None:
     if record.dataset in {"fec_donors", "fec_individuals", "pacer"}:
         raise ValidationError("that dataset is not available")
-    if not record.source or not record.source_url or not record.as_of:
+    if not record.source.strip() or not record.source_url.strip() or not record.as_of.strip():
         raise ValidationError("a record needs a source, a link, and an as-of time")
     if record.subject_kind not in _SUBJECTS:
         raise ValidationError("that subject is not available")
@@ -147,12 +155,37 @@ def _validate(record: ArchiveRecord) -> None:
         record.level != "aggregate" or record.person_name or record.subject_kind != "aggregate"
     ):
         raise ValidationError("donor data is aggregate totals only")
+    if record.dataset == "fec_aggregates" and not _aggregate_text(record):
+        raise ValidationError("donor data is aggregate totals only")
+    if record.subject_kind == "institution" and (
+        _contains_person_name(record.title) or _contains_person_name(record.body)
+    ):
+        raise ValidationError("people search is limited to officials and candidates")
     if record.dataset == "permits" and (record.level != "aggregate" or record.person_name):
         raise ValidationError("permit rows are aggregate only")
     if record.dataset in _ADVICE and record.disclaimer != DISCLAIMER:
         raise ValidationError("finance and law records need the advice line")
     if record.kind not in {"record", "stated_plan"}:
         raise ValidationError("a record kind is record or stated_plan")
+
+
+def _name_word(part: str) -> bool:
+    return bool(part) and part[:1].isupper() and part[1:].islower() and part.isalpha()
+
+
+def _person_query(query: str) -> bool:
+    parts = [part for part in query.split() if part]
+    return len(parts) >= 2 and all(_name_word(part) for part in parts)
+
+
+def _contains_person_name(text: str) -> bool:
+    parts = [part.strip(".,;:") for part in text.split() if part]
+    return any(_name_word(left) and _name_word(right) for left, right in zip(parts, parts[1:]))
+
+
+def _aggregate_text(record: ArchiveRecord) -> bool:
+    text = f"{record.title} {record.body}".casefold()
+    return "aggregate" in text or "total" in text
 
 
 def _dump(record: ArchiveRecord) -> dict:

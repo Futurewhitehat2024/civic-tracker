@@ -45,9 +45,18 @@ class StubBilling:
         self._items: dict[str, Subscription] = {}
         self._counter = 0
 
-    def disclosure(self, *, initial_months: int, renewal_months: int) -> str:
+    def disclosure(
+        self,
+        *,
+        initial_months: int,
+        renewal_months: int,
+        cancel_by: date | None = None,
+    ) -> str:
+        deadline = "" if cancel_by is None else f" Cancel by {cancel_by.isoformat()}."
         return (
-            f"The plan renews for {renewal_months} months unless you cancel. "
+            f"The initial term is {initial_months} months. "
+            f"The plan renews for {renewal_months} months unless you cancel."
+            f"{deadline} "
             "You can cancel online in the same way you accepted it. "
             "Disputes are heard in court."
         )
@@ -64,7 +73,11 @@ class StubBilling:
     ) -> Subscription:
         if price_cents is not None:
             raise BillingNotConfigured("pricing is not configured")
-        text = self.disclosure(initial_months=initial_months, renewal_months=renewal_months)
+        text = self.disclosure(
+            initial_months=initial_months,
+            renewal_months=renewal_months,
+            cancel_by=cancel_by,
+        )
         if "arbitration" in text.casefold():
             raise TermsError("dispute terms must use the courts")
         if not consent.terms_shown or not consent.affirmative or consent.prechecked:

@@ -86,6 +86,44 @@ def test_archive_rejects_private_people_and_donor_names(tmp_path: Path) -> None:
     assert [hit.id for hit in hits] == ["official-1"]
     assert hits[0].source_url.startswith("https://")
     assert archive.search("ada", "Ada Lovelace", today=TODAY) == []
+    with pytest.raises(ValidationError):
+        archive.index(
+            [
+                _record(
+                    id="private-title",
+                    title="Ada Lovelace filing",
+                    body="A committee filing.",
+                )
+            ]
+        )
+    with pytest.raises(ValidationError):
+        archive.index(
+            [
+                _record(
+                    id="donor-name",
+                    dataset="fec_aggregates",
+                    subject_kind="aggregate",
+                    level="aggregate",
+                    title="Ada Lovelace receipts",
+                    body="Ada Lovelace gave 500 this cycle.",
+                )
+            ]
+        )
+    archive.index(
+        [
+            _record(
+                id="official-name",
+                dataset="archive",
+                subject_kind="official",
+                person_name="Pat Official",
+                title="Statement",
+                body="The statement was published.",
+            )
+        ]
+    )
+    named = archive.search("ada", "Pat Official", today=TODAY)
+    assert [hit.id for hit in named] == ["official-name"]
+    assert named[0].person_name == "Pat Official"
 
 
 def test_advice_line_and_stated_plan_stay_distinct(tmp_path: Path) -> None:
@@ -190,7 +228,14 @@ def test_billing_stub_requires_consent_and_hides_price() -> None:
         consent=Consent(True, True, False, True, NOW),
     )
     assert item.status == "not_activated"
-    assert "arbitration" not in billing.disclosure(initial_months=12, renewal_months=12)
+    shown = billing.disclosure(
+        initial_months=12,
+        renewal_months=12,
+        cancel_by=date(2027, 12, 1),
+    )
+    assert "initial term is 12 months" in shown
+    assert "2027-12-01" in shown
+    assert "arbitration" not in shown
     reminder = billing.reminder(item.id, date(2027, 10, 15))
     assert reminder is not None and reminder.due is True
     assert billing.reminder(item.id, date(2027, 8, 1)).due is False
