@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25598",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "6f54460906ebd0baa15cfd9ae5367c29c414a82249f6e7afe5e33be6569df9cb",
+      "previousHash": "a1fd8a4427aaf647529c6fafcef1722af669c405b2acc265f57870d8948381a8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-D-11617-0001"
+        }
+      }
+    }
+  ]
+}

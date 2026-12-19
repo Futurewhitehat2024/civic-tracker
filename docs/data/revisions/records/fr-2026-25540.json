@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25540",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "fdb66b2fe2d13dd681f6ad29a12a3b88ffc9fdaae00143b6022050b4626ccbb4",
+      "previousHash": "65a2c27fda04821d6e8ab4782d51e9061576581e0c74e28c8671a46cd573879c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2025-0173-0042"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25732",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "1e2f72b5e63236cb99d03de10a8e5ea96f94f0880648d314e66ad7f7fa11aa21",
+      "previousHash": "61c6eb2ed75cfcddaaf6490fc8a203d94415653f749a609cebbe02b5093b56c8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Labor Statistics Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "labor-statistics-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        }
+      }
+    }
+  ]
+}

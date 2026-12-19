@@ -1,0 +1,45 @@
+{
+  "id": "fr-2026-25705",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "ed8377e15c703d46caa36b9a8c632777e1f3252f0ca814da1c00265427e7d444",
+      "previousHash": "ea7790d5c6af1c856179c319ef5d6d21e56f4f2c63ffa225f18791a0147f6c1b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Corporation for National and Community Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "corporation-for-national-and-community-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CNCS_FRDOC_0001-0660"
+        }
+      }
+    }
+  ]
+}

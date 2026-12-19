@@ -81,6 +81,31 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "02f9df5c059d64bf1ea9d614e42a0e60b89d25d33405320f721534442add844c",
+      "previousHash": "7a6fdb787a6b40cb41ff3a76ec6fb13a909788861ea6dd5b21d898c71df9830c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

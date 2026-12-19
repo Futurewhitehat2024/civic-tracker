@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25729",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "f35859ed580c0a1a8d6e6beabceb8abc9bb7d4dee8da522407a3f08000f72d9c",
+      "previousHash": "865cd4d7d15c7d491d47326a02948f49f6bc544ae3ecb96d421fb8b831e6fc33",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOT-OST-2026-5050-0001"
+        }
+      }
+    }
+  ]
+}

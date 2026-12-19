@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21069",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "7400a5899b3708c36edf6252fb23ed106032ebe014dcddf183dfefba2d5f93dd",
+      "previousHash": "40a7da7837cf7951f2493541991e2812103afeb6fb00abfa35cf7d2f296c12ac",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Fiscal Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "fiscal-service"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-15"
+        }
+      }
+    }
+  ]
+}

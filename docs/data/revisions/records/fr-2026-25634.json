@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25634",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "3557570994c66727ed3b7721593e2c091ecb659ac279dafa93c3bcce3c7c62ea",
+      "previousHash": "63d14babe628c6542bad6e575feadfa53480de8c2565d5f28fefb57875fc973c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Pipeline and Hazardous Materials Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "pipeline-and-hazardous-materials-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/PHMSA-2013-0008-0713"
+        }
+      }
+    }
+  ]
+}

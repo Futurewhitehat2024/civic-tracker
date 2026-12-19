@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25736",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "d28236c2e5fe9105a1694cf13f9059ade94a5809d9384a5ebca712ce66db23e8",
+      "previousHash": "e75214eed75d99d10f237f4cdf91f3deffdcca3945e7b400aa02fa28b05a970f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Occupational Safety and Health Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "occupational-safety-and-health-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OSHA-2011-0062-0024"
+        }
+      }
+    }
+  ]
+}

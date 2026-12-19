@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25672",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "41bf6bcad05c7785b3219b7d65f56b743d3eeeeb67fda0f55c337c345210633a",
+      "previousHash": "9ed72012af08cc9b851407eb77e7683ea20cbf2d24f3a4374a09ae43e3a5ddd2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Fish and Wildlife Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "fish-and-wildlife-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FWS-HQ-LE-2026-1189-0001"
+        }
+      }
+    }
+  ]
+}

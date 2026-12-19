@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25616",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "3275579c6987cc80b6468f7fe13c03068c22241964556aa9c1a79fa3b79850f5",
+      "previousHash": "0c36debb36e66e4069df56966d89d9abc9cbbae5fc2717bd3f6061bfe36ee69d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Transit Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-transit-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FTA-2026-0364-0001"
+        }
+      }
+    }
+  ]
+}

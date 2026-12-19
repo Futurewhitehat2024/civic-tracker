@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25731",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "859173fcc64168ea4d0973d919f4c2338960367013ba0e037b74b2bdb2bc124d",
+      "previousHash": "f962255c7ca69bf90d69e9f925f6863352da359219cd29648445a9ebea424d73",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Veterans Employment and Training Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "veterans-employment-and-training-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        }
+      }
+    }
+  ]
+}

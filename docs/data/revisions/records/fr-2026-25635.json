@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25635",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "17522589c17340e217f1d977319530a2ac863c290ab85c445bc2380915010c3e",
+      "previousHash": "e94bdb8ab477ff6f8f926324ee65e3584b842e678067b819ecab721040084d6b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Pension Benefit Guaranty Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "pension-benefit-guaranty-corporation"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/PBGC-2026-0001-0019"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25643",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "3560838357b30d1afd7a9216f554ce99629c9c86395c8522e0412935e9e3edf9",
+      "previousHash": "1a35d853af5a8abf4b5c7c90576d862e15fa863b05d4125415af4dbc89e98529",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Highway Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-highway-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FHWA-2026-1519-0001"
+        }
+      }
+    }
+  ]
+}

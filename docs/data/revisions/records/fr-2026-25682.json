@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25682",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "5c2d75cf7945f1b284857b19af7690dabc8a5557ca320629d0d863f52418843d",
+      "previousHash": "7d4dcf1a733202ce5bdab39eeaf47e538729142a026ab40506124b1276270af8",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Maritime Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "maritime-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-11"
+        }
+      }
+    }
+  ]
+}

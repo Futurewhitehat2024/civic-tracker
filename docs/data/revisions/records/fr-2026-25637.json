@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25637",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "62163f7c5e68b60c9918647f92492b86870a237c11c6af1d7728d9a00e53178b",
+      "previousHash": "6fa5f942aa35ef27d3ecf3a4e85a1b625e78a142b3d7830c9c4a5757ca3397c2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Animal and Plant Health Inspection Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "animal-and-plant-health-inspection-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/APHIS-2026-1618-0001"
+        }
+      }
+    }
+  ]
+}

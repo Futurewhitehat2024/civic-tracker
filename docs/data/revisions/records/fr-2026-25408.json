@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25408",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "c0b9d7635d3388f82b1c311887fd6ee95c6098d1294701ece0672bc0c2f6395f",
+      "previousHash": "82945df9fcc98021499584ed995670b2e3a395d5468fa78b2a547872e80ddec1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Highway Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-highway-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-12"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FHWA-2026-1486-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-25675",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "8e307d2545f406c048b9951ddfcdfac96cad13b35e606fe57745e3f5394ea1a2",
+      "previousHash": "b9c78f20210e4df48814b89a5ba22798f7ce40bfc3a5a9c9f68e31da65cee7a9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "State Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "state-department"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOS-2026-1321-0001"
+        }
+      }
+    }
+  ]
+}

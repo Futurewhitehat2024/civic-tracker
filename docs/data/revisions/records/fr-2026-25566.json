@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-25566",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "d1eb4cc97d212f68f4179a5ba39c2380731a0c9ebae3f97eaaeaf8d13c9d3758",
+      "previousHash": "1e7e395064c98f105a9b2a705df054ae417675b03733682ca4806e81d84b8e51",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "National Park Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "national-park-service"
+          ]
+        }
+      }
+    }
+  ]
+}

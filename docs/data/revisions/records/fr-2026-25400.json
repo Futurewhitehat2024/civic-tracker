@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25400",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "a914e1a358cfb3a1d998e7fa874561d998a9de82c7b77da2d0bbd4976e5e324c",
+      "previousHash": "6d7d3e7cc34d976c19477e4413f537159fb3b9d4d8d155a73215b51fc9866ee1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commodity Futures Trading Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commodity-futures-trading-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-29"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CFTC-2026-2608-0001"
+        }
+      }
+    }
+  ]
+}

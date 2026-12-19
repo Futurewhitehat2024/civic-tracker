@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25734",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "b7271c1c2d8fd5b1a2b0a2be4a20ef48171519700a9597ac344c68a8e0bb1206",
+      "previousHash": "56875e215c49aa88ad808e450818ab3b9e71c6fb5212837b18c868e4ad49faaa",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Occupational Safety and Health Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "occupational-safety-and-health-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OSHA-2010-0052-0018"
+        }
+      }
+    }
+  ]
+}

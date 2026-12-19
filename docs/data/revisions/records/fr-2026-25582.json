@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25582",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T14:45:00-05:00",
+      "action": "changed",
+      "hash": "355e4d842ac40a673f87eb64fc20b657f74bdc03273f57ee6dacb2ff22f79ccd",
+      "previousHash": "103b3c2e5f6190000335ec09245ea1b51e36d87710daf07d29d4c359142e0261",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2007-0037-0086"
+        }
+      }
+    }
+  ]
+}
