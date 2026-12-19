@@ -1,0 +1,44 @@
+# Build the browser extension zip. This workflow does not publish to a store.
+name: Extension
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Extension tests
+        run: node --test extension/test/highlight.test.js
+      - name: Build indexes
+        run: |
+          curl -fsSL -o /tmp/legislators-current.json \
+            https://unitedstates.github.io/congress-legislators/legislators-current.json
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from scripts.site_build.extension_data import build_extension_from_repo
+          as_of = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          print(build_extension_from_repo(Path(".").resolve(), Path("/tmp/legislators-current.json"), as_of))
+          PY
+      - name: Package
+        run: |
+          zip -r record-highlighter.zip \
+            extension/manifest.json \
+            extension/highlight.js \
+            extension/content.js \
+            extension/highlight.css \
+            extension/bills.json \
+            extension/officials.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: record-highlighter
+          path: record-highlighter.zip

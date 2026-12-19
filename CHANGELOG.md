@@ -3,6 +3,7 @@
 ## 2026-12-19
 
 - Record pages already opened can be read offline, and the site can be installed from the browser.
+- A browser extension highlights bill numbers and current officials and opens their record pages. It is packaged as a download, not published to a store.
 - RSS, JSON Feed, and a comment-deadline calendar list the newest public federal records and link to each record page.
 - Votes, rules, and open comment deadlines can be embedded, and each widget credits this site.
 - Story pages count votes, bills, and official comment deadlines in the public feed. They do not predict outcomes.
