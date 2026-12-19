@@ -5,6 +5,7 @@
 - Federal Register records can carry tariff tags and a jurisdiction, and the pipeline writes versioned CSV and JSON packages under `docs/data/v1/`.
 - Collier and Lee County meeting collectors can be run on request. They stay out of the default scrape and off the public coverage map.
 - Collier and Lee address lookup shows the county and Census legislative districts for a street address.
+- Record pages for each federal bill, vote, executive order, and Federal Register document, with the source, the time recorded, and a link to the official document.
 - Account signup stays off. The local account mock accepts only people 18 or older, and the site config names the hosted project.
 - Saved access rules reject individual donor files and PACER, and a deletion removes the account while keeping an anonymous terms receipt. Text alerts are not sent.
 - Signed-in search, saved searches, and API keys stay off. Donor names and private individuals are not indexed, and prices are not shown.
