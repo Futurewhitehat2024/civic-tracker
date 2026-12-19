@@ -56,16 +56,16 @@ check("public tier only", tiersRes.body.tier.id === "public");
 check("tier is data based", Array.isArray(tiersRes.body.tier.datasets));
 check("no paid keys on free tier", tiersRes.body.tier.api_keys === 0);
 
-const underage = await read(
+const unsigned = await read(
   await accounts.onRequestPost(
     context("accounts", {
       method: "POST",
       url: "https://govwatcher.pages.dev/api/accounts",
-      body: { subscriber_id: "abc", age_18_confirmed: false },
+      body: { subscriber_id: "abc", age_18_confirmed: true },
     }),
   ),
 );
-check("accounts require 18+", underage.status === 400);
+check("accounts require sign in", unsigned.status === 401);
 
 let tradeRejected = false;
 try {
@@ -88,8 +88,15 @@ globalThis.fetch = async (url) => {
   if (href.endsWith("/auth/v1/health")) {
     return new Response("{}", { status: 200 });
   }
+  if (href.endsWith("/auth/v1/user")) {
+    return new Response(JSON.stringify({ id: "11111111-1111-4111-8111-111111111111" }), {
+      status: 200,
+    });
+  }
   if (href.includes("/rest/v1/subscribers")) {
-    return new Response(JSON.stringify([{ id: "sub-1" }]), { status: 201 });
+    return new Response(JSON.stringify([{ id: "11111111-1111-4111-8111-111111111111" }]), {
+      status: 201,
+    });
   }
   if (href.includes("/rest/v1/follows") && href.includes("select=id")) {
     return new Response(JSON.stringify([]), { status: 200 });
@@ -109,17 +116,50 @@ const healthLive = await read(await health.onRequestGet(context("health", { env 
 check("health sees configured supabase", healthLive.body.supabase.configured === true);
 check("health supabase reachable", healthLive.body.supabase.reachable === true);
 
+const auth = { Authorization: "Bearer user-token" };
+const underage = await read(
+  await accounts.onRequestPost(
+    context("accounts", {
+      method: "POST",
+      url: "https://govwatcher.pages.dev/api/accounts",
+      env,
+      headers: auth,
+      body: { age_18_confirmed: false },
+    }),
+  ),
+);
+check("accounts require 18+", underage.status === 400);
+
 const created = await read(
   await accounts.onRequestPost(
     context("accounts", {
       method: "POST",
       url: "https://govwatcher.pages.dev/api/accounts",
       env,
-      body: { subscriber_id: "sub-1", age_18_confirmed: true, timezone: "America/New_York" },
+      headers: auth,
+      body: { age_18_confirmed: true, timezone: "America/New_York" },
     }),
   ),
 );
 check("account create uses store", created.status === 201);
+
+const stolen = await read(
+  await follows.onRequestPost(
+    context("follows", {
+      method: "POST",
+      url: "https://govwatcher.pages.dev/api/follows",
+      env,
+      headers: auth,
+      body: {
+        subscriber_id: "22222222-2222-4222-8222-222222222222",
+        kind: "bill",
+        target_id: "hr1",
+        label: "H.R. 1",
+      },
+    }),
+  ),
+);
+check("follows reject another subscriber", stolen.status === 403);
 
 const follow = await read(
   await follows.onRequestPost(
@@ -127,7 +167,8 @@ const follow = await read(
       method: "POST",
       url: "https://govwatcher.pages.dev/api/follows",
       env,
-      body: { subscriber_id: "sub-1", kind: "bill", target_id: "hr1", label: "H.R. 1" },
+      headers: auth,
+      body: { kind: "bill", target_id: "hr1", label: "H.R. 1" },
     }),
   ),
 );

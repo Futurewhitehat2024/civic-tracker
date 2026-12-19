@@ -1,5 +1,6 @@
+import { requireOwnId, requireUser } from "../_lib/auth.js";
 import { PRODUCTION_FLAGS, alertsEnabled } from "../_lib/flags.js";
-import { bearerToken, json, methodNotAllowed } from "../_lib/http.js";
+import { json, methodNotAllowed } from "../_lib/http.js";
 import { supabaseRest } from "../_lib/supabase.js";
 
 export async function onRequestGet(context) {
@@ -7,15 +8,14 @@ export async function onRequestGet(context) {
     return json({ error: "alerts are off", flags: PRODUCTION_FLAGS }, 404);
   }
   const url = new URL(context.request.url);
-  const subscriberId = String(url.searchParams.get("subscriber_id") || "").trim();
-  if (!subscriberId) {
-    return json({ error: "subscriber id is required" }, 400);
-  }
   try {
+    const { token, user } = await requireUser(context);
+    const subscriberId = String(url.searchParams.get("subscriber_id") || user.id).trim();
+    requireOwnId(user.id, subscriberId);
     const rows = await supabaseRest(
       context.env,
       `/rest/v1/rules?subscriber_id=eq.${encodeURIComponent(subscriberId)}&select=*`,
-      { token: bearerToken(context.request), schema: "alerts" },
+      { token, schema: "alerts" },
     );
     return json({
       flags: PRODUCTION_FLAGS,

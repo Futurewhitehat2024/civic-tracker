@@ -36,5 +36,7 @@ jobs:
             echo "CLOUDFLARE_API_TOKEN or CLOUDFLARE_ACCOUNT_ID is not set; skipping Cloudflare Pages deploy."
             exit 0
           fi
-          npx --yes wrangler@4 pages project create govwatcher --production-branch=main || true
-          npx --yes wrangler@4 pages deploy docs --project-name=govwatcher --commit-dirty=true
+          if ! npx --yes wrangler@4 pages project create govwatcher --production-branch=main; then
+            npx --yes wrangler@4 pages project list
+          fi
+          npx --yes wrangler@4 pages deploy docs --project-name=govwatcher

@@ -47,8 +47,22 @@ export async function supabaseRest(env, path, { method = "GET", body, token, sch
     }
   }
   if (!response.ok) {
-    const error = new Error("account store request failed");
-    error.status = response.status === 401 || response.status === 403 ? 401 : 502;
+    const error = new Error(
+      response.status === 401 || response.status === 403 || response.status === 404
+        ? "account store is not available"
+        : "account store request failed",
+    );
+    if (response.status === 400) {
+      error.status = 400;
+    } else if (response.status === 401 || response.status === 403) {
+      error.status = 401;
+    } else if (response.status === 404) {
+      error.status = 503;
+    } else if (response.status === 409) {
+      error.status = 409;
+    } else {
+      error.status = 502;
+    }
     error.details = payload;
     throw error;
   }

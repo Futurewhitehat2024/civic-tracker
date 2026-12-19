@@ -1,4 +1,5 @@
-import { bearerToken, json, methodNotAllowed, readJson } from "../_lib/http.js";
+import { isUuid, requireUser } from "../_lib/auth.js";
+import { json, methodNotAllowed, readJson } from "../_lib/http.js";
 import { supabaseRest } from "../_lib/supabase.js";
 import { publicTier } from "../_lib/tiers.js";
 
@@ -11,12 +12,8 @@ function requireAdult(payload) {
 }
 
 export async function onRequestGet(context) {
-  const token = bearerToken(context.request);
-  if (!token) {
-    return json({ error: "sign in required" }, 401);
-  }
   try {
-    const user = await supabaseRest(context.env, "/auth/v1/user", { token });
+    const { user } = await requireUser(context);
     return json({
       account: { id: user.id, email: user.email || null },
       tier: publicTier(),
@@ -28,11 +25,12 @@ export async function onRequestGet(context) {
 
 export async function onRequestPost(context) {
   try {
+    const { token, user } = await requireUser(context);
     const payload = await readJson(context.request);
     requireAdult(payload);
-    const subscriberId = String(payload.subscriber_id || "").trim();
-    if (!subscriberId) {
-      return json({ error: "subscriber id is required" }, 400);
+    const subscriberId = String(payload.subscriber_id || user.id).trim();
+    if (!isUuid(subscriberId) || subscriberId !== user.id) {
+      return json({ error: "subscriber id must match the signed-in account" }, 403);
     }
     const timezone = String(payload.timezone || "America/New_York");
     const row = {
@@ -44,7 +42,7 @@ export async function onRequestPost(context) {
     const created = await supabaseRest(context.env, "/rest/v1/subscribers", {
       method: "POST",
       body: row,
-      token: bearerToken(context.request),
+      token,
       schema: "alerts",
     });
     return json({ account: Array.isArray(created) ? created[0] : created, tier: publicTier() }, 201);
