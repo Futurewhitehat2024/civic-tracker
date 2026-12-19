@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: civic-record-pages
+  group: civic-scrape
   cancel-in-progress: false
 
 jobs:
