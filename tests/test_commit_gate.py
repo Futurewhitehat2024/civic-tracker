@@ -85,6 +85,20 @@ def test_derived_clock_alone_is_not_a_commit() -> None:
     assert should_commit([(deadlines, empty_before, added)]) is True
     hook = "docs/data/hooks/deadlines.json"
     assert should_commit([(hook, empty_before, empty_after)]) is False
+    coverage_before = {
+        "updated": "a",
+        "sources": [{"id": "federal-register", "stale": False, "recordCount": 4}],
+    }
+    coverage_clock = {
+        "updated": "b",
+        "sources": [{"id": "federal-register", "stale": False, "recordCount": 4}],
+    }
+    coverage_stale = {
+        "updated": "b",
+        "sources": [{"id": "federal-register", "stale": True, "recordCount": 4}],
+    }
+    assert should_commit([("docs/data/coverage.json", coverage_before, coverage_clock)]) is False
+    assert should_commit([("docs/data/coverage.json", coverage_before, coverage_stale)]) is True
 
 
 def test_cursor_window_alone_is_not_a_commit() -> None:

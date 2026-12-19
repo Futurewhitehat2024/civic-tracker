@@ -9,7 +9,11 @@
   }
 
   function render(data) {
+    var hidden = { "house-ptr": true, "senate-efd": true };
     var sources = data && Array.isArray(data.sources) ? data.sources : [];
+    sources = sources.filter(function (source) {
+      return !hidden[source && source.id];
+    });
     meta.textContent = data && data.updated
       ? "As of " + Civic.formatWhen(data.updated) + "."
       : "Not yet updated.";

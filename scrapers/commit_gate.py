@@ -27,6 +27,7 @@ REGISTRY_PATH = "scrapers/registry.json"
 # Rewritten every run with a new clock even when the records are unchanged.
 CLOCK_PATHS = frozenset(
     {
+        "docs/data/coverage.json",
         "docs/data/deadlines.json",
         "docs/data/hooks/deadlines.json",
     }

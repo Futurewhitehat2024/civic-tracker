@@ -105,7 +105,7 @@ def run_sources(ctx: RunContext, source_ids: list[str]) -> list[str]:
                 {
                     "id": source_id,
                     "name": name,
-                    "lastRun": ctx.now,
+                    "lastRun": _previous_last_run(ctx, source_id),
                     "records": 0,
                     "errors": [],
                     "enabled": False,

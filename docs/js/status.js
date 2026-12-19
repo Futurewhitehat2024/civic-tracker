@@ -19,7 +19,7 @@
     var table = document.createElement("table");
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Scraper", "Last run", "Records", "Errors"].forEach(function (label) {
+    ["Scraper", "Last run", "Records", "Freshness", "Errors"].forEach(function (label) {
       var cell = document.createElement("th");
       cell.scope = "col";
       cell.textContent = label;
@@ -37,16 +37,20 @@
       lastRun.textContent = item.lastRun ? Civic.formatWhen(item.lastRun) : "Never";
       var records = document.createElement("td");
       records.textContent = typeof item.records === "number" ? String(item.records) : "—";
+      var freshness = document.createElement("td");
+      if (item.enabled === false) {
+        freshness.textContent = "Turned off.";
+      } else if (item.stale && item.alarm) {
+        freshness.textContent = item.alarm;
+      } else if (item.stale) {
+        freshness.textContent = "Stale.";
+      } else {
+        freshness.textContent = "Current.";
+      }
       var errors = document.createElement("td");
       var messages = Array.isArray(item.errors) ? item.errors.filter(Boolean) : [];
-      if (item.enabled === false) {
-        messages.push("Source is turned off.");
-      }
-      if (item.stale && item.alarm) {
-        messages.push(item.alarm);
-      }
       errors.textContent = messages.length ? messages.join("; ") : "None";
-      row.append(name, lastRun, records, errors);
+      row.append(name, lastRun, records, freshness, errors);
       body.appendChild(row);
     });
     table.appendChild(body);
