@@ -16,6 +16,7 @@ class BreachIntake:
     extension_requested: bool
     harm_unlikely_documented: bool
     third_party_agent: bool
+    encrypted: bool = False
 
 
 @dataclass(frozen=True)
@@ -46,7 +47,7 @@ def plan_breach(intake: BreachIntake) -> BreachPlan:
     conditional = kind is None
     if intake.harm_unlikely_documented:
         steps.append(NoticeStep("department_determination", due + timedelta(days=30), conditional))
-        retain_until = due.replace(year=due.year + 5)
+        retain_until = _plus_years(due, 5)
     else:
         extra = 45 if intake.extension_requested else 30
         steps.append(NoticeStep("individuals", due + timedelta(days=extra), conditional))
@@ -60,19 +61,37 @@ def plan_breach(intake: BreachIntake) -> BreachPlan:
 
 
 _NAME_ELEMENTS = frozenset(
-    {"ssn", "driver_license", "financial_account", "medical", "geolocation"}
+    {
+        "ssn",
+        "driver_license",
+        "passport",
+        "military_id",
+        "financial_account",
+        "medical",
+        "health_insurance",
+        "biometric",
+        "geolocation",
+    }
 )
 
 
 def _classify(intake: BreachIntake) -> bool | None:
     fields = intake.fields
     key_exposed = intake.encryption_key_exposed or "encryption_key" in fields
-    if not key_exposed and "password" not in fields:
+    if intake.encrypted and not key_exposed and "password" not in fields:
         return False
     if "name" in fields and fields & _NAME_ELEMENTS:
         return True
-    if "email" in fields and "password" in fields:
+    login = "email" in fields or "username" in fields
+    if login and "password" in fields:
         return True
-    if "email" in fields and "password_hash" in fields:
+    if login and ("password_hash" in fields or "security_question" in fields):
         return None
     return False
+
+
+def _plus_years(day: date, years: int) -> date:
+    try:
+        return day.replace(year=day.year + years)
+    except ValueError:
+        return day.replace(year=day.year + years, day=28)

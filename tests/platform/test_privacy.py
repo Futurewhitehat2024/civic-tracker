@@ -117,6 +117,20 @@ def test_breach_plan_does_not_send_and_sms_respects_both_clocks() -> None:
         )
     )
     assert named.personal_information is True
+    plaintext = plan_breach(
+        BreachIntake(
+            determined_on=date(2024, 2, 29),
+            florida_residents=1,
+            individuals=1,
+            fields=frozenset({"name", "passport"}),
+            encryption_key_exposed=False,
+            extension_requested=False,
+            harm_unlikely_documented=True,
+            third_party_agent=False,
+        )
+    )
+    assert plaintext.personal_information is True
+    assert plaintext.determination_retain_until == date(2029, 2, 28)
     pending = record_sms_consent(
         affirmative=True,
         prechecked=False,
