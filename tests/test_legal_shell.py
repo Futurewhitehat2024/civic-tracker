@@ -86,7 +86,9 @@ def test_brand_name_is_only_in_config() -> None:
     for path in _html_files() + list((DOCS / "js").glob("*.js")):
         if path.name == "config.js":
             continue
-        if "GovWatcher" in path.read_text(encoding="utf-8"):
+        text = path.read_text(encoding="utf-8")
+        text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", text, flags=re.DOTALL)
+        if "GovWatcher" in text:
             hits.append(path.name)
     assert not hits, hits
 

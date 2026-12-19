@@ -19,7 +19,7 @@ TRADE = re.compile(
     r"house-ptr|senate-efd|congressional\s+trade",
     re.IGNORECASE,
 )
-INDUSTRY = re.compile(r"industry", re.IGNORECASE)
+INDUSTRY = re.compile(r"industr", re.IGNORECASE)
 VISIBLE_ATTRS = {"alt", "aria-label", "content", "placeholder", "title", "data-page-title"}
 # Official Federal Register and bill text is quoted. Those feeds are not site copy.
 QUOTED_FEEDS = {"federal.json", "federal-notices.json"}
@@ -68,8 +68,14 @@ def _quoted_record(path: Path) -> bool:
 
 
 def _site_files() -> list[Path]:
-    files = sorted(DOCS.rglob("*.html")) + sorted(DOCS.rglob("*.js")) + sorted(DOCS.rglob("*.css"))
-    for path in sorted((DOCS / "data").glob("*.json")):
+    files = (
+        sorted(DOCS.rglob("*.html"))
+        + sorted(DOCS.rglob("*.js"))
+        + sorted(DOCS.rglob("*.css"))
+        + sorted(DOCS.rglob("*.md"))
+        + sorted(DOCS.rglob("*.txt"))
+    )
+    for path in sorted((DOCS / "data").rglob("*.json")):
         if path.name not in QUOTED_FEEDS:
             files.append(path)
     return files
@@ -102,6 +108,8 @@ def test_no_congressional_trade_features() -> None:
     assert not (DOCS / "trades.html").exists()
     assert not (DOCS / "js" / "trades.js").exists()
     assert not (DOCS / "data" / "trades.json").exists()
+    redirects = (DOCS / "_redirects").read_text(encoding="utf-8")
+    assert "/trades*" in redirects and "301" in redirects
     hits = []
     for path in sorted(DOCS.rglob("*.html")):
         if _quoted_record(path):
@@ -109,6 +117,11 @@ def test_no_congressional_trade_features() -> None:
         raw = path.read_text(encoding="utf-8")
         text = _visible(raw) + " " + " ".join(_parse(raw).links)
         for match in TRADE.finditer(text):
+            hits.append(f"{path.relative_to(DOCS)}: {match.group(0)!r}")
+    route = re.compile(r"trades\.html|trades\.json|/trades(?:/|\b)", re.IGNORECASE)
+    for path in sorted(DOCS.rglob("*.js")):
+        raw = path.read_text(encoding="utf-8")
+        for match in route.finditer(raw):
             hits.append(f"{path.relative_to(DOCS)}: {match.group(0)!r}")
     assert not hits, "trade feature wording on the site:\n" + "\n".join(hits)
 
@@ -127,6 +140,8 @@ def test_no_industry_wording_in_site_copy() -> None:
     if INDUSTRY.search(scraper):
         hits.append("scrapers/sources/usaspending.py")
     assert not hits, "industry wording in site copy:\n" + "\n".join(hits)
+    assert INDUSTRY.search("industrial")
+    assert INDUSTRY.search("Industries")
 
 
 def test_empty_feed_sentence() -> None:

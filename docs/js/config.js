@@ -3,6 +3,7 @@
 // Publishable client settings. Server-only secrets are not stored here.
 window.CIVIC = {
   name: "GovWatcher",
+  siteOrigin: "https://govwatcher.pages.dev",
   repository: "https://github.com/Futurewhitehat2024/civic-tracker",
   contactUrl: "https://github.com/Futurewhitehat2024/civic-tracker/issues/new",
   contactEmail: "",
