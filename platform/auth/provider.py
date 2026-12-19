@@ -1,4 +1,4 @@
-"""AuthProvider is the account contract. The local mock and the Supabase adapter both use it."""
+"""AuthProvider is the account contract used by the local mock."""
 
 from __future__ import annotations
 

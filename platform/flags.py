@@ -2,10 +2,25 @@
 
 from __future__ import annotations
 
+import json
 from enum import Enum
+from pathlib import Path
 from types import MappingProxyType
 
 from platform.errors import FeatureDisabledError
+
+_PRODUCTION_PATH = Path(__file__).resolve().parent / "flags" / "production.json"
+
+_JSON_KEYS = {
+    "accounts": "accounts",
+    "archive_search": "archiveSearch",
+    "saved_searches": "savedSearches",
+    "watchlists": "watchlists",
+    "api_keys": "apiKeys",
+    "bulk_export": "bulkExport",
+    "billing": "billing",
+    "privacy_self_serve": "privacySelfServe",
+}
 
 
 class Flag(Enum):
@@ -19,8 +34,17 @@ class Flag(Enum):
     PRIVACY_SELF_SERVE = "privacy_self_serve"
 
 
+def _load_production() -> MappingProxyType[Flag, bool]:
+    payload = json.loads(_PRODUCTION_PATH.read_text(encoding="utf-8"))
+    values = {}
+    for flag in Flag:
+        # Missing or non-true values stay off.
+        values[flag] = payload.get(_JSON_KEYS[flag.value]) is True
+    return MappingProxyType(values)
+
+
 # Frozen on purpose: nothing in this process can flip a production flag.
-PRODUCTION = MappingProxyType({flag: False for flag in Flag})
+PRODUCTION = _load_production()
 
 
 def require(flag: Flag, *, surface: str = "production") -> None:

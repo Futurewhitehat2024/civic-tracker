@@ -15,7 +15,7 @@ from platform.auth.provider import Account, Principal, Registration, Session
 from platform.crypto import FieldCipher
 from platform.errors import AccountExistsError, AuthenticationError, ValidationError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 _SESSION_HOURS = 12
 _AUTH_FAILURE = "email or password is wrong"
@@ -23,9 +23,8 @@ _AUTH_FAILURE = "email or password is wrong"
 
 class LocalAuthProvider:
     def __init__(self, root: Path, *, master_key: bytes) -> None:
-        assert_outside_repo(root)
-        self._root = root
-        self._path = root / "store.json"
+        self._root = resolved_store(root)
+        self._path = self._root / "store.json"
         self._cipher = FieldCipher(master_key)
         self._dummy_hash = hash_password(uuid4().hex)
 
@@ -87,9 +86,12 @@ class LocalAuthProvider:
         row = store["sessions"].get(_token_hash(token))
         if row is None or _expired(row["expires_at"], now):
             raise AuthenticationError("session is not valid")
+        account = store["accounts"].get(row["account_id"])
+        if account is None:
+            raise AuthenticationError("session is not valid")
         return Principal(
             account_id=row["account_id"],
-            age_band=_band(store["accounts"][row["account_id"]]["age_band"]),
+            age_band=_band(account["age_band"]),
             expires_at=row["expires_at"],
         )
 
@@ -183,6 +185,7 @@ class LocalAuthProvider:
         return loaded
 
     def _save(self, store: dict[str, Any]) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
 

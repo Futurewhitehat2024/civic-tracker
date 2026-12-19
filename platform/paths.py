@@ -7,6 +7,14 @@ from pathlib import Path
 from platform.errors import GatedDataError
 
 
+def resolved_store(path: Path) -> Path:
+    """Return an absolute store path, rejecting a path inside a git checkout."""
+    resolved = path if path.is_absolute() else Path.cwd() / path
+    resolved = resolved.resolve()
+    assert_outside_repo(resolved)
+    return resolved
+
+
 def assert_outside_repo(path: Path) -> None:
     """Reject a store path that lives inside a git checkout."""
     resolved = path if path.is_absolute() else Path.cwd() / path

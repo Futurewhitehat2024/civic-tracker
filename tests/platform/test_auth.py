@@ -140,6 +140,19 @@ def test_change_password_revokes_open_sessions(tmp_path: Path, master_key: bytes
     assert auth.resume(session.token, now=NOW).account_id == registered.account.id
 
 
+def test_relative_store_cannot_follow_a_later_chdir(
+    tmp_path: Path, master_key: bytes, monkeypatch
+) -> None:
+    outside = tmp_path / "outside"
+    outside.mkdir()
+    monkeypatch.chdir(outside)
+    auth = _provider(Path("accounts"), master_key)
+    monkeypatch.chdir(REPO)
+    _register(auth)
+    assert (outside / "accounts" / "store.json").is_file()
+    assert not (REPO / "accounts").exists()
+
+
 def test_store_keeps_contacts_encrypted_and_outside_the_repo(
     tmp_path: Path, master_key: bytes
 ) -> None:
