@@ -200,13 +200,13 @@ def render_record_page(record: Record, revisions: dict, policy: dict) -> str:
     body = "\n".join(
         (
             f'<p class="meta">{_esc(meta)}</p>',
-            '<section class="citation">',
+            '<section class="card citation">',
             "<h2>Source and citation</h2>",
             citation,
             "</section>",
             _summary_block(record.summary),
             _party_block(record),
-            "<section>",
+            '<section class="card">',
             "<h2>Revisions</h2>",
             '<ol class="revisions">',
             revision_items,
@@ -391,7 +391,7 @@ def _party_block(record: Record) -> str:
         bits = ", ".join(f"{label} {count}" for label, count in counts)
         rows.append(f"<li>{_esc(party)}: {_esc(bits)}</li>")
     return (
-        "<section><h2>Party breakdown</h2><ul class=\"link-list\">"
+        "<section class=\"card\"><h2>Party breakdown</h2><ul class=\"link-list\">"
         + "".join(rows)
         + "</ul></section>"
     )
@@ -483,7 +483,10 @@ def _revision_item(entry: dict) -> str:
 def _summary_block(summary: str | None) -> str:
     if not summary:
         return ""
-    return f"<section><h2>Summary from the source</h2><p>{_esc(summary)}</p></section>"
+    return (
+        f'<section class="card"><h2>Summary from the source</h2>'
+        f"<p>{_esc(summary)}</p></section>"
+    )
 
 
 def _meta_parts(record: Record) -> list[str]:

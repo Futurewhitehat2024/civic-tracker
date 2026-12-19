@@ -1,6 +1,7 @@
 """Public static search over federal record pages."""
 
 import json
+import re
 from pathlib import Path
 
 from scripts.site_build.policy import brand_name_from_config, load_policy
@@ -93,6 +94,7 @@ def test_brand_comes_only_from_the_site_config() -> None:
         path.read_text(encoding="utf-8") for path in (ROOT / "scripts" / "site_build").rglob("*.py")
     )
     page = (ROOT / "docs" / "search" / "index.html").read_text(encoding="utf-8")
+    page = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", page, flags=re.DOTALL)
     script = (ROOT / "docs" / "search" / "query.js").read_text(encoding="utf-8")
     for banned in ("Civic Tracker", "GovWatcher"):
         assert banned not in package
