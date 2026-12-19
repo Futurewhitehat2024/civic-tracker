@@ -101,6 +101,16 @@ def _block(origin: str, brand: str, rel: str, title: str, noindex: bool) -> str:
     )
 
 
+OLD_RECORD_PREFIX = "https://futurewhitehat2024.github.io/civic-tracker/"
+
+
+def _rewrite_record_origin(path: Path, origin: str) -> None:
+    html = path.read_text(encoding="utf-8")
+    updated = html.replace(OLD_RECORD_PREFIX, origin.rstrip("/") + "/")
+    if updated != html:
+        path.write_text(updated, encoding="utf-8")
+
+
 def sync() -> None:
     config = CONFIG.read_text(encoding="utf-8")
     origin = _config_value(config, "siteOrigin")
@@ -109,6 +119,10 @@ def sync() -> None:
     sitemap_urls: list[str] = []
     for path in _pages():
         rel = path.relative_to(DOCS).as_posix()
+        if rel.startswith("r/"):
+            _rewrite_record_origin(path, origin)
+            sitemap_urls.append(_canonical(origin, rel))
+            continue
         if rel not in DESCRIPTIONS:
             raise SystemExit(f"missing SEO description for {rel}")
         html = path.read_text(encoding="utf-8")

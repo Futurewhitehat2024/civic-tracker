@@ -45,13 +45,16 @@ def test_pages_carry_canonical_description_and_open_graph() -> None:
         rel = path.relative_to(DOCS).as_posix()
         html = path.read_text(encoding="utf-8")
         url = _canonical(origin, rel)
-        assert html.count("<!-- seo:start -->") == 1, rel
         assert f'<link rel="canonical" href="{url}">' in html, rel
         assert 'name="description"' in html, rel
         assert f'property="og:url" content="{url}"' in html, rel
-        assert f'property="og:site_name" content="{brand}"' in html, rel
         assert 'property="og:title"' in html, rel
         assert 'property="og:description"' in html, rel
+        assert "futurewhitehat2024.github.io/civic-tracker" not in html, rel
+        if rel.startswith("r/"):
+            continue
+        assert html.count("<!-- seo:start -->") == 1, rel
+        assert f'property="og:site_name" content="{brand}"' in html, rel
         noindex = (not intel_on) and rel.startswith(INTEL_PREFIXES)
         if noindex:
             assert 'name="robots" content="noindex"' in html, rel
