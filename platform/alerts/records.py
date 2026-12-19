@@ -13,6 +13,10 @@ class TradeRecordRejected(ValueError):
     """A stock-trade filing was passed to the alert engine."""
 
 
+class DonorRecordRejected(ValueError):
+    """An individual donor record was passed to the alert engine."""
+
+
 @dataclass(frozen=True, slots=True)
 class GovernmentRecord:
     id: str
@@ -64,6 +68,23 @@ def _is_trade(item: dict[str, Any]) -> bool:
     return "transactionType" in item and "member" in item
 
 
+_DONOR_KEYS = {
+    "contributorName",
+    "contributor_name",
+    "donorName",
+    "donor_name",
+    "individualName",
+}
+_DONOR_KINDS = {"donor", "contributor", "fec_donor", "individual_donor"}
+
+
+def _is_individual_donor(item: dict[str, Any]) -> bool:
+    kind = item.get("kind")
+    if isinstance(kind, str) and kind.casefold() in _DONOR_KINDS:
+        return True
+    return any(key in item for key in _DONOR_KEYS)
+
+
 def _coordinates(item: dict[str, Any]) -> tuple[float | None, float | None]:
     lat = item.get("latitude")
     lon = item.get("longitude")
@@ -79,6 +100,8 @@ def _coordinates(item: dict[str, Any]) -> tuple[float | None, float | None]:
 def record_from_feed_item(item: dict[str, Any], *, as_of: str | None) -> GovernmentRecord:
     if _is_trade(item):
         raise TradeRecordRejected("Congressional stock-trade records are not alerted.")
+    if _is_individual_donor(item):
+        raise DonorRecordRejected("Individual donor records are not alerted.")
     latitude, longitude = _coordinates(item)
     return GovernmentRecord(
         id=_required(item, "id"),

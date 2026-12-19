@@ -1,0 +1,116 @@
+{
+  "source": "audit/ledger.json",
+  "probability_rule": "probability = first value saved (original published/saved figure, including original_probability and same-day values documented in the Forecaster report and the scorecard revisions log). Later edits are stored in probability_revisions and are not used for Brier or calibration. Prediction windows are America/New_York unless the item says otherwise (Intel Chief, Nov 25).",
+  "items": [
+    {
+      "audit_id": "A-022",
+      "source_ids": [
+        "F-2026-11-17-02",
+        "IC-brief-2026-11-17-P2"
+      ],
+      "claim": "H.R. 2347, in a form that includes the Capito substitute permitting package (S.Amdt. 6883 / Bipartisan American Affordability and Jobs Act of 2026), will become public law on or before January 3, 2027.",
+      "category": "policy",
+      "probability": 0.58,
+      "probability_by_source": {
+        "F-2026-11-17-02": 0.58,
+        "IC-brief-2026-11-17-P2": 0.58
+      },
+      "made_on": "2026-11-17",
+      "resolve_by": "2027-01-03",
+      "resolution_criteria": "Resolves YES if, by 11:59 p.m. America/New_York on 2027-01-03, a public law has been enacted whose text includes the Capito substitute to H.R. 2347 (or a House-Senate compromise that retains that substitute's core permitting package under the same or a successor vehicle derived from H.R. 2347 / S.Amdt. 6883). Resolves NO if no such law is enacted by that deadline, including if only the original Survivor Justice Tax Prevention Act text becomes law without the substitute permitting package, or if the bill dies at the end of the 119th Congress.",
+      "forecaster_self_grade": "open",
+      "forecaster_brier": null,
+      "my_verdict": "open",
+      "resolved_on": null,
+      "evidence_url": null,
+      "brier": null,
+      "flags": [],
+      "notes": "",
+      "expected_direction": "YES",
+      "auditor_confidence": 95,
+      "confidence_basis": "H.R. 2347 was presented to the President Dec 3 (Congress.gov actions via civic-tracker); signature or 10-day rule falls before Jan 3.",
+      "confidence_source_url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions",
+      "confidence_as_of": "2026-12-04T08:55-05:00"
+    },
+    {
+      "audit_id": "A-065",
+      "source_ids": [
+        "F-2026-11-24-46",
+        "brief:2026-11-24 (section 'PREDICTIONS')"
+      ],
+      "claim": "Jensen Huang testifies in a public Senate Banking Committee hearing on or before December 5, 2026.",
+      "category": "tech/AI",
+      "probability": 0.75,
+      "probability_by_source": {
+        "F-2026-11-24-46": 0.75
+      },
+      "made_on": "2026-11-24",
+      "resolve_by": "2026-12-05",
+      "resolution_criteria": "YES if Huang testifies in person in an open Senate Banking hearing by 11:59 p.m. ET Dec 5, 2026.",
+      "forecaster_self_grade": "YES",
+      "forecaster_brier": 0.0625,
+      "my_verdict": "YES",
+      "resolved_on": "2026-12-03",
+      "evidence_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "brier": 0.0625,
+      "flags": [],
+      "notes": "Hearing scheduled Dec 3; not yet held. | [2026-12-04] Resolved YES (auditor read before resolution: YES 97): Senate Banking held the Dec 3 10 a.m. full-committee hearing in OPEN SESSION (hybrid) with Huang as sole witness; written testimony posted (huang_testimony_12-3-26.pdf); Reuters/CNBC cover about 3.5 hours of public questioning.",
+      "expected_direction": "YES",
+      "auditor_confidence": 97,
+      "confidence_basis": "Senate Banking lists a full-committee hearing in OPEN SESSION at 10 a.m. ET Dec 3 (Hart 216) with Huang as the witness and his testimony posted; only the hearing itself remains.",
+      "confidence_source_url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "confidence_as_of": "2026-12-03T09:05-05:00"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "new_ids": [
+        "F-2026-12-04-89",
+        "F-2026-12-04-90",
+        "F-2026-12-04-91",
+        "F-2026-12-04-92",
+        "F-2026-12-04-93"
+      ],
+      "self_grade_changes": [
+        [
+          "F-2026-11-18-11",
+          "open",
+          "YES"
+        ],
+        [
+          "F-2026-11-24-46",
+          "open",
+          "YES"
+        ],
+        [
+          "F-2026-11-27-61",
+          "open",
+          "NO"
+        ]
+      ],
+      "resolved": [
+        [
+          "F-2026-11-24-46",
+          "YES",
+          0.0625
+        ],
+        [
+          "F-2026-11-18-11",
+          "YES",
+          0.0784
+        ],
+        [
+          "CTD-2026-11-17-09",
+          "YES",
+          0.36
+        ],
+        [
+          "F-2026-11-27-61",
+          "NO",
+          0.36
+        ]
+      ]
+    }
+  ]
+}
