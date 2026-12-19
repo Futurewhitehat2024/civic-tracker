@@ -593,6 +593,7 @@ def _nav(prefix: str, depth: int) -> str:
         ("Bills", f"{prefix}bills/index.html", False),
         ("Place", f"{prefix}place/index.html", False),
         ("Records", records_href, depth == 1),
+        ("Search", f"{prefix}search/index.html", False),
         ("Status", f"{prefix}status.html", False),
         ("About", f"{prefix}about.html", False),
     )

@@ -4,6 +4,7 @@
 
 - The home page shows a record-count grid, feed cards, and the newest federal actions, and record pages format timestamps and draw a vote bar when the source published the totals.
 - Public pages now show a description and a canonical address, and unpublished forecast pages stay out of search results.
+- Search finds a public bill, vote, executive order, or Federal Register document and opens its record page.
 - Federal Register records can carry tariff tags and a jurisdiction, and the pipeline writes versioned CSV and JSON packages under `docs/data/v1/`.
 - Collier and Lee County meeting collectors can be run on request. They stay out of the default scrape and off the public coverage map.
 - Collier and Lee address lookup shows the county and Census legislative districts for a street address.
