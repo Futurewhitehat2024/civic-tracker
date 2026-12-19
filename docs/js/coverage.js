@@ -26,7 +26,7 @@
 
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Source", "Last run", "Latest record", "Records", "Status", "Terms"].forEach(function (label) {
+    ["Source", "Last run", "Latest record", "Published records", "Status", "Terms"].forEach(function (label) {
       var column = document.createElement("th");
       column.scope = "col";
       column.textContent = label;
