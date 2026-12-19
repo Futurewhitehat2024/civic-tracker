@@ -11,18 +11,17 @@ from platform.alerts.events import ClassifiedEvent
 from platform.alerts.follows import Follow, FollowKind, bill_key
 from platform.alerts.records import GovernmentRecord
 
-_WORD = re.compile(r"(?<![a-z0-9]){phrase}(?![a-z0-9])")
+_CITE = re.compile(
+    r"(?i)\b((?:h|s)\.?\s*(?:j\.?\s*res|con\.?\s*res|res|r)?\.?)\s*(\d+)\b"
+)
 
 
 def phrase_in(phrase: str, text: str) -> bool:
     needle = phrase.casefold().strip()
     if len(needle) < 3:
         return False
-    hay = text.casefold()
-    if " " not in needle and len(needle) <= 5:
-        pattern = _WORD.pattern.format(phrase=re.escape(needle))
-        return re.search(pattern, hay) is not None
-    return needle in hay
+    pattern = r"(?<![a-z0-9])" + re.escape(needle) + r"(?![a-z0-9])"
+    return re.search(pattern, text.casefold()) is not None
 
 
 def _miles(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -34,12 +33,28 @@ def _miles(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 2 * radius * math.asin(math.sqrt(a))
 
 
+def _citations(title: str, *, special_rule: bool) -> list[str]:
+    source = title
+    if special_rule:
+        source = re.split(r"\s+[—–-]\s+", title, maxsplit=1)[0]
+    return [f"{prefix}{number}" for prefix, number in _CITE.findall(source)]
+
+
 def _bill_matches(target: str, record: GovernmentRecord) -> bool:
     key = bill_key(target)
     if not key or not re.search(r"\d", key):
         return False
     ident = bill_key(record.identifier or "")
-    return key == ident or key == bill_key(record.id)
+    if key == ident or key == bill_key(record.id):
+        return True
+    if "providing for consideration" in record.title.casefold():
+        if not re.search(r"\s+[—–-]\s+", record.title):
+            return False
+        return any(
+            bill_key(cite) == key
+            for cite in _citations(record.title, special_rule=True)
+        )
+    return any(bill_key(cite) == key for cite in _citations(record.title, special_rule=False))
 
 
 def follow_matches(
@@ -52,9 +67,14 @@ def follow_matches(
     if kind is FollowKind.BILL:
         return _bill_matches(follow.target_id, record)
     if kind is FollowKind.DEADLINE:
-        if record.id == follow.target_id or (record.identifier or "") == follow.target_id:
+        target = follow.target_id.strip()
+        if record.id == target or (record.identifier or "") == target:
             return True
-        return False
+        if _bill_matches(target, record):
+            return True
+        if record.date == target:
+            return True
+        return phrase_in(target, f"{record.title} {record.summary or ''}")
     if kind is FollowKind.TOPIC or kind is FollowKind.OFFICIAL or kind is FollowKind.COUNTY:
         return phrase_in(follow.target_id, text)
     if kind is FollowKind.AGENCY:

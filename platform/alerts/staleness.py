@@ -37,6 +37,7 @@ class StalenessEvent:
     errors: tuple[str, ...]
     previous_records: int | None
     previous_errors: tuple[str, ...]
+    previous_last_run: str | None
     last_run: str | None
     as_of: str | None
 
@@ -108,10 +109,15 @@ def is_stale(
 
 def staleness_what_changed(event: StalenessEvent) -> str:
     if event.kind is StalenessKind.RECOVERED:
-        previous = "; ".join(event.previous_errors) or "an earlier error"
+        if event.previous_errors:
+            reported = "; ".join(event.previous_errors)
+            earlier = f'reported "{reported}"'
+        else:
+            when = event.previous_last_run or "an unknown time"
+            earlier = f"last finished at {when}"
         return (
             f"{event.source_id} recovered. The previous run collected "
-            f"{event.previous_records} records and reported \"{previous}\". "
+            f"{event.previous_records} records and {earlier}. "
             f"This run collected {event.records} records and reported no errors."
         )
     if event.kind is StalenessKind.STALE:
@@ -141,10 +147,11 @@ def staleness_between(
     for status in after:
         stale = is_stale(status, as_of=as_of, max_age=max_age)
         prior = previous.get(status.source_id)
-        prior_stale = (
-            is_stale(prior, as_of=as_of, max_age=max_age) if prior is not None else False
-        )
-        if stale:
+        prior_stale = False
+        if prior is not None:
+            prior_as_of = _parse_time(prior.as_of) or _parse_time(prior.last_run) or as_of
+            prior_stale = is_stale(prior, as_of=prior_as_of, max_age=max_age)
+        if stale and not prior_stale:
             events.append(
                 StalenessEvent(
                     kind=StalenessKind.STALE,
@@ -154,12 +161,13 @@ def staleness_between(
                     errors=status.errors,
                     previous_records=prior.records if prior else None,
                     previous_errors=prior.errors if prior else (),
+                    previous_last_run=prior.last_run if prior else None,
                     last_run=status.last_run,
                     as_of=status.as_of,
                 )
             )
             continue
-        if prior is not None and prior_stale:
+        if prior is not None and prior_stale and not stale:
             events.append(
                 StalenessEvent(
                     kind=StalenessKind.RECOVERED,
@@ -169,6 +177,7 @@ def staleness_between(
                     errors=(),
                     previous_records=prior.records,
                     previous_errors=prior.errors,
+                    previous_last_run=prior.last_run,
                     last_run=status.last_run,
                     as_of=status.as_of,
                 )

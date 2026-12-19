@@ -118,7 +118,7 @@ def make_follow(
             follow_id=follow_id.strip(),
             subscriber_id=subscriber_id.strip(),
             kind=parsed,
-            target_id=target or "saved-location",
+            target_id="saved-location",
             label="Saved location",
             created_at=created_at,
             latitude=float(latitude) if latitude is not None else None,

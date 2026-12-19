@@ -105,9 +105,11 @@ def what_changed(change: RecordChange) -> str:
             raise ValueError("an update is missing the previous record")
         parts: list[str] = []
         if previous.summary != change.record.summary:
+            before = previous.summary or _without_summary(previous)
+            after = change.record.summary or _without_summary(change.record)
             parts.append(
                 "the official action changed from "
-                f'"{_quoted(previous.summary)}" to "{_quoted(change.record.summary)}"'
+                f'"{before}" to "{after}"'
             )
         if previous.title != change.record.title:
             parts.append(
