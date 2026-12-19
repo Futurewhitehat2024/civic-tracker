@@ -2,6 +2,7 @@
 
 ## 2026-12-19
 
+- Public pages use a wider editorial layout, and the home, rates, status, and vote lists draw charts from the published counts and vote totals.
 - Federal Register records can carry tariff tags and a jurisdiction, and the pipeline writes versioned CSV and JSON packages under `docs/data/v1/`.
 - Collier and Lee County meeting collectors can be run on request. They stay out of the default scrape and off the public coverage map.
 - Collier and Lee address lookup shows the county and Census legislative districts for a street address.

@@ -36,7 +36,7 @@ def test_tokens_match_the_brand_palette() -> None:
 
 def test_public_stylesheet_imports_the_layers() -> None:
     text = (CSS / "site.css").read_text(encoding="utf-8")
-    for layer in ("tokens.css", "base.css", "chrome.css", "components.css"):
+    for layer in ("tokens.css", "base.css", "chrome.css", "components.css", "visuals.css"):
         assert layer in text
 
 
