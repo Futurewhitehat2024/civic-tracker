@@ -181,6 +181,9 @@ def test_enabled_source_records_stay_published(tmp_path) -> None:
 
 def test_stamp_updates_only_finished_sources(tmp_path: Path) -> None:
     registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
+    for source in registry["sources"]:
+        if source["id"] == "federal-register":
+            source["lastUpdated"] = None
     path = tmp_path / "registry.json"
     path.write_text(json.dumps(registry), encoding="utf-8")
     stamp_last_updated(path, ["house-votes"], "2026-12-05T08:00:00-05:00")
