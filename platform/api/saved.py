@@ -10,7 +10,7 @@ from uuid import uuid4
 from platform.entitlements.local import LocalEntitlements
 from platform.errors import EntitlementError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 
 @dataclass(frozen=True)
@@ -25,8 +25,7 @@ class SavedQuery:
 
 class LocalSaved:
     def __init__(self, root: Path, entitlements: LocalEntitlements) -> None:
-        assert_outside_repo(root)
-        self._path = root / "saved.json"
+        self._path = resolved_store(root) / "saved.json"
         self._entitlements = entitlements
 
     def save_search(
@@ -119,12 +118,14 @@ class LocalSaved:
         self._save(store)
 
     def _load(self) -> dict[str, Any]:
+        assert_outside_repo(self._path)
         loaded = load_json(self._path, {"version": 1, "searches": [], "watches": []})
         loaded.setdefault("searches", [])
         loaded.setdefault("watches", [])
         return loaded
 
     def _save(self, store: dict[str, Any]) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
 

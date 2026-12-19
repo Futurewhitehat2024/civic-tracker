@@ -11,7 +11,7 @@ from platform.entitlements.catalog import DISCLAIMER
 from platform.entitlements.local import LocalEntitlements
 from platform.errors import ValidationError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 SubjectKind = Literal["official", "candidate", "institution", "aggregate"]
 RecordKind = Literal["record", "stated_plan"]
@@ -55,8 +55,7 @@ class SearchHit:
 
 class LocalArchive:
     def __init__(self, root: Path, entitlements: LocalEntitlements) -> None:
-        assert_outside_repo(root)
-        self._path = root / "archive.json"
+        self._path = resolved_store(root) / "archive.json"
         self._entitlements = entitlements
 
     def index(self, records: list[ArchiveRecord]) -> None:
@@ -123,11 +122,13 @@ class LocalArchive:
         return rows
 
     def _load(self) -> dict:
+        assert_outside_repo(self._path)
         loaded = load_json(self._path, {"version": 1, "records": {}})
         loaded.setdefault("records", {})
         return loaded
 
     def _save(self, store: dict) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
 

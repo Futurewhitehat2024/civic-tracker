@@ -13,7 +13,7 @@ from typing import Any
 from platform.entitlements.local import LocalEntitlements
 from platform.errors import EntitlementError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 
 @dataclass(frozen=True)
@@ -33,8 +33,7 @@ class RateDecision:
 
 class LocalApiKeys:
     def __init__(self, root: Path, entitlements: LocalEntitlements) -> None:
-        assert_outside_repo(root)
-        self._path = root / "api-keys.json"
+        self._path = resolved_store(root) / "api-keys.json"
         self._entitlements = entitlements
 
     def issue(self, account_id: str, *, label: str, tier: str, now: datetime) -> IssuedKey:
@@ -117,12 +116,14 @@ class LocalApiKeys:
         self._save(store)
 
     def _load(self) -> dict[str, Any]:
+        assert_outside_repo(self._path)
         loaded = load_json(self._path, {"version": 1, "keys": [], "windows": {}})
         loaded.setdefault("keys", [])
         loaded.setdefault("windows", {})
         return loaded
 
     def _save(self, store: dict[str, Any]) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
     def _aware(self, now: datetime) -> None:
