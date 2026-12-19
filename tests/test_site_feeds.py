@@ -78,6 +78,23 @@ def test_feeds_escape_titles_and_skip_trade_rows() -> None:
     for line in feeds["deadlines.ics"].split("\r\n"):
         assert len(line.encode("utf-8")) <= 75
     assert "DTSTART;VALUE=DATE:20270302" in feeds["deadlines.ics"]
+    past = collect_records(
+        _feed(
+            _item(
+                id="fr-past",
+                kind="federal_register",
+                title="Closed proposal",
+                date="2026-01-01",
+                source="Federal Register",
+                documentType="Proposed Rule",
+                summary="Comments must be received on or before January 2, 2026.",
+                url="https://www.federalregister.gov/documents/2026/01/01/fr-past/example",
+            )
+        ),
+        _feed(),
+        _policy(),
+    )
+    assert "fr-past" not in build_feeds(past, _policy())["deadlines.ics"]
     assert "trade-1" not in feeds["deadlines.ics"]
 
 

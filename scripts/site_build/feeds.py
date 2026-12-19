@@ -14,6 +14,7 @@ from scripts.site_build.records import Record, collect_records
 _POLICY_PATH = Path(__file__).with_name("source_policy.json")
 _LIMIT = 40
 _UTC = ZoneInfo("UTC")
+_EASTERN = ZoneInfo("America/New_York")
 
 
 def build_feeds(records: list[Record], policy: dict) -> dict[str, str]:
@@ -91,6 +92,8 @@ def _ics(records: list[Record], policy: dict, name: str) -> str:
     for record in records:
         due = parse_comment_deadline(record.summary)
         if due is None or record.kind != "federal_register":
+            continue
+        if due < datetime.now(_EASTERN).date():
             continue
         stamp = _ics_stamp(record.date)
         description = _blurb(record)
