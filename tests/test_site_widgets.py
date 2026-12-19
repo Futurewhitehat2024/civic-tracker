@@ -118,6 +118,8 @@ def test_widget_pages_credit_the_site_and_embed() -> None:
     assert "style=" not in embed
     assert 'class="embed-frame"' in embed
     assert 'src="votes.html"' in embed
+    assert "https://govwatcher.pages.dev/widgets/votes.html" in embed
+    assert "/civic-tracker/" not in embed
     assert 'src="rules.html"' in embed
     assert 'src="deadlines.html"' in embed
     votes = (ROOT / "docs" / "widgets" / "votes.html").read_text(encoding="utf-8")
