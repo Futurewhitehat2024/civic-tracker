@@ -12,7 +12,7 @@
       "H\\.?\\s*Res\\.?|S\\.?\\s*Res\\.?|H\\.?\\s*R\\.?|S\\.)\\s*(\\d{1,5})\\b",
     "gi"
   );
-  var SKIP = /^(A|SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|BUTTON|CODE|PRE)$/;
+  var SKIP = /^(A|SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|BUTTON|CODE|PRE|SELECT|OPTION)$/;
 
   function billKey(raw) {
     var compact = String(raw || "").toLowerCase().replace(/[^a-z0-9]/g, "");

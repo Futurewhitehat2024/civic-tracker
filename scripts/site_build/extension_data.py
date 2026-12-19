@@ -191,7 +191,7 @@ def _official(member: dict, policy: dict, as_of: str) -> dict | None:
         "state": str(term.get("state") or ""),
         "party": str(term.get("party") or "") or None,
         "url": safe_http_url(term.get("url")),
-        "memberUrl": f"https://www.congress.gov/member/{bioguide}",
+        "memberUrl": f"https://www.congress.gov/member/_/{bioguide}",
         "asOf": as_of,
         "href": absolute_url(policy, "r", "official", f"{bioguide}.html"),
     }

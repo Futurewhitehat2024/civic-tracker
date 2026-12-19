@@ -67,6 +67,8 @@ test("controls and links are not rewritten", function () {
   assert.equal(shouldSkip("SCRIPT"), true);
   assert.equal(shouldSkip("CODE"), true);
   assert.equal(shouldSkip("PRE"), true);
+  assert.equal(shouldSkip("SELECT"), true);
+  assert.equal(shouldSkip("OPTION"), true);
   assert.equal(shouldSkip("P"), false);
 });
 
