@@ -537,7 +537,12 @@ def _document(
     scripts: tuple[str, ...] = (),
 ) -> str:
     prefix = "../" * depth
-    script_srcs = (f"{prefix}js/config.js", f"{prefix}js/common.js", *scripts)
+    script_srcs = (
+        f"{prefix}js/config.js",
+        f"{prefix}js/common.js",
+        f"{prefix}js/pwa.js",
+        *scripts,
+    )
     script_tags = "\n  ".join(f'<script src="{_esc(src)}"></script>' for src in script_srcs)
     head_extra = f"\n  {extra_head}" if extra_head else ""
     nav = _nav(prefix, depth)
@@ -552,7 +557,8 @@ def _document(
   <link rel="canonical" href="{_esc(canonical)}">
   <link rel="stylesheet" href="{prefix}css/site.css">
   <link rel="stylesheet" href="{prefix}r/record.css">
-  <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">{head_extra}
+  <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="{prefix}manifest.webmanifest">{head_extra}
 </head>
 <body data-page-title="{_esc(page_title)}">
   <a class="skip-link" href="#content">Skip to main content</a>

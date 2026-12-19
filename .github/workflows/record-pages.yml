@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "civic-tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/r docs/search/index.json docs/widgets/feeds docs/widgets/data
+          git add docs/r docs/search/index.json docs/widgets/feeds docs/widgets/data docs/manifest.webmanifest docs/icons
           if git diff --cached --quiet; then
             echo "Record pages already match the feed"
           else
