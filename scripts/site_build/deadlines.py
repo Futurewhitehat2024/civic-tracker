@@ -30,7 +30,10 @@ _PATTERNS = (
     re.compile(rf"submit comments(?:\s+{_WHEN})?\s+{_DATE}", re.I),
     re.compile(rf"comment period(?:\s+is)?(?:\s+extended)?(?:\s+{_WHEN})\s+{_DATE}", re.I),
     re.compile(rf"comment period will now (?:close|end) on {_DATE}", re.I),
-    re.compile(rf"comment period.{{0,160}}will now end on {_DATE}", re.I),
+    re.compile(
+        rf"comment period(?:(?!\bstay\b).){{0,160}}will now end on {_DATE}",
+        re.I,
+    ),
     re.compile(rf"extending the comment period until {_DATE}", re.I),
     re.compile(rf"extending the comment period to {_DATE}", re.I),
     re.compile(rf"extending the comment period.{{0,80}}to {_DATE}", re.I),

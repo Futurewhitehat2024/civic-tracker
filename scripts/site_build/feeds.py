@@ -74,7 +74,7 @@ def _json_feed(records: list[Record], policy: dict, name: str) -> str:
                 "url": _record_url(policy, record),
                 "title": record.title,
                 "content_text": _blurb(record),
-                "date_published": record.date,
+                "date_published": f"{record.date}T00:00:00Z",
             }
             for record in records
         ],

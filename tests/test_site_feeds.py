@@ -69,6 +69,7 @@ def test_feeds_escape_titles_and_skip_trade_rows() -> None:
     assert "Example Site federal actions" in feeds["actions.xml"]
     payload = json.loads(feeds["actions.json"])
     assert payload["version"] == "https://jsonfeed.org/version/1.1"
+    assert payload["items"][0]["date_published"].endswith("T00:00:00Z")
     assert payload["title"] == "Example Site federal actions"
     urls = [item["url"] for item in payload["items"]]
     assert "https://govwatcher.pages.dev/r/federal_register/fr-due.html" in urls
@@ -112,6 +113,12 @@ def test_extended_comment_period_uses_the_later_date() -> None:
         "The extended comment period will now end on March 3, 2027."
     ).isoformat() == "2027-03-03"
     assert parse_comment_deadline("The stay will now end on March 3, 2027.") is None
+    assert (
+        parse_comment_deadline(
+            "The comment period has closed. The stay will now end on March 3, 2027."
+        )
+        is None
+    )
     assert parse_comment_deadline(
         "extending the comment period an additional 15 days, "
         "from January 4, 2027 to January 19, 2027."
