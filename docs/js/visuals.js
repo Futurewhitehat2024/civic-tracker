@@ -22,7 +22,7 @@
         notVoting: Number(house[4]),
       };
     }
-    var senate = summary.match(/\((\d+)\s*-\s*(\d+)/);
+    var senate = summary.match(/\((\d{1,3})\s*-\s*(\d{1,3})(?:,|\))/);
     if (senate) {
       return { yea: Number(senate[1]), nay: Number(senate[2]), present: 0, notVoting: 0, senate: true };
     }
@@ -123,7 +123,7 @@
       track.setAttribute("aria-hidden", "true");
       var fill = document.createElement("span");
       fill.className = "bar-fill";
-      fill.style.width = Math.max((row.value / max) * 100, 1) + "%";
+      fill.style.width = (row.value > 0 ? (row.value / max) * 100 : 0) + "%";
       track.appendChild(fill);
       var value = document.createElement("span");
       value.className = "bar-value mono";
@@ -192,7 +192,7 @@
       var li = document.createElement("li");
       var value = document.createElement("span");
       value.className = "kpi-value";
-      text(value, String(sourceCount(item)));
+      text(value, sourceCount(item).toLocaleString("en-US"));
       var label = document.createElement("span");
       label.className = "kpi-label";
       text(label, item.name || item.id || "Source");
@@ -253,6 +253,62 @@
     observer.observe(feed, { childList: true });
   }
 
+  function categoryLabel(item) {
+    if (item.kind === "bill") {
+      return "Bill";
+    }
+    if (item.kind === "vote") {
+      return "Vote";
+    }
+    if (item.kind === "executive_order") {
+      return "Executive Order";
+    }
+    if (item.kind === "federal_register") {
+      return item.documentType || "Federal Register";
+    }
+    return item.kind || "Record";
+  }
+
+  function renderLatest(feed) {
+    var list = document.querySelector("#latest-list");
+    if (!list) {
+      return;
+    }
+    var items = Array.isArray(feed.items) ? feed.items.slice() : [];
+    items.sort(function (a, b) {
+      return String(b.date || "").localeCompare(String(a.date || ""));
+    });
+    list.replaceChildren();
+    items.slice(0, 8).forEach(function (item) {
+      var row = document.createElement("li");
+      row.className = "wire-item";
+      var when = document.createElement("time");
+      when.dateTime = item.date || "";
+      text(when, item.date || "Date not listed");
+      var pill = document.createElement("span");
+      pill.className = "pill";
+      text(pill, categoryLabel(item));
+      var link = document.createElement("a");
+      link.href = "r/" + item.kind + "/" + item.id + ".html";
+      text(link, item.title || "Record");
+      var source = document.createElement("span");
+      source.className = "wire-source";
+      text(source, item.source || "");
+      row.appendChild(when);
+      row.appendChild(pill);
+      row.appendChild(link);
+      row.appendChild(source);
+      list.appendChild(row);
+    });
+  }
+
+  function load(path) {
+    if (!window.Civic || typeof Civic.loadFeed !== "function") {
+      return null;
+    }
+    return Civic.loadFeed(path);
+  }
+
   window.GWVisuals = { parseVote: parseVote };
 
   var page = document.body && document.body.getAttribute("data-page-title");
@@ -260,17 +316,28 @@
     watchVotes();
   }
   if (page === "Home") {
-    Civic.loadFeed("data/status.json").then(renderStrip).catch(function () {});
+    var statusFeed = load("data/status.json");
+    if (statusFeed) {
+      statusFeed.then(renderStrip).catch(function () {});
+    }
+    var federalFeed = load("data/federal.json");
+    if (federalFeed) {
+      federalFeed.then(renderLatest).catch(function () {});
+    }
   }
   if (page === "Status") {
-    Civic.loadFeed("data/status.json").then(renderFreshness).catch(function () {});
+    var freshness = load("data/status.json");
+    if (freshness) {
+      freshness.then(renderFreshness).catch(function () {});
+    }
   }
   if (page === "Interest rates") {
     var flags = window.GW_FLAGS || {};
     if (flags["money.rates"] === true) {
-      Civic.loadFeed(document.body.getAttribute("data-feed") || feedUrl("../data/rates.json"))
-        .then(renderRates)
-        .catch(function () {});
+      var rates = load(document.body.getAttribute("data-feed") || feedUrl("../data/rates.json"));
+      if (rates) {
+        rates.then(renderRates).catch(function () {});
+      }
     }
   }
 })();

@@ -27,3 +27,6 @@ if (!senate || senate.yea !== 51 || senate.nay !== 46) {
 if (parseVote("No vote totals in this sentence.") !== null) {
   throw new Error("a summary without totals should not draw a bar");
 }
+if (parseVote("Hearing notice (2024-01)") !== null) {
+  throw new Error("a date in parentheses should not draw a vote bar");
+}

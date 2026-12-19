@@ -26,15 +26,47 @@
     <noscript><p class="empty">JavaScript is required to fill in the site name.</p></noscript>
     <h1>Federal government actions</h1>
     <p class="lead"><span data-site-name></span> is a nonpartisan reader for official federal records: bills, votes, executive orders, and Federal Register items. It links to official sources. It does not rate, endorse, or oppose any party, member, or policy.</p>
-    <h2>Feeds</h2>
-    <ul class="link-list">
-      <li><a href="federal.html">Federal government actions</a> — bills, votes, executive orders, and Federal Register items.</li>
-      <li><a href="money/index.html">Federal spending</a> — Treasury receipts, outlays, deficit, and debt, with a check that the published totals match their components.</li>
-      <li><a href="bills/index.html">Bills</a> — federal and Florida bills with a plain-language summary, status, sponsors, votes, and a link to the official record.</li>
-      <li><a href="place/index.html">Collier and Lee addresses</a> — county and legislative districts from Census geography.</li>
-      <li><a href="r/index.html">Record pages</a> — one page per bill, vote, executive order, and Federal Register document, with the source and the time it was recorded.</li>
-      <li><a href="status.html">Scraper status</a> — last run, records collected, and errors.</li>
-    </ul>
+    <section class="wire" id="latest-actions" aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest federal actions</h2>
+      <p class="note">Newest records in the federal actions feed. Each headline opens the record page.</p>
+      <noscript><p class="note"><a href="federal.html">Federal government actions</a> lists the same feed.</p></noscript>
+      <ol class="wire-list" id="latest-list"></ol>
+    </section>
+    <section aria-labelledby="feeds-heading">
+      <h2 id="feeds-heading">Feeds</h2>
+      <div class="feed-grid">
+        <a class="feed-card" href="federal.html">
+          <span class="kicker">Federal</span>
+          <span class="feed-title">Federal government actions</span>
+          <span class="feed-summary">Bills, votes, executive orders, and Federal Register items from official sources.</span>
+        </a>
+        <a class="feed-card" href="money/index.html">
+          <span class="kicker">Money</span>
+          <span class="feed-title">Federal spending and rates</span>
+          <span class="feed-summary">Treasury receipts, outlays, deficit, debt, and published interest rates.</span>
+        </a>
+        <a class="feed-card" href="bills/index.html">
+          <span class="kicker">Legislation</span>
+          <span class="feed-title">Bills</span>
+          <span class="feed-summary">Federal and Florida bills with status, sponsors, votes, and the official record.</span>
+        </a>
+        <a class="feed-card" href="place/index.html">
+          <span class="kicker">Place</span>
+          <span class="feed-title">Collier and Lee addresses</span>
+          <span class="feed-summary">County and legislative districts for a street address, from Census geography.</span>
+        </a>
+        <a class="feed-card" href="r/index.html">
+          <span class="kicker">Records</span>
+          <span class="feed-title">Record pages</span>
+          <span class="feed-summary">One page per bill, vote, executive order, and Federal Register document.</span>
+        </a>
+        <a class="feed-card" href="status.html">
+          <span class="kicker">Status</span>
+          <span class="feed-title">Scraper status</span>
+          <span class="feed-summary">Last run, records collected, and errors reported by each collector.</span>
+        </a>
+      </div>
+    </section>
     <p class="note">Records are loaded from official sources. See <a href="about.html">About</a> for what is collected and what is only linked.</p>
   </main>
   <footer class="site-footer wrap">
