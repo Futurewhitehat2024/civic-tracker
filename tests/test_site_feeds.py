@@ -70,7 +70,9 @@ def test_feeds_escape_titles_and_skip_trade_rows() -> None:
     payload = json.loads(feeds["actions.json"])
     assert payload["version"] == "https://jsonfeed.org/version/1.1"
     assert payload["title"] == "Example Site federal actions"
-    assert payload["items"][0]["url"] == "https://govwatcher.pages.dev/r/federal_register/fr-due.html"
+    urls = [item["url"] for item in payload["items"]]
+    assert "https://govwatcher.pages.dev/r/federal_register/fr-due.html" in urls
+    assert any("/r/bill/" in url for url in urls)
     assert "/civic-tracker/" not in payload["items"][0]["url"]
     assert "BEGIN:VEVENT" in feeds["deadlines.ics"]
     for line in feeds["deadlines.ics"].split("\r\n"):
@@ -92,6 +94,7 @@ def test_extended_comment_period_uses_the_later_date() -> None:
     assert parse_comment_deadline(
         "The extended comment period will now end on March 3, 2027."
     ).isoformat() == "2027-03-03"
+    assert parse_comment_deadline("The stay will now end on March 3, 2027.") is None
     assert parse_comment_deadline(
         "extending the comment period an additional 15 days, "
         "from January 4, 2027 to January 19, 2027."

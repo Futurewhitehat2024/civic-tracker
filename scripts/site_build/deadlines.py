@@ -30,11 +30,12 @@ _PATTERNS = (
     re.compile(rf"submit comments(?:\s+{_WHEN})?\s+{_DATE}", re.I),
     re.compile(rf"comment period(?:\s+is)?(?:\s+extended)?(?:\s+{_WHEN})\s+{_DATE}", re.I),
     re.compile(rf"comment period will now (?:close|end) on {_DATE}", re.I),
-    re.compile(rf"will now end on {_DATE}", re.I),
+    re.compile(rf"comment period.{{0,160}}will now end on {_DATE}", re.I),
     re.compile(rf"extending the comment period until {_DATE}", re.I),
     re.compile(rf"extending the comment period to {_DATE}", re.I),
+    re.compile(rf"extending the comment period.{{0,80}}to {_DATE}", re.I),
     re.compile(rf"comment period to close on {_DATE}", re.I),
-    re.compile(rf"from {_DATE}\s+to {_DATE}", re.I),
+    re.compile(rf"comment period from {_DATE},?\s+to {_DATE}", re.I),
 )
 
 
@@ -43,8 +44,7 @@ def parse_comment_deadline(summary: str | None) -> date | None:
     if not summary:
         return None
     found: list[date] = []
-    patterns = _PATTERNS if "comment" in summary.lower() else _PATTERNS[:-1]
-    for pattern in patterns:
+    for pattern in _PATTERNS:
         for match in pattern.finditer(summary):
             groups = match.groups()
             # A range captures both dates. Keep the later one.

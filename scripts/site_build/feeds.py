@@ -17,7 +17,7 @@ _UTC = ZoneInfo("UTC")
 
 
 def build_feeds(records: list[Record], policy: dict) -> dict[str, str]:
-    newest = sorted(records, key=lambda record: (record.date, record.id), reverse=True)[:_LIMIT]
+    newest = _newest_mix(records)
     name = str(policy.get("site_name") or "Site")
     return {
         "actions.xml": _rss(newest, policy, name),
@@ -108,6 +108,17 @@ def _ics(records: list[Record], policy: dict, name: str) -> str:
         )
     lines.append("END:VCALENDAR")
     return "\r\n".join(_fold(line) for line in lines) + "\r\n"
+
+
+def _newest_mix(records: list[Record]) -> list[Record]:
+    """Keep each record kind in the feed, then sort the chosen rows newest first."""
+    chosen: list[Record] = []
+    for kind in ("bill", "vote", "executive_order", "federal_register"):
+        rows = [record for record in records if record.kind == kind]
+        rows.sort(key=lambda record: (record.date, record.id), reverse=True)
+        chosen.extend(rows[:10])
+    chosen.sort(key=lambda record: (record.date, record.id), reverse=True)
+    return chosen[:_LIMIT]
 
 
 def _record_url(policy: dict, record: Record) -> str:
