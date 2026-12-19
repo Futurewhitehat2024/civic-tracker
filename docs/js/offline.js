@@ -3,7 +3,7 @@
   if (!slot || !window.caches) {
     return;
   }
-  caches.open("records-shell-v1").then(function (cache) {
+  caches.open("records-shell-v2").then(function (cache) {
     return cache.match("last-viewed.json");
   }).then(function (response) {
     if (!response) {

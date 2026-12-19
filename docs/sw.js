@@ -3,6 +3,7 @@ var SHELL = [
   "./",
   "index.html",
   "offline.html",
+  "offline",
   "css/site.css",
   "css/tokens.css",
   "css/base.css",
@@ -25,8 +26,8 @@ var SHELL = [
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(CACHE).then(function (cache) {
-      return cache.addAll(SHELL.map(function (path) {
-        return new URL(path, self.registration.scope).href;
+      return Promise.all(SHELL.map(function (path) {
+        return precache(cache, path);
       }));
     })
   );
@@ -70,10 +71,33 @@ function route(event) {
         return cached;
       }
       if (request.mode === "navigate") {
-        return Response.redirect(new URL("offline.html", self.registration.scope).href, 302);
+        var scope = self.registration.scope;
+        return caches.match(new URL("offline", scope).href).then(function (cached) {
+          if (cached) {
+            return cached;
+          }
+          return caches.match(new URL("offline.html", scope).href);
+        });
       }
       return new Response("", { status: 504, statusText: "Offline" });
     });
+  });
+}
+
+function precache(cache, path) {
+  var url = new URL(path, self.registration.scope).href;
+  return fetch(url).then(function (response) {
+    if (!response.ok) {
+      return undefined;
+    }
+    return response.arrayBuffer().then(function (body) {
+      return cache.put(
+        url,
+        new Response(body, { status: 200, headers: response.headers })
+      );
+    });
+  }).catch(function () {
+    return undefined;
   });
 }
 
@@ -84,7 +108,7 @@ function isShell(url) {
 }
 
 function isRecord(url) {
-  return /\/r\/(?:bill|vote|executive_order|federal_register|official)\/[^/]+\.html(?:$|\?)/.test(url);
+  return /\/r\/(?:bill|vote|executive_order|federal_register|official)\/[^/?#]+(?:\.html)?(?:$|\?)/.test(url);
 }
 
 function remember(cache, url, response) {

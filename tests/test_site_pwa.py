@@ -30,7 +30,10 @@ def test_offline_shell_has_no_teaser_copy() -> None:
     assert "offline.html" in sw
     assert "last-viewed" in sw
     assert "js/offline.js" in sw
-    assert "Response.redirect" in sw
+    assert "offline.html" in sw
+    assert "records-shell-v2" in sw
+    offline_js = (ROOT / "docs" / "js" / "offline.js").read_text(encoding="utf-8")
+    assert "records-shell-v2" in offline_js
     assert "last-viewed" in offline
     for phrase in BANNED:
         assert phrase not in offline
