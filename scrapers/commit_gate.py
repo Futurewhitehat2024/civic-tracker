@@ -27,7 +27,6 @@ REGISTRY_PATH = "scrapers/registry.json"
 # Rewritten every run with a new clock even when the records are unchanged.
 CLOCK_PATHS = frozenset(
     {
-        "docs/data/coverage.json",
         "docs/data/deadlines.json",
         "docs/data/hooks/deadlines.json",
     }
@@ -49,6 +48,10 @@ def should_commit(changes: list[tuple[str, object, object]]) -> bool:
             continue
         if normalized == REGISTRY_PATH:
             if _registry_core(before) != _registry_core(after):
+                return True
+            continue
+        if normalized == "docs/data/coverage.json":
+            if _coverage_core(before) != _coverage_core(after):
                 return True
             continue
         if normalized in CLOCK_PATHS or normalized.startswith(CLOCK_PREFIXES):
@@ -81,6 +84,25 @@ def _records(payload: object) -> object:
     if isinstance(payload, dict) and isinstance(payload.get("items"), list):
         return payload["items"]
     return payload
+
+
+def _coverage_core(payload: object) -> object:
+    """Coverage content without the rewrite clock or per-run timestamps."""
+    if not isinstance(payload, dict):
+        return payload
+    sources = []
+    for source in payload.get("sources") or []:
+        if isinstance(source, dict):
+            sources.append(
+                {
+                    key: value
+                    for key, value in source.items()
+                    if key not in {"lastRun", "lastUpdated"}
+                }
+            )
+        else:
+            sources.append(source)
+    return {"sources": sources}
 
 
 def _without_clock(payload: object) -> object:

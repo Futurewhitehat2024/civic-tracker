@@ -44,8 +44,10 @@
         freshness.textContent = item.alarm;
       } else if (item.stale) {
         freshness.textContent = "Stale.";
-      } else {
+      } else if (item.stale === false) {
         freshness.textContent = "Current.";
+      } else {
+        freshness.textContent = "Not checked.";
       }
       var errors = document.createElement("td");
       var messages = Array.isArray(item.errors) ? item.errors.filter(Boolean) : [];

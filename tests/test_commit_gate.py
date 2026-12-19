@@ -91,7 +91,15 @@ def test_derived_clock_alone_is_not_a_commit() -> None:
     }
     coverage_clock = {
         "updated": "b",
-        "sources": [{"id": "federal-register", "stale": False, "recordCount": 4}],
+        "sources": [
+            {
+                "id": "federal-register",
+                "stale": False,
+                "recordCount": 4,
+                "lastRun": "b",
+                "lastUpdated": "b",
+            }
+        ],
     }
     coverage_stale = {
         "updated": "b",
