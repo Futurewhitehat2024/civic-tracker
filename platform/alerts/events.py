@@ -83,6 +83,10 @@ def classify(record: GovernmentRecord) -> ClassifiedEvent:
         return ClassifiedEvent(EventClass.EXECUTIVE_ORDER, FactStatus.DONE, 90, False)
     if title_key.startswith("on ordering the previous question") or "motion to table" in title_key:
         return ClassifiedEvent(EventClass.PROCEDURAL_VOTE, FactStatus.PROCEDURAL, 10, True)
+    if "providing for consideration" in title_key:
+        return ClassifiedEvent(EventClass.PROCEDURAL_VOTE, FactStatus.PROCEDURAL, 10, True)
+    if "cloture" in blob and ("not invoked" in blob or summary_key.startswith("failed")):
+        return ClassifiedEvent(EventClass.VOTE_REJECTED, FactStatus.DONE, 35, False)
     if "cloture" in blob:
         return ClassifiedEvent(EventClass.CLOTURE, FactStatus.PROCEDURAL, 40, False)
     if title_key.startswith("confirmation") or "nomination confirmed" in blob:
@@ -92,6 +96,7 @@ def classify(record: GovernmentRecord) -> ClassifiedEvent:
         or title_key.startswith("on motion to suspend the rules and pass")
         or title_key.startswith("on agreeing to the resolution")
         or summary_key.startswith("passed")
+        or "bill passed" in summary_key
         or "joint resolution passed" in blob
         or "\npassed " in f"\n{summary_key}"
         or " and passed " in summary_key
