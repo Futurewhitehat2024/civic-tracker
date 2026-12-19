@@ -67,6 +67,21 @@ def _quoted_record(path: Path) -> bool:
     return path.suffix == ".html" and "r" in path.relative_to(DOCS).parts[:1]
 
 
+def _quoted_data(path: Path) -> bool:
+    """Shard, feed, and deadline files quote official records."""
+    rel = path.relative_to(DOCS).as_posix()
+    return rel.startswith(
+        (
+            "data/feeds/",
+            "data/shards/",
+            "data/revisions/",
+            "data/hooks/",
+            "data/v1/",
+            "data/deadlines.json",
+        )
+    )
+
+
 def _site_files() -> list[Path]:
     files = (
         sorted(DOCS.rglob("*.html"))
@@ -129,7 +144,7 @@ def test_no_congressional_trade_features() -> None:
 def test_no_industry_wording_in_site_copy() -> None:
     hits = []
     for path in _site_files():
-        if _quoted_record(path):
+        if _quoted_record(path) or _quoted_data(path):
             continue
         text = path.read_text(encoding="utf-8")
         if path.suffix == ".html":

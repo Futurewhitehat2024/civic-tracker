@@ -3,6 +3,7 @@
 ## 2026-12-19
 
 - RSS, JSON Feed, and a comment-deadline calendar list the newest public federal records and link to each record page.
+- Votes, rules, and open comment deadlines can be embedded, and each widget credits this site.
 - The home page shows a record-count grid, feed cards, and the newest federal actions, and record pages format timestamps and draw a vote bar when the source published the totals.
 - Public pages now show a description and a canonical address, and unpublished forecast pages stay out of search results.
 - Search finds a public bill, vote, executive order, or Federal Register document and opens its record page.
