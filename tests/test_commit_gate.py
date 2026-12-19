@@ -113,19 +113,20 @@ def test_package_clock_alone_is_not_a_commit() -> None:
     before = {
         "updated": "a",
         "schemaVersion": "1.1.0",
-        "datasets": [{"id": "federal", "count": 1}],
+        "datasets": [{"id": "federal", "count": 1, "lastUpdated": "a"}],
     }
     after = {
         "updated": "b",
         "schemaVersion": "1.1.0",
-        "datasets": [{"id": "federal", "count": 1}],
+        "datasets": [{"id": "federal", "count": 1, "lastUpdated": "b"}],
     }
     changed = {
         "updated": "b",
         "schemaVersion": "1.1.0",
-        "datasets": [{"id": "federal", "count": 2}],
+        "datasets": [{"id": "federal", "count": 2, "lastUpdated": "b"}],
     }
     assert should_commit([("docs/data/manifest.json", before, after)]) is False
+    assert should_commit([("docs/data/v1/manifest.json", before, after)]) is False
     assert should_commit([("docs/data/v1/federal.json", before, after)]) is False
     assert should_commit([("docs/data/manifest.json", before, changed)]) is True
 
