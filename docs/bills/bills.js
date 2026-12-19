@@ -19,14 +19,14 @@
     return node;
   }
 
-  function sourceLink(url) {
+  function sourceLink(url, label) {
     var href = window.Civic.safeUrl(url);
     if (!href) {
       return el("span", null, "Source link missing");
     }
     var anchor = document.createElement("a");
     anchor.href = href;
-    anchor.textContent = "Source";
+    anchor.textContent = label || "Source";
     return anchor;
   }
 
@@ -83,6 +83,9 @@
     if (bill.impact_tags && bill.impact_tags.length) {
       article.appendChild(tagList(bill.impact_tags));
     }
+    var source = el("p");
+    source.appendChild(sourceLink(bill.title.source_url, "Official record"));
+    article.appendChild(source);
     return article;
   }
 

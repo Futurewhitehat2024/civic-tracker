@@ -139,7 +139,9 @@ def test_committed_bills_match_the_published_feed():
             assert source["url"].startswith("https://")
     by_id = {item["id"]: item for item in feed["items"]}
     assert "fl-2026-sb52" in by_id
-    assert by_id["us-119-hr997"]["impact_tags"] == []
+    assert by_id["us-119-hr997"]["impact_tags"] == ["taxes"]
+    assert by_id["us-119-hr997"]["sponsors"][0]["name"] == "Rep. Randy Feenstra (R-IA-4)"
+    assert by_id["us-119-hr997"]["votes"][0]["result"] == "Passed, as amended, 385-0. Roll no. 85."
     assert by_id["us-119-hr8552"]["fiscal"] is None
     assert [vote["result"] for vote in by_id["us-119-hr8552"]["votes"]] == [
         "Passed House by voice vote.",
