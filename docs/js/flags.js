@@ -7,5 +7,13 @@ window.GW_FLAGS = {
   "alerts.push": false,
   "alerts.forecasts": false,
   "alerts.ledger": false,
-  "alerts.preference_center": false
+  "alerts.preference_center": false,
+  "accounts": false,
+  "archiveSearch": false,
+  "savedSearches": false,
+  "watchlists": false,
+  "apiKeys": false,
+  "bulkExport": false,
+  "billing": false,
+  "privacySelfServe": false
 };

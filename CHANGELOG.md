@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19
+
+- Account signup stays off. The local account mock accepts only people 18 or older, and the site config names the hosted project.
+
 ## 2026-12-05
 
 - The header name is GovWatcher, read from one site setting, and a federal spending page shows Treasury receipts, outlays, deficit, and debt, flagging when those components do not add up to the published totals.
