@@ -99,8 +99,36 @@ a:hover {
   text-decoration: none;
 }
 
-.skip:focus {
+.skip:focus,
+.skip-link:focus {
   top: 0.55rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: -4rem;
+  z-index: 80;
+  background: var(--card);
+  color: var(--ink);
+  padding: 0.55rem 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.draft-banner {
+  background: var(--card);
+  border: 2px solid var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 0.6rem 0.75rem;
+}
+
+nav[data-legal-nav] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  margin-top: 1.5rem;
 }
 
 .sr-only {
