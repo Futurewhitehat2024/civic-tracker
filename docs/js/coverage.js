@@ -85,8 +85,14 @@
     table.appendChild(body);
     var scroller = document.createElement("div");
     scroller.className = "table-scroll";
+    scroller.tabIndex = 0;
+    scroller.setAttribute("role", "region");
+    scroller.setAttribute("aria-label", "Official sources and freshness");
     scroller.appendChild(table);
-    list.replaceChildren(scroller);
+    var hint = document.createElement("p");
+    hint.className = "note";
+    hint.textContent = "Scroll sideways to see status and terms.";
+    list.replaceChildren(hint, scroller);
   }
 
   Civic.loadFeed("data/coverage.json")
