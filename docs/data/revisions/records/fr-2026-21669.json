@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-21669",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "ec2cca1301c4f4b89d93f7f40e10eede9b5ba6f0ea144d9aa05691d4ac18be8b",
+      "previousHash": "8e62aaf2439f7a033806b3ec19c236a3c23f0780319276ca6972c7250e8e72cd",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2016-D-2343-3655"
+        }
+      }
+    }
+  ]
+}

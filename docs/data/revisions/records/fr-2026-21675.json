@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-21675",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "806a69440f64270247ae6f7ab01f859ea941d161bb20f31cc70c8324b988eb16",
+      "previousHash": "1142374a331b9d808f29c0e039bc93c60af873e40714d1c064c4ca80d41f5300",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-11-23"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/TREAS-DO-2026-0529-0001"
+        }
+      }
+    }
+  ]
+}

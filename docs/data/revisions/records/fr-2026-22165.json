@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-22165",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "45eafdb14e3363813cf3c6c3deb1e39dd3a59eb667f7834394f06d6bbb7c067d",
+      "previousHash": "bf219efac1d5a00a2fa743f2e4d4e59db0cd6975a50fb279d9bc5aee7e87d902",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-30"
+        }
+      }
+    }
+  ]
+}

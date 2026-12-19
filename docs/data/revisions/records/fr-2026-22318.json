@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22318",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "da6af993d2ffdb4eabab89420b5f6db44db812aff46bbdf27b885ff88997a89a",
+      "previousHash": "8b0c32359d5dead366d4a2b1b5e02115f61e723db559a74883ccd12af3c63ad2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Aviation Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-aviation-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-07"
+        }
+      }
+    }
+  ]
+}

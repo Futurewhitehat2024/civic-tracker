@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/6068"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "0d0d8af0fc066906f6ad56a20d8f8cfd2e486eb49d6640a5fb2c83c186ed616a",
+      "previousHash": "0fb63e553f43ff445a4ffdca6c53b08d130dfcebea52f7435da240b2777de254",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

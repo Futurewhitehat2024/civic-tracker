@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/6078"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "d69ac71dbeefceacd3e1466c3908a5498be636799d0c3ce76dc0346d37ee58cd",
+      "previousHash": "473b11d6e6bef377e6ac59f595a8a5fa854b57d5194d16e45a0ef292ecdc254a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

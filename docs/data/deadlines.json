@@ -1,15 +1,36 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "deadlines",
-  "updated": "2026-12-19T10:50:02-05:00",
+  "updated": "2026-12-19T12:49:59-05:00",
   "source": {
     "id": "federal-register",
     "name": "Federal Register",
     "attribution": "Federal Register, National Archives and Records Administration",
     "termsUrl": "https://www.federalregister.gov/reader-aids/policy/legal-status",
-    "asOf": "2026-12-19T10:50:02-05:00"
+    "asOf": "2026-12-19T12:49:59-05:00"
   },
   "items": [
+    {
+      "id": "fr-2026-21146-comment-due",
+      "recordId": "fr-2026-21146",
+      "kind": "comment_due",
+      "date": "2028-11-25",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Implementation of Electronic Submission of Mariner Course Completion Data",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21146/implementation-of-electronic-submission-of-mariner-course-completion-data",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCG-2026-0376-0001"
+    },
     {
       "id": "fr-2026-24834-effective",
       "recordId": "fr-2026-24834",
@@ -28,6 +49,24 @@
       "agencyTags": [
         "health-and-human-services-department",
         "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22174-effective",
+      "recordId": "fr-2026-22174",
+      "kind": "effective",
+      "date": "2027-07-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Accreditation, Innovation, and Modernization: The Secretary's Recognition of Accrediting Agencies; Institutional Eligibility Under the Higher Education Act of 1965, as Amended; Student Assistance General Provisions",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22174/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Education Department"
+      ],
+      "agencyTags": [
+        "education-department"
       ]
     },
     {
@@ -128,6 +167,27 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/TTB-2026-0007-0001"
     },
     {
+      "id": "fr-2026-22273-comment-due",
+      "recordId": "fr-2026-22273",
+      "kind": "comment_due",
+      "date": "2027-03-02",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Infant Formula Nutrient Requirements",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22273/infant-formula-nutrient-requirements",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FDA-2026-N-10832-0001"
+    },
+    {
       "id": "fr-2026-24349-comment-due",
       "recordId": "fr-2026-24349",
       "kind": "comment_due",
@@ -203,6 +263,126 @@
       "agencyTags": [
         "homeland-security-department",
         "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21563-effective",
+      "recordId": "fr-2026-21563",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; DeKalb, IL",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21563/establishment-of-class-e-airspace-dekalb-il",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21564-effective",
+      "recordId": "fr-2026-21564",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Revocation of Class E Airspace; Santa Elena, TX",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21564/revocation-of-class-e-airspace-santa-elena-tx",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21565-effective",
+      "recordId": "fr-2026-21565",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; Havana, IL",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21565/establishment-of-class-e-airspace-havana-il",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21817-effective",
+      "recordId": "fr-2026-21817",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; Canton, IL",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21817/establishment-of-class-e-airspace-canton-il",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21991-effective",
+      "recordId": "fr-2026-21991",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; DeKalb, IL; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21991/establishment-of-class-e-airspace-dekalb-il-correction",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22197-effective",
+      "recordId": "fr-2026-22197",
+      "kind": "effective",
+      "date": "2027-02-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Amendment of Class D and Establishment of Class E Airspace; Chandler and Phoenix, AZ",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22197/amendment-of-class-d-and-establishment-of-class-e-airspace-chandler-and-phoenix-az",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
       ]
     },
     {
@@ -1358,6 +1538,25 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FDA-2026-N-3565-0001"
     },
     {
+      "id": "fr-2026-21058-effective",
+      "recordId": "fr-2026-21058",
+      "kind": "effective",
+      "date": "2027-02-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Cause of Airline Delay and Cancellation Categories Under Section 511(b) of the FAA Reauthorization Act of 2024; Delay of Effective Date",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21058/cause-of-airline-delay-and-cancellation-categories-under-section-511b-of-the-faa-reauthorization-act",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Office of the Secretary"
+      ],
+      "agencyTags": [
+        "transportation-department"
+      ]
+    },
+    {
       "id": "fr-2026-23343-effective",
       "recordId": "fr-2026-23343",
       "kind": "effective",
@@ -2168,6 +2367,27 @@
       ]
     },
     {
+      "id": "fr-2026-21669-comment-due",
+      "recordId": "fr-2026-21669",
+      "kind": "comment_due",
+      "date": "2027-01-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FDA-2016-D-2343-3655"
+    },
+    {
       "id": "fr-2026-24753-comment-due",
       "recordId": "fr-2026-24753",
       "kind": "comment_due",
@@ -2187,6 +2407,24 @@
         "federal-aviation-administration"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-15293-0001"
+    },
+    {
+      "id": "fr-2026-21319-effective",
+      "recordId": "fr-2026-21319",
+      "kind": "effective",
+      "date": "2027-01-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Elimination of Time-in-Grade",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21319/elimination-of-time-in-grade",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "agencyTags": [
+        "personnel-management-office"
+      ]
     },
     {
       "id": "fr-2026-23351-comment-due",
@@ -3166,6 +3404,26 @@
       "agencyTags": [
         "treasury-department",
         "fiscal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21706-effective",
+      "recordId": "fr-2026-21706",
+      "kind": "effective",
+      "date": "2027-01-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21706/implementing-the-guiding-and-establishing-national-innovation-for-us-stablecoins-act-for-the",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department",
+        "Comptroller of the Currency"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "comptroller-of-the-currency"
       ]
     },
     {
@@ -5053,6 +5311,26 @@
       ]
     },
     {
+      "id": "fr-2026-22306-effective",
+      "recordId": "fr-2026-22306",
+      "kind": "effective",
+      "date": "2027-01-04",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22306/improving-transparency-into-pharmacy-benefit-manager-fee-disclosure",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Labor Department",
+        "Employee Benefits Security Administration"
+      ],
+      "agencyTags": [
+        "labor-department",
+        "employee-benefits-security-administration"
+      ]
+    },
+    {
       "id": "fr-2026-22380-effective",
       "recordId": "fr-2026-22380",
       "kind": "effective",
@@ -5784,6 +6062,26 @@
       ]
     },
     {
+      "id": "fr-2026-22194-effective",
+      "recordId": "fr-2026-22194",
+      "kind": "effective",
+      "date": "2027-01-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medicare Program; CY 2027 Changes to the End-Stage Renal Disease (ESRD) Prospective Payment System, Acute Kidney Injury (AKI) Dialysis Payment, and ESRD Quality Incentive Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22194/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "centers-for-medicare-medicaid-services"
+      ]
+    },
+    {
       "id": "fr-2026-22739-effective",
       "recordId": "fr-2026-22739",
       "kind": "effective",
@@ -6432,6 +6730,24 @@
       ]
     },
     {
+      "id": "fr-2026-22213-effective",
+      "recordId": "fr-2026-22213",
+      "kind": "effective",
+      "date": "2026-12-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Standard for Automatic Residential Garage Door Operators",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22213/safety-standard-for-automatic-residential-garage-door-operators",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "agencyTags": [
+        "consumer-product-safety-commission"
+      ]
+    },
+    {
       "id": "fr-2026-23860-effective",
       "recordId": "fr-2026-23860",
       "kind": "effective",
@@ -6530,6 +6846,104 @@
         "consumer-product-safety-commission"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/CPSC-2024-0034-0003"
+    },
+    {
+      "id": "fr-2026-21922-comment-due",
+      "recordId": "fr-2026-21922",
+      "kind": "comment_due",
+      "date": "2026-12-28",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Hazardous Materials: Harmonization With International Standards",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21922/hazardous-materials-harmonization-with-international-standards",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/PHMSA-2025-0048-0001"
+    },
+    {
+      "id": "fr-2026-21943-effective",
+      "recordId": "fr-2026-21943",
+      "kind": "effective",
+      "date": "2026-12-28",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Office of the Secretary"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department"
+      ]
+    },
+    {
+      "id": "fr-2026-22038-effective",
+      "recordId": "fr-2026-22038",
+      "kind": "effective",
+      "date": "2026-12-28",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Single Family Housing Guaranteed Loan Program-Income Producing Accessory Dwelling Unit (ADU) Provisions",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22038/single-family-housing-guaranteed-loan-program-income-producing-accessory-dwelling-unit-adu",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Agriculture Department",
+        "Rural Housing Service"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "rural-housing-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22121-comment-due",
+      "recordId": "fr-2026-22121",
+      "kind": "comment_due",
+      "date": "2026-12-28",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22121/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-oral-fluid-ofmg",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/SAMHSA-2026-0001-0001"
+    },
+    {
+      "id": "fr-2026-22122-comment-due",
+      "recordId": "fr-2026-22122",
+      "kind": "comment_due",
+      "date": "2026-12-28",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Urine (UrMG)",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22122/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/SAMHSA-2026-0002-0001"
     },
     {
       "id": "fr-2026-22899-comment-due",
@@ -7125,6 +7539,106 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/CPSC-2010-0028-0110"
     },
     {
+      "id": "fr-2026-21145-effective",
+      "recordId": "fr-2026-21145",
+      "kind": "effective",
+      "date": "2026-12-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; Coleman, TX",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21145/establishment-of-class-e-airspace-coleman-tx",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21179-effective",
+      "recordId": "fr-2026-21179",
+      "kind": "effective",
+      "date": "2026-12-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Restricted Areas R-5306G and R-5306H and Amendment of Restricted Areas R-5306C and R-5306E; Cherry Point, NC",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21179/establishment-of-restricted-areas-r-5306g-and-r-5306h-and-amendment-of-restricted-areas-r-5306c-and",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21192-effective",
+      "recordId": "fr-2026-21192",
+      "kind": "effective",
+      "date": "2026-12-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of United States Area Navigation Route T-550 and Revocation of Very High Frequency Omnidirectional Range Federal Airway V-320",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21192/establishment-of-united-states-area-navigation-route-t-550-and-revocation-of-very-high-frequency",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21978-effective",
+      "recordId": "fr-2026-21978",
+      "kind": "effective",
+      "date": "2026-12-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Modification of Class E Airspace, Samaritan North Lincoln Hospital Heliport, Lincoln City, OR",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21978/modification-of-class-e-airspace-samaritan-north-lincoln-hospital-heliport-lincoln-city-or",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21995-effective",
+      "recordId": "fr-2026-21995",
+      "kind": "effective",
+      "date": "2026-12-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Establishment of Class E Airspace; Ottawa, IL; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21995/establishment-of-class-e-airspace-ottawa-il-correction",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
       "id": "fr-2026-22833-comment-due",
       "recordId": "fr-2026-22833",
       "kind": "comment_due",
@@ -7374,6 +7888,164 @@
       ],
       "agencyTags": [
         "postal-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21658-comment-due",
+      "recordId": "fr-2026-21658",
+      "kind": "comment_due",
+      "date": "2026-12-22",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Agriculture Department",
+        "Food and Nutrition Administration"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "food-and-nutrition-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FNA-2026-0496-0001"
+    },
+    {
+      "id": "fr-2026-21670-comment-due",
+      "recordId": "fr-2026-21670",
+      "kind": "comment_due",
+      "date": "2026-12-22",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FDA-2025-D-4023-0001"
+    },
+    {
+      "id": "fr-2026-21433-comment-due",
+      "recordId": "fr-2026-21433",
+      "kind": "comment_due",
+      "date": "2026-12-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Minimum Maturation Temperature for Beef and Ovine Meat From Regions Affected With Foot-and-Mouth Disease",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21433/minimum-maturation-temperature-for-beef-and-ovine-meat-from-regions-affected-with-foot-and-mouth",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Agriculture Department",
+        "Animal and Plant Health Inspection Service"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "animal-and-plant-health-inspection-service"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/APHIS-2023-0016-0001"
+    },
+    {
+      "id": "fr-2026-21443-comment-due",
+      "recordId": "fr-2026-21443",
+      "kind": "comment_due",
+      "date": "2026-12-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Authorizations for Certain Activities at Liquefied Natural Gas Plants",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21443/authorizations-for-certain-activities-at-liquefied-natural-gas-plants",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Energy Department",
+        "Federal Energy Regulatory Commission"
+      ],
+      "agencyTags": [
+        "energy-department",
+        "federal-energy-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21508-comment-due",
+      "recordId": "fr-2026-21508",
+      "kind": "comment_due",
+      "date": "2026-12-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Conversion to State-Chartered Credit Union",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21508/conversion-to-state-chartered-credit-union",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "National Credit Union Administration"
+      ],
+      "agencyTags": [
+        "national-credit-union-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/NCUA-2026-1887-0001"
+    },
+    {
+      "id": "fr-2026-21509-comment-due",
+      "recordId": "fr-2026-21509",
+      "kind": "comment_due",
+      "date": "2026-12-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Nonconforming Investment Special Reserve",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21509/nonconforming-investment-special-reserve",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "National Credit Union Administration"
+      ],
+      "agencyTags": [
+        "national-credit-union-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/NCUA-2026-1886-0001"
+    },
+    {
+      "id": "fr-2026-21512-comment-due",
+      "recordId": "fr-2026-21512",
+      "kind": "comment_due",
+      "date": "2026-12-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Notification to Members/Shareholders",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21512/notification-to-membersshareholders",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "National Credit Union Administration"
+      ],
+      "agencyTags": [
+        "national-credit-union-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/NCUA-2026-1888-0001"
+    },
+    {
+      "id": "fr-2026-21603-effective",
+      "recordId": "fr-2026-21603",
+      "kind": "effective",
+      "date": "2026-12-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21603/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
       ]
     },
     {
@@ -7716,6 +8388,26 @@
       ]
     },
     {
+      "id": "fr-2026-21300-comment-due",
+      "recordId": "fr-2026-21300",
+      "kind": "comment_due",
+      "date": "2026-12-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Gates of the Arctic National Park and Preserve; Use of Off-Road Vehicles for Subsistence Purposes by Residents of Anaktuvuk Pass",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21300/gates-of-the-arctic-national-park-and-preserve-use-of-off-road-vehicles-for-subsistence-purposes-by",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "National Park Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "national-park-service"
+      ]
+    },
+    {
       "id": "fr-2026-22373-comment-due",
       "recordId": "fr-2026-22373",
       "kind": "comment_due",
@@ -7764,6 +8456,26 @@
       "official": true,
       "title": "Comment due: Airworthiness Directives; The Boeing Company Airplanes",
       "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22383/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22400-comment-due",
+      "recordId": "fr-2026-22400",
+      "kind": "comment_due",
+      "date": "2026-12-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22400/airworthiness-directives-airbus-helicopters",
       "source": "Federal Register",
       "documentType": null,
       "agencies": [
@@ -8087,6 +8799,26 @@
       "agencyTags": [
         "treasury-department",
         "internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22307-comment-due",
+      "recordId": "fr-2026-22307",
+      "kind": "comment_due",
+      "date": "2026-12-17",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; BRP-Rotax GmbH & Co KG (Formerly BRP-Powertrain GMBH & CO KG and Bombardier-Rotax GmbH) Engines",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22307/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
       ]
     },
     {
@@ -8464,6 +9196,24 @@
       ]
     },
     {
+      "id": "fr-2026-22082-comment-due",
+      "recordId": "fr-2026-22082",
+      "kind": "comment_due",
+      "date": "2026-12-16",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22082/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
       "id": "fr-2026-23219-effective",
       "recordId": "fr-2026-23219",
       "kind": "effective",
@@ -8632,6 +9382,26 @@
       ]
     },
     {
+      "id": "fr-2026-21420-comment-due",
+      "recordId": "fr-2026-21420",
+      "kind": "comment_due",
+      "date": "2026-12-15",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "centers-for-medicare-medicaid-services"
+      ]
+    },
+    {
       "id": "fr-2026-22897-effective",
       "recordId": "fr-2026-22897",
       "kind": "effective",
@@ -8726,6 +9496,100 @@
       ],
       "agencyTags": [
         "nuclear-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21037-comment-due",
+      "recordId": "fr-2026-21037",
+      "kind": "comment_due",
+      "date": "2026-12-14",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Investment Company Cross Trading",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21037/investment-company-cross-trading",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "agencyTags": [
+        "securities-and-exchange-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21051-effective",
+      "recordId": "fr-2026-21051",
+      "kind": "effective",
+      "date": "2026-12-14",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Significant New Use Rules on Certain Chemical Substances (26-1)",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21051/significant-new-use-rules-on-certain-chemical-substances-26-1",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21932-comment-due",
+      "recordId": "fr-2026-21932",
+      "kind": "comment_due",
+      "date": "2026-12-14",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21932/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22042-comment-due",
+      "recordId": "fr-2026-22042",
+      "kind": "comment_due",
+      "date": "2026-12-14",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Establishment of Class D Airspace; Winter Haven, FL",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22042/establishment-of-class-d-airspace-winter-haven-fl",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22085-comment-due",
+      "recordId": "fr-2026-22085",
+      "kind": "comment_due",
+      "date": "2026-12-14",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Alaska Underground Injection Control (UIC) Program; Class VI Primacy",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22085/alaska-underground-injection-control-uic-program-class-vi-primacy",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
       ]
     },
     {
@@ -9276,6 +10140,46 @@
       "agencyTags": [
         "homeland-security-department",
         "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21854-comment-due",
+      "recordId": "fr-2026-21854",
+      "kind": "comment_due",
+      "date": "2026-12-11",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21854/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21856-comment-due",
+      "recordId": "fr-2026-21856",
+      "kind": "comment_due",
+      "date": "2026-12-11",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21856/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
       ]
     },
     {
@@ -9877,6 +10781,26 @@
       ]
     },
     {
+      "id": "fr-2026-21154-comment-due",
+      "recordId": "fr-2026-21154",
+      "kind": "comment_due",
+      "date": "2026-12-08",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Powered Air Purifying Respirators (PAPRs) in Underground Mines",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21154/powered-air-purifying-respirators-paprs-in-underground-mines",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Labor Department",
+        "Mine Safety and Health Administration"
+      ],
+      "agencyTags": [
+        "labor-department",
+        "mine-safety-and-health-administration"
+      ]
+    },
+    {
       "id": "fr-2026-24891-effective",
       "recordId": "fr-2026-24891",
       "kind": "effective",
@@ -9932,6 +10856,125 @@
       "agencyTags": [
         "commerce-department",
         "industry-and-security-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-21618-comment-due",
+      "recordId": "fr-2026-21618",
+      "kind": "comment_due",
+      "date": "2026-12-07",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Utah Underground Injection Control Program; Class VI Primacy",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21618/utah-underground-injection-control-program-class-vi-primacy",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21786-comment-due",
+      "recordId": "fr-2026-21786",
+      "kind": "comment_due",
+      "date": "2026-12-07",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Outbound Investment Security Program Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department",
+        "Investment Security Office"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "investment-security-office"
+      ]
+    },
+    {
+      "id": "fr-2026-21939-comment-due",
+      "recordId": "fr-2026-21939",
+      "kind": "comment_due",
+      "date": "2026-12-07",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Exemptions To Permit Circumvention of Access Controls on Copyrighted Works",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21939/exemptions-to-permit-circumvention-of-access-controls-on-copyrighted-works",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Library of Congress",
+        "Copyright Office, Library of Congress"
+      ],
+      "agencyTags": [
+        "library-of-congress",
+        "copyright-office-library-of-congress"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/COLC-2026-0100-0084"
+    },
+    {
+      "id": "fr-2026-22310-effective",
+      "recordId": "fr-2026-22310",
+      "kind": "effective",
+      "date": "2026-12-07",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Diamond Aircraft Industries Inc. Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22310/airworthiness-directives-diamond-aircraft-industries-inc-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22317-effective",
+      "recordId": "fr-2026-22317",
+      "kind": "effective",
+      "date": "2026-12-07",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22317/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22318-effective",
+      "recordId": "fr-2026-22318",
+      "kind": "effective",
+      "date": "2026-12-07",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22318/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
       ]
     },
     {
@@ -10337,6 +11380,24 @@
       ]
     },
     {
+      "id": "fr-2026-21155-comment-due",
+      "recordId": "fr-2026-21155",
+      "kind": "comment_due",
+      "date": "2026-12-04",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Renewable Fuel Standard (RFS) Program: Reallocation of Additional 2025 Small Refinery Exemptions",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21155/renewable-fuel-standard-rfs-program-reallocation-of-additional-2025-small-refinery-exemptions",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
       "id": "fr-2026-22536-effective",
       "recordId": "fr-2026-22536",
       "kind": "effective",
@@ -10531,6 +11592,102 @@
       ]
     },
     {
+      "id": "fr-C1-2026-20360-comment-due",
+      "recordId": "fr-C1-2026-20360",
+      "kind": "comment_due",
+      "date": "2026-12-04",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/C1-2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "agencyTags": [
+        "securities-and-exchange-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21298-comment-due",
+      "recordId": "fr-2026-21298",
+      "kind": "comment_due",
+      "date": "2026-12-03",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Pratt & Whitney RTX Corporation (Type Certificate Previously Held by Pratt & Whitney Division United Technologies Corporation) Engines",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21298/airworthiness-directives-pratt-and-whitney-rtx-corporation-type-certificate-previously-held-by-pratt",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21334-comment-due",
+      "recordId": "fr-2026-21334",
+      "kind": "comment_due",
+      "date": "2026-12-03",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21334/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21387-comment-due",
+      "recordId": "fr-2026-21387",
+      "kind": "comment_due",
+      "date": "2026-12-03",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21387/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22443-effective",
+      "recordId": "fr-2026-22443",
+      "kind": "effective",
+      "date": "2026-12-03",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Streamlining Contested Adjudications in Licensing Proceedings",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22443/streamlining-contested-adjudications-in-licensing-proceedings",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
+      ]
+    },
+    {
       "id": "fr-2026-24517-effective",
       "recordId": "fr-2026-24517",
       "kind": "effective",
@@ -10567,6 +11724,62 @@
       ],
       "agencyTags": [
         "commerce-department"
+      ]
+    },
+    {
+      "id": "fr-2026-22295-comment-due",
+      "recordId": "fr-2026-22295",
+      "kind": "comment_due",
+      "date": "2026-12-02",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Significant New Use Rules on Certain Chemical Substances (26-7)",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22295/significant-new-use-rules-on-certain-chemical-substances-26-7",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-22296-effective",
+      "recordId": "fr-2026-22296",
+      "kind": "effective",
+      "date": "2026-12-02",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Administrative Site Leases",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22296/administrative-site-leases",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Agriculture Department",
+        "Forest Service"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "forest-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22337-comment-due",
+      "recordId": "fr-2026-22337",
+      "kind": "comment_due",
+      "date": "2026-12-02",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Unleashing the Power of Unlicensed Ultra-Wideband Devices; Petition of Robert Bosch LLC for Amendment of the Part 15 Subpart F Ultra-Wideband Rules; and Petition of Alliance for Automative Innovation et al. To Amend Part 15 of the FCC's Rules To Permit the Operation of Certain Ultra-Wideband Devices",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22337/unleashing-the-power-of-unlicensed-ultra-wideband-devices-petition-of-robert-bosch-llc-for-amendment",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
       ]
     },
     {
@@ -10646,6 +11859,126 @@
       ]
     },
     {
+      "id": "fr-2026-21855-effective",
+      "recordId": "fr-2026-21855",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus Helicopters Deutschland GmbH (AHD) Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21855/airworthiness-directives-airbus-helicopters-deutschland-gmbh-ahd-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21861-effective",
+      "recordId": "fr-2026-21861",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21861/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21862-effective",
+      "recordId": "fr-2026-21862",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21862/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21863-effective",
+      "recordId": "fr-2026-21863",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21863/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21864-effective",
+      "recordId": "fr-2026-21864",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21864/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21902-effective",
+      "recordId": "fr-2026-21902",
+      "kind": "effective",
+      "date": "2026-12-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Ontic Engineering and Manufacturing, Inc. (Type Certificate Previously Held by Swearingen, Fairchild Aircraft, and M7 Aerospace) Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21902/airworthiness-directives-ontic-engineering-and-manufacturing-inc-type-certificate-previously-held-by",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
       "id": "fr-2026-23477-effective",
       "recordId": "fr-2026-23477",
       "kind": "effective",
@@ -10704,6 +12037,197 @@
       "agencyTags": [
         "treasury-department",
         "internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21047-comment-due",
+      "recordId": "fr-2026-21047",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21047/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21056-comment-due",
+      "recordId": "fr-2026-21056",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Premium Tax Credit",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22055-comment-due",
+      "recordId": "fr-2026-22055",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Air Plan Approval; California; Reasonable Further Progress Plan for the Coachella Valley Ozone Nonattainment Area",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22055/air-plan-approval-california-reasonable-further-progress-plan-for-the-coachella-valley-ozone",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-22063-comment-due",
+      "recordId": "fr-2026-22063",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Air Plan Approval and Air Quality Designation; TN; Attainment Plan and Redesignation of the Sullivan County Nonattainment Area for the 2010 1-Hour Primary SO2 NAAQS",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22063/air-plan-approval-and-air-quality-designation-tn-attainment-plan-and-redesignation-of-the-sullivan",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-22093-effective",
+      "recordId": "fr-2026-22093",
+      "kind": "effective",
+      "date": "2026-11-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Personnel Management in Agencies: Strategic Human Capital Management",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22093/personnel-management-in-agencies-strategic-human-capital-management",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "agencyTags": [
+        "personnel-management-office"
+      ]
+    },
+    {
+      "id": "fr-2026-22116-effective",
+      "recordId": "fr-2026-22116",
+      "kind": "effective",
+      "date": "2026-11-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Reducing Bureaucracy and Burden for Child Support Enforcement Programs",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22116/reducing-bureaucracy-and-burden-for-child-support-enforcement-programs",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Children and Families Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "children-and-families-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22123-comment-due",
+      "recordId": "fr-2026-22123",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Reducing Bureaucracy and Burden for Block Grants",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22123/reducing-bureaucracy-and-burden-for-block-grants",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Children and Families Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "children-and-families-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22165-effective",
+      "recordId": "fr-2026-22165",
+      "kind": "effective",
+      "date": "2026-11-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Electronic Payments for FOIA Requests",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22165/electronic-payments-for-foia-requests",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Office of the Secretary"
+      ],
+      "agencyTags": [
+        "homeland-security-department"
+      ]
+    },
+    {
+      "id": "fr-2026-22208-comment-due",
+      "recordId": "fr-2026-22208",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Schedules of Controlled Substances: Placement of Centanafadine in Schedule III",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Justice Department",
+        "Drug Enforcement Administration"
+      ],
+      "agencyTags": [
+        "justice-department",
+        "drug-enforcement-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22213-comment-due",
+      "recordId": "fr-2026-22213",
+      "kind": "comment_due",
+      "date": "2026-11-30",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Safety Standard for Automatic Residential Garage Door Operators",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22213/safety-standard-for-automatic-residential-garage-door-operators",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "agencyTags": [
+        "consumer-product-safety-commission"
       ]
     },
     {
@@ -10887,6 +12411,178 @@
       ]
     },
     {
+      "id": "fr-2026-21590-effective",
+      "recordId": "fr-2026-21590",
+      "kind": "effective",
+      "date": "2026-11-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; General Electric Company Engines",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21590/airworthiness-directives-general-electric-company-engines",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21664-effective",
+      "recordId": "fr-2026-21664",
+      "kind": "effective",
+      "date": "2026-11-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; MD Helicopters, LLC Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21664/airworthiness-directives-md-helicopters-llc-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21852-comment-due",
+      "recordId": "fr-2026-21852",
+      "kind": "comment_due",
+      "date": "2026-11-27",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; CFM International, S.A. Engines",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21852/airworthiness-directives-cfm-international-sa-engines",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21891-comment-due",
+      "recordId": "fr-2026-21891",
+      "kind": "comment_due",
+      "date": "2026-11-27",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Patient Protection and Affordable Care Act, Exchange Pre-Eligibility Verification",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21891/patient-protection-and-affordable-care-act-exchange-pre-eligibility-verification",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21907-comment-due",
+      "recordId": "fr-2026-21907",
+      "kind": "comment_due",
+      "date": "2026-11-27",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Special Conditions: Embraer S.A. Model ERJ 190-400 Airplane; Embraer Enhanced Takeoff System",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21907/special-conditions-embraer-sa-model-erj-190-400-airplane-embraer-enhanced-takeoff-system",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21918-comment-due",
+      "recordId": "fr-2026-21918",
+      "kind": "comment_due",
+      "date": "2026-11-27",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Safety Zone; Southern California Annual Firework Events for the Los Angeles-Long Beach Captain of the Port Zone",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21918/safety-zone-southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21920-effective",
+      "recordId": "fr-2026-21920",
+      "kind": "effective",
+      "date": "2026-11-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Bipartisan Safer Communities Act of 2022-Criteria for National Instant Criminal Background Check System (“NICS”) Background Checks of Firearm Handlers",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21920/bipartisan-safer-communities-act-of-2022-criteria-for-national-instant-criminal-background-check",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Justice Department"
+      ],
+      "agencyTags": [
+        "justice-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21923-effective",
+      "recordId": "fr-2026-21923",
+      "kind": "effective",
+      "date": "2026-11-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Implementation of HAVANA Act of 2021",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21923/implementation-of-havana-act-of-2021",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Justice Department"
+      ],
+      "agencyTags": [
+        "justice-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21963-effective",
+      "recordId": "fr-2026-21963",
+      "kind": "effective",
+      "date": "2026-11-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Voluntary Consensus Standards Update; Formaldehyde Emission Standards for Composite Wood Products",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21963/voluntary-consensus-standards-update-formaldehyde-emission-standards-for-composite-wood-products",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
       "id": "fr-2026-23363-comment-due",
       "recordId": "fr-2026-23363",
       "kind": "comment_due",
@@ -11043,6 +12739,156 @@
       ]
     },
     {
+      "id": "fr-2026-21794-comment-due",
+      "recordId": "fr-2026-21794",
+      "kind": "comment_due",
+      "date": "2026-11-25",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "National Highway Traffic Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "national-highway-traffic-safety-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21801-effective",
+      "recordId": "fr-2026-21801",
+      "kind": "effective",
+      "date": "2026-11-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: NRC Reviews of Reactor Designs Previously Authorized by U.S. Department of Energy or Department of War",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21801/nrc-reviews-of-reactor-designs-previously-authorized-by-us-department-of-energy-or-department-of-war",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21807-effective",
+      "recordId": "fr-2026-21807",
+      "kind": "effective",
+      "date": "2026-11-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Ohio Regulatory Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21807/ohio-regulatory-program",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "Surface Mining Reclamation and Enforcement Office"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "surface-mining-reclamation-and-enforcement-office"
+      ]
+    },
+    {
+      "id": "fr-2026-21808-effective",
+      "recordId": "fr-2026-21808",
+      "kind": "effective",
+      "date": "2026-11-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Closed Captioning of Video Programming",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21808/closed-captioning-of-video-programming",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21818-comment-due",
+      "recordId": "fr-2026-21818",
+      "kind": "comment_due",
+      "date": "2026-11-25",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Space Modernization for the 21st Century",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21818/space-modernization-for-the-21st-century",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21820-comment-due",
+      "recordId": "fr-2026-21820",
+      "kind": "comment_due",
+      "date": "2026-11-25",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Modernizing the Ability of Consumers To Control Robocalls",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21820/modernizing-the-ability-of-consumers-to-control-robocalls",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21821-effective",
+      "recordId": "fr-2026-21821",
+      "kind": "effective",
+      "date": "2026-11-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Enhancing the Ability of Consumers To Control the Robocalls",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21835-effective",
+      "recordId": "fr-2026-21835",
+      "kind": "effective",
+      "date": "2026-11-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Wyoming Regulatory Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21835/wyoming-regulatory-program",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "Surface Mining Reclamation and Enforcement Office"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "surface-mining-reclamation-and-enforcement-office"
+      ]
+    },
+    {
       "id": "fr-2026-23962-effective",
       "recordId": "fr-2026-23962",
       "kind": "effective",
@@ -11139,6 +12985,257 @@
       ],
       "agencyTags": [
         "securities-and-exchange-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21278-effective",
+      "recordId": "fr-2026-21278",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Rolls-Royce Deutschland Ltd & Co KG Engines",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21278/airworthiness-directives-rolls-royce-deutschland-ltd-and-co-kg-engines",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21290-effective",
+      "recordId": "fr-2026-21290",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Pratt & Whitney Division Engines",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21290/airworthiness-directives-pratt-and-whitney-division-engines",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21325-effective",
+      "recordId": "fr-2026-21325",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21325/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21326-effective",
+      "recordId": "fr-2026-21326",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21326/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21331-effective",
+      "recordId": "fr-2026-21331",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus SAS Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21331/airworthiness-directives-airbus-sas-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21332-effective",
+      "recordId": "fr-2026-21332",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21332/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21333-effective",
+      "recordId": "fr-2026-21333",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21333/airworthiness-directives-the-boeing-company-airplanes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21603-comment-due",
+      "recordId": "fr-2026-21603",
+      "kind": "comment_due",
+      "date": "2026-11-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21603/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21608-comment-due",
+      "recordId": "fr-2026-21608",
+      "kind": "comment_due",
+      "date": "2026-11-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Drawbridge Operation Regulation; Manitowoc River, Manitowoc, WI",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21608/drawbridge-operation-regulation-manitowoc-river-manitowoc-wi",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21622-effective",
+      "recordId": "fr-2026-21622",
+      "kind": "effective",
+      "date": "2026-11-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Virginia: Approval of State Coal Combustion Residuals Permit Program",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21622/virginia-approval-of-state-coal-combustion-residuals-permit-program",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21657-comment-due",
+      "recordId": "fr-2026-21657",
+      "kind": "comment_due",
+      "date": "2026-11-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: List of Rules To Be Reviewed Pursuant to the Regulatory Flexibility Act",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21657/list-of-rules-to-be-reviewed-pursuant-to-the-regulatory-flexibility-act",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "agencyTags": [
+        "securities-and-exchange-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21675-comment-due",
+      "recordId": "fr-2026-21675",
+      "kind": "comment_due",
+      "date": "2026-11-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: 21st Century ROAD to Housing Act Prohibition on Large Institutional Investor Purchases of Single-Family Homes",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21675/21st-century-road-to-housing-act-prohibition-on-large-institutional-investor-purchases-of",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department"
+      ],
+      "agencyTags": [
+        "treasury-department"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/TREAS-DO-2026-0529-0001"
+    },
+    {
+      "id": "fr-2026-21690-comment-due",
+      "recordId": "fr-2026-21690",
+      "kind": "comment_due",
+      "date": "2026-11-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Irradiated Fuel Reprocessing Plants",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21690/irradiated-fuel-reprocessing-plants",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
       ]
     },
     {
@@ -11242,6 +13339,26 @@
       ]
     },
     {
+      "id": "fr-2026-21730-comment-due",
+      "recordId": "fr-2026-21730",
+      "kind": "comment_due",
+      "date": "2026-11-21",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Part 572; Anthropomorphic Test Devices; Test Device for Human Occupant Restraint 50th Percentile Adult Male Dummy (THOR-50M); Extension of Comment Period",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21730/part-572-anthropomorphic-test-devices-test-device-for-human-occupant-restraint-50th-percentile-adult",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "National Highway Traffic Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "national-highway-traffic-safety-administration"
+      ]
+    },
+    {
       "id": "fr-2026-23681-effective",
       "recordId": "fr-2026-23681",
       "kind": "effective",
@@ -11279,6 +13396,44 @@
       "agencyTags": [
         "homeland-security-department",
         "u-s-customs-and-border-protection"
+      ]
+    },
+    {
+      "id": "fr-2026-21507-comment-due",
+      "recordId": "fr-2026-21507",
+      "kind": "comment_due",
+      "date": "2026-11-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Fisheries of the Exclusive Economic Zone Off Alaska; Modify Groundfish Season Timing in the Bering Sea and Aleutian Islands and Gulf of Alaska Groundfish Fisheries",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21507/fisheries-of-the-exclusive-economic-zone-off-alaska-modify-groundfish-season-timing-in-the-bering",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21510-comment-due",
+      "recordId": "fr-2026-21510",
+      "kind": "comment_due",
+      "date": "2026-11-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Petition for Rulemaking of Jason Plotzker",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21510/petition-for-rulemaking-of-jason-plotzker",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "agencyTags": [
+        "federal-trade-commission"
       ]
     },
     {
@@ -11415,6 +13570,284 @@
       ]
     },
     {
+      "id": "fr-2026-21260-comment-due",
+      "recordId": "fr-2026-21260",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Television Broadcasting Services Des Moines, Iowa",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21260/television-broadcasting-services-des-moines-iowa",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21268-effective",
+      "recordId": "fr-2026-21268",
+      "kind": "effective",
+      "date": "2026-11-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Approval and Promulgation of Implementation Plans; Arizona; Revisions to the Cleaner Burning Gasoline, Winter Oxygenated Fuel, and Gasoline Set-Aside Programs",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21268/approval-and-promulgation-of-implementation-plans-arizona-revisions-to-the-cleaner-burning-gasoline",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21287-comment-due",
+      "recordId": "fr-2026-21287",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Air Quality Plan; Arizona; Pinal County Air Quality Control District; West Pinal County PM10 Nonattainment Area; Fugitive Dust Rules",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21287/air-quality-plan-arizona-pinal-county-air-quality-control-district-west-pinal-county-pm10",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21288-comment-due",
+      "recordId": "fr-2026-21288",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Approval and Promulgation of Implementation Plans-Pinal County (Part); West Pinal, AZ PM10 Nonattainment Area; Moderate Area, Serious Area, and Section 189(d) Plan for Attainment of the 24-Hour PM10 Standard",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21288/approval-and-promulgation-of-implementation-plans-pinal-county-part-west-pinal-az-pm10-nonattainment",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21289-comment-due",
+      "recordId": "fr-2026-21289",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Air Quality Plan; Arizona; Agricultural Best Management Practices Rules for the West Pinal County PM10 Nonattainment Area",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21289/air-quality-plan-arizona-agricultural-best-management-practices-rules-for-the-west-pinal-county-pm10",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21299-effective",
+      "recordId": "fr-2026-21299",
+      "kind": "effective",
+      "date": "2026-11-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Alaska; Wildlife, Harvest, and Access",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21299/alaska-wildlife-harvest-and-access",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "National Park Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "national-park-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21305-comment-due",
+      "recordId": "fr-2026-21305",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Safety Zone; FRL Inaugural Invitational eFoil Exhibition Race, Miami Marine Stadium Basin, Miami, FL",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21305/safety-zone-frl-inaugural-invitational-efoil-exhibition-race-miami-marine-stadium-basin-miami-fl",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21310-comment-due",
+      "recordId": "fr-2026-21310",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Customs Requirements and Payment Procedures for Certain Customs Charges",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21310/customs-requirements-and-payment-procedures-for-certain-customs-charges",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21316-effective",
+      "recordId": "fr-2026-21316",
+      "kind": "effective",
+      "date": "2026-11-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Managing Senior Professional Performance",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21316/managing-senior-professional-performance",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Personnel Management Office",
+        "Management and Budget Office"
+      ],
+      "agencyTags": [
+        "personnel-management-office",
+        "management-and-budget-office"
+      ]
+    },
+    {
+      "id": "fr-2026-21320-effective",
+      "recordId": "fr-2026-21320",
+      "kind": "effective",
+      "date": "2026-11-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Administrative Leave for Workforce Realignment and Other Purposes",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21320/administrative-leave-for-workforce-realignment-and-other-purposes",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Personnel Management Office"
+      ],
+      "agencyTags": [
+        "personnel-management-office"
+      ]
+    },
+    {
+      "id": "fr-2026-21347-comment-due",
+      "recordId": "fr-2026-21347",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Modernizing the Commission's National Environmental Policy Act Rules",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21347/modernizing-the-commissions-national-environmental-policy-act-rules",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21376-comment-due",
+      "recordId": "fr-2026-21376",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Further Definition of “Swap” To Exclude Casino-Style Gambling Products",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21376/further-definition-of-swap-to-exclude-casino-style-gambling-products",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "agencyTags": [
+        "commodity-futures-trading-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21377-comment-due",
+      "recordId": "fr-2026-21377",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Further Definition of “Swap”-Inclusions",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21377/further-definition-of-swap-inclusions",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "agencyTags": [
+        "commodity-futures-trading-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21383-comment-due",
+      "recordId": "fr-2026-21383",
+      "kind": "comment_due",
+      "date": "2026-11-18",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: New Source Performance Standards and National Emission Standards for Hazardous Air Pollutants; Delegation of Authority to Northwest Clean Air Agency, Washington State",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21383/new-source-performance-standards-and-national-emission-standards-for-hazardous-air-pollutants",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21965-effective",
+      "recordId": "fr-2026-21965",
+      "kind": "effective",
+      "date": "2026-11-18",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Alaska; Wildlife, Harvest, and Access; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21965/alaska-wildlife-harvest-and-access-correction",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "National Park Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "national-park-service"
+      ]
+    },
+    {
       "id": "fr-2026-23452-effective",
       "recordId": "fr-2026-23452",
       "kind": "effective",
@@ -11548,6 +13981,46 @@
       "agencyTags": [
         "homeland-security-department",
         "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21205-comment-due",
+      "recordId": "fr-2026-21205",
+      "kind": "comment_due",
+      "date": "2026-11-16",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Fishery Management Plans of St. Croix and St. Thomas and St. John; Spiny Lobster Management Measures",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21205/fishery-management-plans-of-st-croix-and-st-thomas-and-st-john-spiny-lobster-management-measures",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21222-effective",
+      "recordId": "fr-2026-21222",
+      "kind": "effective",
+      "date": "2026-11-16",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Denali National Park and Preserve; Vehicle Use",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21222/denali-national-park-and-preserve-vehicle-use",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "National Park Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "national-park-service"
       ]
     },
     {
@@ -11741,6 +14214,66 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-5281-0008"
     },
     {
+      "id": "fr-2026-21686-effective",
+      "recordId": "fr-2026-21686",
+      "kind": "effective",
+      "date": "2026-11-12",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; The Boeing Company Airplanes; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21686/airworthiness-directives-the-boeing-company-airplanes-correction",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21854-effective",
+      "recordId": "fr-2026-21854",
+      "kind": "effective",
+      "date": "2026-11-12",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21854/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21856-effective",
+      "recordId": "fr-2026-21856",
+      "kind": "effective",
+      "date": "2026-11-12",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; Airbus Helicopters",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21856/airworthiness-directives-airbus-helicopters",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
       "id": "fr-2026-23002-effective",
       "recordId": "fr-2026-23002",
       "kind": "effective",
@@ -11916,6 +14449,42 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-9408-0001"
     },
     {
+      "id": "fr-2026-21699-comment-due",
+      "recordId": "fr-2026-21699",
+      "kind": "comment_due",
+      "date": "2026-11-09",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Revision of National Environmental Policy Act Implementing Procedures; Extension of Comment Period",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21699/revision-of-national-environmental-policy-act-implementing-procedures-extension-of-comment-period",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22421-effective",
+      "recordId": "fr-2026-22421",
+      "kind": "effective",
+      "date": "2026-11-09",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: List of Approved Spent Fuel Storage Casks: TN Americas, LLC: Standardized NUHOMS® Horizontal Modular Storage System for Irradiated Nuclear Fuel, Certificate of Compliance No. 1004, Renewed Amendment No. 19",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22421/list-of-approved-spent-fuel-storage-casks-tn-americas-llc-standardized-nuhoms-horizontal-modular",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
+      ]
+    },
+    {
       "id": "fr-2026-22772-effective",
       "recordId": "fr-2026-22772",
       "kind": "effective",
@@ -11991,6 +14560,26 @@
       "agencyTags": [
         "commerce-department",
         "industry-and-security-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-22249-effective",
+      "recordId": "fr-2026-22249",
+      "kind": "effective",
+      "date": "2026-11-06",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; S.S. UNITED STATES Dead Ship Tow, Sector Mobile Captain of the Port Zone, Mobile, AL",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22249/safety-zone-ss-united-states-dead-ship-tow-sector-mobile-captain-of-the-port-zone-mobile-al",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
       ]
     },
     {
@@ -12230,6 +14819,46 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA-R03-OAR-2026-1024-0004"
     },
     {
+      "id": "fr-2026-21949-comment-due",
+      "recordId": "fr-2026-21949",
+      "kind": "comment_due",
+      "date": "2026-11-04",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Special Local Regulation; Port Miami Main Shipping Channel, Miami FL",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21949/special-local-regulation-port-miami-main-shipping-channel-miami-fl",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-22307-effective",
+      "recordId": "fr-2026-22307",
+      "kind": "effective",
+      "date": "2026-11-04",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airworthiness Directives; BRP-Rotax GmbH & Co KG (Formerly BRP-Powertrain GMBH & CO KG and Bombardier-Rotax GmbH) Engines",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22307/airworthiness-directives-brp-rotax-gmbh-and-co-kg-formerly-brp-powertrain-gmbh-and-co-kg-and",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
       "id": "fr-2026-22463-effective",
       "recordId": "fr-2026-22463",
       "kind": "effective",
@@ -12361,6 +14990,297 @@
       ]
     },
     {
+      "id": "fr-2026-22404-effective",
+      "recordId": "fr-2026-22404",
+      "kind": "effective",
+      "date": "2026-11-03",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: National Emission Standards for Hazardous Air Pollutants: Lime Manufacturing Plants Technology Review; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22404/national-emission-standards-for-hazardous-air-pollutants-lime-manufacturing-plants-technology-review",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-22408-effective",
+      "recordId": "fr-2026-22408",
+      "kind": "effective",
+      "date": "2026-11-03",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Review of the Commission's Broadcast and Cable Equal Employment Opportunity Rules and Policies; Delete, Delete, Delete",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22408/review-of-the-commissions-broadcast-and-cable-equal-employment-opportunity-rules-and-policies-delete",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-22285-effective",
+      "recordId": "fr-2026-22285",
+      "kind": "effective",
+      "date": "2026-11-02",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Conforming Amendment Regarding the Criminal Law Technical Amendments Act of 2002",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22285/conforming-amendment-regarding-the-criminal-law-technical-amendments-act-of-2002",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Justice Department",
+        "Drug Enforcement Administration"
+      ],
+      "agencyTags": [
+        "justice-department",
+        "drug-enforcement-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22293-effective",
+      "recordId": "fr-2026-22293",
+      "kind": "effective",
+      "date": "2026-11-02",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Alternatives to the Use of Credit Ratings",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22293/alternatives-to-the-use-of-credit-ratings",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-22334-effective",
+      "recordId": "fr-2026-22334",
+      "kind": "effective",
+      "date": "2026-11-02",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Reducing Barriers to Network Improvements and Service Changes, Accelerating Network Modernization; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22334/reducing-barriers-to-network-improvements-and-service-changes-accelerating-network-modernization",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21302-effective",
+      "recordId": "fr-2026-21302",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Special Local Regulation; Ponce Harbor, Ponce, PR",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21302/special-local-regulation-ponce-harbor-ponce-pr",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-22176-effective",
+      "recordId": "fr-2026-22176",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Dimethyl Sulfoxide in Pesticide Formulations; Exemptions From the Requirement of a Tolerance",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22176/dimethyl-sulfoxide-in-pesticide-formulations-exemptions-from-the-requirement-of-a-tolerance",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA-HQ-OPP-2026-0529-0006"
+    },
+    {
+      "id": "fr-2026-22179-effective",
+      "recordId": "fr-2026-22179",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medical Devices; General and Plastic Surgery Devices; Classification of the Software-Aided Adjunctive Diagnostic Device for Use by Physicians on Lesions Suspicious for Skin Cancer",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22179/medical-devices-general-and-plastic-surgery-devices-classification-of-the-software-aided-adjunctive",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22180-effective",
+      "recordId": "fr-2026-22180",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medical Devices; Radiology Devices; Classification of the Radiology Software for Referral of Findings Related to Fibrotic Lung Disease",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22180/medical-devices-radiology-devices-classification-of-the-radiology-software-for-referral-of-findings",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22181-effective",
+      "recordId": "fr-2026-22181",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medical Devices; Anesthesiology Devices; Classification of the Spinal Imaging System for Neuraxial Procedures",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22181/medical-devices-anesthesiology-devices-classification-of-the-spinal-imaging-system-for-neuraxial",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22182-effective",
+      "recordId": "fr-2026-22182",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medical Devices; Anesthesiology Devices; Classification of the Over-the-Counter Device To Assess Risk of Sleep Apnea",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22182/medical-devices-anesthesiology-devices-classification-of-the-over-the-counter-device-to-assess-risk",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22208-effective",
+      "recordId": "fr-2026-22208",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Schedules of Controlled Substances: Placement of Centanafadine in Schedule III",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22208/schedules-of-controlled-substances-placement-of-centanafadine-in-schedule-iii",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Justice Department",
+        "Drug Enforcement Administration"
+      ],
+      "agencyTags": [
+        "justice-department",
+        "drug-enforcement-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22222-effective",
+      "recordId": "fr-2026-22222",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22222/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22223-effective",
+      "recordId": "fr-2026-22223",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22223/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22269-effective",
+      "recordId": "fr-2026-22269",
+      "kind": "effective",
+      "date": "2026-10-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; M/T KALAHARI, Gulf of America, Pascagoula, MS",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22269/safety-zone-mt-kalahari-gulf-of-america-pascagoula-ms",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
       "id": "fr-2026-22830-effective",
       "recordId": "fr-2026-22830",
       "kind": "effective",
@@ -12381,6 +15301,102 @@
       ]
     },
     {
+      "id": "fr-2026-22037-effective",
+      "recordId": "fr-2026-22037",
+      "kind": "effective",
+      "date": "2026-10-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22037/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-22078-effective",
+      "recordId": "fr-2026-22078",
+      "kind": "effective",
+      "date": "2026-10-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; Firework Display; Cumberland River, Hendersonville, TN",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22078/safety-zone-firework-display-cumberland-river-hendersonville-tn",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-22083-effective",
+      "recordId": "fr-2026-22083",
+      "kind": "effective",
+      "date": "2026-10-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Requests for Arbitration Panels",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22083/requests-for-arbitration-panels",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Mediation and Conciliation Service"
+      ],
+      "agencyTags": [
+        "federal-mediation-and-conciliation-service"
+      ]
+    },
+    {
+      "id": "fr-2026-22089-effective",
+      "recordId": "fr-2026-22089",
+      "kind": "effective",
+      "date": "2026-10-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Pleasure Vessels of Malta Entitled To Cruising Licenses",
+      "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22089/pleasure-vessels-of-malta-entitled-to-cruising-licenses",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Customs and Border Protection"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-customs-and-border-protection"
+      ]
+    },
+    {
+      "id": "fr-2026-22217-effective",
+      "recordId": "fr-2026-22217",
+      "kind": "effective",
+      "date": "2026-10-29",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Northeastern United States; Atlantic Bluefish Fishery; Quota Transfer From Rhode Island to North Carolina",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22217/fisheries-of-the-northeastern-united-states-atlantic-bluefish-fishery-quota-transfer-from-rhode",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
       "id": "fr-2026-24778-effective",
       "recordId": "fr-2026-24778",
       "kind": "effective",
@@ -12396,6 +15412,199 @@
       ],
       "agencyTags": [
         "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21997-effective",
+      "recordId": "fr-2026-21997",
+      "kind": "effective",
+      "date": "2026-10-28",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Executive Branch Financial Disclosure and Standards of Ethical Conduct Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21997/executive-branch-financial-disclosure-and-standards-of-ethical-conduct-regulations",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Government Ethics Office"
+      ],
+      "agencyTags": [
+        "government-ethics-office"
+      ]
+    },
+    {
+      "id": "fr-2026-22034-effective",
+      "recordId": "fr-2026-22034",
+      "kind": "effective",
+      "date": "2026-10-28",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Television Broadcasting Services Elko, Nevada",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22034/television-broadcasting-services-elko-nevada",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-22218-effective",
+      "recordId": "fr-2026-22218",
+      "kind": "effective",
+      "date": "2026-10-28",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone off Alaska; Pollock in Statistical Area 630 in the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22218/fisheries-of-the-exclusive-economic-zone-off-alaska-pollock-in-statistical-area-630-in-the-gulf-of",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21849-effective",
+      "recordId": "fr-2026-21849",
+      "kind": "effective",
+      "date": "2026-10-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Subsistence Management Regulations for Public Lands in Alaska-2026-27 and 2027-28 Subsistence Taking of Wildlife Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21849/subsistence-management-regulations-for-public-lands-in-alaska-2026-27-and-2027-28-subsistence-taking",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Agriculture Department",
+        "Forest Service",
+        "Interior Department",
+        "Office of the Secretary of the Interior"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "forest-service",
+        "interior-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21851-effective",
+      "recordId": "fr-2026-21851",
+      "kind": "effective",
+      "date": "2026-10-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Change of Address; Technical Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21851/change-of-address-technical-amendment",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "National Mediation Board"
+      ],
+      "agencyTags": [
+        "national-mediation-board"
+      ]
+    },
+    {
+      "id": "fr-2026-22003-effective",
+      "recordId": "fr-2026-22003",
+      "kind": "effective",
+      "date": "2026-10-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Northeastern United States; Summer Flounder Fishery; Quota Transfer From Virginia to New Jersey",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22003/fisheries-of-the-northeastern-united-states-summer-flounder-fishery-quota-transfer-from-virginia-to",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-22007-effective",
+      "recordId": "fr-2026-22007",
+      "kind": "effective",
+      "date": "2026-10-27",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Northeastern United States; Atlantic Bluefish Fishery; Quota Transfer From New York to North Carolina",
+      "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22007/fisheries-of-the-northeastern-united-states-atlantic-bluefish-fishery-quota-transfer-from-new-york",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21052-effective",
+      "recordId": "fr-2026-21052",
+      "kind": "effective",
+      "date": "2026-10-26",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Significant New Use Rules on Certain Chemical Substances (24-5.5e); Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21052/significant-new-use-rules-on-certain-chemical-substances-24-55e-correction",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "agencyTags": [
+        "environmental-protection-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-21764-effective",
+      "recordId": "fr-2026-21764",
+      "kind": "effective",
+      "date": "2026-10-26",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Streamlining the Regulations Governing Testimony by Employees and the Production of Documents in Legal Proceedings; Correction",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21764/streamlining-the-regulations-governing-testimony-by-employees-and-the-production-of-documents-in",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department"
+      ],
+      "agencyTags": [
+        "commerce-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21805-effective",
+      "recordId": "fr-2026-21805",
+      "kind": "effective",
+      "date": "2026-10-26",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Bering Sea and Aleutian Islands Management Area",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21805/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-bering-sea",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
       ]
     },
     {
@@ -12439,6 +15648,414 @@
       ]
     },
     {
+      "id": "fr-2026-21162-effective",
+      "recordId": "fr-2026-21162",
+      "kind": "effective",
+      "date": "2026-10-25",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Special Local Regulation; Lake Havasu, Lake Havasu City, AZ",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21162/special-local-regulation-lake-havasu-lake-havasu-city-az",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21593-effective",
+      "recordId": "fr-2026-21593",
+      "kind": "effective",
+      "date": "2026-10-24",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: RIN 1625-AA00",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21593/rin-1625-aa00",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21240-comment-due",
+      "recordId": "fr-2026-21240",
+      "kind": "comment_due",
+      "date": "2026-10-23",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Safety Zone; Cumberland River, Hendersonville, TN",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21240/safety-zone-cumberland-river-hendersonville-tn",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21888-effective",
+      "recordId": "fr-2026-21888",
+      "kind": "effective",
+      "date": "2026-10-23",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Vessels Using Pot Gear in the Western Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21888/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-vessels-using-pot-gear-in-the",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21636-effective",
+      "recordId": "fr-2026-21636",
+      "kind": "effective",
+      "date": "2026-10-22",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; Brownsville Ship Channel, Brownsville, TX",
+      "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21636/safety-zone-brownsville-ship-channel-brownsville-tx",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21498-effective",
+      "recordId": "fr-2026-21498",
+      "kind": "effective",
+      "date": "2026-10-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; T/V DENISE FOSS (O.N. 1254223), Honolulu, HI",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21498/safety-zone-tv-denise-foss-on-1254223-honolulu-hi",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21556-effective",
+      "recordId": "fr-2026-21556",
+      "kind": "effective",
+      "date": "2026-10-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21556/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21676-effective",
+      "recordId": "fr-2026-21676",
+      "kind": "effective",
+      "date": "2026-10-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Pollock in Statistical Area 620 in the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21676/fisheries-of-the-exclusive-economic-zone-off-alaska-pollock-in-statistical-area-620-in-the-gulf-of",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21680-effective",
+      "recordId": "fr-2026-21680",
+      "kind": "effective",
+      "date": "2026-10-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Using Trawl Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21680/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-using-trawl-gear",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21157-effective",
+      "recordId": "fr-2026-21157",
+      "kind": "effective",
+      "date": "2026-10-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Special Local Regulation; Lake Havasu, Lake Havasu City, AZ",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21157/special-local-regulation-lake-havasu-lake-havasu-city-az",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21422-effective",
+      "recordId": "fr-2026-21422",
+      "kind": "effective",
+      "date": "2026-10-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Airspace Designations; Incorporation by Reference Amendment of FAA Order JO 7400.11M",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21422/airspace-designations-incorporation-by-reference-amendment-of-faa-order-jo-740011m",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21474-effective",
+      "recordId": "fr-2026-21474",
+      "kind": "effective",
+      "date": "2026-10-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Civil Penalties Inflation Adjustments; Annual Adjustments",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21474/civil-penalties-inflation-adjustments-annual-adjustments",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-21267-effective",
+      "recordId": "fr-2026-21267",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Regulations Regarding Payment of Tax by Commercially Acceptable Means",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21267/regulations-regarding-payment-of-tax-by-commercially-acceptable-means",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21272-effective",
+      "recordId": "fr-2026-21272",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Streamlining the Regulations Governing Testimony by Employees and the Production of Documents in Legal Proceedings",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21272/streamlining-the-regulations-governing-testimony-by-employees-and-the-production-of-documents-in",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department"
+      ],
+      "agencyTags": [
+        "commerce-department"
+      ]
+    },
+    {
+      "id": "fr-2026-21310-effective",
+      "recordId": "fr-2026-21310",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Customs Requirements and Payment Procedures for Certain Customs Charges",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21310/customs-requirements-and-payment-procedures-for-certain-customs-charges",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21317-effective",
+      "recordId": "fr-2026-21317",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: New Mailing Standards for Live Animals",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21317/new-mailing-standards-for-live-animals",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21324-effective",
+      "recordId": "fr-2026-21324",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21324/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21346-effective",
+      "recordId": "fr-2026-21346",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Outer Continental Shelf Oil and Gas Leasing; Corrections",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21346/outer-continental-shelf-oil-and-gas-leasing-corrections",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "Ocean Energy Management Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "ocean-energy-management-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-21348-effective",
+      "recordId": "fr-2026-21348",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Interpretation of “Flammable Liquid Fuels” With Respect to Fuel Additives",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21348/interpretation-of-flammable-liquid-fuels-with-respect-to-fuel-additives",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Consumer Product Safety Commission"
+      ],
+      "agencyTags": [
+        "consumer-product-safety-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21371-effective",
+      "recordId": "fr-2026-21371",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Marine Mammals; Incidental Take of Polar Bears and Pacific Walruses in the Beaufort Sea and North Slope of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21371/marine-mammals-incidental-take-of-polar-bears-and-pacific-walruses-in-the-beaufort-sea-and-north",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Interior Department",
+        "Fish and Wildlife Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21376-effective",
+      "recordId": "fr-2026-21376",
+      "kind": "effective",
+      "date": "2026-10-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Further Definition of “Swap” To Exclude Casino-Style Gambling Products",
+      "url": "https://www.federalregister.gov/documents/2026/10/19/2026-21376/further-definition-of-swap-to-exclude-casino-style-gambling-products",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commodity Futures Trading Commission"
+      ],
+      "agencyTags": [
+        "commodity-futures-trading-commission"
+      ]
+    },
+    {
       "id": "fr-2026-22614-effective",
       "recordId": "fr-2026-22614",
       "kind": "effective",
@@ -12456,6 +16073,162 @@
       "agencyTags": [
         "homeland-security-department",
         "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21450-effective",
+      "recordId": "fr-2026-21450",
+      "kind": "effective",
+      "date": "2026-10-17",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; Closure of the General Category October Through November Fishery for 2026",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21450/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-general-category",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21161-effective",
+      "recordId": "fr-2026-21161",
+      "kind": "effective",
+      "date": "2026-10-16",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; Atlantic Ocean, Culebra, Puerto Rico",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21161/safety-zone-atlantic-ocean-culebra-puerto-rico",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21239-effective",
+      "recordId": "fr-2026-21239",
+      "kind": "effective",
+      "date": "2026-10-16",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Atka Mackerel in the Bering Sea and Aleutian Islands Management Area",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21239/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-atka-mackerel-in-the-bering-sea",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-21253-effective",
+      "recordId": "fr-2026-21253",
+      "kind": "effective",
+      "date": "2026-10-16",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Non-Applicability of Section 357(c) to Consolidated Groups",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21253/non-applicability-of-section-357c-to-consolidated-groups",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "internal-revenue-service"
+      ]
+    },
+    {
+      "id": "fr-2026-21037-effective",
+      "recordId": "fr-2026-21037",
+      "kind": "effective",
+      "date": "2026-10-15",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Investment Company Cross Trading",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21037/investment-company-cross-trading",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "agencyTags": [
+        "securities-and-exchange-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-21053-effective",
+      "recordId": "fr-2026-21053",
+      "kind": "effective",
+      "date": "2026-10-15",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; Lake Michigan, Chicago, IL",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21053/safety-zone-lake-michigan-chicago-il",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-21059-effective",
+      "recordId": "fr-2026-21059",
+      "kind": "effective",
+      "date": "2026-10-15",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Post-Employment Conflict of Interest Restrictions; Revision of Departmental Component Designations",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21059/post-employment-conflict-of-interest-restrictions-revision-of-departmental-component-designations",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Government Ethics Office"
+      ],
+      "agencyTags": [
+        "government-ethics-office"
+      ]
+    },
+    {
+      "id": "fr-2026-21184-effective",
+      "recordId": "fr-2026-21184",
+      "kind": "effective",
+      "date": "2026-10-14",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Shortraker Rockfish in the Central Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21184/fisheries-of-the-exclusive-economic-zone-off-alaska-shortraker-rockfish-in-the-central-regulatory",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
       ]
     },
     {
@@ -12514,6 +16287,24 @@
       "agencyTags": [
         "commerce-department",
         "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-C1-2026-20360-effective",
+      "recordId": "fr-C1-2026-20360",
+      "kind": "effective",
+      "date": "2026-10-05",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Interval Fund Modernization; Expansion of Multiple Share Class to Registered Closed-End Management Investment Companies and Business Development Companies",
+      "url": "https://www.federalregister.gov/documents/2026/10/20/C1-2026-20360/interval-fund-modernization-expansion-of-multiple-share-class-to-registered-closed-end-management",
+      "source": "Federal Register",
+      "documentType": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ],
+      "agencyTags": [
+        "securities-and-exchange-commission"
       ]
     },
     {

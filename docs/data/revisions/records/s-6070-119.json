@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/6070"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "955da4c6707c1a0179d21eb38f5175a01531ab4229a01f95f82106f65d0433af",
+      "previousHash": "5cdcfc13701cefe56a23264507667c577b64d670701e4ea7f1c91961a72a4262",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-22174",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "bea92f6f455146d63d1890c27876b73a93c9a1a79defcaf6a00aa8a1d0b70811",
+      "previousHash": "f97c277fe638edfde5e5103128bd367b08108814b79b8819676522ac74b112f3",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Education Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "education-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-07-01"
+        }
+      }
+    }
+  ]
+}

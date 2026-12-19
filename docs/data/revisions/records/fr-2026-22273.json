@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-22273",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "b387f10b81fe184f177bcd6568852b781f059565b34fa5c454bf60a87ea8e00f",
+      "previousHash": "1271ba81697f2e5cd6ae69a6896709df3163dcf03fb8398a38b34f3c7a18e65f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-03-02"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-10832-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-21509",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "90cefb38a0bd46254119cdc6f6e5e20b659dcbed6fbb9e7e66f7079e1a230938",
+      "previousHash": "f44e06737f02842d9175c8f4cb0c283771ffa78ee876a81af8188c6456263b49",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Credit Union Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-credit-union-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NCUA-2026-1886-0001"
+        }
+      }
+    }
+  ]
+}

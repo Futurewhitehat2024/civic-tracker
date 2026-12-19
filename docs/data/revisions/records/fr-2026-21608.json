@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21608",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "f513b168d4b3e0f989570584c60961779fef9dc8f2ccb5787e6666cc4a68b46b",
+      "previousHash": "4e79d667db7b708e64b325ed6a65924cc63a7da078994915b09345772f6311c0",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Coast Guard"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "coast-guard"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-11-23"
+        }
+      }
+    }
+  ]
+}

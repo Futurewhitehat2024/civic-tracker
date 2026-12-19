@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22123",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "152711c54409bb9ab45dfa55125a4c07ed0a9a96161a2c25f07b82c5d81a5264",
+      "previousHash": "e3d091c3c34780febaabde2278587cd35c181767e028def9e551ba7e2514f1d9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Children and Families Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "children-and-families-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-11-30"
+        }
+      }
+    }
+  ]
+}

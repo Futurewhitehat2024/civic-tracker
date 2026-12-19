@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21316",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "3976c32a2bcd9282ef8755c532f3e3b457c9d3189809abceaf037e3a6402ebde",
+      "previousHash": "26281abb705d535831aafd5ca57fa7fa2fb3233e30a16f7f3f2fd5cc8620961a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Personnel Management Office",
+            "Management and Budget Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "personnel-management-office",
+            "management-and-budget-office"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-18"
+        }
+      }
+    }
+  ]
+}

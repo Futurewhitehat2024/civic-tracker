@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21786",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "29f935f6fb8cbfb94a71002a857d691f3a6dae2a16277ac672d7300283daa778",
+      "previousHash": "fd50af3f958ccd64209dc4a049b804fd18219dbc0559f3b46b9edd320295e8e7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Investment Security Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "investment-security-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-07"
+        }
+      }
+    }
+  ]
+}

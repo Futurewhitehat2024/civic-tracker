@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-21670",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "e2cdb8a6698cf10721b5982997536d712a82ff339619bfcb3ccb936f0ae93cd1",
+      "previousHash": "644943b5c79b7655c4f4e3ea37114fd0ecfd44c890b04726d3cb2120003875dd",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-22"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2025-D-4023-0001"
+        }
+      }
+    }
+  ]
+}

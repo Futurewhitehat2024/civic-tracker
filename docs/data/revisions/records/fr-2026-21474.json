@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21474",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "ee186fd0a2c1116de2ceaae5ea697eea2839a10fbd88146da01bf17a334a55c3",
+      "previousHash": "59198970a01a8d4c5f995a656462605f31770d82b1cafd7c00f62ba776549c5d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Indian Affairs Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "indian-affairs-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-20"
+        }
+      }
+    }
+  ]
+}

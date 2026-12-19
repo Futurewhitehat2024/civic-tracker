@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-21849",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "d4347168f3dee5f58fb6ed0cd1ccf8afc0602ea98d99f0470db3643af51b3f33",
+      "previousHash": "4ea4f581072e135396a9f77058707e073a3dd3985f0963c666f5f3cf42d9e493",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Forest Service",
+            "Interior Department",
+            "Office of the Secretary of the Interior"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "forest-service",
+            "interior-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-27"
+        }
+      }
+    }
+  ]
+}

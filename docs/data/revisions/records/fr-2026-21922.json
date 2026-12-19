@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-21922",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "dd4cdd0b4fe8bb4d78a9d55eb30b3f8e0a617e7e306d73a1c979d63e2ac12ea0",
+      "previousHash": "cba2e3411ef61cea1c22066f953d3968309d7f675bcea5b3105774db60969774",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Pipeline and Hazardous Materials Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "pipeline-and-hazardous-materials-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/PHMSA-2025-0048-0001"
+        }
+      }
+    }
+  ]
+}

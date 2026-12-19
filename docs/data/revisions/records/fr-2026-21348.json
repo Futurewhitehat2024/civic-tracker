@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-21348",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "9c58124f9ad5dd5f4a62d662a342aa0fb2297f0418cd6fc3bfe83e84b45aefb0",
+      "previousHash": "eee1ee83ecd813ca3c014e189a37d196a818ddefb7df6dcd990b20f26993a41a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Consumer Product Safety Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "consumer-product-safety-commission"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-19"
+        }
+      }
+    }
+  ]
+}

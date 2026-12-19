@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22089",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "2b080f8da43c36ae7baf408da5a06343b6e6f8067be353f3342fa6c9359dd84a",
+      "previousHash": "77380235f1decd24be40713113b7855f2b1f5e09c5486841b04df7b3170e998e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Customs and Border Protection"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-customs-and-border-protection"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-29"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21794",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "07de39a0a5ea0710b7e0c749598c1b4c8a5915d5b593bcdaaab0fbb237f7f9d8",
+      "previousHash": "48de9def7fbf58eb797731892bea46e964362f372e8eb8907f1b84b997004e8d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "National Highway Traffic Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "national-highway-traffic-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-11-25"
+        }
+      }
+    }
+  ]
+}

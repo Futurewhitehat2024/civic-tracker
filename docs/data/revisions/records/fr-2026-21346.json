@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-21346",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "8c5d577cf2d5614e0d4c1698f67039af464a9969cb3713f5fb0bc90aafb59f84",
+      "previousHash": "68cbe8a71ce12a3acf7f4bd3184732e9c9272f46d352bd205bc682833ec208e4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Ocean Energy Management Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "ocean-energy-management-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-19"
+        }
+      }
+    }
+  ]
+}

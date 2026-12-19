@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-21939",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "35876fffbbb296132e4261b34f0afc67ab1dcec08a1dcf510a07e76446e0bc52",
+      "previousHash": "0b05e2d3329c19ad285da8434b44be8f12455a17dffb5aed9560280a64383fce",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Library of Congress",
+            "Copyright Office, Library of Congress"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "library-of-congress",
+            "copyright-office-library-of-congress"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-07"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/COLC-2026-0100-0084"
+        }
+      }
+    }
+  ]
+}

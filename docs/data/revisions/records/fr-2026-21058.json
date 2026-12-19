@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-21058",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T12:49:59-05:00",
+      "action": "changed",
+      "hash": "bfea20f4934f26fc3602005ba23b70a47ac0ec6aa141ca13bef531f27f554903",
+      "previousHash": "a8be00ef6259d08243792b7a5b0e736ee6c70fd9dd97f25b3749fdc94d60da0a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-02-01"
+        }
+      }
+    }
+  ]
+}
