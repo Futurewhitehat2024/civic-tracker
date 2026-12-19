@@ -36,7 +36,12 @@ def evaluate_sms(
         raise ValidationError("recipient timezone is not valid") from exc
     if not (_open(now, _NEW_YORK) and _open(now, local_zone)):
         return SmsDecision(False, "quiet_hours")
-    recent = [item for item in sent_at if now - item < timedelta(hours=24)]
+    recent = []
+    for item in sent_at:
+        if item.tzinfo is None or item.tzinfo.utcoffset(item) is None:
+            raise ValidationError("timestamp must include a timezone")
+        if timedelta(0) <= now - item < timedelta(hours=24):
+            recent.append(item)
     if len(recent) >= 3:
         return SmsDecision(False, "daily_cap")
     return SmsDecision(True, "within_cap")
@@ -57,4 +62,4 @@ def record_sms_consent(
 def _open(now: datetime, zone: ZoneInfo) -> bool:
     local = now.astimezone(zone)
     minutes = local.hour * 60 + local.minute
-    return _OPEN <= minutes <= _CLOSE
+    return _OPEN <= minutes < _CLOSE

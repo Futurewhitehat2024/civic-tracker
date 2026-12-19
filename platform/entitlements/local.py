@@ -10,13 +10,12 @@ from platform.entitlements.catalog import BLOCKED_DATASETS, Grant, Limits, tier_
 from platform.entitlements.provider import ResolvedAccess
 from platform.errors import EntitlementError, ValidationError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 
 class LocalEntitlements:
     def __init__(self, root: Path) -> None:
-        assert_outside_repo(root)
-        self._path = root / "entitlements.json"
+        self._path = resolved_store(root) / "entitlements.json"
 
     def grant(self, account_id: str, tier: str) -> Grant:
         try:
@@ -76,8 +75,10 @@ class LocalEntitlements:
         return False
 
     def export_rows(self, account_id: str, dataset: str) -> int:
-        if dataset in BLOCKED_DATASETS:
+        if dataset in {"fec_donors", "fec_individuals"}:
             raise EntitlementError("individual donor records are not available")
+        if dataset == "pacer":
+            raise EntitlementError("that dataset is not available")
         allowed = 0
         for grant in self._for(account_id):
             if dataset in grant.datasets:
@@ -106,18 +107,20 @@ class LocalEntitlements:
         return [tier_template(tier) for tier in store["grants"].get(account_id, [])]
 
     def _load(self) -> dict[str, Any]:
+        assert_outside_repo(self._path)
         loaded = load_json(self._path, {"version": 1, "grants": {}})
         loaded.setdefault("grants", {})
         return loaded
 
     def _save(self, store: dict[str, Any]) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
 
 def _history_ok(history_days: int | None, record_date: date, today: date) -> bool:
     if history_days is None:
         return True
-    return record_date >= today - timedelta(days=history_days)
+    return today - timedelta(days=history_days) <= record_date <= today
 
 
 def _wider_history(current: int | None, extra: int | None) -> int | None:

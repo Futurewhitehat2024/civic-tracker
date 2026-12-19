@@ -97,6 +97,26 @@ def test_breach_plan_does_not_send_and_sms_respects_both_clocks() -> None:
         consent_active=True,
     )
     assert capped.reason == "daily_cap"
+    closed = evaluate_sms(
+        now=datetime(2026, 12, 6, 1, 0, tzinfo=UTC),
+        recipient_zone="America/New_York",
+        sent_at=[],
+        consent_active=True,
+    )
+    assert closed.reason == "quiet_hours"
+    named = plan_breach(
+        BreachIntake(
+            determined_on=date(2026, 12, 1),
+            florida_residents=1,
+            individuals=1,
+            fields=frozenset({"name", "ssn"}),
+            encryption_key_exposed=True,
+            extension_requested=False,
+            harm_unlikely_documented=False,
+            third_party_agent=False,
+        )
+    )
+    assert named.personal_information is True
     pending = record_sms_consent(
         affirmative=True,
         prechecked=False,

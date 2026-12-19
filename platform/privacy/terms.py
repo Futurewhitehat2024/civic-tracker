@@ -11,7 +11,7 @@ from uuid import uuid4
 
 from platform.errors import TermsError, ValidationError
 from platform.jsonstore import load_json, save_json
-from platform.paths import assert_outside_repo
+from platform.paths import assert_outside_repo, resolved_store
 
 
 @dataclass(frozen=True)
@@ -26,14 +26,16 @@ class Acceptance:
 
 class TermsLog:
     def __init__(self, root: Path) -> None:
-        assert_outside_repo(root)
-        self._path = root / "terms.json"
+        self._path = resolved_store(root) / "terms.json"
 
     def publish(self, *, document_id: str, version: str, body: str, effective_on: str) -> str:
         _reject_arbitration(body)
         digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
         store = self._load()
-        store["documents"][f"{document_id}@{version}"] = {
+        key = f"{document_id}@{version}"
+        if key in store["documents"]:
+            raise TermsError("that document version is already published")
+        store["documents"][key] = {
             "document_id": document_id,
             "version": version,
             "body_sha256": digest,
@@ -72,8 +74,6 @@ class TermsLog:
             "version": version,
             "body_sha256": digest,
             "accepted_at": accepted_at.isoformat(),
-            "ip": ip,
-            "user_agent": user_agent,
         }
         store["acceptances"].append(row)
         self._save(store)
@@ -105,8 +105,6 @@ class TermsLog:
                 "version": row["version"],
                 "body_sha256": row["body_sha256"],
                 "accepted_at": row["accepted_at"],
-                "ip": row["ip"],
-                "user_agent": row["user_agent"],
             }
             for row in self._load()["acceptances"]
             if row["account_id"] == account_id
@@ -124,7 +122,7 @@ class TermsLog:
                 continue
             store["receipts"].append(
                 {
-                    "id": row["id"],
+                    "id": str(uuid4()),
                     "document_id": row["document_id"],
                     "version": row["version"],
                     "body_sha256": row["body_sha256"],
@@ -138,6 +136,7 @@ class TermsLog:
         return list(self._load()["receipts"])
 
     def _load(self) -> dict[str, Any]:
+        assert_outside_repo(self._path)
         loaded = load_json(
             self._path,
             {"version": 1, "documents": {}, "current": {}, "acceptances": [], "receipts": []},
@@ -149,6 +148,7 @@ class TermsLog:
         return loaded
 
     def _save(self, store: dict[str, Any]) -> None:
+        assert_outside_repo(self._path)
         save_json(self._path, store)
 
 

@@ -59,11 +59,18 @@ def plan_breach(intake: BreachIntake) -> BreachPlan:
     return BreachPlan(kind, tuple(steps), retain_until, False)
 
 
+_NAME_ELEMENTS = frozenset(
+    {"ssn", "driver_license", "financial_account", "medical", "geolocation"}
+)
+
+
 def _classify(intake: BreachIntake) -> bool | None:
     fields = intake.fields
     key_exposed = intake.encryption_key_exposed or "encryption_key" in fields
     if not key_exposed and "password" not in fields:
         return False
+    if "name" in fields and fields & _NAME_ELEMENTS:
+        return True
     if "email" in fields and "password" in fields:
         return True
     if "email" in fields and "password_hash" in fields:
