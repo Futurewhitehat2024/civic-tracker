@@ -10,3 +10,4 @@
 - Four federal and Florida bill records now keep a source link on every statement, status event, vote, and sponsor.
 - Each official source now has a public license, attribution line, terms link, and a kill switch. Turning a source off removes its records from the published feeds.
 - Legal page shells and footer slots are on the site. The counsel text is not published. An empty feed says "No records in this feed."
+- Home, federal, status, and about have a skip link, and the corrections page keeps a prefilled report link. About no longer says a summary may be added later.

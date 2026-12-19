@@ -72,5 +72,22 @@
     safeUrl: safeUrl,
   };
 
+  function contactHref(base, current) {
+    var queryAt = String(current || "").indexOf("?");
+    var query = queryAt === -1 ? "" : String(current).slice(queryAt);
+    return String(base || "").split("?")[0] + query;
+  }
+
+  var contactUrl = config.contactUrl || "";
+  var contactNodes = document.querySelectorAll("[data-contact-url]");
+  for (var c = 0; c < contactNodes.length; c++) {
+    if (contactUrl) {
+      contactNodes[c].setAttribute(
+        "href",
+        contactHref(contactUrl, contactNodes[c].getAttribute("href"))
+      );
+    }
+  }
+
   applyBrand();
 })();
