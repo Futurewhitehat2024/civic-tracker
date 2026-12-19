@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-22809",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "7c0f789547a0a98e41f6d55f877fd4ebab17ce5ada26e57c7e1f58f1b20cf6b7",
+      "previousHash": "a0117d102e32de55593e60cfe7ff3e644722ca4412f4b6202bde1287fc2c0547",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Financial Crimes Enforcement Network"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "financial-crimes-enforcement-network"
+          ]
+        }
+      }
+    }
+  ]
+}

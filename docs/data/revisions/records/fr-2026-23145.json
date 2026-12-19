@@ -1,0 +1,44 @@
+{
+  "id": "fr-2026-23145",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "cdc2117b3e4cd09b07f8ec7740ba644c98a908ab20c3fc652fbac771439db675",
+      "previousHash": "2e6a29754f79a72fe6bef8ad121d4340f35cb85c04321b347b57a6c62bc31615",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Safety and Environmental Enforcement Bureau",
+            "Ocean Energy Management Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "safety-and-environmental-enforcement-bureau",
+            "ocean-energy-management-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-14"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-08-06"
+        }
+      }
+    }
+  ]
+}

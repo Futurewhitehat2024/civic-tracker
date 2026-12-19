@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23026",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "de49fdb96ab667d69244a182db2fa5d56b745408a75d13484595884466f47d3b",
+      "previousHash": "1f7d39a67cbb32ee6d42dab335cf7d4d872b2dacd6175e2ab8d5174f65ece413",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R05-OAR-2026-4753-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-22649",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "83e26ab3372f5fad4577eab671a441629c8e41d0d11941cecca8d89ec4851fef",
+      "previousHash": "eb32f94b5071ddee926fb5e4a8149847f9ab3f7dfeef10f08e8b8c20832af89d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Legal Services Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "legal-services-corporation"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-06-01"
+        }
+      }
+    }
+  ]
+}

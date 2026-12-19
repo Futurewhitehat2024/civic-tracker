@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-22463",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "ffb9b239022f420fb680e11588f18018be3092964c3c9d8a7facc9f33b80da2d",
+      "previousHash": "d47fc5682941f9a894ca2f037a97817f4ad3c1a4318cdc2e5267fe60e9a81b03",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-04"
+        }
+      }
+    }
+  ]
+}

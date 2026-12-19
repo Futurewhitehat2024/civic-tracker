@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-22380",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "d4b8356f1463d33a6ec300002dd61788f4b836ba342ed5757420075df27431b4",
+      "previousHash": "2ffa6e5f2bf375732a63e9d403f46337e9d3f897faa08f2add638386c9c89b10",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-04"
+        }
+      }
+    }
+  ]
+}

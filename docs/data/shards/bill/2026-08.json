@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -731,6 +731,24 @@
       }
     },
     {
+      "id": "s-4189-119",
+      "kind": "bill",
+      "title": "INSULIN Act of 2026",
+      "date": "2026-08-07",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4189",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 552.",
+      "identifier": "S. 4189",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5365-119",
       "kind": "bill",
       "title": "Community Mental Wellness Worker Training Act",
@@ -1369,24 +1387,6 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 5238",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-5241-119",
-      "kind": "bill",
-      "title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
-      "date": "2026-08-04",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5241",
-      "source": "Congress.gov",
-      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-      "identifier": "S. 5241",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

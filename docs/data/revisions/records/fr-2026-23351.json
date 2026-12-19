@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23351",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "efcfdc2078309527d837bfda1307f6aed781fd7171d0530422b17733cb2374ee",
+      "previousHash": "6e2a7743be901710dd1959894a4234ab714ff8d6d185835094f828d0e56dc1ae",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2025-N-2699-0001"
+        }
+      }
+    }
+  ]
+}

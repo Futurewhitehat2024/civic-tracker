@@ -25,6 +25,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "0d47d6e03b0c9770de68e39b4e570765f96fc743c117d9c9edac7a95ffb13b09",
+      "previousHash": "6c2c819b5d40c173b52b27906c2597b886d0a3281ba29cdccd8685c49e80923b",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-11-12",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.",
+          "to": "Passed Senate without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

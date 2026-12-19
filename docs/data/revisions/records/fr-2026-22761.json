@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-22761",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "7b0c649435d35d077e7f9499cdea320d282b67f345193f110763bb3f2e8e485a",
+      "previousHash": "d2ec63c5cd9cf386e68c5be8c53a6b17989d42f426b44394ad9f1905af293884",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-09"
+        }
+      }
+    }
+  ]
+}

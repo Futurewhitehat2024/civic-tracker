@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22717",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "aaddd67a04a3af09307efe5785504d1194071fcfe3ccd307c700a59c0d9fdcb9",
+      "previousHash": "e7f65e1740703cb8ed8eb199871f895ac9bc7ab8ec0dc479579fcdfdc289a972",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department",
+            "Drug Enforcement Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department",
+            "drug-enforcement-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-06"
+        }
+      }
+    }
+  ]
+}

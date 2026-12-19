@@ -25,6 +25,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "caa7e1709eaa5014ba7cb0d794976068761481135eb1a65b7069098a91de7b79",
+      "previousHash": "65a01d4a79598e5560fcdbd0ecfc939b779f8af227ef34292dbb1323f85bcda6",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-09",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Committee on Energy and Natural Resources. Hearings held.",
+          "to": "Passed Senate with an amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

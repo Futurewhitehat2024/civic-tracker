@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-23392",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "255e389b8aa58dce8282553fd6696a3cf5b6b6b4ad7ba7a48626c9fcd7e9d127",
+      "previousHash": "440d5b0d12dbc59582159254144bda7ea05a4700b1ffad9e945c51c78ef9dfc6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Credit Union Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-credit-union-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-04"
+        }
+      }
+    }
+  ]
+}

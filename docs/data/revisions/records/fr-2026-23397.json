@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23397",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "7a162cc0967bac0081c80d3d7b24d0baed9af76ca64660ae6c74bf9f4d79bab7",
+      "previousHash": "c421ea572e9ce3cb66c085ae843447325e14d39fdd2f64837603d0a158d3cb69",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Aviation Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-aviation-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAA-2026-3538-0001"
+        }
+      }
+    }
+  ]
+}

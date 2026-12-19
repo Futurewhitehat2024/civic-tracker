@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-23225",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "4debf498881cc16a07cc1d373e7c93d01341ce73b50b1e43741d2f42ab2a6979",
+      "previousHash": "294c06ed16ff216685e0780b996265151facf3a4fe945de25ebd3fc76ca1cb77",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Small Business Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "small-business-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-15"
+        }
+      }
+    }
+  ]
+}

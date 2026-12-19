@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22381",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "da12ed375b76aad1f176ae6cb0d4373c09dae270452dec6233858c00ccd167c0",
+      "previousHash": "5811288045233093aa2b5aeaeeb01e74077c6d9e619c9ffba1b1baf775c2e5fc",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Centers for Medicare & Medicaid Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "centers-for-medicare-medicaid-services"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-04"
+        }
+      }
+    }
+  ]
+}

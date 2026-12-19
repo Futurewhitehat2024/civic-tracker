@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -1262,6 +1262,24 @@
       "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.Res. 1120",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4111-119",
+      "kind": "bill",
+      "title": "Big Oil Windfall Profits Tax Act",
+      "date": "2026-03-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4111",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4111",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

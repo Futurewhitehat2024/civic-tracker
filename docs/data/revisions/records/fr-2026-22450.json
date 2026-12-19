@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-22450",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "230a013a5d38d9b04495b6f83d5a3c39e99fddef2e6f95fc08defd63fa5d5c27",
+      "previousHash": "fcb888f35ee0564a0bc1c0d654ced530ac6635c5db77ac7255dabd21972af146",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Aviation Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-aviation-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAA-2022-1315-0009"
+        }
+      }
+    }
+  ]
+}

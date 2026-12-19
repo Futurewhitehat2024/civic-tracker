@@ -56,6 +56,41 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/5241"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "27b52f803001ba10e78f5c55691bfb65d74c18508c8ecb962b24cf7f714635df",
+      "previousHash": "88bac3a1f737fb5520bfcb55b422b8d59ece3c06fdb54b5a0acf84894f3b3004",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-08-04",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "to": "Passed Senate without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

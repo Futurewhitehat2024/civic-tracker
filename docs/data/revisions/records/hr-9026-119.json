@@ -1,0 +1,40 @@
+{
+  "id": "hr-9026-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "a964f77ed034442ff0d1489aacfa5434e347d9a2eb2f0be6ec9bca5721e3cc65",
+      "previousHash": "44a43b663f829fbae440b4278fc70a3a689a96290545fd9bc377e08c79c5ad81",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-09",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Received in the Senate.",
+          "to": "Passed Senate without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

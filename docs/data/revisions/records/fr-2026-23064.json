@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-23064",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "05fc74b68e9c041bdb156ef4caeeb92c3c6ab2458e23a91bccef10d50e82cd8f",
+      "previousHash": "0b5dba7178d7749bca3b0370d173b21fdfb3b3c7286b1230049db689dfa61d68",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Postal Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "postal-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-14"
+        }
+      }
+    }
+  ]
+}

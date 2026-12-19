@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -650,6 +650,24 @@
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 5486",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2858-119",
+      "kind": "bill",
+      "title": "SHINE for Autumn Act of 2025",
+      "date": "2025-09-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2858",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 2858",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

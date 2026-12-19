@@ -25,6 +25,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "81d9b506e801fe82eb1f2871cc3e38f6e36987a84bc87ff9299785b26cca7b98",
+      "previousHash": "dfbdd1768cca0fbeaacddfb12c370e463bd0b57c4f0e462bb46e16019fec6207",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-11-19",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "to": "Passed Senate without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

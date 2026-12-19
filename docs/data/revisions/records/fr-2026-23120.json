@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23120",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "0d5562522b5937f955373d05ca625abc1a563904a7f04a73cff4502396f11d94",
+      "previousHash": "f97c05b0cc18dbb4cf657a65fd349aaa6197ee848f7469d6f18a4dacf3190c2e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OPP-2025-0148-0004"
+        }
+      }
+    }
+  ]
+}

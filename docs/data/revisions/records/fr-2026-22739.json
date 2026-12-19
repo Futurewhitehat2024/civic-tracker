@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-22739",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "7f8984cce34f7dd84257a09f4a2e1e1836e4e5bb98f9780fe8ad1e4b3ef4aa76",
+      "previousHash": "b9d2276fb24e982408aedb2c17833419df9252af8e7a4861cc29de25cb834e9e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Centers for Medicare & Medicaid Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "centers-for-medicare-medicaid-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CMS-2026-2344-2189"
+        }
+      }
+    }
+  ]
+}

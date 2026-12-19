@@ -25,6 +25,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "3b34056966fdc268ba4eff7e650331593c6dc7bc9fac111297cedd6db35eafb1",
+      "previousHash": "6910e1ba5f60bc7057b367013ba1cd7ec2a78a2c0a2e2dfc04441ddeb2365570",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-05-20",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+          "to": "Passed Senate with an amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

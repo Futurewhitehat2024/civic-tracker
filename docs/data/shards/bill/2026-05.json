@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -829,24 +829,6 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 418.",
       "identifier": "H.R. 1352",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2252-119",
-      "kind": "bill",
-      "title": "North Dakota Trust Lands Completion Act of 2026",
-      "date": "2026-05-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2252",
-      "source": "Congress.gov",
-      "summary": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-      "identifier": "H.R. 2252",
       "chamber": "house",
       "documentType": null,
       "tags": [],

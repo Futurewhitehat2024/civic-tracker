@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23370",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "ffa36180cc3f20ba2dbee9fa198df3ff3d82fb682d303938fe09fc261aaee855",
+      "previousHash": "5f38f6327983743105f6b52ed69b34e2513049153d2e1992785f7698ab77c5c7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Employment and Training Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "employment-and-training-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ETA-2026-0133-0002"
+        }
+      }
+    }
+  ]
+}

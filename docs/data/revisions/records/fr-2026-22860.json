@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-22860",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "d772a7b1117d4b78312c1d57ec5661878f90d7182ef5ebbde05c7bb3516ea57e",
+      "previousHash": "0e76b4f8232a19c07e079e281e6e94600a89069e30f0a5591a0a68a2f7251605",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Land Management Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "land-management-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/BLM-2026-0298-0001"
+        }
+      }
+    }
+  ]
+}

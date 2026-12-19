@@ -56,6 +56,41 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/5416"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "70dac721b91c18bf351c1e219a18293be20404e37afe761536ef756035594168",
+      "previousHash": "cd165d54e868b7e762d1854b07d535e29b4f1813d433efdb0026eb9196736404",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-09-16",
+          "to": "2026-12-18"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "to": "Passed Senate without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

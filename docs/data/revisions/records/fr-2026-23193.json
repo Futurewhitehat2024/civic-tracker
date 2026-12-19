@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-23193",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "fe313b0a4865f11adcd31fd3a151f3c9d329e582ae2e7669534101e92b33db55",
+      "previousHash": "24a72ab4f85baa368485cf4cf79c76922624deecb32a05987f7ec715719c5348",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Foreign Assets Control Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "foreign-assets-control-office"
+          ]
+        }
+      }
+    }
+  ]
+}

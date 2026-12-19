@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22590",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "39af7e3d7bc0785d030cd19e8d37e1344bd8b4c62751ef2a868ff56eda1352ae",
+      "previousHash": "42bad00be86be0bd63d1a0a7795a6c711a6d8a53ad51d945375e3bae279de19a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-05"
+        }
+      }
+    }
+  ]
+}

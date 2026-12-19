@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -1910,24 +1910,6 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S1789-1790; text: CR S1788)",
       "identifier": "S.Res. 673",
       "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2159-119",
-      "kind": "bill",
-      "title": "Count the Crimes to Cut Act",
-      "date": "2026-04-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2159",
-      "source": "Congress.gov",
-      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 370.",
-      "identifier": "H.R. 2159",
-      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

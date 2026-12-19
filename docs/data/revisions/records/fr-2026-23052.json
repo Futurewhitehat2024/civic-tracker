@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23052",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "faf34b3a3dc44ba6a6fbb5ceb22a3e2df1af10800617d9a3e1a255d8abe80a3f",
+      "previousHash": "9b156cefd66b3eb750e80b7f4e2febb8a2092c0fe6af0fc91ea550a64bf82de6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Mine Safety and Health Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "mine-safety-and-health-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-14"
+        }
+      }
+    }
+  ]
+}

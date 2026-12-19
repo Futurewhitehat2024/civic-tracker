@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-23123",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "2ba010b8a2004c027fe0e7cdd414d850fc30042a1c904549ca87a016efab5aad",
+      "previousHash": "91c8883e6ce83e695eddba7d48e48fb7c18dfb0a328456eef4bc9c024a4713a9",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Federal Crop Insurance Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "federal-crop-insurance-corporation"
+          ]
+        }
+      }
+    }
+  ]
+}

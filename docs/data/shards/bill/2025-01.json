@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-19T05:15:53-05:00",
+  "updated": "2026-12-19T10:50:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-19T05:15:53-05:00"
+    "asOf": "2026-12-19T10:50:02-05:00"
   },
   "items": [
     {
@@ -452,24 +452,6 @@
       "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "S. 256",
       "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-375-119",
-      "kind": "bill",
-      "title": "Continued Rapid Ohia Death Response Act of 2025",
-      "date": "2025-01-24",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/375",
-      "source": "Congress.gov",
-      "summary": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
-      "identifier": "H.R. 375",
-      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

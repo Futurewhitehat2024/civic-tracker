@@ -1,0 +1,47 @@
+{
+  "id": "fr-2026-22679",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "16827c9136d5f77815d3205e3da5cfe13055f60c178d673d1de66dfa9f2602b2",
+      "previousHash": "5a20b5401fad7282c7b9e9096683e53a029eea41035ea64139098345944aa163",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Food and Nutrition Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "food-and-nutrition-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-05"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-07"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FNA-2026-0595-0001"
+        }
+      }
+    }
+  ]
+}

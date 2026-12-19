@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22772",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "2393966095d28413a5091ca0e8bbb27acee8e926f198227ab4f6e075fea558ee",
+      "previousHash": "4c518d469a18c58c10c3a81422e79cfb2dee1d9943c64c27a1ea322c110bb4aa",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Rural Housing Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "rural-housing-service"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-09"
+        }
+      }
+    }
+  ]
+}

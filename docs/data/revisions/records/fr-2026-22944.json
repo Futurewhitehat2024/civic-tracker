@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-22944",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "f83e113ec764e1b780a59b400092a7d87fac1ecbf18b1f232af7ae03d7fc49ed",
+      "previousHash": "fed9761d3525f3be86b8862a7232ee9c07b62cc561042ced6409063eb86ecd6c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Food and Nutrition Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "food-and-nutrition-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-10"
+        }
+      }
+    }
+  ]
+}

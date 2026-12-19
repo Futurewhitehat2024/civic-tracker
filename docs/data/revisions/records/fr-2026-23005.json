@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23005",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T10:50:02-05:00",
+      "action": "changed",
+      "hash": "837ab61fc0f9297c4fbdf99e7cd0c6467a981245da96e2f1176f220ceedf0fcf",
+      "previousHash": "3a01aaa7d2f7b640168222c489dd11419891287b5e3528f7458897c66ec2e462",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-12508-0001"
+        }
+      }
+    }
+  ]
+}
