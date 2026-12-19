@@ -63,6 +63,8 @@ jobs:
           git add docs/data/deadlines.json docs/data/deadlines.ics
           if [ -d docs/data/hooks ]; then git add docs/data/hooks; fi
           if [ -d docs/data/feeds ]; then git add docs/data/feeds; fi
+          if [ -f docs/data/manifest.json ]; then git add docs/data/manifest.json; fi
+          if [ -d docs/data/v1 ]; then git add docs/data/v1; fi
           if [ -f docs/data/federal-notices.json ]; then
             git add docs/data/federal-notices.json
           fi
