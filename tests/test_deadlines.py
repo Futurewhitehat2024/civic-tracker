@@ -48,7 +48,7 @@ def test_official_dates_become_deadlines_ics_and_the_alerts_hook(tmp_path) -> No
                     effectiveOn="2027-02-01",
                     agencies=["Defense Department"],
                     agencyTags=["defense-department"],
-                    regulationsGovUrl="https://www.regulations.gov/docket/COE-2026-0100",
+                    regulationsGovUrl="https://www.regulations.gov/commenton/FAA-2026-15287-0001",
                 )
             ],
         },
@@ -59,7 +59,7 @@ def test_official_dates_become_deadlines_ics_and_the_alerts_hook(tmp_path) -> No
     assert by_kind["comment_due"]["dateSource"] == "comments_close_on"
     assert by_kind["comment_due"]["official"] is True
     assert by_kind["effective"]["dateSource"] == "effective_on"
-    assert by_kind["comment_due"]["regulationsGovUrl"].endswith("/COE-2026-0100")
+    assert by_kind["comment_due"]["regulationsGovUrl"].endswith("/FAA-2026-15287-0001")
 
     calendar = (tmp_path / "deadlines.ics").read_bytes().decode("utf-8")
     assert "DTSTART;VALUE=DATE:20270106" in calendar
@@ -78,7 +78,7 @@ def test_official_dates_become_deadlines_ics_and_the_alerts_hook(tmp_path) -> No
     assert all(item["official"] is True for item in hook["items"])
 
 
-def test_docket_id_is_a_regulations_link_and_a_missing_docket_is_not() -> None:
+def test_only_the_register_regulations_url_is_kept() -> None:
     fields = official_register_fields(
         {
             "comments_close_on": "2027-01-06",
@@ -91,7 +91,7 @@ def test_docket_id_is_a_regulations_link_and_a_missing_docket_is_not() -> None:
     assert fields["commentsCloseOn"] == "2027-01-06"
     assert fields["effectiveOn"] is None
     assert fields["agencyTags"] == ["defense-department"]
-    assert fields["regulationsGovUrl"] == "https://www.regulations.gov/docket/COE-2026-0100"
+    assert "regulationsGovUrl" not in fields
     comment = official_register_fields(
         {
             "regulations_dot_gov_url": "http://www.regulations.gov/commenton/FAA-2026-15287-0001",
@@ -128,8 +128,9 @@ def test_backfill_dry_run_counts_official_dates_without_writing(tmp_path) -> Non
                 "comments_close_on": "2027-01-06",
                 "effective_on": None,
                 "agencies": [{"name": "Defense Department", "slug": "defense-department"}],
-                "regulations_dot_gov_url": None,
-                "docket_ids": ["COE-2026-0100"],
+                "regulations_dot_gov_url": (
+                    "https://www.regulations.gov/commenton/FAA-2026-15287-0001"
+                ),
             }
         ],
     }
@@ -143,6 +144,22 @@ def test_backfill_dry_run_counts_official_dates_without_writing(tmp_path) -> Non
     assert counts["regulationsLinks"] == 1
     assert json.dumps(load_feed(ctx.federal_path)) == before
     assert not (tmp_path / "deadlines.json").exists()
+
+
+def test_backfill_reads_a_single_document_lookup(tmp_path) -> None:
+    payload = {
+        "document_number": "2026-10001",
+        "comments_close_on": "2027-01-06",
+        "effective_on": None,
+        "agencies": [{"name": "Defense Department", "slug": "defense-department"}],
+        "regulations_dot_gov_url": None,
+    }
+    ctx = make_context(tmp_path, RouteClient({"federalregister.gov": payload}))
+    save_json(ctx.federal_path, {"updated": ctx.now, "items": [_record()]})
+    counts = backfill_register_fields(ctx, dry_run=True)
+    assert counts["examined"] == 1
+    assert counts["commentDeadlines"] == 1
+    assert counts["errors"] == []
 
 
 def test_kind_feeds_are_rss_and_json(tmp_path) -> None:

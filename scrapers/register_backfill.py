@@ -22,9 +22,8 @@ FIELDS = (
     "comments_close_on",
     "effective_on",
     "agencies",
-    "regulations_dot_gov_url",
-    "docket_ids",
-)
+        "regulations_dot_gov_url",
+    )
 
 
 def backfill_register_fields(ctx, *, dry_run: bool = False, limit: int | None = 200) -> dict:
@@ -48,8 +47,8 @@ def backfill_register_fields(ctx, *, dry_run: bool = False, limit: int | None = 
         except HttpError as exc:
             counts["errors"].append(str(exc))
             break
-        results = payload.get("results") if isinstance(payload, dict) else None
-        if not isinstance(results, list):
+        results = _results(payload)
+        if results is None:
             counts["errors"].append("Federal Register document lookup returned no results")
             break
         for raw in results:
@@ -107,6 +106,18 @@ def _apply(ctx, pending: list[tuple], found: dict[str, dict]) -> None:
         by_path.setdefault(path, []).append(updated)
     for path, items in by_path.items():
         publish_federal(ctx, "federal-register", items, path=path)
+
+
+def _results(payload: object) -> list | None:
+    """A one-document lookup returns the document. A batch returns results."""
+    if not isinstance(payload, dict):
+        return None
+    results = payload.get("results")
+    if isinstance(results, list):
+        return results
+    if isinstance(payload.get("document_number"), str):
+        return [payload]
+    return None
 
 
 def _url(numbers: list[str]) -> str:
