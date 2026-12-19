@@ -38,6 +38,25 @@ self.addEventListener("activate", function (event) {
   event.waitUntil(self.clients.claim());
 });
 
+self.addEventListener("message", function (event) {
+  var url = event.data && event.data.url;
+  if (!url || !isRecord(url)) {
+    return;
+  }
+  event.waitUntil(
+    fetch(url).then(function (response) {
+      if (!response.ok) {
+        return undefined;
+      }
+      return caches.open(CACHE).then(function (cache) {
+        return saveRecord(cache, url, response);
+      });
+    }).catch(function () {
+      return undefined;
+    })
+  );
+});
+
 self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") {
     return;
@@ -53,9 +72,7 @@ function route(event) {
       event.waitUntil(
         caches.open(CACHE).then(function (cache) {
           if (isRecord(request.url)) {
-            return cache.put(request, copy.clone()).then(function () {
-              return remember(cache, request.url, copy);
-            });
+            return saveRecord(cache, request.url, copy);
           }
           if (isShell(request.url)) {
             return cache.put(request, copy);
@@ -70,17 +87,26 @@ function route(event) {
       if (cached) {
         return cached;
       }
-      if (request.mode === "navigate") {
-        var scope = self.registration.scope;
-        return caches.match(new URL("offline", scope).href).then(function (cached) {
-          if (cached) {
-            return cached;
+      var alternate = isRecord(request.url) ? alternateRecordUrl(request.url) : "";
+      if (alternate) {
+        return caches.match(alternate).then(function (other) {
+          if (other) {
+            return other;
           }
-          return caches.match(new URL("offline.html", scope).href);
+          return offlineOrMiss(request);
         });
       }
-      return new Response("", { status: 504, statusText: "Offline" });
+      return offlineOrMiss(request);
     });
+  });
+}
+
+function offlineOrMiss(request) {
+  return Promise.resolve().then(function () {
+      if (request.mode === "navigate") {
+        return Response.redirect(new URL("offline.html", self.registration.scope).href, 302);
+      }
+      return new Response("", { status: 504, statusText: "Offline" });
   });
 }
 
@@ -109,6 +135,26 @@ function isShell(url) {
 
 function isRecord(url) {
   return /\/r\/(?:bill|vote|executive_order|federal_register|official)\/[^/?#]+(?:\.html)?(?:$|\?)/.test(url);
+}
+
+function saveRecord(cache, url, response) {
+  var copy = response.clone();
+  return cache.put(url, response).then(function () {
+    var alternate = alternateRecordUrl(url);
+    var stored = alternate ? cache.put(alternate, copy.clone()) : Promise.resolve();
+    return stored.then(function () {
+      return remember(cache, url, copy);
+    });
+  });
+}
+
+function alternateRecordUrl(url) {
+  if (url.indexOf(".html") !== -1) {
+    return url.replace(/\.html(?=$|\?)/, "");
+  }
+  return url.replace(/\/r\/(?:bill|vote|executive_order|federal_register|official)\/[^/?#]+/, function (path) {
+    return path + ".html";
+  });
 }
 
 function remember(cache, url, response) {
