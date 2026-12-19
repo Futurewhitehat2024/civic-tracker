@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
 
+from scrapers.revisions import note_removals
 from scrapers.store import load_feed, save_json, sort_items
 
 REGISTRY_PATH = Path(__file__).with_name("registry.json")
@@ -70,7 +71,7 @@ def purge_disabled(ctx, registry: dict[str, Any] | None = None) -> list[str]:
             continue
         feed = load_feed(path)
         kept: list[dict[str, Any]] = []
-        changed = False
+        dropped: list[dict[str, Any]] = []
         for item in feed["items"]:
             if not isinstance(item, dict) or not item.get("id"):
                 kept.append(item)
@@ -79,11 +80,13 @@ def purge_disabled(ctx, registry: dict[str, Any] | None = None) -> list[str]:
             owner = owning_source(record_id, current)
             if owner is not None and owner["enabled"] is False:
                 removed.append(record_id)
-                changed = True
+                dropped.append(item)
                 continue
             kept.append(item)
-        if changed:
+        if dropped:
             save_json(path, {"updated": ctx.now, "items": sort_items(kept, date_key)})
+            if path.name != "trades.json":
+                note_removals(ctx, dropped, reason="source-disabled")
     return removed
 
 
