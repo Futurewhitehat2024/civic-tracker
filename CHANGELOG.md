@@ -29,3 +29,4 @@
 - Spending checks and award names stay full width, and row headers are no longer styled as column headers.
 - Printed table header links stay black on white.
 - The H.J.Res. 210 card shows the Dec 8 2026 Congress.gov action, plus the House and Senate votes those official rolls record. Vote bars keep a visible gap between totals.
+- The alert database script can be run again without failing, and a signed-in account is limited to 25 follows. No messages are sent.
