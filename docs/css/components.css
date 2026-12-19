@@ -224,7 +224,11 @@ tbody tr:hover th {
 
 @media print {
   thead th,
-  tbody th {
+  tbody th,
+  thead th a,
+  thead th a:hover,
+  tbody th a,
+  tbody th a:hover {
     background: #fff;
     color: #000;
   }

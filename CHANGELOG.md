@@ -22,3 +22,4 @@
 - Links in column headers stay light on the navy header so they remain readable.
 - Skip links, the draft banner, and legal footer links keep their layout under the publication styles.
 - Spending checks and award names stay full width, and row headers are no longer styled as column headers.
+- Printed table header links stay black on white.
