@@ -77,6 +77,22 @@ def test_feeds_escape_titles_and_skip_trade_rows() -> None:
     assert "trade-1" not in feeds["deadlines.ics"]
 
 
+def test_extended_comment_period_uses_the_later_date() -> None:
+    from scripts.site_build.deadlines import parse_comment_deadline
+
+    assert parse_comment_deadline(
+        "comments due on or before December 1, 2026. "
+        "CBP is extending the comment period to January 15, 2027."
+    ).isoformat() == "2027-01-15"
+    assert parse_comment_deadline(
+        "The extended comment period will now close on February 16, 2027."
+    ).isoformat() == "2027-02-16"
+    assert parse_comment_deadline(
+        "extending the comment period an additional 15 days, "
+        "from January 4, 2027 to January 19, 2027."
+    ).isoformat() == "2027-01-19"
+
+
 def test_discovery_page_links_the_three_feeds() -> None:
     page = (ROOT / "docs" / "widgets" / "feeds" / "index.html").read_text(encoding="utf-8")
     page = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", page, flags=re.DOTALL)

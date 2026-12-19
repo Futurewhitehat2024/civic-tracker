@@ -29,21 +29,29 @@ _PATTERNS = (
     re.compile(rf"comments must be received(?:\s+{_WHEN})?\s+{_DATE}", re.I),
     re.compile(rf"submit comments(?:\s+{_WHEN})?\s+{_DATE}", re.I),
     re.compile(rf"comment period(?:\s+is)?(?:\s+extended)?(?:\s+{_WHEN})\s+{_DATE}", re.I),
+    re.compile(rf"comment period will now close on {_DATE}", re.I),
+    re.compile(rf"extending the comment period to {_DATE}", re.I),
+    re.compile(rf"comment period to close on {_DATE}", re.I),
+    re.compile(rf"from {_DATE}\s+to {_DATE}", re.I),
 )
 
 
 def parse_comment_deadline(summary: str | None) -> date | None:
-    """Return a comment deadline only when the summary states one."""
+    """Return the latest comment deadline the summary states outright."""
     if not summary:
         return None
-    for pattern in _PATTERNS:
-        match = pattern.search(summary)
-        if match is None:
-            continue
-        groups = match.groups()
-        # The "from DATE to DATE" pattern captures both dates. Use the later one.
-        return _to_date(*groups[-3:])
-    return None
+    found: list[date] = []
+    patterns = _PATTERNS if "comment" in summary.lower() else _PATTERNS[:-1]
+    for pattern in patterns:
+        for match in pattern.finditer(summary):
+            groups = match.groups()
+            # A range captures both dates. Keep the later one.
+            parsed = _to_date(*groups[-3:])
+            if parsed is not None:
+                found.append(parsed)
+    if not found:
+        return None
+    return max(found)
 
 
 def _to_date(month: str, day: str, year: str) -> date | None:
