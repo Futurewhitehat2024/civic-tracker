@@ -31,13 +31,8 @@ jobs:
           PY
       - name: Package
         run: |
-          zip -r record-highlighter.zip \
-            extension/manifest.json \
-            extension/highlight.js \
-            extension/content.js \
-            extension/highlight.css \
-            extension/bills.json \
-            extension/officials.json
+          (cd extension && zip -r ../record-highlighter.zip \
+            manifest.json highlight.js content.js highlight.css bills.json officials.json)
       - uses: actions/upload-artifact@v4
         with:
           name: record-highlighter

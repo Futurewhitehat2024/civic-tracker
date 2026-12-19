@@ -151,8 +151,27 @@ def highlighter_officials(officials: list[dict]) -> list[dict]:
             continue
         seen[name] = official
     unique = [official for official in seen.values() if official is not None]
+    aliases: dict[str, dict | None] = {}
+    for official in unique:
+        short = _without_middle_initial(official["name"])
+        if short == official["name"]:
+            continue
+        if short in aliases:
+            aliases[short] = None
+            continue
+        aliases[short] = official
+    for short, official in aliases.items():
+        if official is None or short in seen:
+            continue
+        unique.append({"name": short, "href": official["href"]})
     unique.sort(key=lambda official: len(official["name"]), reverse=True)
     return [{"name": official["name"], "href": official["href"]} for official in unique]
+
+
+def _without_middle_initial(name: str) -> str:
+    parts = name.replace('"', "").split()
+    kept = [part for part in parts if not re.fullmatch(r"[A-Z]\.", part)]
+    return " ".join(kept)
 
 
 def _official(member: dict, policy: dict, as_of: str) -> dict | None:
