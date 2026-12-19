@@ -58,6 +58,8 @@ begin
 end;
 $$;
 
+revoke all on function public.keep_terms_receipt() from public, anon, authenticated;
+
 drop trigger if exists terms_acceptance_receipt on public.terms_acceptances;
 create trigger terms_acceptance_receipt
 before delete on public.terms_acceptances
