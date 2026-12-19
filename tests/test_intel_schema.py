@@ -56,6 +56,58 @@ def test_public_ledger_validates_and_keeps_first_saved_probability() -> None:
     assert "/workspace/" not in json.dumps(document)
 
 
+def test_ledger_as_of_uses_the_latest_built_date() -> None:
+    document = public_ledger(
+        {
+            "built": "2026-11-24 (incremental update 2026-12-05 via scripts/update.py)",
+            "auditor": "Forecast Auditor",
+            "probability_rule": "The first value saved is official.",
+            "items": [RAW_ITEM],
+        }
+    )
+    assert document["as_of"] == "2026-12-05"
+
+
+def test_ledger_as_of_rejects_a_built_field_with_no_date() -> None:
+    with pytest.raises(ValueError):
+        public_ledger(
+            {
+                "built": "incremental update",
+                "auditor": "Forecast Auditor",
+                "probability_rule": "first saved",
+                "items": [RAW_ITEM],
+            }
+        )
+
+
+def test_market_aside_is_dropped_even_when_the_venue_name_is_split_off() -> None:
+    item = dict(RAW_ITEM)
+    item["audit_id"] = "A-101"
+    item["resolution_criteria"] = (
+        "YES if the price is below $50,000. Market check: Polymarket "
+        "'BTC above $50,000' 64.45% (i.e. ~35.5% below on that one day); "
+        "shaded above it."
+    )
+    item["evidence_url"] = "https://polymarket.com/event/example"
+    item["flags"] = ["as_made_first_saved", "Market check: Kalshi 40%"]
+    document = public_ledger(
+        {
+            "built": "2026-12-04",
+            "auditor": "Forecast Auditor",
+            "probability_rule": "first saved",
+            "items": [item],
+        }
+    )
+    public = document["items"][0]
+    assert public["resolution_criteria"] == "YES if the price is below $50,000."
+    assert public["evidence_url"] is None
+    assert public["flags"] == ["as_made_first_saved"]
+    blob = json.dumps(document).lower()
+    assert "polymarket" not in blob
+    assert "35.5" not in blob
+    assert "shaded" not in blob
+
+
 def test_prediction_market_parenthetical_is_removed_from_the_claim() -> None:
     item = dict(RAW_ITEM)
     item["audit_id"] = "A-047"
@@ -78,6 +130,20 @@ def test_prediction_market_parenthetical_is_removed_from_the_claim() -> None:
     assert "Polymarket" not in claim
     assert "ceasefire breaks" in claim
     assert contains_blocked(json.dumps(document)) is False
+
+
+def test_schema_rejects_a_filesystem_source_id() -> None:
+    document = public_ledger(
+        {
+            "built": "2026-12-04",
+            "auditor": "Forecast Auditor",
+            "probability_rule": "first saved",
+            "items": [RAW_ITEM],
+        }
+    )
+    document["items"][0]["source_ids"] = ["/workspace/forecaster/scorecard.json"]
+    with pytest.raises(SchemaError):
+        validate_named(document, "ledger")
 
 
 def test_schema_rejects_a_revision_written_into_the_scored_slot() -> None:
@@ -103,7 +169,13 @@ def test_real_ledger_validates_when_the_sample_is_mounted() -> None:
     assert len(document["items"]) == 112
     blob = json.dumps(document)
     assert contains_blocked(blob) is False
+    lowered = blob.lower()
+    assert "prediction market" not in lowered
+    assert "market check" not in lowered
+    assert "shaded above" not in lowered
+    assert "shaded below" not in lowered
     assert "A-072" in {item["audit_id"] for item in document["items"]}
+    assert document["as_of"] == "2026-12-04"
     disagreed = next(item for item in document["items"] if item["audit_id"] == "A-072")
     assert disagreed["disagreement"] is True
     assert disagreed["verdict"] == "open"
