@@ -131,6 +131,11 @@ th {
   text-transform: uppercase;
 }
 
+th a,
+th a:hover {
+  color: var(--on-navy);
+}
+
 tbody tr:hover td {
   background: #efece6;
 }
