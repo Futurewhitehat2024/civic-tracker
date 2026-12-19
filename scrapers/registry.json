@@ -124,6 +124,46 @@
       "feeds": [
         "trades"
       ]
+    },
+    {
+      "id": "collier-meetings",
+      "name": "Collier County meetings",
+      "license": "Public record. Collier County, Florida.",
+      "attribution": "Collier County Board of County Commissioners",
+      "termsUrl": "https://www.colliercountyfl.gov/",
+      "sourceUrl": "https://colliercofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-collier-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "lee-meetings",
+      "name": "Lee County meetings",
+      "license": "Public record. Lee County, Florida.",
+      "attribution": "Lee County Board of County Commissioners",
+      "termsUrl": "https://www.leegov.com/",
+      "sourceUrl": "https://leecofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": null,
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-lee-"
+      ],
+      "feeds": [
+        "counties"
+      ]
     }
   ]
 }

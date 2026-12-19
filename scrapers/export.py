@@ -47,6 +47,8 @@ DEADLINE_COLUMNS = [
     "jurisdiction.countyFips",
 ]
 
+COUNTY_COLUMNS = FEDERAL_COLUMNS
+
 
 def write_exports(
     export_dir: Path,

@@ -130,7 +130,7 @@ def _records_by_source(ctx, registry: dict[str, Any]) -> dict[str, list[dict[str
 
 def _public_source(source: dict[str, Any]) -> bool:
     feeds = source.get("feeds") or []
-    return any(feed != "trades" for feed in feeds)
+    return any(feed not in {"trades", "counties"} for feed in feeds)
 
 
 def _record_day(item: dict[str, Any]) -> str | None:

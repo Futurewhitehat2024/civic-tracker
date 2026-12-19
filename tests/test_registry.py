@@ -46,10 +46,15 @@ def test_registry_has_one_auditable_entry_per_source() -> None:
         "congress-bills",
         "house-ptr",
         "senate-efd",
+        "collier-meetings",
+        "lee-meetings",
     ]
     assert len(ids) == len(set(ids))
     for source in registry["sources"]:
-        assert source["license"].startswith("Public domain")
+        if source["id"] in {"collier-meetings", "lee-meetings"}:
+            assert source["license"].startswith("Public record")
+        else:
+            assert source["license"].startswith("Public domain")
         assert source["attribution"].strip()
         assert source["termsUrl"].startswith("https://")
         assert source["enabled"] is True
