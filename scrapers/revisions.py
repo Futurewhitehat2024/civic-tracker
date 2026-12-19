@@ -44,7 +44,7 @@ def note_changes(ctx, before_items: list[dict], new_items: list[dict]) -> list[d
             continue
         record_id = str(item["id"])
         prior = previous.get(record_id)
-        if prior is not None and content_hash(prior) == content_hash(item):
+        if prior is not None and not _fields(prior, item):
             continue
         action = "added" if prior is None else "changed"
         written.append(_append(ctx, record_id, action, prior, item, reason=None))

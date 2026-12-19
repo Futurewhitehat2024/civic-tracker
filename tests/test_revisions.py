@@ -92,6 +92,17 @@ def test_trade_publishes_do_not_write_a_revision_history(tmp_path) -> None:
     assert list((tmp_path / "revisions").glob("**/*.json")) == []
 
 
+def test_a_missing_field_and_an_explicit_null_are_the_same_record(tmp_path) -> None:
+    ctx = make_context(tmp_path, RouteClient({}))
+    stored = _federal()
+    del stored["documentType"]
+    incoming = _federal()
+    incoming["documentType"] = None
+    save_json(ctx.federal_path, {"updated": ctx.now, "items": [stored]})
+    publish_federal(ctx, "federal-register", [incoming])
+    assert load_history(ctx, "fr-1") is None
+
+
 def test_note_changes_ignores_a_record_without_an_id(tmp_path) -> None:
     ctx = make_context(tmp_path, RouteClient({}))
     written = note_changes(ctx, [], [{"title": "no id"}])
