@@ -47,6 +47,7 @@ class Record:
     identifier: str | None
     chamber: str | None
     document_type: str | None
+    party_tallies: tuple[tuple[str, tuple[tuple[str, int], ...]], ...]
     as_of: str
     feed_name: str
 
@@ -79,6 +80,7 @@ def content_hash(record: Record) -> str:
         "id": record.id,
         "identifier": record.identifier,
         "kind": record.kind,
+        "party_tallies": record.party_tallies,
         "source": record.source,
         "summary": record.summary,
         "title": record.title,
@@ -203,6 +205,7 @@ def render_record_page(record: Record, revisions: dict, policy: dict) -> str:
             citation,
             "</section>",
             _summary_block(record.summary),
+            _party_block(record),
             "<section>",
             "<h2>Revisions</h2>",
             '<ol class="revisions">',
@@ -346,8 +349,41 @@ def _record_from_item(item: object, policy: dict, as_of: str, feed_name: str) ->
         identifier=_optional_text(item.get("identifier")),
         chamber=_optional_text(item.get("chamber")),
         document_type=_optional_text(item.get("documentType")),
+        party_tallies=_party_tallies(item.get("partyTallies")),
         as_of=as_of,
         feed_name=feed_name,
+    )
+
+
+def _party_tallies(value: object) -> tuple[tuple[str, tuple[tuple[str, int], ...]], ...]:
+    """Keep official party counts only. Member names are not stored."""
+    if not isinstance(value, dict):
+        return ()
+    parties = []
+    for party, counts in value.items():
+        if not isinstance(party, str) or not isinstance(counts, dict):
+            continue
+        row = []
+        for key in ("yea", "nay", "present", "notVoting"):
+            count = counts.get(key)
+            if isinstance(count, int) and not isinstance(count, bool) and count >= 0:
+                row.append((key, count))
+        if row:
+            parties.append((party, tuple(row)))
+    return tuple(parties)
+
+
+def _party_block(record: Record) -> str:
+    if not record.party_tallies:
+        return ""
+    rows = []
+    for party, counts in record.party_tallies:
+        bits = ", ".join(f"{label} {count}" for label, count in counts)
+        rows.append(f"<li>{_esc(party)}: {_esc(bits)}</li>")
+    return (
+        "<section><h2>Party breakdown</h2><ul class=\"link-list\">"
+        + "".join(rows)
+        + "</ul></section>"
     )
 
 

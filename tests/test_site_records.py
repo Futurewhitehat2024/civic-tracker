@@ -102,6 +102,49 @@ def test_javascript_urls_are_not_linked() -> None:
     assert records[0].title == "Example Act"
 
 
+def test_vote_page_shows_party_counts_without_member_names() -> None:
+    record = collect_records(
+        _feed(
+            _item(
+                id="house-vote-2026-339",
+                kind="vote",
+                title="On Passage",
+                source="House Clerk",
+                partyTallies={
+                    "democratic": {"yea": 10, "nay": 2, "present": 0, "notVoting": 1},
+                    "republican": {"yea": 8, "nay": 4, "present": 0, "notVoting": 0},
+                },
+            )
+        ),
+        _feed(),
+        _policy(),
+    )[0]
+    page = build_record_site(
+        records=[record],
+        revisions=merge_revisions({}, [record]),
+        policy=_policy(),
+        out_dir=Path("/tmp/does-not-matter"),
+        write=False,
+    ).pages["vote/house-vote-2026-339.html"]
+    assert "Party breakdown" in page
+    assert "democratic: yea 10, nay 2, present 0, notVoting 1" in page
+    assert "member" not in page.lower()
+    changed = collect_records(
+        _feed(
+            _item(
+                id="house-vote-2026-339",
+                kind="vote",
+                title="On Passage",
+                source="House Clerk",
+                partyTallies={"democratic": {"yea": 11, "nay": 2, "present": 0, "notVoting": 1}},
+            )
+        ),
+        _feed(),
+        _policy(),
+    )[0]
+    assert content_hash(record) != content_hash(changed)
+
+
 def test_page_cites_source_escapes_text_and_has_share_card() -> None:
     record = collect_records(
         _feed(_item(title='Example <Act> & "Co"', summary="<script>alert(1)</script>")),

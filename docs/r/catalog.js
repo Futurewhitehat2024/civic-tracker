@@ -14,22 +14,24 @@
 
   var catalog = [];
   var catalogReady = false;
+  var limit = 100;
 
   function render() {
     if (!catalogReady) {
       return;
     }
     var selected = kind.value;
-    var shown = catalog.filter(function (item) {
+    var matched = catalog.filter(function (item) {
       return !selected || item.kind === selected;
     });
+    var shown = matched.slice(0, limit);
     list.replaceChildren();
     var heading = document.createElement("h2");
     heading.textContent = selected ? "Matching records" : "Newest records";
     list.appendChild(heading);
     if (note) {
-      note.textContent = shown.length
-        ? "Showing " + shown.length + " records in this snapshot."
+      note.textContent = matched.length
+        ? "Showing " + shown.length + " of " + matched.length + " records in this snapshot."
         : "No records in this snapshot match that type.";
     }
     if (!shown.length) {
@@ -54,9 +56,22 @@
       ul.appendChild(li);
     });
     list.appendChild(ul);
+    if (shown.length < matched.length) {
+      var more = document.createElement("button");
+      more.type = "button";
+      more.textContent = "Show more records";
+      more.addEventListener("click", function () {
+        limit += 100;
+        render();
+      });
+      list.appendChild(more);
+    }
   }
 
-  kind.addEventListener("change", render);
+  kind.addEventListener("change", function () {
+    limit = 100;
+    render();
+  });
 
   fetch("catalog.json", { cache: "no-cache" })
     .then(function (res) {
