@@ -29,11 +29,13 @@ CLOCK_PATHS = frozenset(
     {
         "docs/data/deadlines.json",
         "docs/data/hooks/deadlines.json",
+        "docs/data/manifest.json",
     }
 )
 CLOCK_PREFIXES = (
     "docs/data/shards/",
     "docs/data/feeds/",
+    "docs/data/v1/",
 )
 
 

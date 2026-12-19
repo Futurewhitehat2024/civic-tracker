@@ -109,6 +109,27 @@ def test_derived_clock_alone_is_not_a_commit() -> None:
     assert should_commit([("docs/data/coverage.json", coverage_before, coverage_stale)]) is True
 
 
+def test_package_clock_alone_is_not_a_commit() -> None:
+    before = {
+        "updated": "a",
+        "schemaVersion": "1.1.0",
+        "datasets": [{"id": "federal", "count": 1}],
+    }
+    after = {
+        "updated": "b",
+        "schemaVersion": "1.1.0",
+        "datasets": [{"id": "federal", "count": 1}],
+    }
+    changed = {
+        "updated": "b",
+        "schemaVersion": "1.1.0",
+        "datasets": [{"id": "federal", "count": 2}],
+    }
+    assert should_commit([("docs/data/manifest.json", before, after)]) is False
+    assert should_commit([("docs/data/v1/federal.json", before, after)]) is False
+    assert should_commit([("docs/data/manifest.json", before, changed)]) is True
+
+
 def test_cursor_window_alone_is_not_a_commit() -> None:
     before = {
         "window": ["2026-11-16", "2026-11-17"],
