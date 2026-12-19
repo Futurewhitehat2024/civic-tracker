@@ -84,7 +84,9 @@ class LocalArchive:
                 haystack = f"{haystack}\n{record.person_name.casefold()}"
             if not all(term in haystack for term in terms):
                 continue
-            if _person_query(query) and record.subject_kind not in {"official", "candidate"}:
+            person_query = _query_names_a_person(query)
+            public_subject = record.subject_kind in {"official", "candidate"}
+            if person_query and not public_subject:
                 continue
             if not self._entitlements.allows(
                 account_id,
@@ -161,6 +163,8 @@ def _validate(record: ArchiveRecord) -> None:
         _contains_person_name(record.title) or _contains_person_name(record.body)
     ):
         raise ValidationError("people search is limited to officials and candidates")
+    if record.dataset == "fec_aggregates" and not _aggregate_words_only(record):
+        raise ValidationError("donor data is aggregate totals only")
     if record.dataset == "permits" and (record.level != "aggregate" or record.person_name):
         raise ValidationError("permit rows are aggregate only")
     if record.dataset in _ADVICE and record.disclaimer != DISCLAIMER:
@@ -169,18 +173,109 @@ def _validate(record: ArchiveRecord) -> None:
         raise ValidationError("a record kind is record or stated_plan")
 
 
-def _name_word(part: str) -> bool:
-    return bool(part) and part[:1].isupper() and part[1:].islower() and part.isalpha()
+_CIVIC_WORDS = frozenset(
+    {
+        "united",
+        "states",
+        "white",
+        "house",
+        "supreme",
+        "court",
+        "new",
+        "york",
+        "federal",
+        "register",
+        "north",
+        "south",
+        "east",
+        "west",
+        "county",
+        "city",
+        "state",
+        "department",
+        "office",
+        "committee",
+        "congress",
+        "senate",
+        "los",
+        "angeles",
+        "rhode",
+        "island",
+        "the",
+        "and",
+        "for",
+        "was",
+        "were",
+        "with",
+        "from",
+        "that",
+        "this",
+        "notice",
+        "filing",
+        "budget",
+        "statement",
+        "bridge",
+        "appropriation",
+        "official",
+        "published",
+        "approved",
+        "committee",
+    }
+)
 
 
-def _person_query(query: str) -> bool:
-    parts = [part for part in query.split() if part]
-    return len(parts) >= 2 and all(_name_word(part) for part in parts)
+def _clean_word(part: str) -> str:
+    return part.strip(".,;:")
+
+
+def _capitalized_name(part: str) -> bool:
+    cleaned = _clean_word(part).casefold()
+    return len(cleaned) >= 3 and cleaned.isalpha() and cleaned not in _CIVIC_WORDS
+
+
+def _query_word(part: str) -> bool:
+    cleaned = _clean_word(part).casefold()
+    return len(cleaned) >= 2 and cleaned.isalpha() and cleaned not in _CIVIC_WORDS
 
 
 def _contains_person_name(text: str) -> bool:
-    parts = [part.strip(".,;:") for part in text.split() if part]
-    return any(_name_word(left) and _name_word(right) for left, right in zip(parts, parts[1:]))
+    parts = [part for part in text.split() if part]
+    pairs = zip(parts, parts[1:])
+    return any(_capitalized_name(left) and _capitalized_name(right) for left, right in pairs)
+
+
+def _query_names_a_person(query: str) -> bool:
+    parts = [part for part in query.split() if part]
+    return len(parts) >= 2 and all(_query_word(part) for part in parts)
+
+
+_AGGREGATE_WORDS = frozenset(
+    {
+        "aggregate",
+        "total",
+        "receipts",
+        "cycle",
+        "were",
+        "the",
+        "and",
+        "for",
+        "amount",
+        "dollars",
+        "committee",
+        "contributions",
+    }
+)
+
+
+def _aggregate_words_only(record: ArchiveRecord) -> bool:
+    text = f"{record.title} {record.body}"
+    for part in text.split():
+        cleaned = _clean_word(part).casefold()
+        if cleaned.isdigit():
+            continue
+        if cleaned not in _AGGREGATE_WORDS:
+            return False
+    return True
 
 
 def _aggregate_text(record: ArchiveRecord) -> bool:

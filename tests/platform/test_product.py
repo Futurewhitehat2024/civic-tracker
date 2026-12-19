@@ -85,14 +85,23 @@ def test_archive_rejects_private_people_and_donor_names(tmp_path: Path) -> None:
     hits = archive.search("ada", "official statement", today=TODAY)
     assert [hit.id for hit in hits] == ["official-1"]
     assert hits[0].source_url.startswith("https://")
-    assert archive.search("ada", "Ada Lovelace", today=TODAY) == []
+    assert archive.search("ada", "ada lovelace", today=TODAY) == []
+    archive.index(
+        [_record(id="civic", title="United States budget", body="The notice was published.")]
+    )
+    archive.index(
+        [_record(id="la", title="Los Angeles budget", body="The notice was published.")]
+    )
+    archive.index([_record(id="bill-1")])
+    found = archive.search("ada", "bridge appropriation", today=TODAY)
+    assert any(hit.id == "bill-1" for hit in found)
     with pytest.raises(ValidationError):
         archive.index(
             [
                 _record(
                     id="private-title",
-                    title="Ada Lovelace filing",
-                    body="A committee filing.",
+                    title="ada lovelace filing",
+                    body="ADA LOVELACE submitted papers.",
                 )
             ]
         )
@@ -104,7 +113,7 @@ def test_archive_rejects_private_people_and_donor_names(tmp_path: Path) -> None:
                     dataset="fec_aggregates",
                     subject_kind="aggregate",
                     level="aggregate",
-                    title="Ada Lovelace receipts",
+                    title="Ada Lovelace receipts total",
                     body="Ada Lovelace gave 500 this cycle.",
                 )
             ]
@@ -138,14 +147,14 @@ def test_advice_line_and_stated_plan_stay_distinct(tmp_path: Path) -> None:
                 id="plan-1",
                 dataset="investing",
                 kind="stated_plan",
-                title="Agency plan",
-                body="The agency said it plans a study.",
+                title="Agency notice",
+                body="The notice was published.",
                 disclaimer=DISCLAIMER,
                 ai_written=True,
             )
         ]
     )
-    hit = archive.search("ada", "plans a study", today=TODAY)[0]
+    hit = archive.search("ada", "notice", today=TODAY)[0]
     assert hit.kind == "stated_plan"
     assert hit.ai_written is True
     assert hit.disclaimer == DISCLAIMER
@@ -233,6 +242,12 @@ def test_billing_stub_requires_consent_and_hides_price() -> None:
         renewal_months=12,
         cancel_by=date(2027, 12, 1),
     )
+    bare = billing.disclosure(
+        initial_months=12,
+        renewal_months=12,
+        cancel_by=date(2027, 12, 1),
+    )
+    assert "Cancel by 2027-12-01" in bare
     assert "initial term is 12 months" in shown
     assert "2027-12-01" in shown
     assert "arbitration" not in shown

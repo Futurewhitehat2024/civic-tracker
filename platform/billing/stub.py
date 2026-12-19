@@ -50,9 +50,9 @@ class StubBilling:
         *,
         initial_months: int,
         renewal_months: int,
-        cancel_by: date | None = None,
+        cancel_by: date,
     ) -> str:
-        deadline = "" if cancel_by is None else f" Cancel by {cancel_by.isoformat()}."
+        deadline = f" Cancel by {cancel_by.isoformat()}."
         return (
             f"The initial term is {initial_months} months. "
             f"The plan renews for {renewal_months} months unless you cancel."
