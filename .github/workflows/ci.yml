@@ -21,3 +21,5 @@ jobs:
         run: ruff check scrapers tests platform scripts/intel_import
       - name: Test
         run: pytest
+      - name: Search tests
+        run: node --test docs/search/query.test.js
