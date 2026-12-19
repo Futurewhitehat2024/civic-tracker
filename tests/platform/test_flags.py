@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 
 import pytest
@@ -57,10 +58,16 @@ def test_client_flags_match_and_stay_off() -> None:
 def test_public_pages_do_not_offer_closed_features() -> None:
     pages = sorted((REPO / "docs").rglob("*.html"))
     assert pages
+    offer = re.compile(
+        r"<(?:a|button)\b[^>]*>[^<]*(?:sign up|sign in|create account|api key)",
+        re.IGNORECASE,
+    )
     for path in pages:
-        lowered = path.read_text(encoding="utf-8").lower()
-        for phrase in BANNED_PAGE_PHRASES:
+        text = path.read_text(encoding="utf-8")
+        lowered = text.lower()
+        for phrase in ("coming soon", "beta soon", "launching"):
             assert phrase not in lowered, f"{path.name} contains {phrase!r}"
+        assert offer.search(text) is None, f"{path.name} offers a closed account feature"
 
 
 def test_client_config_names_one_brand_and_the_hosted_project() -> None:
