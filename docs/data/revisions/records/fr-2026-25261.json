@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25261",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "5c1eba2a324d5ad883710a2ab53cb62c731f9a3756a52bc51b3daa9d66b61db4",
+      "previousHash": "a07103960a52a477b3fb700b6f5c5ea5d464395cf13673a95e1455e543535a50",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-5826-0002"
+        }
+      }
+    }
+  ]
+}

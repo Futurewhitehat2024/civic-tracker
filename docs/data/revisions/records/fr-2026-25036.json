@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-25036",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "a0a0059290a5149aef8d840f2a2bf748871fd850cc59d97804efbbe56dd45d9c",
+      "previousHash": "80493a6678996d43d591b9c2e2fcca806ba47c94a04c42e91c1fc8f66a2a7394",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        }
+      }
+    }
+  ]
+}

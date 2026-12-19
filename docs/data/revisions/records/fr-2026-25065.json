@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25065",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "880b10ec8aebabe753985fa6fa231e81ef53b89397c8a41d3307f59ec2a80bfc",
+      "previousHash": "d636f441393cf3b37eb81a4d49133e5913cbc5c74cd449d0c2752914735848f1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Defense Acquisition Regulations System"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "defense-acquisition-regulations-system"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-22"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DARS_FRDOC_0001-1656"
+        }
+      }
+    }
+  ]
+}

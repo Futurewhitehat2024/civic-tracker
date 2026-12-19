@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25190",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "9b8f23d0d25439200abbde27eb64410ace1283717e6e1988bfeabaaa2abcfd4b",
+      "previousHash": "6147e65551142f0cff58fa5f240ffea28faa467a2260dcc7eec62eb6db5b3851",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Energy Department",
+            "Federal Energy Regulatory Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "energy-department",
+            "federal-energy-regulatory-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-09"
+        }
+      }
+    }
+  ]
+}

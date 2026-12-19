@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25260",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "c936a196766a1c5575da0af96298cf869e0141a89893726b14379b623d49becf",
+      "previousHash": "e64c52b15067dc962ce333d2191ff4a4177dc2b3b55c663af07f3f26dddeb7f2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Land Management Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "land-management-bureau"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-11"
+        }
+      }
+    }
+  ]
+}

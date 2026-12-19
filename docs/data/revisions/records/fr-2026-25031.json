@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25031",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "bf0e7005eb503f751c1f11f0cf0b255b691559f5a40334f8b5fdf50d672b50a5",
+      "previousHash": "4c3993242612b4dac1972a36ad684ef24ddf6c22581413cdbbc7534c8e2435fe",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Energy Department",
+            "National Nuclear Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "energy-department",
+            "national-nuclear-security-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-10"
+        }
+      }
+    }
+  ]
+}

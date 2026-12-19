@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25255",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "64a20d313393d4c2da88791cc1372c0d16b64fb638dbd2852b3f0a1c2f4fcdf0",
+      "previousHash": "c5755c9be00a19ed5b4d99359ba276957107d71b10f21907367a342330ef16d1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Education Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "education-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-09"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ED-2026-SCC-3499-0001"
+        }
+      }
+    }
+  ]
+}

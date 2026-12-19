@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-25015",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "862d64eb565048f2d6cd28a8a90485b1c7e1a8287467b67057a3434e5177a207",
+      "previousHash": "2d255a90205249e7aad57b5a765b6dcc7c53f8d89a74d64be849f7a59fc19d14",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "International Trade Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "international-trade-administration"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25250",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "615285508d3d3dd60f5bbf327023cd849245b951eaadf8db8395409efb5ee90b",
+      "previousHash": "02a3aad14a82b68dacf9d62c3fdd927fcfe0bfe18c658362243eb6312a1a30a6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Transit Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-transit-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-09"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FTA-2013-0016-0639"
+        }
+      }
+    }
+  ]
+}

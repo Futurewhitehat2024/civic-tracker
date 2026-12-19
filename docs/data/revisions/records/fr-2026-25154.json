@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-25154",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "f6b52785ce5a9505ec061ffd3b0ac264845232cdbd5b07556cb434227e7c0e82",
+      "previousHash": "9eccb8adb70b2af1c7db4e7a88a5e15f4c1c179b2d684bedb76ef2afb18f202d",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Census Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "census-bureau"
+          ]
+        }
+      }
+    }
+  ]
+}

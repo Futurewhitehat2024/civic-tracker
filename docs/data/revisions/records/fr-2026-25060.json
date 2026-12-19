@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25060",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "8e4627582349db53a7a7e8215a92f9b314d4086fdbb7278696360ca79437d15b",
+      "previousHash": "b87ad86520983088f82c43fa3eb71b9c959b732575216d1bc1088fa756666ca5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Customs and Border Protection"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-customs-and-border-protection"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCBP-2006-0084-0012"
+        }
+      }
+    }
+  ]
+}

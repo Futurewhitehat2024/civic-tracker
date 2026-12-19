@@ -1,0 +1,48 @@
+{
+  "id": "fr-2026-25108",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "0682f0cac6cd14ac32212a610a548aae21a46d19dbba60ee4918463a30af7ee6",
+      "previousHash": "cb68c4b196c8d8f304282ab216f8b7997d170b488cd1d01a9b588ba0e678700e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Management and Budget Office",
+            "Federal Procurement Policy Office",
+            "Defense Department",
+            "General Services Administration",
+            "National Aeronautics and Space Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "management-and-budget-office",
+            "federal-procurement-policy-office",
+            "defense-department",
+            "general-services-administration",
+            "national-aeronautics-and-space-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAR-2026-0366-0001"
+        }
+      }
+    }
+  ]
+}

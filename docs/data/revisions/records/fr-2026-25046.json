@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25046",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "693c53d0953f01f07e6fe4b4fbe3604f5e74c654ec2de5ce9553eee970de3182",
+      "previousHash": "453e1a200e4e3c979f1bcb3ab005b7513115d4790dfca4841ba98cf0a8d85590",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department",
+            "Drug Enforcement Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department",
+            "drug-enforcement-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DEA-2026-2213-0001"
+        }
+      }
+    }
+  ]
+}

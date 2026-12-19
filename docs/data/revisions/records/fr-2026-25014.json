@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25014",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "91a8dae745499cb393b48114348b44b28bf13c6f4bef9eace4994ff342bcd3fb",
+      "previousHash": "c82b0399f42ec6b075b51555558dcf9cfa54de682a46eaaec452a67509dfe3df",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Transportation Statistics Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "transportation-statistics-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/RITA-2026-0001-0002"
+        }
+      }
+    }
+  ]
+}

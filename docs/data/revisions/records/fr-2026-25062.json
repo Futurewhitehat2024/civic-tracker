@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-25062",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "02945d90e26bf37addcafc9a1451255eeb8235c85597997e9e1332cdb2756baf",
+      "previousHash": "4941c0340d257e977faffc24731b66351864c91a3eaebc232f06258bdc45e06e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        }
+      }
+    }
+  ]
+}

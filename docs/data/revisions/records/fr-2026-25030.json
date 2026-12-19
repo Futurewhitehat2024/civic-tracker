@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25030",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "7d330ebf2cb224b0aa8e7bf19fc0c5df34b3d06e5f6355cd1915b082ae69b47e",
+      "previousHash": "db88d7f2273436048b359f4e472e265fe2bbff83bae9da89e8d721a3c1ca839f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Committee for Purchase From People Who Are Blind or Severely Disabled"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "committee-for-purchase-from-people-who-are-blind-or-severely-disabled"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-09"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CPPBSD_FRDOC_0001-0517"
+        }
+      }
+    }
+  ]
+}

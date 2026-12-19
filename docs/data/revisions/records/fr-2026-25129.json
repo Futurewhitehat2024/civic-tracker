@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25129",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "ba058165ec52b223e35260020a2f717af669ddad980ed14d8405baa81f9eb44c",
+      "previousHash": "5af758eb8d3975cd3ceb79d1ed34ae8ecb5fffc386e4842a4183b8e72dea42ff",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Bureau of the Fiscal Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "bureau-of-the-fiscal-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FISCAL_FRDOC_0001-0314"
+        }
+      }
+    }
+  ]
+}

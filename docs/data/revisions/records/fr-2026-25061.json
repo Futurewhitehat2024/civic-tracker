@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-25061",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "18f23bda4890d92e15e7250d23ff66ceb7ab36bf54a143cfaf12b5183d4131e5",
+      "previousHash": "22c6b6a909a2ac6d6695bdfd522c80f8935e5c3eb60dc795240881d46d488160",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "United States Mint"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "united-states-mint"
+          ]
+        }
+      }
+    }
+  ]
+}

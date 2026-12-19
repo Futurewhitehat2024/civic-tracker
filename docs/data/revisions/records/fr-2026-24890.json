@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24890",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T18:49:58-05:00",
+      "action": "changed",
+      "hash": "e5121b169b86d97a360c7bd0f9a0f8245fb24bcf7ac2c12689462b282e1f6cb6",
+      "previousHash": "1d48c18304285940451da34a24a9f52108b5e799c53d2f7b885215b648c0c1d5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Fish and Wildlife Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "fish-and-wildlife-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FWS-HQ-IA-2026-4093-0001"
+        }
+      }
+    }
+  ]
+}
