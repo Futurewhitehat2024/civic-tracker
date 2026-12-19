@@ -13,6 +13,7 @@ from scrapers.config import FEDERAL_REGISTER_MAX_HITS, FEDERAL_REGISTER_PAGE_SIZ
 from scrapers.context import Outcome, RunContext
 from scrapers.http_client import HttpError
 from scrapers.publish import mark_checked, publish_federal
+from scrapers.register_fields import official_register_fields
 from scrapers.store import load_state, quarantine, save_state
 from scrapers.windows import resolve_window, split_range, window_key
 
@@ -31,6 +32,11 @@ FIELDS = (
     "html_url",
     "abstract",
     "citation",
+    "agencies",
+    "comments_close_on",
+    "effective_on",
+    "regulations_dot_gov_url",
+    "docket_ids",
 )
 _TAGS = re.compile(r"<[^>]+>")
 
@@ -283,7 +289,7 @@ def _map_document(raw: dict, kind: str) -> dict:
         document_type = "Notice"
     else:
         raise ValueError(f"unknown Federal Register task {kind}")
-    return {
+    record = {
         "id": f"fr-{document_number.strip()}",
         "kind": feed_kind,
         "title": title.strip(),
@@ -295,6 +301,8 @@ def _map_document(raw: dict, kind: str) -> dict:
         "chamber": None,
         "documentType": document_type,
     }
+    record.update(official_register_fields(raw))
+    return record
 
 
 def _presidential_fields(

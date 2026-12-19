@@ -60,6 +60,9 @@ jobs:
           git add docs/data/federal.json docs/data/status.json state
           git add scrapers/registry.json docs/data/coverage.json docs/data/revisions
           if [ -d docs/data/shards ]; then git add docs/data/shards; fi
+          git add docs/data/deadlines.json docs/data/deadlines.ics
+          if [ -d docs/data/hooks ]; then git add docs/data/hooks; fi
+          if [ -d docs/data/feeds ]; then git add docs/data/feeds; fi
           if [ -f docs/data/federal-notices.json ]; then
             git add docs/data/federal-notices.json
           fi
