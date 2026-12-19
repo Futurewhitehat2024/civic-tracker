@@ -36,3 +36,4 @@
 - When a federal record changes, or a kill switch removes it, the old and new field values are kept in a public revision history.
 - Bill pages list federal and Florida bills with a plain-language summary, status, sponsors, votes, and a link to the official record. H.R. 997 shows the Congress.gov sponsor, House vote, and Senate action.
 - Interest rates page shows the published Treasury average rates, SOFR, and the effective federal funds rate for the date on each row.
+- Federal records are also filed by kind and month, using each record's official date. A record with no valid date is left out of those files.

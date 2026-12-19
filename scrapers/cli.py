@@ -16,6 +16,7 @@ from scrapers.context import RunContext
 from scrapers.dates import now_iso, parse_cli_date, today_et
 from scrapers.freshness import apply_freshness
 from scrapers.http_client import PoliteClient
+from scrapers.platform import finalize_platform
 from scrapers.registry import REGISTRY_PATH, stamp_last_updated
 from scrapers.runner import parse_sources, run_sources
 
@@ -72,4 +73,5 @@ def main(argv: list[str] | None = None) -> int:
         finished = run_sources(ctx, source_ids)
         stamp_last_updated(REGISTRY_PATH, finished, ctx.now)
         apply_freshness(ctx)
+        finalize_platform(ctx)
     return 0
