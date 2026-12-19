@@ -15,3 +15,7 @@
 - Draft legal pages carry the Dec 5 counsel text and a DRAFT banner. The drafts are not in effect.
 - A follow on a bill now matches the roll call that names that bill, and a special rule is no longer treated as the bill passing. The public pages are unchanged.
 - Public pages use the light civic publication design: serif headlines, paper and ink colors, a ledger mark, and clearer cards, tables, and filters.
+
+## 2026-12-19
+
+- Spending and awards pages keep their wide tables and check borders under the publication styles.

@@ -1,5 +1,9 @@
 /* Header and footer for the markup already on the public pages. */
 
+body.wide {
+  --wrap: 72rem;
+}
+
 .site-header {
   position: sticky;
   top: 0;
