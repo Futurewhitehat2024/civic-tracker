@@ -44,3 +44,4 @@
 - Repository-only: named-bill odds, tariff and sanctions records, executive-order follow-ups, and topic notes can be imported. They are not on the public site yet.
 - Briefs, the forecast ledger, trade orders, and executive-order pages are on the site and stay blank. The intel products flag is off. The site does not state a forecast track record.
 - Federal Register items show the issuing agencies, the official comment and effective dates, and a Regulations.gov link when the Register publishes them. The deadline calendar uses those dates only, and the site name comes from the site config.
+- No visible change. The trade-policy filter no longer uses a banned word.
