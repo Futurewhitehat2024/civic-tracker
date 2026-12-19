@@ -17,7 +17,7 @@ _INCLUDE = re.compile(
     re.IGNORECASE,
 )
 _EXCLUDE = re.compile(
-    r"cannabis|fishing industry|onion|aircraft|airworthiness|polar bear|"
+    r"cannabis|fishing|onion|aircraft|airworthiness|polar bear|"
     r"robocall|leather waste|mining of pillars|dietary supplement|"
     r"pipeline safety|pleasure vessel|nutrition assistance|cadmium|"
     r"world trade center|drug trade|stock act|periodic transaction|lobbyist",
