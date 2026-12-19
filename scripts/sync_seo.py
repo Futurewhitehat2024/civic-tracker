@@ -31,6 +31,7 @@ DESCRIPTIONS = {
     "money/rates.html": "Published federal interest rates and the official source.",
     "place/index.html": "Collier and Lee address lookup for county and districts.",
     "search/index.html": "Search public bills, votes, and Federal Register documents.",
+    "widgets/feeds/index.html": "RSS, JSON Feed, and a calendar of stated comment deadlines.",
     "legal/terms.html": "Draft terms of use, pending attorney review.",
     "legal/privacy.html": "Draft privacy policy, pending attorney review.",
     "legal/acceptable-use.html": "Draft acceptable use policy, pending attorney review.",
