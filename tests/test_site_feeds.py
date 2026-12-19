@@ -73,6 +73,8 @@ def test_feeds_escape_titles_and_skip_trade_rows() -> None:
     assert payload["items"][0]["url"] == "https://govwatcher.pages.dev/r/federal_register/fr-due.html"
     assert "/civic-tracker/" not in payload["items"][0]["url"]
     assert "BEGIN:VEVENT" in feeds["deadlines.ics"]
+    for line in feeds["deadlines.ics"].split("\r\n"):
+        assert len(line.encode("utf-8")) <= 75
     assert "DTSTART;VALUE=DATE:20270302" in feeds["deadlines.ics"]
     assert "trade-1" not in feeds["deadlines.ics"]
 
@@ -87,6 +89,9 @@ def test_extended_comment_period_uses_the_later_date() -> None:
     assert parse_comment_deadline(
         "The extended comment period will now close on February 16, 2027."
     ).isoformat() == "2027-02-16"
+    assert parse_comment_deadline(
+        "The extended comment period will now end on March 3, 2027."
+    ).isoformat() == "2027-03-03"
     assert parse_comment_deadline(
         "extending the comment period an additional 15 days, "
         "from January 4, 2027 to January 19, 2027."

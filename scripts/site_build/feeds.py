@@ -152,11 +152,21 @@ def _ics_text(value: str) -> str:
 
 
 def _fold(line: str) -> str:
-    if len(line) <= 75:
+    raw = line.encode("utf-8")
+    if len(raw) <= 75:
         return line
-    chunks = [line[:75]]
-    rest = line[75:]
-    while rest:
-        chunks.append(" " + rest[:74])
-        rest = rest[74:]
-    return "\r\n".join(chunks)
+    parts: list[str] = []
+    buf: list[str] = []
+    size = 0
+    for char in line:
+        encoded = char.encode("utf-8")
+        if size + len(encoded) > 75:
+            parts.append("".join(buf))
+            buf = [" ", char]
+            size = 1 + len(encoded)
+        else:
+            buf.append(char)
+            size += len(encoded)
+    if buf:
+        parts.append("".join(buf))
+    return "\r\n".join(parts)
