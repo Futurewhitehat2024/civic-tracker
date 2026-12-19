@@ -39,6 +39,11 @@ test("a joint resolution is not read as a house resolution or a house bill", fun
   assert.equal(spans[0].href, indexes.bills.hjres210.href);
 });
 
+test("U.S. is not read as a Senate bill", function () {
+  assert.equal(findSpans("See U.S. 12.", indexes).length, 0);
+  assert.equal(findSpans("S. 12 passed.", indexes).length, 1);
+});
+
 test("senate bills require the dotted form", function () {
   assert.equal(findSpans("S. 12 passed.", indexes).length, 1);
   assert.equal(findSpans("S 12 passed.", indexes).length, 0);

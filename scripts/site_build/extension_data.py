@@ -206,9 +206,13 @@ def build_extension_from_repo(root: Path, roster_path: Path, as_of: str) -> dict
     )
     out_dir = root / "docs" / "r" / "official"
     out_dir.mkdir(parents=True, exist_ok=True)
+    keep = {f"{official['id']}.html" for official in officials}
     for official in officials:
         (out_dir / f"{official['id']}.html").write_text(
             render_official_page(official, policy),
             encoding="utf-8",
         )
+    for path in out_dir.glob("*.html"):
+        if path.name not in keep:
+            path.unlink()
     return {"bills": len(bill_index(records, policy)), "officials": len(officials)}

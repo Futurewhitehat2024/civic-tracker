@@ -30,6 +30,9 @@
     BILL.lastIndex = 0;
     var match;
     while ((match = BILL.exec(text))) {
+      if (/^S\./i.test(match[0]) && /U\.\s*$/i.test(text.slice(0, match.index))) {
+        continue;
+      }
       var key = billKey(match[0]);
       var record = key && bills[key];
       if (!record) {
