@@ -243,7 +243,12 @@ def render_index_page(records: list[Record], policy: dict) -> str:
             heading="Records",
             description=description,
             canonical=canonical,
-            extra_head="",
+            extra_head=_og_tags(
+                "Records",
+                description,
+                canonical,
+                absolute_url(policy, "r", "og-card.png"),
+            ),
             body=body,
         )
     as_of = max(record.as_of for record in records)
@@ -309,7 +314,12 @@ def render_index_page(records: list[Record], policy: dict) -> str:
             "Per-record pages for federal bills, votes, and Federal Register documents."
         ),
         canonical=canonical,
-        extra_head="",
+        extra_head=_og_tags(
+            "Records",
+            "Per-record pages for federal bills, votes, and Federal Register documents.",
+            canonical,
+            absolute_url(policy, "r", "og-card.png"),
+        ),
         body=body,
         scripts=("catalog.js",),
     )

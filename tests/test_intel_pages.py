@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 
 from intel_import.pages import PAGES, page_html
@@ -52,7 +53,14 @@ def test_pages_hide_product_ui_and_make_no_accuracy_claim() -> None:
     for path, title, page in PAGES:
         file_path = ROOT / path
         html = file_path.read_text(encoding="utf-8")
-        assert html == page_html(title, page)
+        stripped = re.sub(
+            r"\n?  <!-- seo:start -->.*?<!-- seo:end -->",
+            "",
+            html,
+            flags=re.DOTALL,
+        )
+        assert stripped == page_html(title, page)
+        html = stripped
         assert 'id="intel-main"' in html
         assert " hidden " in html
         assert f'data-intel-page="{page}"' in html

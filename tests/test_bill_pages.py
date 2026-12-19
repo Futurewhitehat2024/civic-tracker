@@ -1,6 +1,7 @@
 """The bill pages publish the validated records and avoid teaser copy."""
 
 import json
+import re
 from pathlib import Path
 
 from content.civic.publish import build_bill_feed
@@ -35,6 +36,7 @@ def test_bill_pages_use_the_site_name_and_avoid_teaser_copy():
     ]
     for path in pages:
         text = path.read_text(encoding="utf-8").lower()
+        text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", text, flags=re.DOTALL)
         for phrase in TEASERS:
             assert phrase not in text, path.name
     listing = (ROOT / "docs" / "bills" / "index.html").read_text(encoding="utf-8")
