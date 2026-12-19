@@ -59,7 +59,11 @@ def test_record_pages_cite_official_sources() -> None:
     assert "Message on Senate action sent to the House." in bill
     assert "https://clerk.house.gov/evs/2026/roll306.xml" in bill
     assert "216–211" in bill
-    assert "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml" in bill
+    senate_vote = (
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/"
+        "vote1192/vote_119_2_00288.xml"
+    )
+    assert senate_vote in bill
     assert "51–46" in bill
     assert "Dec 8 2026" in bill
     assert 'data-theme="dark"' in vote
