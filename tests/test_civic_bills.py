@@ -73,6 +73,8 @@ def test_rejects_bill_without_a_source_url():
 def test_rejects_unknown_impact_tag():
     with pytest.raises(CivicRecordError, match="impact_tags"):
         validate_bill(_bill(impact_tags=["endorsed"]))
+    for tag in ("taxes", "insurance", "real_estate", "lending", "small_business", "rights"):
+        assert validate_bill(_bill(impact_tags=[tag]))["impact_tags"] == [tag]
 
 
 def test_rejects_unsourced_claim_and_bad_url():
@@ -82,6 +84,10 @@ def test_rejects_unsourced_claim_and_bad_url():
         validate_bill(record)
     record = _bill()
     record["what_changes"] = [{"text": "Raises a rate."}]
+    with pytest.raises(CivicRecordError, match="source_url"):
+        validate_bill(record)
+    record = _bill()
+    record["status_timeline"] = [{"date": "2026-01-03", "event": "Introduced."}]
     with pytest.raises(CivicRecordError, match="source_url"):
         validate_bill(record)
     record = _bill()
@@ -119,9 +125,24 @@ def test_committed_bills_match_the_published_feed():
         assert item["plain_summary"]["source_url"].startswith("https://")
         assert item["sources"]
         assert item["status_timeline"]
-        for claim in item["who_affected"] + item["what_changes"]:
-            assert claim["source_url"].startswith("https://")
+        sourced = (
+            [item["title"], item["plain_summary"]]
+            + item["who_affected"]
+            + item["what_changes"]
+            + item["status_timeline"]
+            + item["votes"]
+            + item["sponsors"]
+        )
+        for row in sourced:
+            assert row["source_url"].startswith("https://")
+        for source in item["sources"]:
+            assert source["url"].startswith("https://")
     by_id = {item["id"]: item for item in feed["items"]}
-    assert by_id["us-119-hr997"]["impact_tags"] == ["taxes"]
+    assert "fl-2026-sb52" in by_id
+    assert by_id["us-119-hr997"]["impact_tags"] == []
     assert by_id["us-119-hr8552"]["fiscal"] is None
-    assert by_id["us-119-hr8552"]["votes"]
+    assert [vote["result"] for vote in by_id["us-119-hr8552"]["votes"]] == [
+        "Passed House by voice vote.",
+        "Passed Senate by voice vote.",
+    ]
+    assert by_id["us-119-hr8552"]["sponsors"][0]["name"] == "Rep. Morgan Luttrell (R-TX-8)"
