@@ -70,11 +70,15 @@ alter table public.terms_documents enable row level security;
 alter table public.terms_acceptances enable row level security;
 alter table public.terms_acceptance_receipts enable row level security;
 
-drop policy if exists account_profiles_own on public.account_profiles;
-create policy account_profiles_own on public.account_profiles
-  for all to authenticated
-  using (id = (select auth.uid()))
-  with check (id = (select auth.uid()));
+drop policy if exists account_profiles_read on public.account_profiles;
+create policy account_profiles_read on public.account_profiles
+  for select to authenticated
+  using (id = (select auth.uid()));
+
+drop policy if exists account_profiles_insert on public.account_profiles;
+create policy account_profiles_insert on public.account_profiles
+  for insert to authenticated
+  with check (id = (select auth.uid()) and age_band = 'adult');
 
 drop policy if exists account_entitlements_read on public.account_entitlements;
 create policy account_entitlements_read on public.account_entitlements
@@ -99,9 +103,18 @@ create policy terms_acceptances_own on public.terms_acceptances
 drop policy if exists terms_acceptances_insert on public.terms_acceptances;
 create policy terms_acceptances_insert on public.terms_acceptances
   for insert to authenticated
-  with check (account_id = (select auth.uid()));
+  with check (
+    account_id = (select auth.uid())
+    and exists (
+      select 1
+      from public.terms_documents as published
+      where published.document_id = terms_acceptances.document_id
+        and published.version = terms_acceptances.version
+        and published.body_sha256 = terms_acceptances.body_sha256
+    )
+  );
 
-grant select, insert, update, delete on public.account_profiles to authenticated;
+grant select, insert on public.account_profiles to authenticated;
 grant select, insert on public.account_entitlements to authenticated;
 grant select on public.terms_documents to authenticated;
 grant select, insert on public.terms_acceptances to authenticated;
