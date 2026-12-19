@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25310",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "8766cf90b1aa8a08b5e1875501bc560d15a190d043c37f5d8a4f5b7e836ac431",
+      "previousHash": "f58d3b9e590df080fcd562d44398303d330c9650bead22e07b345543562adf18",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-12"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-13499-0001"
+        }
+      }
+    }
+  ]
+}

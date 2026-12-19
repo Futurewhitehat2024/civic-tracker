@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25307",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "76a99c84ede3ee908a6dacad3a4679f93cc59e49ac9db6e1036fece5e0552ad7",
+      "previousHash": "e327178f63cb274e884cd1591edd3d018bcfaf7bbec5000d09466691eacba396",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Defense Acquisition Regulations System"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "defense-acquisition-regulations-system"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DARS-2026-0398-0002"
+        }
+      }
+    }
+  ]
+}

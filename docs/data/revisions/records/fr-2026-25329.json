@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25329",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "da545c7ea6ecb58b32231dd94d4098eb1187b4386a3948a46fb8b93d26438ff4",
+      "previousHash": "84c019129f393c5a28c54ead83ac7a174e735e8b0b7b4a1ce99b9cd5798935c7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-02-12"
+        }
+      }
+    }
+  ]
+}

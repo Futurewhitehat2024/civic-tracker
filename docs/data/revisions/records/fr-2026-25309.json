@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25309",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "faac3196194c177cc879e7cdb8b04cfc0712a2e6f090560e3bee5c1fe3533d9d",
+      "previousHash": "d0f9dc32ae564164a9b68e7fbe02e9ab88651030c794a2151b016f5ed89cdce4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-8328-0003"
+        }
+      }
+    }
+  ]
+}

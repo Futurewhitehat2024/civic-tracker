@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25435",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "73283271c26af739704bf21e3dcd416ffd17687b045cf9acd7fc89962faacc75",
+      "previousHash": "b678d3f1029c3fa7eb567b82637f673de035844ef4d5f5c294e7e1cf2fafc41f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Archives and Records Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-archives-and-records-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NARA_FRDOC_0001-1159"
+        }
+      }
+    }
+  ]
+}

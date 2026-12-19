@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25513",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "167318fc011fdb756f5865cd1ad4f734015ae33e27ff50869c2665a63f264942",
+      "previousHash": "19694fff001b7ac4d7b79b4fde1d225528a869c21fe0cd30513314ff87f37b6e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-14"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOL_FRDOC_0001-2764"
+        }
+      }
+    }
+  ]
+}

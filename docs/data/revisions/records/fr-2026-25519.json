@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25519",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "39cea350451ca30ab225b51132722d3f0d566ed0fb7f201eb4532ac09e74c3e6",
+      "previousHash": "b91ce7073a5c7b26aeb6c0c6946e091a46c776c29cfc69743c5fc3138943b277",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Occupational Safety and Health Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "occupational-safety-and-health-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OSHA-2026-0133-0001"
+        }
+      }
+    }
+  ]
+}

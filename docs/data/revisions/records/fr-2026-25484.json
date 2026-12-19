@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25484",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "b9a4c37fc4645cc81d3662b0be379617bd5577ffe4fcc5bc5cfb48a69a9dcb4d",
+      "previousHash": "a626b94b312beab4639eac0fd68ac3057e21f7167607fe27d5d34e3e4c350fd4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Railroad Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-railroad-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FRA-2023-0066-0166"
+        }
+      }
+    }
+  ]
+}

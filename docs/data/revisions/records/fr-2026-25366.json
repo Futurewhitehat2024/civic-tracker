@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25366",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "61505138537f6431b8fd6214357168c9f1ea5d82f92398ce93955aba83ee1ded",
+      "previousHash": "bd1eb2c8d1b1ae0770d0061036012fff430a4ecc3807e9521b3ca3552bce2dd1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Nuclear Regulatory Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "nuclear-regulatory-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NRC-2008-0476-0011"
+        }
+      }
+    }
+  ]
+}

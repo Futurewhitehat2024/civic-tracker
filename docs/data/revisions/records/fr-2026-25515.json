@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-25515",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "4526e61e2dd3d737c92b79a8296905d61e4c379bf715f25043269de232fb8945",
+      "previousHash": "dfb07c1f1651cae910460df21d33c19cb7ff13d1afd34fe462c78fd5e36849f9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-15118-0001"
+        }
+      }
+    }
+  ]
+}

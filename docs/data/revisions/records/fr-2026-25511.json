@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25511",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "40e78cb4fc67ff826cb38e5fdf88a0be3172551f20391cf216d3b965254d24d0",
+      "previousHash": "fbfe9d7ff68dd51b3dea6ea1650639df616a0b0e5de17507ea433dc64e6d5680",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Motor Carrier Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-motor-carrier-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-14"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FMCSA-2026-4490-0002"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-25317",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "4228e137a1e89b12fd64f16f272f17749d8d9e5c69f524959c323a2db7a5808c",
+      "previousHash": "cff0da9554cd4307c148af5ab21d607473999250c4ea9fd6d5f0334923c71141",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Science Foundation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-science-foundation"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NSF_FRDOC_0001-3653"
+        }
+      }
+    }
+  ]
+}

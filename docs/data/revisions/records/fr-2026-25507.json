@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-25507",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T16:38:30-05:00",
+      "action": "changed",
+      "hash": "c3c457f08419cd4bc1689e7d664368c4854740e869be91c3178ce3b70ec7095c",
+      "previousHash": "d7d0af81c978d7fea86629b19b3c1a346e24c59676744c0a13d7a959b40d3d49",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2008-0015-0072"
+        }
+      }
+    }
+  ]
+}
