@@ -90,11 +90,44 @@ def test_widget_data_skips_trades_and_keeps_sources() -> None:
         _feed(),
         POLICY,
     )
-    data = build_widget_data(records)
+    data = build_widget_data(records, {"fr-due": "2027-04-01"})
+    assert data["deadlines"]["items"][0]["due"] == "2027-04-01"
     assert [item["identifier"] for item in data["votes"]["items"]] == ["Roll 2", "Roll 1"]
+    mixed = build_widget_data(
+        collect_records(
+            _feed(
+                _item(
+                    id="senate-vote-1",
+                    kind="vote",
+                    title="Senate vote",
+                    date="2026-12-18",
+                    source="Senate.gov",
+                    identifier="Vote 1",
+                    chamber="senate",
+                    url="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00001.xml",
+                    documentType=None,
+                ),
+                _item(
+                    id="house-vote-9",
+                    kind="vote",
+                    title="House vote",
+                    date="2026-12-18",
+                    source="House Clerk",
+                    identifier="Roll 9",
+                    chamber="house",
+                    url="https://clerk.house.gov/evs/2026/roll9.xml",
+                    documentType=None,
+                ),
+            ),
+            _feed(),
+            POLICY,
+        )
+    )
+    chambers = {item["href"].rsplit("/", 1)[-1].split("-")[0] for item in mixed["votes"]["items"]}
+    assert chambers == {"senate", "house"}
     assert data["rules"]["items"][0]["title"] == "A final rule"
     assert data["rules"]["items"][0]["href"] == "../r/federal_register/fr-rule.html"
-    assert data["deadlines"]["items"][0]["due"] == "2027-03-02"
+    assert data["deadlines"]["items"][0]["due"] == "2027-04-01"
     assert data["deadlines"]["asOf"] == AS_OF
     blob = json.dumps(data)
     assert "trade-1" not in blob
