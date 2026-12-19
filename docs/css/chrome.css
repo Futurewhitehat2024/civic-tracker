@@ -103,6 +103,11 @@ main.wrap {
   color: var(--on-navy);
 }
 
+.site-footer:not(.wrap) {
+  padding-top: 1.35rem;
+  padding-bottom: 1.5rem;
+}
+
 .site-footer.wrap {
   padding-top: 1.35rem;
   padding-bottom: 1.5rem;

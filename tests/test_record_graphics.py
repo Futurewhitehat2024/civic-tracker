@@ -56,7 +56,12 @@ def test_record_pages_cite_official_sources() -> None:
     assert "https://clerk.house.gov/evs/2026/roll339.xml" in vote
     assert "Yea 237" in vote and "Nay 180" in vote and "Not voting 15" in vote
     assert "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210" in bill
-    assert "Passed without amendment, 51–46" in bill
+    assert "Message on Senate action sent to the House." in bill
+    assert "https://clerk.house.gov/evs/2026/roll306.xml" in bill
+    assert "216–211" in bill
+    assert "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.xml" in bill
+    assert "51–46" in bill
+    assert "Dec 8 2026" in bill
     assert 'data-theme="dark"' in vote
     assert "Not legal, financial, or voting advice." in vote
     assert "Not legal, financial, or voting advice." in bill

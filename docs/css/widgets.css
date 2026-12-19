@@ -12,7 +12,7 @@
   --gw-card: #fffcf7;
   --gw-yea: #1c1b19;
   --gw-nay: #5e5a54;
-  --gw-nv: #d8d3cb;
+  --gw-nv: #6f6a62;
   box-sizing: border-box;
   max-width: 40rem;
   margin: 0;
@@ -35,8 +35,9 @@
   --gw-card: #14233c;
   --gw-yea: #f4f3ef;
   --gw-nay: #c8c4bb;
-  --gw-nv: #5e5a54;
+  --gw-nv: #8a847b;
   color-scheme: dark;
+  border-left-color: var(--gw-rule);
 }
 
 .gw-widget *,
