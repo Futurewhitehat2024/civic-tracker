@@ -13,8 +13,12 @@
   }
 
   var catalog = [];
+  var catalogReady = false;
 
   function render() {
+    if (!catalogReady) {
+      return;
+    }
     var selected = kind.value;
     var shown = catalog.filter(function (item) {
       return !selected || item.kind === selected;
@@ -63,6 +67,7 @@
     })
     .then(function (json) {
       catalog = json && Array.isArray(json.items) ? json.items : [];
+      catalogReady = true;
       render();
     })
     .catch(function () {
