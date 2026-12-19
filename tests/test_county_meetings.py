@@ -1,3 +1,5 @@
+import json
+
 from scrapers.geo import county_pack, coverage_payload, load_florida_counties
 from scrapers.runner import parse_sources
 from scrapers.sources.county_meetings import COLLIER, map_event, run_county_meetings
@@ -53,6 +55,18 @@ def test_map_event_sets_county_jurisdiction() -> None:
     assert item["id"] == "fl-collier-1507"
     assert item["kind"] == "meeting"
     assert item["date"] == "2026-01-27"
+    early = map_event(
+        {
+            "id": 1508,
+            "eventName": "Early session",
+            "startDateTime": "2026-12-08T00:30:00Z",
+            "isPublished": "Published",
+            "isDeleted": False,
+        },
+        COLLIER,
+    )
+    assert early is not None
+    assert early["date"] == "2026-12-08"
     assert item["url"] == "https://colliercofl.portal.civicclerk.com/event/1507"
     assert item["jurisdiction"] == {
         "level": "county",
@@ -102,10 +116,16 @@ def test_county_collector_publishes_meetings(tmp_path) -> None:
             ]
         }
     )
-    ctx = make_context(tmp_path, client)
+    ctx = make_context(tmp_path, client, cli_start=None, cli_end=None)
     outcome = run_county_meetings(ctx, COLLIER)
     assert outcome.records == 1
     assert outcome.errors == []
     feed = load_feed(tmp_path / "counties.json")
     assert feed["items"][0]["id"] == "fl-collier-9"
     assert "colliercofl.api.civicclerk.com" in client.urls[0]
+    state = json.loads((tmp_path / "state" / "collier-meetings.json").read_text(encoding="utf-8"))
+    assert state["completed_through"] == "2026-11-16"
+    again = run_county_meetings(ctx, COLLIER)
+    assert again.checked is True
+    assert "2026-11-15" in client.urls[-1]
+    assert "2027-02-14" in client.urls[-1]

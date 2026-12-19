@@ -1,16 +1,15 @@
 """Collier and Lee County meeting collectors (CivicClerk public API, in test).
 
 These sources are not in the default `all` group. Run them with
-`--sources counties` or a single source id. A county is only marketed as live
-once coverage.json lists it as live.
+`--sources counties` or a single source id. A county stays off the public
+freshness map until county-coverage.json marks it live.
 """
 
 from __future__ import annotations
 
 import logging
-from datetime import date, datetime, timedelta
+from datetime import date, timedelta
 from urllib.parse import urlencode
-from zoneinfo import ZoneInfo
 
 from scrapers.config import DEFAULT_LOOKBACK_DAYS
 from scrapers.context import Outcome, RunContext
@@ -21,7 +20,6 @@ from scrapers.store import load_state, save_state
 
 log = logging.getLogger(__name__)
 
-EASTERN = ZoneInfo("America/New_York")
 PAGE_SIZE = 100
 AHEAD_DAYS = 90
 
@@ -91,7 +89,7 @@ def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
         )
     state = {
         "window": [start.isoformat(), end.isoformat()],
-        "completed_through": end.isoformat(),
+        "completed_through": min(end, ctx.today).isoformat(),
         "fetched": len(raw_events),
     }
     save_state(state_path, state)
@@ -161,19 +159,16 @@ def _plain(value: object) -> str | None:
 
 
 def _event_date(value: object) -> str | None:
+    """CivicClerk stores the county's local wall time and suffixes it with Z."""
     if not isinstance(value, str) or len(value) < 10:
         return None
-    text = value.strip()
-    try:
-        if text.endswith("Z"):
-            moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
-        else:
-            moment = datetime.fromisoformat(text)
-    except ValueError:
-        return text[:10] if len(text) >= 10 and text[4] == "-" else None
-    if moment.tzinfo is None:
-        return moment.date().isoformat()
-    return moment.astimezone(EASTERN).date().isoformat()
+    day = value.strip()[:10]
+    if len(day) != 10 or day[4] != "-" or day[7] != "-":
+        return None
+    year, month, date_day = day.split("-")
+    if not (year.isdigit() and month.isdigit() and date_day.isdigit()):
+        return None
+    return day
 
 
 def _window(ctx: RunContext, state: dict) -> tuple[date, date]:

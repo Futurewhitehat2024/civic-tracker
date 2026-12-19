@@ -118,7 +118,7 @@ Example item (not committed as data):
 
 ## `coverage.json`
 
-Public freshness map. One `sources` entry per public registry source. Trade-only sources are not listed. `latestRecordDate` is the newest `date` on a record that source owns, or `null` when the feed has no dated record.
+Public freshness map. One `sources` entry per public registry source. Trade-only sources and county-only sources are not listed. `latestRecordDate` is the newest `date` on a record that source owns, or `null` when the feed has no dated record.
 
 | Field | Required | Type | Notes |
 | --- | --- | --- | --- |

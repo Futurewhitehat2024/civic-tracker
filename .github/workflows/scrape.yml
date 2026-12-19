@@ -65,6 +65,8 @@ jobs:
           if [ -d docs/data/feeds ]; then git add docs/data/feeds; fi
           if [ -f docs/data/manifest.json ]; then git add docs/data/manifest.json; fi
           if [ -d docs/data/v1 ]; then git add docs/data/v1; fi
+          if [ -f docs/data/counties.json ]; then git add docs/data/counties.json; fi
+          if [ -f docs/data/county-coverage.json ]; then git add docs/data/county-coverage.json; fi
           if [ -f docs/data/federal-notices.json ]; then
             git add docs/data/federal-notices.json
           fi

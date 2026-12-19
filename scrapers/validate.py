@@ -61,6 +61,9 @@ def validate_county(item: dict) -> dict:
         "identifier": _optional_text(item.get("identifier")),
         "chamber": None,
         "documentType": _optional_text(item.get("documentType")),
+        "commentsCloseOn": None,
+        "effectiveOn": None,
+        "agencies": None,
         "tags": _string_list(item.get("tags"), "tags"),
     }
     jurisdiction = item.get("jurisdiction")
