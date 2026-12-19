@@ -178,3 +178,42 @@ def test_county_collector_follows_civicclerk_next_link(tmp_path) -> None:
         "fl-collier-16",
     }
     assert any("skiptoken=page-2" in url for url in client.urls)
+
+
+class CeilingClient:
+    def __init__(self) -> None:
+        self.urls: list[str] = []
+
+    def get_json(self, url: str, *, params=None, headers=None) -> dict:
+        self.urls.append(url)
+        if "skip=100" in url:
+            return {"value": [_event(101)]}
+        if "skiptoken=chunk-2" in url:
+            return {"value": [_event(number) for number in range(16, 101)]}
+        return {
+            "@odata.nextLink": (
+                "https://colliercofl.api.civicclerk.com/v1/Events?$skiptoken=chunk-2"
+            ),
+            "value": [_event(number) for number in range(1, 16)],
+        }
+
+
+def _event(number: int) -> dict:
+    return {
+        "id": number,
+        "eventName": f"Meeting {number}",
+        "startDateTime": "2026-11-20T14:00:00Z",
+        "isPublished": "Published",
+        "isDeleted": False,
+    }
+
+
+def test_county_collector_continues_after_the_100_event_ceiling(tmp_path) -> None:
+    client = CeilingClient()
+    ctx = make_context(tmp_path, client, cli_start=None, cli_end=None)
+    outcome = run_county_meetings(ctx, COLLIER)
+    assert outcome.records == 101
+    assert outcome.errors == []
+    assert any("skip=100" in url for url in client.urls)
+    feed = load_feed(tmp_path / "counties.json")
+    assert len(feed["items"]) == 101

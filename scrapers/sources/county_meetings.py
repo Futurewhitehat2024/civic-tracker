@@ -191,34 +191,38 @@ def _fetch_events(ctx: RunContext, api: str, start: date, end: date) -> list[dic
     events: list[dict] = []
     seen: set[object] = set()
     skip = 0
-    url = _events_url(api, start, end, skip)
     pages = 0
-    while url:
-        pages += 1
-        if pages > 40:
-            raise HttpError(f"{api} county meeting paging did not finish")
-        payload = ctx.client.get_json(url)
-        rows = payload.get("value") if isinstance(payload, dict) else None
-        if not isinstance(rows, list):
-            raise HttpError(f"{api} did not return an OData value array")
-        added = 0
-        for row in rows:
-            if not isinstance(row, dict):
-                continue
-            event_id = row.get("id")
-            if event_id in seen:
-                continue
-            seen.add(event_id)
-            events.append(row)
-            added += 1
-        next_link = payload.get("@odata.nextLink") if isinstance(payload, dict) else None
-        if isinstance(next_link, str) and next_link.strip():
-            url = _same_host_link(api, next_link.strip())
-            continue
-        if not rows or added == 0:
-            break
-        skip += len(rows)
+    while True:
         url = _events_url(api, start, end, skip)
+        chunk_added = 0
+        while url:
+            pages += 1
+            if pages > 200:
+                raise HttpError(f"{api} county meeting paging did not finish")
+            payload = ctx.client.get_json(url)
+            rows = payload.get("value") if isinstance(payload, dict) else None
+            if not isinstance(rows, list):
+                raise HttpError(f"{api} did not return an OData value array")
+            added = 0
+            for row in rows:
+                if not isinstance(row, dict):
+                    continue
+                event_id = row.get("id")
+                if event_id in seen:
+                    continue
+                seen.add(event_id)
+                events.append(row)
+                added += 1
+            chunk_added += added
+            next_link = payload.get("@odata.nextLink") if isinstance(payload, dict) else None
+            if isinstance(next_link, str) and next_link.strip():
+                url = _same_host_link(api, next_link.strip())
+                continue
+            break
+        # CivicClerk ends a next-link chain at 100 events even when more remain.
+        if chunk_added < PAGE_SIZE:
+            break
+        skip = len(events)
     return events
 
 
