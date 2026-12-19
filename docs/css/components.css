@@ -122,7 +122,7 @@ td {
   border-bottom: 1px solid var(--rule);
 }
 
-th {
+thead th {
   background: var(--navy);
   color: var(--on-navy);
   font-size: 0.75rem;
@@ -131,12 +131,24 @@ th {
   text-transform: uppercase;
 }
 
-th a,
-th a:hover {
+thead th a,
+thead th a:hover {
   color: var(--on-navy);
 }
 
-tbody tr:hover td {
+tbody th {
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+tbody th a,
+tbody th a:hover {
+  color: var(--accent);
+}
+
+tbody tr:hover td,
+tbody tr:hover th {
   background: #efece6;
 }
 
@@ -211,7 +223,8 @@ tbody tr:hover td {
 }
 
 @media print {
-  th {
+  thead th,
+  tbody th {
     background: #fff;
     color: #000;
   }

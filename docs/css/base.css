@@ -184,6 +184,11 @@ main li {
   max-width: var(--measure);
 }
 
+.checks,
+.checks li {
+  max-width: none;
+}
+
 .lead {
   margin-top: 0;
   max-width: var(--measure);

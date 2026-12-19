@@ -85,6 +85,13 @@ body.wide {
   padding-bottom: 0.35rem;
 }
 
+body.wide .site-header.wrap,
+body.wide .site-footer.wrap {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
 main.wrap {
   padding-top: 1.6rem;
   padding-bottom: 2.25rem;
