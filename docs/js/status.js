@@ -19,7 +19,7 @@
     var table = document.createElement("table");
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Scraper", "Last run", "Records", "Errors"].forEach(function (label) {
+    ["Scraper", "Last run", "Records", "Freshness", "Errors"].forEach(function (label) {
       var cell = document.createElement("th");
       cell.scope = "col";
       cell.textContent = label;
@@ -37,17 +37,35 @@
       lastRun.textContent = item.lastRun ? Civic.formatWhen(item.lastRun) : "Never";
       var records = document.createElement("td");
       records.textContent = typeof item.records === "number" ? String(item.records) : "—";
+      var freshness = document.createElement("td");
+      if (item.enabled === false) {
+        freshness.textContent = "Turned off.";
+      } else if (item.stale && item.alarm) {
+        freshness.textContent = item.alarm;
+      } else if (item.stale) {
+        freshness.textContent = "Stale.";
+      } else if (item.stale === false) {
+        freshness.textContent = "Current.";
+      } else {
+        freshness.textContent = "Not checked.";
+      }
       var errors = document.createElement("td");
       var messages = Array.isArray(item.errors) ? item.errors.filter(Boolean) : [];
       errors.textContent = messages.length ? messages.join("; ") : "None";
-      row.append(name, lastRun, records, errors);
+      row.append(name, lastRun, records, freshness, errors);
       body.appendChild(row);
     });
     table.appendChild(body);
     var scroller = document.createElement("div");
     scroller.className = "table-scroll";
+    scroller.tabIndex = 0;
+    scroller.setAttribute("role", "region");
+    scroller.setAttribute("aria-label", "Scraper status");
     scroller.appendChild(table);
-    list.replaceChildren(scroller);
+    var hint = document.createElement("p");
+    hint.className = "note";
+    hint.textContent = "Scroll sideways to see freshness and errors.";
+    list.replaceChildren(hint, scroller);
   }
 
   Civic.loadFeed("data/status.json")
