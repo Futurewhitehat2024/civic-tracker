@@ -155,7 +155,8 @@ def build_award_items(
                 "asOf": as_of,
                 "summary": (
                     f"NAICS {code} obligations for {period}. "
-                    "Industry titles follow Census NAICS. Dollars are USAspending obligations."
+                    "NAICS titles follow the Census classification. "
+                    "Dollars are USAspending obligations."
                 ),
             }
         )

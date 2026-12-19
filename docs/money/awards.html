@@ -9,6 +9,7 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body class="wide" data-page-title="Contract and grant awards" data-flag="money.awards" data-feed="../data/awards.json">
+  <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
@@ -21,16 +22,16 @@
       <a href="../about.html">About</a>
     </nav>
   </header>
-  <main class="wrap">
+  <main id="content" class="wrap">
     <noscript><p class="empty">JavaScript is required to load award figures.</p></noscript>
     <div id="dashboard">
       <h1>Contract and grant awards</h1>
-      <p class="lead">Largest contract and grant obligations reported to USAspending for organizations, plus totals by awarding agency and industry. The window is the 12 months ending on the date shown for each row.</p>
+      <p class="lead">Largest contract and grant obligations reported to USAspending for organizations, plus totals by awarding agency and NAICS sector. The window is the 12 months ending on the date shown for each row.</p>
       <p class="note">Source: USAspending. An award is the amount the agency reported. It is not a finding about the recipient. Information only. It may be delayed or wrong. Verify at the source. Not advice.</p>
       <p id="updated" class="note"></p>
       <form id="filters" class="filters cols-2">
         <label>
-          Organization, agency, or industry
+          Organization, agency, or NAICS sector
           <input id="q" type="search" name="q" autocomplete="off">
         </label>
         <label>
@@ -40,7 +41,7 @@
             <option value="award">Contracts</option>
             <option value="grant">Grants</option>
             <option value="agency">Agencies</option>
-            <option value="naics">Industries</option>
+            <option value="naics">NAICS sectors</option>
           </select>
         </label>
       </form>
@@ -48,7 +49,22 @@
     </div>
   </main>
   <footer class="site-footer wrap">
-    <p><span data-site-name></span> is an information service. It is not legal, financial, or investment advice. Figures come from government sources and may be delayed, incomplete, or wrong. Verify with the official source. Not affiliated with or endorsed by any government agency.</p>
+    <p data-disclosure="d5"><span data-site-name></span> [D5 short form not published.]</p>
+    <p data-disclosure="d4">[D4 short form not published.]</p>
+    <p data-disclosure="d1">[D1 short form not published.]</p>
+    <nav aria-label="Legal" data-legal-nav>
+      <a href="../legal/terms.html">Terms</a>
+      <a href="../legal/privacy.html">Privacy</a>
+      <a href="../legal/acceptable-use.html">Acceptable use</a>
+      <a href="../legal/disclaimer.html">Disclaimer</a>
+      <a href="../legal/dmca.html">DMCA</a>
+      <a href="../legal/fcra.html">FCRA</a>
+      <a href="../legal/accessibility.html">Accessibility</a>
+      <a href="../legal/contact.html">Contact</a>
+      <a href="../corrections.html">Corrections</a>
+      <a href="../methodology.html">Our data</a>
+    </nav>
+    <p><a data-repository href="https://github.com/Futurewhitehat2024/civic-tracker">Source code</a></p>
   </footer>
   <script src="../js/config.js"></script>
   <script src="../js/common.js"></script>

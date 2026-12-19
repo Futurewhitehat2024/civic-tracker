@@ -14,7 +14,7 @@
   var search = document.querySelector("#q");
   var kind = document.querySelector("#kind");
   var feed = { updated: null, items: [] };
-  var labels = { award: "Contract", grant: "Grant", agency: "Agency", naics: "Industry" };
+  var labels = { award: "Contract", grant: "Grant", agency: "Agency", naics: "NAICS sector" };
 
   function dollars(value) {
     if (value == null || value === "") {
@@ -59,7 +59,7 @@
     table.appendChild(caption);
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Record", "Type", "Agency or industry", "Amount", "As of"].forEach(function (label, index) {
+    ["Record", "Type", "Agency or NAICS sector", "Amount", "As of"].forEach(function (label, index) {
       var cell = document.createElement("th");
       cell.scope = "col";
       if (index === 3) {
