@@ -35,7 +35,7 @@ DESCRIPTIONS = {
     "widgets/embed.html": "Votes, rules, and comment-deadline widgets that credit this site.",
     "widgets/votes.html": "Latest House and Senate votes, each linked to its record page.",
     "widgets/rules.html": "Latest final rules, each linked to its record page.",
-    "widgets/deadlines.html": "Open comment deadlines a Federal Register summary states outright.",
+    "widgets/deadlines.html": "Open comment deadlines from the official close date.",
     "legal/terms.html": "Draft terms of use, pending attorney review.",
     "legal/privacy.html": "Draft privacy policy, pending attorney review.",
     "legal/acceptable-use.html": "Draft acceptable use policy, pending attorney review.",

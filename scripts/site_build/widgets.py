@@ -114,8 +114,6 @@ def _deadlines(records: list[Record], close_dates: dict[str, str]) -> list[dict]
         if record.kind != "federal_register":
             continue
         due = _official_close(close_dates.get(record.id))
-        if due is None:
-            due = parse_comment_deadline(record.summary)
         if due is None or due < today:
             continue
         item = _item(record)

@@ -92,6 +92,7 @@ def test_widget_data_skips_trades_and_keeps_sources() -> None:
     )
     data = build_widget_data(records, {"fr-due": "2027-04-01"})
     assert data["deadlines"]["items"][0]["due"] == "2027-04-01"
+    assert build_widget_data(records)["deadlines"]["items"] == []
     assert [item["identifier"] for item in data["votes"]["items"]] == ["Roll 2", "Roll 1"]
     mixed = build_widget_data(
         collect_records(
