@@ -1,4 +1,4 @@
-"""GovWatcher server package.
+"""Server package for this site.
 
 The standard library already has a module named platform. This file loads that
 module from its real path and re-exports its public names, so platform.system()

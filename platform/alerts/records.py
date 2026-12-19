@@ -1,6 +1,6 @@
 """Government records an alert can describe.
 
-Congressional stock-trade filings are rejected. They are not part of GovWatcher.
+Congressional stock-trade filings are rejected. They are not alerted.
 """
 
 from __future__ import annotations

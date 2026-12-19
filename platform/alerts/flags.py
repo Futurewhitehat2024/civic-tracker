@@ -1,12 +1,16 @@
 """Production switches for alerts.
 
-Anything that does not work end to end stays off. The public site does not
-render a control for an off switch.
+The shared file is platform/flags/production.json. A value that is not exactly
+true is off, and the public site does not render a control for an off switch.
 """
 
 from __future__ import annotations
 
+import json
 from dataclasses import dataclass
+from pathlib import Path
+
+_FLAGS = Path(__file__).resolve().parents[2] / "platform" / "flags" / "production.json"
 
 
 @dataclass(frozen=True, slots=True)
@@ -19,5 +23,22 @@ class Flags:
     ledger_page: bool = False
 
 
+def _enabled(name: str) -> bool:
+    try:
+        payload = json.loads(_FLAGS.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    if not isinstance(payload, dict):
+        return False
+    return payload.get(name) is True
+
+
 def production_flags() -> Flags:
-    return Flags()
+    return Flags(
+        email_send=_enabled("alerts.email"),
+        sms_send=_enabled("alerts.sms"),
+        push_send=_enabled("alerts.push"),
+        preference_center_ui=_enabled("alerts.preference_center"),
+        forecast_alerts=_enabled("alerts.forecasts"),
+        ledger_page=_enabled("alerts.ledger"),
+    )
