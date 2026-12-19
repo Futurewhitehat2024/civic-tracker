@@ -14,7 +14,7 @@ def build_manifest(name: str) -> dict:
     return {
         "name": name,
         "short_name": short or name,
-        "start_url": "./index.html",
+        "start_url": "./",
         "scope": "./",
         "display": "standalone",
         "background_color": "#f4f3ef",

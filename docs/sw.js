@@ -1,5 +1,6 @@
-var CACHE = "records-shell-v1";
+var CACHE = "records-shell-v2";
 var SHELL = [
+  "./",
   "index.html",
   "offline.html",
   "css/site.css",
@@ -7,11 +8,14 @@ var SHELL = [
   "css/base.css",
   "css/chrome.css",
   "css/components.css",
+  "css/visuals.css",
   "css/fonts/newsreader-latin-opsz-normal.woff2",
   "css/fonts/source-sans-3-latin-wght-normal.woff2",
+  "r/record.css",
   "js/config.js",
   "js/common.js",
   "js/pwa.js",
+  "js/offline.js",
   "manifest.webmanifest",
   "favicon.svg",
   "icons/icon-192.png",
@@ -37,21 +41,27 @@ self.addEventListener("fetch", function (event) {
   if (event.request.method !== "GET") {
     return;
   }
-  event.respondWith(route(event.request));
+  event.respondWith(route(event));
 });
 
-function route(request) {
+function route(event) {
+  var request = event.request;
   return fetch(request).then(function (response) {
     if (response.ok) {
       var copy = response.clone();
-      caches.open(CACHE).then(function (cache) {
-        if (isRecord(request.url)) {
-          cache.put(request, copy.clone());
-          remember(cache, request.url, copy);
-        } else if (isShell(request.url)) {
-          cache.put(request, copy);
-        }
-      });
+      event.waitUntil(
+        caches.open(CACHE).then(function (cache) {
+          if (isRecord(request.url)) {
+            return cache.put(request, copy.clone()).then(function () {
+              return remember(cache, request.url, copy);
+            });
+          }
+          if (isShell(request.url)) {
+            return cache.put(request, copy);
+          }
+          return undefined;
+        })
+      );
     }
     return response;
   }).catch(function () {
@@ -60,7 +70,7 @@ function route(request) {
         return cached;
       }
       if (request.mode === "navigate") {
-        return caches.match(new URL("offline.html", self.registration.scope).href);
+        return Response.redirect(new URL("offline.html", self.registration.scope).href, 302);
       }
       return new Response("", { status: 504, statusText: "Offline" });
     });
@@ -78,18 +88,18 @@ function isRecord(url) {
 }
 
 function remember(cache, url, response) {
-  response.text().then(function (html) {
+  return response.text().then(function (html) {
     var match = /<title>([^<]*)<\/title>/.exec(html);
     var title = match ? decode(match[1]) : url;
-    cache.match("last-viewed.json").then(function (existing) {
+    return cache.match("last-viewed.json").then(function (existing) {
       var read = existing ? existing.json() : Promise.resolve([]);
-      read.then(function (list) {
+      return read.then(function (list) {
         var next = [{ url: url, title: title }].concat(
           (list || []).filter(function (item) {
             return item.url !== url;
           })
         ).slice(0, 20);
-        cache.put(
+        return cache.put(
           "last-viewed.json",
           new Response(JSON.stringify(next), {
             headers: { "Content-Type": "application/json" },

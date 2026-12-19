@@ -14,7 +14,7 @@ def test_manifest_name_comes_from_the_site_config() -> None:
     manifest = build_manifest(brand_name_from_config(config))
     assert manifest["name"] == brand_name_from_config(config)
     assert manifest["display"] == "standalone"
-    assert manifest["start_url"] == "./index.html"
+    assert manifest["start_url"] == "./"
     sizes = {icon["sizes"] for icon in manifest["icons"]}
     assert "192x192" in sizes
     assert "512x512" in sizes
@@ -29,6 +29,8 @@ def test_offline_shell_has_no_teaser_copy() -> None:
     assert "addEventListener(\"fetch\"" in sw or "addEventListener('fetch'" in sw
     assert "offline.html" in sw
     assert "last-viewed" in sw
+    assert "js/offline.js" in sw
+    assert "Response.redirect" in sw
     assert "last-viewed" in offline
     for phrase in BANNED:
         assert phrase not in offline
