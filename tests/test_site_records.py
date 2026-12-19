@@ -130,6 +130,8 @@ def test_page_cites_source_escapes_text_and_has_share_card() -> None:
     assert "Not legal, financial, tax, insurance or investment advice" in page
     assert 'href="../../legal/terms.html"' in page
     assert 'href="../../money/index.html"' in page
+    assert 'href="../../bills/index.html"' in page
+    assert 'href="../../place/index.html"' in page
     assert "U.S. government work" in page
     assert "Permanent link" in page
     assert "../../css/site.css" in page
