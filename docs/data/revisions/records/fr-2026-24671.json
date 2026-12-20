@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-24671",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "e6aa96144fa9b89420d03488b62127b5984684f59820b497fade8deb359fc22d",
+      "previousHash": "db9d9087596c748dd5f2537e006c000202c76bffbc60c50a0f281c3d2e7139ce",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Foreign-Trade Zones Board"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "foreign-trade-zones-board"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24674",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "71ce63f3cae3e1fc6e1227439fd979a9a8ced8f342b1e960a724d0c1938203b5",
+      "previousHash": "ca245a98ba22751dbe58664de9ab03e1e2f9ae4f59b7212368b9baf345649735",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Nuclear Facilities Safety Board"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-nuclear-facilities-safety-board"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-10-01"
+        }
+      }
+    }
+  ]
+}

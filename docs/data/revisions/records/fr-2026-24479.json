@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24479",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "4d9caf1fefb52850937944d916598ae4013fb6f9ab32d710b2c29439d6898c02",
+      "previousHash": "4d114b876c13df94bb1273dbed3ad8f577b9edc99f9a3b2f23c15adbf32101f2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-13433-0001"
+        }
+      }
+    }
+  ]
+}

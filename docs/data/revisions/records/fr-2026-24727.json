@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24727",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "e0b8726dd6e29a3efe744ff377ff3a000cc2a0562389ec9870d121c78042bc38",
+      "previousHash": "2918df6b8903f0d65ccb329c1551b9bbf97348526ff4f5af0894c6b0023bd7de",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2025-N-2188-0002"
+        }
+      }
+    }
+  ]
+}

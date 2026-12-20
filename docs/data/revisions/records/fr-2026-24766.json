@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24766",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "2faf7a2126d82aa9defd55ee21041d18ccbcd181f9a5b25b9fbd9e983ed8faa8",
+      "previousHash": "679bcbfc239efc6adc0958bedb8aab81e3e420259846d1bffb18dd0178399bd1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Customs and Border Protection"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-customs-and-border-protection"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCBP-2008-0028-0013"
+        }
+      }
+    }
+  ]
+}

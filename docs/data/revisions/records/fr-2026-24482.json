@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24482",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "da20d122ee219a4179ae339896d1af45b06d8935edb273829112176c9353cc4e",
+      "previousHash": "88a73a8ca7e764b85648075cc47d0ee4844e172328db9165f4e8d9ec0598c850",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "National Institutes of Health"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "national-institutes-of-health"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-02-01"
+        }
+      }
+    }
+  ]
+}

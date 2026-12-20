@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-332",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "added",
+      "hash": "1976fd003e954b594524ac65d6494a9c5c50bd35ea2be6534a3270883cbfadef",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-20"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-332"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 332"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 24,
+              "nay": 21,
+              "present": 0,
+              "notVoting": 1
+            },
+            "republican": {
+              "yea": 46,
+              "nay": 5,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 1,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 0
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Cloture Motion Agreed to (71-27, 3/5 majority required)"
+        },
+        "title": {
+          "from": null,
+          "to": "Motion to Invoke Cloture: Motion to Concur in the House Amendments to S. 4668"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.xml"
+        }
+      }
+    }
+  ]
+}

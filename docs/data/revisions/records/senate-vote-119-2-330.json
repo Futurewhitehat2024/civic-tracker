@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-330",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "added",
+      "hash": "6c8513b4f6d21a88c0e40d077e3b155efb9779ba2fa4b33474ae71ebb1c52b98",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-19"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-330"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 330"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 0,
+              "nay": 45,
+              "present": 0,
+              "notVoting": 1
+            },
+            "republican": {
+              "yea": 51,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 2,
+              "present": 0,
+              "notVoting": 0
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Nomination Confirmed (51-47)"
+        },
+        "title": {
+          "from": null,
+          "to": "Confirmation: Brian S. Meyers, of North Carolina, to be U.S. District Judge for the Eastern District of North Carolina"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00330.xml"
+        }
+      }
+    }
+  ]
+}

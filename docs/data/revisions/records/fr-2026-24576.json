@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24576",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "239f53b0e46375ee6cc4a9caf684716de190bdc91d495e04ab2f07e959d5d608",
+      "previousHash": "f58fe86ed8aee57d38e1713fb00799cb5dec8efd5109818d0c93c085b4ddff9a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "National Institute of Food and Agriculture"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "national-institute-of-food-and-agriculture"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-02"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NIFA_FRDOC_0001-0179"
+        }
+      }
+    }
+  ]
+}

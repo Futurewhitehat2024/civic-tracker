@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24450",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "ccf0c44de041b826a2752ac4c3bc6badfa397f311aca868016902d91d84dbed6",
+      "previousHash": "5bbec9f943f441c03895a72a201cb5f0cd4d9e6489fa0bfafc65a73a44352fc5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2006-0025-0060"
+        }
+      }
+    }
+  ]
+}

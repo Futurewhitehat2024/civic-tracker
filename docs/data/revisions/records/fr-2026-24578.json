@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24578",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "988069afb213249a90ab59ce54262dfdf1af6cd601f885281450ea25a168b512",
+      "previousHash": "62518223f09f9a929268cc043bfba80c477861b4bcd451cda3c18646b0958bca",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Substance Abuse and Mental Health Services Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "substance-abuse-and-mental-health-services-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-02"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24508",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "5d66d6068b8a7c921d9a46b1c83de336d72e05a3fc7e906fe98cc97a4fe1c0fc",
+      "previousHash": "15f704fec65dcf74e5502b300ee9a1098a00d2ca6b033ddd38d7f88ced1c6d56",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Occupational Safety and Health Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "occupational-safety-and-health-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-03"
+        }
+      }
+    }
+  ]
+}

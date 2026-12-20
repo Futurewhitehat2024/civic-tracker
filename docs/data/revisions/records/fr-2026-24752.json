@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24752",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T02:56:18-05:00",
+      "action": "changed",
+      "hash": "f426e0f19f1438a1ebc016edadece4b2eec9c4e2b77d80557691827852d32e61",
+      "previousHash": "e56566919f29db0ee64dbc66ce4b06c7da69c570c7e30a7369c88c5d4f41c9b0",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2001-D-0067-0021"
+        }
+      }
+    }
+  ]
+}
