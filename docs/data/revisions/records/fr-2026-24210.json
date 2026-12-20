@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24210",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "f87a82ea3dcd9b5d9f4e7561e110a4763fade239caffeabd66e41d025fdce073",
+      "previousHash": "04cfbc76e0cd8c5194f4106b0ee0924251ff1df0e08860bbff46e9ed91bdb718",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "National Oceanic and Atmospheric Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "national-oceanic-and-atmospheric-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NOAA-NOS-2026-3467-0003"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24440",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "aa7865947e262275786ad5dc5ed87247a8291df0a8e822e21a8afc8b92d43917",
+      "previousHash": "2823601153fa5f5361b3474b8f4bf755543e1a8ddd05edab73357fa1742d32d5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Employee Benefits Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "employee-benefits-security-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-01-01"
+        }
+      }
+    }
+  ]
+}

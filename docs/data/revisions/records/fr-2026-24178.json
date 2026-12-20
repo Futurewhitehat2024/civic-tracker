@@ -1,0 +1,36 @@
+{
+  "id": "fr-2026-24178",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "380c84fa77b14b7973212fb69068eda7ef32c1eee4429f06312135a92bc45c07",
+      "previousHash": "704bec9d289acf4be55e5c21bedf8b5eb758316dc16f03ac06f5db012ffa9c7f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-14"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24392",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "6aaf74552877d5b5f10fca3a318f9406fa04837954f5056cf9dba6d956b093e2",
+      "previousHash": "b249956a894418ad1a7a4c434daadaf4b74cacbe54427e6a9d4ff83f1dfa2ff4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2018-D-3324-0047"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24198",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "8dd16a6e506e3e4ff135c929d1c9dac395f1856d00ce0bd105a1918da787d90e",
+      "previousHash": "008734e8ea5db54fa4b8e2647cbd35d553777f7cfc94749c8341cf71716faa2c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Labor Department",
+            "Workers' Compensation Programs Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "labor-department",
+            "workers-compensation-programs-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-29"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/WCPO_FRDOC_0001-0451"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-24186",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "c7909554a6a8398ee80db93c97cbb240fc18a6f11abd401b4bfaa60c3b0a5d7f",
+      "previousHash": "f0d1ef65bfc9497b093e92d783fbef09c9c5db95c40802be7d540dd962943150",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Federal Emergency Management Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "federal-emergency-management-agency"
+          ]
+        }
+      }
+    }
+  ]
+}

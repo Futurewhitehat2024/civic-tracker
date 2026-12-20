@@ -1,0 +1,32 @@
+{
+  "id": "fr-2026-24365",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "5ea897fd0131966321712f59842b67ecc935c01f09ebe3fcbc71f32529d7bb37",
+      "previousHash": "966ea86c022d184bab097622ed9cf8a5800fd90bc68f138839e7e1b092e97462",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Commodity Credit Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "commodity-credit-corporation"
+          ]
+        }
+      }
+    }
+  ]
+}

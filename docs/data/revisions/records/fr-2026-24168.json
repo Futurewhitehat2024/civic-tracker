@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24168",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "6f42f52e3282d5cd015d70e441107ddc536f7add30fdbb6f2467030f1813ffdf",
+      "previousHash": "d3a7ff2cb50211d84dd92d5eef5df831c8fa0d2e95b42d3f9430e0f8f86e4793",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-30"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-8691-0006"
+        }
+      }
+    }
+  ]
+}

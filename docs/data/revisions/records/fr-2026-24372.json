@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24372",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "2bb4cae71ae9a9a47122473f24a7f6721a32090e2db9ac036c361a805e11d3dd",
+      "previousHash": "7819f4c3a01e06e3c5670158e23c21e5c7502ee0610b9851e2540dc5d31555b4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Federal Deposit Insurance Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "federal-deposit-insurance-corporation"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-15"
+        }
+      }
+    }
+  ]
+}

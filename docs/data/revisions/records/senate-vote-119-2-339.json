@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-339",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "added",
+      "hash": "f90a458cc66e6bcdf23e307a81899bdff86f7bbe4a2a6bc50bc4e8761278429d",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-20"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-339"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 339"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 27,
+              "nay": 18,
+              "present": 0,
+              "notVoting": 1
+            },
+            "republican": {
+              "yea": 45,
+              "nay": 6,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 1,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 0
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Motion Agreed to (73-25, 3/5 majority required)"
+        },
+        "title": {
+          "from": null,
+          "to": "Motion to Concur in the House Amendment to S. 1353"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.xml"
+        }
+      }
+    }
+  ]
+}

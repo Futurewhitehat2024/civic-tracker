@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24190",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "828469c9adcbba5f18d34546d170004b883ada48f33d63e491da09e7495da011",
+      "previousHash": "d7e124fab6446b1dcc1f05b9107d90d0ed719ca3d72876e55ffb660fdf51836f",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Federal Emergency Management Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "federal-emergency-management-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-03-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FEMA-2026-0002-0089"
+        }
+      }
+    }
+  ]
+}

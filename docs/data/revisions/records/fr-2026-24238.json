@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24238",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "ff398897c03c3e78f779269038311a82880baff23dc2a05968786322021a18aa",
+      "previousHash": "2d980c9f81d006e295bd2fb0bafc2ee7d17ef11204d14b148ce0dffa647fbd72",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Geological Survey"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "geological-survey"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-29"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USGS-2026-0496-0001"
+        }
+      }
+    }
+  ]
+}

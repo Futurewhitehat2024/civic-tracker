@@ -1,0 +1,85 @@
+{
+  "id": "senate-vote-119-2-340",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "added",
+      "hash": "c0c81cd4acd7d11b2e39e9835c27de2a689b885f0819065ab85eafb24835274c",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "senate"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-20"
+        },
+        "id": {
+          "from": null,
+          "to": "senate-vote-119-2-340"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Vote 340"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "democratic": {
+              "yea": 4,
+              "nay": 41,
+              "present": 0,
+              "notVoting": 1
+            },
+            "republican": {
+              "yea": 51,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            },
+            "independent": {
+              "yea": 1,
+              "nay": 1,
+              "present": 0,
+              "notVoting": 0
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "Senate.gov"
+        },
+        "summary": {
+          "from": null,
+          "to": "Cloture on the Motion to Proceed Rejected (56-42, 3/5 majority required)"
+        },
+        "title": {
+          "from": null,
+          "to": "Upon Reconsideration, Motion to Invoke Cloture on the Motion to Proceed to S. 4784"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.xml"
+        }
+      }
+    }
+  ]
+}

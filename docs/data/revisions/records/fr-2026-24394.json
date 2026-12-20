@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24394",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "2aa7285adcbf778c515f07f35326393398af11c7bdad5abc56676e827009ea15",
+      "previousHash": "1a93534715c3b7b5e8fa1a9c1c4139b591967f0406f5bd63eda2911263a70928",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-7888-0002"
+        }
+      }
+    }
+  ]
+}

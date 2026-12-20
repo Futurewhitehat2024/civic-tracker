@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24442",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "78e97ba1717ae8c65c7d6320440d2cdc3169410c8327b7cb6f095ff7eb5b3305",
+      "previousHash": "a044de5febd198e2dd1e606363833ca0df1813d2b7e1781d9ed7a9a09907fdf4",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CISA-2026-0133-0005"
+        }
+      }
+    }
+  ]
+}

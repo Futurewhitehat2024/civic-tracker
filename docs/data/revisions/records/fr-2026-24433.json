@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24433",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "bc6d08999f653039d01e459483f9fd9340d0ad8dc819e099370da2495bb59b94",
+      "previousHash": "493f5f47e2e39ba93410c79c101b8bc1fc2ba0bcda5001e03161e9a505701b94",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Forest Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "forest-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FS-2026-0133-0001"
+        }
+      }
+    }
+  ]
+}

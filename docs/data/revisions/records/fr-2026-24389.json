@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24389",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "a621719f13639aef4bf8ccb87f0c3751b29d9181fb5097c0367ec5d8c9fb479e",
+      "previousHash": "70e1ee71b1aa23ca5b8d3b1f3830d75a898d0b67d28f8d708bcf581c57e6a194",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Aeronautics and Space Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-aeronautics-and-space-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NASA_FRDOC_0001-1159"
+        }
+      }
+    }
+  ]
+}

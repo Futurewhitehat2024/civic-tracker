@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24373",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "2196cb70904ba1f46491959a03ca40b96b4a08766d6aca3200cc1e5ad89f0e4e",
+      "previousHash": "941a4aea52f9d3958f2738e148064991a8592607f97b0f782c4090c9b33ba3f0",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Army Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "army-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USA-2026-HQ-0562-0004"
+        }
+      }
+    }
+  ]
+}

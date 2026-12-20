@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24435",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "de9d6221dceeef7cc736939701f3d3101042c3e435e18d4fd940a48098529573",
+      "previousHash": "2bb71a782a2d9cbf3afc4fa613c2cfb2a2e637ee473639140b7c53aa70eedae5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "National Agricultural Statistics Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "national-agricultural-statistics-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-01"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NASS-2026-0167-0001"
+        }
+      }
+    }
+  ]
+}

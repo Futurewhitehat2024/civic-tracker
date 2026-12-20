@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24173",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T05:21:59-05:00",
+      "action": "changed",
+      "hash": "c062dc6b4e253c823df0b6e233ac8acfd6f1410856055fbfc153a077eb965a51",
+      "previousHash": "0bd53aef1be7e18694a8cfde82b9be2cdd2410d46ec9620f6c19c586e95bb324",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Energy Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "energy-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-29"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOE_FRDOC_0001-5487"
+        }
+      }
+    }
+  ]
+}
