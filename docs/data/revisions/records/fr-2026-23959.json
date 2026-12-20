@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23959",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "d2f43be500770d51f72e12b00d6c9230abbfc8243f388fc7b3f7adc1c340c9ba",
+      "previousHash": "3a9d0ce6460756473e054f98165e1827188c40f5e18b1e681bdba7469d6e73ff",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department",
+            "Drug Enforcement Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department",
+            "drug-enforcement-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DEA-2025-0654-5045"
+        }
+      }
+    }
+  ]
+}

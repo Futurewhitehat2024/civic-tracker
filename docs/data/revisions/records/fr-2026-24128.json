@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24128",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "0cc5da4c3acf24765491a03e1e9f5e3eabf4cd1881a837fa9090f388949b23e3",
+      "previousHash": "a68c70578c7cd2ffc33f4e13bbb665c5a7e66d2d9376ce4400a9990ee1f5a576",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DHS-2026-0892-0003"
+        }
+      }
+    }
+  ]
+}

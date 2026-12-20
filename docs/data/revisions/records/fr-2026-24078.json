@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24078",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "40c547a99192dec0f076b8e71056de8c2b8ab4c1fd56ce9e8e991bfb076940c0",
+      "previousHash": "b9786479b966ea3fff043cc0576b823886abeec3e5058c33a23227ae4d7e9210",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Natural Resources Conservation Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "natural-resources-conservation-service"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2022-03-29"
+        }
+      }
+    }
+  ]
+}

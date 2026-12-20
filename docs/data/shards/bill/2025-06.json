@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-20T05:21:59-05:00",
+  "updated": "2026-12-20T11:03:54-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-20T05:21:59-05:00"
+    "asOf": "2026-12-20T11:03:54-05:00"
   },
   "items": [
     {
@@ -2701,24 +2701,6 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Armed Services.",
       "identifier": "S. 2006",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-2019-119",
-      "kind": "bill",
-      "title": "TRAPS Act",
-      "date": "2025-06-10",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
-      "source": "Congress.gov",
-      "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-      "identifier": "S. 2019",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

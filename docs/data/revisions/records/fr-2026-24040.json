@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24040",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "69afa4470cf4aecaf13c5aa4bc54b86339475dcdc95f0179a2f560342b0a7654",
+      "previousHash": "fa5079a132a966dac498ebe9d5c83d59dba3c7f782e0da9eb6dc23de2dd2c18e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Farm Service Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "farm-service-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FSA-2026-0562-0001"
+        }
+      }
+    }
+  ]
+}

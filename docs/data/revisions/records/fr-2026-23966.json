@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23966",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "523781ef55a7386902ef6ddcad6147961d7d9c7728ccfca360d9b5fc68ee35ca",
+      "previousHash": "7494b315fc38c64236edc03abf80781fd74769e34e38f867461019a8f5126968",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "National Highway Traffic Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "national-highway-traffic-safety-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NHTSA-2026-0299-0001"
+        }
+      }
+    }
+  ]
+}

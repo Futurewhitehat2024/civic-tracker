@@ -1,0 +1,44 @@
+{
+  "id": "fr-2026-24157",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "2cffb3606457a64f1bb3f24fbfc7f99d86ffc4d9c617bcfe15a3d6fe96f1937d",
+      "previousHash": "0691cc0ade28db3d05614bffe8b4577532fc8a19ac34505218a9f8e6590666a9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Foreign Agricultural Service",
+            "Commodity Credit Corporation"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "foreign-agricultural-service",
+            "commodity-credit-corporation"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAS_FRDOC_0001-0313"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24145",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "7238c760a35e1b8e137c17983a2b2626b2ff2407a52f56f9c492a3d6ffaee1fb",
+      "previousHash": "1eae726f589c64ab94a4f5fda092797e10adfb6ad3d39e37854034ca6d88f8a3",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Rural Business-Cooperative Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "rural-business-cooperative-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/RBS_FRDOC_0001-0640"
+        }
+      }
+    }
+  ]
+}

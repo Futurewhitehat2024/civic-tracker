@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24282",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "064492041b063f2f9e85857b546095df9ab1976b17e6f5c2688a86abef447476",
+      "previousHash": "fed0aa599562a1e7651a183f2a61ee1102a5951a4037db0e6f09205aeb827bfa",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Surface Mining Reclamation and Enforcement Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "surface-mining-reclamation-and-enforcement-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-30"
+        }
+      }
+    }
+  ]
+}

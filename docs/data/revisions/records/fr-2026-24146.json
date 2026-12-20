@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24146",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "2315bd52b4103ee0e9710c7c03abbc7fe4ad53fb4de8dd0d0dd951c07a01b4ff",
+      "previousHash": "d4f41466cc82a0af0b22e403c1bccf038f6ef83021ffa2f85f859ca36952f53c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24077",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "5338b3cc2ae467791dab420bf7545b16a75f35a3293e1554fe834e674059bbcb",
+      "previousHash": "1cad8d2a1aa4a9b8baf87089dc10bfa2263542a080551edb32d161cb4b3fc1d3",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Energy Department",
+            "Energy Information Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "energy-department",
+            "energy-information-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EIA_FRDOC_0001-0306"
+        }
+      }
+    }
+  ]
+}

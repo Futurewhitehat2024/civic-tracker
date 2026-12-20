@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24127",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "572608962ae8cf2097b9c6497575c1b3236651657cd3175bcd4f6289766d1b07",
+      "previousHash": "0ea4de6485c3a56169dfe277422f2362d2abd02d263fe99d410d13eb8f245a9a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Nuclear Regulatory Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "nuclear-regulatory-commission"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NRC-2026-5446-0001"
+        }
+      }
+    }
+  ]
+}

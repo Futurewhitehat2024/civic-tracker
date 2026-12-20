@@ -200,6 +200,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "cb084138872a9d22e87de058a4fdbe7958ee2541f502111c729b66a97edba974",
+      "previousHash": "a3b46a76d154a9a1093c4db72fae42fde4d98df7cc4f2f18485eeb5e6550d152",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-07-27",
+          "to": "2026-12-20"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
+          "to": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24001",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "b4893e587b764e69116958ff6d7f05c1ee6e4e47519cc192c8cd27afcbbef1b3",
+      "previousHash": "907eebe90431d60eeaaf6a6a30085ae12b13f54e336b3c94635ec69e7845f468",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Housing and Urban Development Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "housing-and-urban-development-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/HUD-2006-0229-0029"
+        }
+      }
+    }
+  ]
+}

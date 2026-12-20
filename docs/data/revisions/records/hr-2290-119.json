@@ -175,6 +175,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "ca647e556e0f4ebc64e2b2b989b9bd9cdd6f827507643cd2a5428390c8b443f6",
+      "previousHash": "d0abca1e1183298646743a802773f1ecd9b4afb18d3a6da39e5b0e448b896848",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-17",
+          "to": "2026-12-20"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
+          "to": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

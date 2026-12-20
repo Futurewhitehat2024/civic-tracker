@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-20T05:21:59-05:00",
+  "updated": "2026-12-20T11:03:54-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-20T05:21:59-05:00"
+    "asOf": "2026-12-20T11:03:54-05:00"
   },
   "items": [
     {
@@ -254,24 +254,6 @@
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 9821",
       "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-1874-119",
-      "kind": "bill",
-      "title": "Title VIII Nursing Workforce Reauthorization Act of 2026",
-      "date": "2026-07-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1874",
-      "source": "Congress.gov",
-      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 527.",
-      "identifier": "S. 1874",
-      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -685,24 +667,6 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
       "identifier": "S. 4723",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-4784-119",
-      "kind": "bill",
-      "title": "National Defense Authorization Act for Fiscal Year 2027",
-      "date": "2026-07-27",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
-      "source": "Congress.gov",
-      "summary": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
-      "identifier": "S. 4784",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

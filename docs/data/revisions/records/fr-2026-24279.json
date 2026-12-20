@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24279",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "7fb25ff7dc85e61e8d5f87676b1a768db01e39e5b0b11d17827103ddb8637d82",
+      "previousHash": "3392ed553fd4e47feef74ffbcb46ce8b2ec86304c2fcb5e4d2e837a7bc79ee1b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Export-Import Bank"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "export-import-bank"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EIB-2026-0496-0001"
+        }
+      }
+    }
+  ]
+}

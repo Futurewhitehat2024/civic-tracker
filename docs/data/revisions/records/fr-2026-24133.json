@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24133",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "3741f2c5c41cda9e2e5479cc5576592fd4179c01768b21bc2a9aa6b32b0882eb",
+      "previousHash": "fd98a610a5d4d22e8d9d09cb74fac32a8a37a48997fc8bc702ff51bfec2f0fa6",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Treasury Department",
+            "Internal Revenue Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "treasury-department",
+            "internal-revenue-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        }
+      }
+    }
+  ]
+}

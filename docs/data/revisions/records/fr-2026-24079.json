@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24079",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "2a54463fbaba431a1e223ee7bbebc5682d1b6c66662399535e4d60d06f17673e",
+      "previousHash": "6fed610bb7dd1e3830811b15cadca51fcd72e15673219f8c56a59e42e3f71a33",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Foreign Agricultural Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "foreign-agricultural-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAS_FRDOC_0001-0314"
+        }
+      }
+    }
+  ]
+}

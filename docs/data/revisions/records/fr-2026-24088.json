@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24088",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "db3443c697b19572247433745aa4a9b3bf4579f451ad342ec74669b10106196e",
+      "previousHash": "be3b94c4ab6c9e99998649acf9509dc59998222e6838decdff473aa9020929f9",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Motor Carrier Safety Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-motor-carrier-safety-administration"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-06-28"
+        }
+      }
+    }
+  ]
+}

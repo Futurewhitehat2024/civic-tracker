@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24027",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "0db51ddba7cb83a443d902b276ab8ecfd331c0b468c3b3cecc800173e456aa64",
+      "previousHash": "a36a22627cd48267e2fc7692b5402f800d44b1abc8ded19493e16de461302b6b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-28"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-R08-SFUND-2026-7328-0001"
+        }
+      }
+    }
+  ]
+}

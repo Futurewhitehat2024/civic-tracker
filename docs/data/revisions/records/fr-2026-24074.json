@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24074",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T11:03:54-05:00",
+      "action": "changed",
+      "hash": "3c00668ad305d6a8233a4e70b55a0ddd771166cdc6d0dcb0b5ec66ca671e86f1",
+      "previousHash": "6544cf83add3dd9134b95f989c17a931f5b3e92330da9efd114689a06081461e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Housing and Urban Development Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "housing-and-urban-development-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-26"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/HUD-2011-0004-0012"
+        }
+      }
+    }
+  ]
+}
