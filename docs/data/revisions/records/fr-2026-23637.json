@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23637",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "25e041b7bb334a62edd6543a9370d75d44a9d4161ffd6c0a86aef624b40871c4",
+      "previousHash": "6c14b4c434764797e46b6246bd240c25f0102cc3f717466860671a8c26fa9e9a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Transportation Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "transportation-security-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/TSA-2013-0001-0388"
+        }
+      }
+    }
+  ]
+}

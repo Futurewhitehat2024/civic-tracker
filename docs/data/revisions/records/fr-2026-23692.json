@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23692",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "dde1c721d76ddc4c14afab018a2db65172a557a67459804a2462fe07edd2b9cd",
+      "previousHash": "e22459e7d2a43c3e508cfa218a8a7c1fcc5e06bb899869a0ab6b3eba1f240940",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2007-D-0369-2751"
+        }
+      }
+    }
+  ]
+}

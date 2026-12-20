@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23566",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "0d6052e99819d98f71f81f216dca047888c8afae0e8a69531f719f6b220155ca",
+      "previousHash": "e530b84dd61edead60cad5b427db96730e0abb8e6ed06c5f82fdc74b4dec5e50",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Coast Guard"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "coast-guard"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCG-2026-0377-0001"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23727",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "6e7e9859b8e4d17bd6607576ceeb77eca1c4e550da3b1e81a354ad44f8f2505c",
+      "previousHash": "be9c7f52f5f75c2b8f741a21f6be5890bb7f82b32aeb050d5cf383422ab95f57",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Federal Emergency Management Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "federal-emergency-management-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FEMA-2025-0344-0009"
+        }
+      }
+    }
+  ]
+}

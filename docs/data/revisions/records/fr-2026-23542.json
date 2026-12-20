@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23542",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "5e3d7491db65f020c92ded63d6a738c32e660ffb476f860f5bbbc753d4c7b261",
+      "previousHash": "2685b10f15dc2c8af5416ea84c6c2152a1f3a159f6810f421a4d4c2044c7ebeb",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-3070-0010"
+        }
+      }
+    }
+  ]
+}

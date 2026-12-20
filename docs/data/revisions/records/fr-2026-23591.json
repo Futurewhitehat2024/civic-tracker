@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23591",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "68733d837d27a565a440d3dca722d7f7b79b55b563376675a26814a1a0505523",
+      "previousHash": "9eebf0c9dcb3f629da61e2ee243fc2270daab3fd6d011c149ed0409ecba459b7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Social Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "social-security-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/SSA-2026-0100-0001"
+        }
+      }
+    }
+  ]
+}

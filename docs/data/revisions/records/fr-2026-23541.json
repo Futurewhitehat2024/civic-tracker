@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23541",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "f2ef58aee9ed40bde8b99681f1ebbe2bb23f8b6d5380f2951a2be7aa0a35d9d7",
+      "previousHash": "642eb9f9cd8600794f888771625977db3cee6ccc3186634f149dbdf12a10982e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-3532-0005"
+        }
+      }
+    }
+  ]
+}

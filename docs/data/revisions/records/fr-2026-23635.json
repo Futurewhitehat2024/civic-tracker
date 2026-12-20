@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23635",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "483462fb2679c7af61edb29d6acc6ca44b1bb8805673d51aa5176bfc05583f7e",
+      "previousHash": "2276692084884adbf081be78bf1d9686b93aa1df857fbf8d473bdced517ea5c3",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "Transportation Security Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "transportation-security-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/TSA-2004-19147-0438"
+        }
+      }
+    }
+  ]
+}

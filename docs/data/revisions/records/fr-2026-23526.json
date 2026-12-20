@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23526",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "31a21e1e86c6ff6a17407edbeb780ab01ee1b800041c036066d7960af56deaa7",
+      "previousHash": "64808df5b873b70ef2aa19c48dc480500c9bc5cf8d8686a534e6059cc1fa5d30",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Aviation Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-aviation-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAA-2013-0259-5428"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23557",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "7e4fde9df4086c4ab2bf84651c5c08dca412e20a3b102838d080e12bd9b8e0e1",
+      "previousHash": "a999cddc35bf5b6021ad4657afa9d8f93194a2de3e1b9b20898dd28001acaec1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Commerce Department",
+            "Census Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "commerce-department",
+            "census-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USBC-2026-0793-0001"
+        }
+      }
+    }
+  ]
+}

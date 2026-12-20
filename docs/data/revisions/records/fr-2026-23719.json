@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23719",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "44c6ff87fb0e0fece2c5752db2de6f2bc51d3952705a1c9bb1cc051cb7d3d1f0",
+      "previousHash": "485ee52fef4638459fe56a3aab3aba1ad9c300867a473a3edb3622865fe40e81",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "General Services Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "general-services-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-19"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/GSA-GSA-2026-0298-0001"
+        }
+      }
+    }
+  ]
+}

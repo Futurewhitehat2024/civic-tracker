@@ -1,0 +1,31 @@
+{
+  "id": "fr-2026-23643",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T14:58:03-05:00",
+      "action": "changed",
+      "hash": "269cd201d50478278e785eaf38555bee90a4ee8c63daf9e169069e70365485ee",
+      "previousHash": "8ef2d59ec614491e12d820694f36adb4406f55eda573a2feb79fc5805c31eb69",
+      "changed": [
+        "agencies",
+        "agencyTags"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department"
+          ]
+        }
+      }
+    }
+  ]
+}
