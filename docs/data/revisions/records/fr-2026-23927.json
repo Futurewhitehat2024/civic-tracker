@@ -1,0 +1,41 @@
+{
+  "id": "fr-2026-23927",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "bf8fa0e88acf96cb4f89dad2727c68270bd172e48d7c23998c353bd9eaffde7c",
+      "previousHash": "75480eb1ca7ddd07acfbb56d3cf142259ad1ebf5d5fe4bd4874366b1b7add67e",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-24"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOD-2026-OS-2081-0002"
+        }
+      }
+    }
+  ]
+}

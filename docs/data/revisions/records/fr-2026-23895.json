@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23895",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "3d3fd325733ca13c92b86628e1098a60ba83f2bae6766353f85879e6dedf1620",
+      "previousHash": "1a7774f644319bfc0e080fdd8b66b395fe8f7f5ee0db7d40358377c6f5caab17",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Transportation Department",
+            "Federal Railroad Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "transportation-department",
+            "federal-railroad-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FRA-2006-24812-0088"
+        }
+      }
+    }
+  ]
+}

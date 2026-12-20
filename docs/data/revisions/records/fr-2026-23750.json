@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23750",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "155dfa873cccd5c67e8c340e666ec9805e40b25884953b05b68650d8d6bffd78",
+      "previousHash": "a6c532b264b9d4b945ec0a783f78f5c97b707dbca37ceabc9e04b268374d1401",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-13368-0001"
+        }
+      }
+    }
+  ]
+}

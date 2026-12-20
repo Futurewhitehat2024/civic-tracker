@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23903",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "6ce8cd8f728a910b923d39a6fd82474eb694cc44a570c6073ff0d6b7d1781235",
+      "previousHash": "1464db3337d5518d3d2540f7051869be6b8a75c3342cc654bb0c68be98958f6d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Navy Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "navy-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-24"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USN-2026-HQ-0463-0003"
+        }
+      }
+    }
+  ]
+}

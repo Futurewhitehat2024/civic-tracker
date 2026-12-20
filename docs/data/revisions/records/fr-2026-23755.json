@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-23755",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "ebd154774467a57991bb0eab560060dbc786af3d49fe2bdc07c3a4f7be15f9ea",
+      "previousHash": "065ff3911aaf0cdf3141df761c3c18e5618dfe2cfcf84899d7b39926630fe650",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Veterans Affairs Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "veterans-affairs-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-22"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/VA-2026-VACO-0001-0491"
+        }
+      }
+    }
+  ]
+}

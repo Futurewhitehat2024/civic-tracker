@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23740",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "ecff34221bd2673147dbad30ccbbc01e7d55aa64e1b3356be47d07cd146d5fa0",
+      "previousHash": "8e5f9d0e03d9987b02336256d9821b38f8c347568718754160c563f88b6a5924",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Food and Drug Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "food-and-drug-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2026-12-23"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-5829-0002"
+        }
+      }
+    }
+  ]
+}

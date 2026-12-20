@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23901",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "f6ce571d343ac67ceb8000788c586c0b9ef71aca50e30a78a7afcfaa6eb71671",
+      "previousHash": "7f38315107517db690401a8eb24105ef96f7e23119c2bb2ba150bd7b5bf9b546",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Air Force Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department",
+            "air-force-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USAF-2026-HQ-0133-0001"
+        }
+      }
+    }
+  ]
+}

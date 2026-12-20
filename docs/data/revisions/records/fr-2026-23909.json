@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-23909",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "c2143f3018635e41ffb923847c19661b05cbe8d1e8b976e9e1ab61292ea494d2",
+      "previousHash": "4b3c4f6c7b422520907ed7fa2347a1080504a8428145db41f61153f072da7c6c",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Centers for Disease Control and Prevention"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "centers-for-disease-control-and-prevention"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CDC-2026-1816-0001"
+        }
+      }
+    }
+  ]
+}

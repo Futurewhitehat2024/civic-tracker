@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-23744",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "01aedcc8b7afc46996d92f22c6c562019db85c9c65ef83671ef03da45248f5ee",
+      "previousHash": "4dd50af6d001bf3580378621d86450fa7fb488a46bcc992c5d69344b9d191570",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Veterans Affairs Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "veterans-affairs-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-01"
+        }
+      }
+    }
+  ]
+}

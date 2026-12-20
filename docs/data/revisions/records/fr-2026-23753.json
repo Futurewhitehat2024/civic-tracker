@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-23753",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "956cab2cb3a76609b94bd2218423f72f157e84ae81bdab0fda43cc20a94f5b22",
+      "previousHash": "7d383314cbfc1632f84a7b85b9f0ec9d554ce05c329a2574f926e62d3dde0190",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Nuclear Regulatory Commission"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "nuclear-regulatory-commission"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-11-23"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-23756",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-20T12:54:54-05:00",
+      "action": "changed",
+      "hash": "7010c6db1ed80a2b9f651bfee8aea7d156ccf6a6d6ab875f99b6533d3e980802",
+      "previousHash": "ec851658fe01b8071ec3e163cab55b94611a92ea749d61543742ca732c65e2d1",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Interior Department",
+            "Reclamation Bureau"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "interior-department",
+            "reclamation-bureau"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-22"
+        }
+      }
+    }
+  ]
+}
