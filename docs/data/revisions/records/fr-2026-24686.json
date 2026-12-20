@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24686",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "6224d1930f32903bf7476531f714259496dc4bb273acdb818a5f742d8ae020cb",
+      "previousHash": "1a4d2a2058bf4630270daf8fb3c2af590c9f25def97eb852ab94b454b63e8b20",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "State Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "state-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-06"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOS_FRDOC_0001-7341"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24821",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "5ae749cb61145f19d267adf203d56b5062f33b38dbaa3d13a01d87630db5aa2e",
+      "previousHash": "14254f4ad72f464e7995af75f4fb7e3dc8bd1ab5ad7c110baf320f2f6c0ceff7",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Trade Representative, Office of United States"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "trade-representative-office-of-united-states"
+          ]
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USTR-2026-0760-0001"
+        }
+      }
+    }
+  ]
+}

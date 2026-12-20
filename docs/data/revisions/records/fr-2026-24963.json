@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24963",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "0eb55292eafebbe7a61ba832fac6098462f2abc15d43ae129a6f72ee8c648d0c",
+      "previousHash": "4e9a8286a214614c941834a884a299e8b3a79bc4616f1bd277ff2f3dd992b479",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Health Resources and Services Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "health-resources-and-services-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-08"
+        }
+      }
+    }
+  ]
+}

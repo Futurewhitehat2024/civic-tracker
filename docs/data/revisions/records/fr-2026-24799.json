@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24799",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "1178da0fb724c44b35ec33fcc864a13ae55ad1bd1f01b84814275a9786a53eb9",
+      "previousHash": "674b160ac60836c8e6d70a130ab4430f7747b8a0472918e05746423f344d8af5",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Personnel Management Office"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "personnel-management-office"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/OPM-2026-0001-0079"
+        }
+      }
+    }
+  ]
+}

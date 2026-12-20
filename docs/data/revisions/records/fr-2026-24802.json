@@ -1,0 +1,37 @@
+{
+  "id": "fr-2026-24802",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "1b636bd575d0df0436ecc4267a60d557c9cb978152c110acc4e03fbcb9110a49",
+      "previousHash": "b626510d40ad3b539221a0c2f03384b919d627dbec724a938c14be9ae9067c65",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Health and Human Services Department",
+            "Centers for Disease Control and Prevention"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "health-and-human-services-department",
+            "centers-for-disease-control-and-prevention"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        }
+      }
+    }
+  ]
+}

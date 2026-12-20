@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24865",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "d7d7a7515baef375b73ca3261e0c8b4f5d5ab28471ecc56f74e4420e5b600fe1",
+      "previousHash": "587406ef12a189e4aa6f46b752db1d03e57295533ad7582def1d8872122c6d73",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Justice Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "justice-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "fr-2026-24947",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "f3c585f5e35b6c356aa3eb0ad9bc9c93e18d3a1d4ff8f8e51873198fe40bd1ed",
+      "previousHash": "79a634b116ad2bfdfd489d03c8dd0f2ac9ab89f5ef0aafeae1655b37656b522b",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "effectiveOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "National Credit Union Administration"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "national-credit-union-administration"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-08"
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2027-01-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NCUA_FRDOC_0001-0559"
+        }
+      }
+    }
+  ]
+}

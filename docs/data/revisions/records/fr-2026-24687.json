@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24687",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "b01607642f20e291d6811c68ae57818b4dc77fc977ba390e27ac6c81669b7b63",
+      "previousHash": "b1da6f05467849c5fe513779a02883327c47fb568f5759a7fca08cc04c47cb1a",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OA-2022-0729-0007"
+        }
+      }
+    }
+  ]
+}

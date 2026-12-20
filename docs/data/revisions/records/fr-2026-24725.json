@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24725",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "1d421dd1914fcba1e055bba110bc8ad3bd80fe05d918e9cd5605c8b1f9a222b5",
+      "previousHash": "42ff27cf26f3e148958872435f217c294487efd110db218e2ef0689915baca90",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OW-2011-0443-0027"
+        }
+      }
+    }
+  ]
+}

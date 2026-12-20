@@ -1,0 +1,40 @@
+{
+  "id": "fr-2026-24721",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "a3f3df9948a0de612f9b06c2fd09ef33d966af263bcdcebee1c01b480f75d547",
+      "previousHash": "950a17674402c6848d5ccf4cc5258992a8aa6f4a3134979ecad6f7cdc91ef2a2",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Environmental Protection Agency"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "environmental-protection-agency"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OAR-2016-0027-0032"
+        }
+      }
+    }
+  ]
+}

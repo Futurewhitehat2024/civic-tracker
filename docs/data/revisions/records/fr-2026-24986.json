@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24986",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "c8cbc265c6e004fde95eb15affafb739200c373eff6ffda318a0138edccb99d6",
+      "previousHash": "c0ac8b03e650ecf6ea8242473bda37f7dcb1b7068dfe66b0452e553ec3b3e5fd",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Homeland Security Department",
+            "U.S. Citizenship and Immigration Services"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "homeland-security-department",
+            "u-s-citizenship-and-immigration-services"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2012-0011-0073"
+        }
+      }
+    }
+  ]
+}

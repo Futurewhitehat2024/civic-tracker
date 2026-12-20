@@ -1,0 +1,35 @@
+{
+  "id": "fr-2026-24867",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "9a23336c466d027fc3d61882057a841fbafb17a537992a58027e695029644e7f",
+      "previousHash": "8accad054e56a957d6e9d81fba170552e332884c578240f327691c09a58b0821",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "effectiveOn"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "State Department"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "state-department"
+          ]
+        },
+        "effectiveOn": {
+          "from": null,
+          "to": "2026-12-08"
+        }
+      }
+    }
+  ]
+}

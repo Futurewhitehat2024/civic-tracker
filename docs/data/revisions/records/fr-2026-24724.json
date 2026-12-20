@@ -1,0 +1,42 @@
+{
+  "id": "fr-2026-24724",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "c6fd0725901cdd4564d1625a86736b499e3c221286bb6df14f0ab81bcf6fa636",
+      "previousHash": "a830f8da2e3b4d85effa6c45a1c79006a6573c62fb690fa19c15fc11a4987c82",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Agriculture Department",
+            "Rural Utilities Service"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "agriculture-department",
+            "rural-utilities-service"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/RUS_FRDOC_0001-0864"
+        }
+      }
+    }
+  ]
+}

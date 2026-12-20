@@ -1,0 +1,41 @@
+{
+  "id": "fr-2026-24977",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-19T21:17:24-05:00",
+      "action": "changed",
+      "hash": "61c5668ade9b3ac2853eed1ad6f0bd6a74465cecbfa3f245eb1d546637a90c73",
+      "previousHash": "3c86468830587bd1df54f26f4c81c55299a642f932672ea1751660c18c6e539d",
+      "changed": [
+        "agencies",
+        "agencyTags",
+        "commentsCloseOn",
+        "regulationsGovUrl"
+      ],
+      "fields": {
+        "agencies": {
+          "from": null,
+          "to": [
+            "Defense Department",
+            "Office of the Secretary"
+          ]
+        },
+        "agencyTags": {
+          "from": null,
+          "to": [
+            "defense-department"
+          ]
+        },
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-08"
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOD-2026-OS-2577-0001"
+        }
+      }
+    }
+  ]
+}
