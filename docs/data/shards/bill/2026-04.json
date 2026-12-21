@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -1261,6 +1261,24 @@
       "source": "Congress.gov",
       "summary": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 46 - 51. Record Vote Number: 88. (consideration: CR S1889-1890)",
       "identifier": "S.J.Res. 114",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-684-119",
+      "kind": "bill",
+      "title": "A resolution recognizing the 56th anniversary of Earth Day and the leadership of its founder, Senator Gaylord Nelson.",
+      "date": "2026-04-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/684",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Environment and Public Works. (text: CR S1938)",
+      "identifier": "S.Res. 684",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

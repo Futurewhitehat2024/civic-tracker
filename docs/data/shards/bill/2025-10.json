@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -722,6 +722,24 @@
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Res. 821",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-455-119",
+      "kind": "bill",
+      "title": "A resolution commending and congratulating the Summerlin South Little League baseball team on winning the 2025 Little League World Series United States Championship.",
+      "date": "2025-10-16",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/455",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S7159; text: CR S7158-7159)",
+      "identifier": "S.Res. 455",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

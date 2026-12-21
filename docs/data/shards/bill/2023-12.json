@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -19,6 +19,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Accountability, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 6908",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2670-118",
+      "kind": "bill",
+      "title": "National Defense Authorization Act for Fiscal Year 2024",
+      "date": "2023-12-22",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No: 118-31.",
+      "identifier": "H.R. 2670",
       "chamber": "house",
       "documentType": null,
       "tags": [],

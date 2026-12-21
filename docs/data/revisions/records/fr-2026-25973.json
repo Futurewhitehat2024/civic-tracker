@@ -130,6 +130,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 4,
+      "at": "2026-12-21T16:49:04-05:00",
+      "action": "changed",
+      "hash": "ad365a98e95742dc520bd409e16d6b06c73324dd449b24ecf7d7bedeb95fe563",
+      "previousHash": "f037c7997db1292b45e5879764e68290cf79884f4c204ee08babed17dcd3286d",
+      "changed": [
+        "commentsCloseOn",
+        "effectiveOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": "2027-03-22",
+          "to": "2027-02-19"
+        },
+        "effectiveOn": {
+          "from": "2027-02-19",
+          "to": null
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

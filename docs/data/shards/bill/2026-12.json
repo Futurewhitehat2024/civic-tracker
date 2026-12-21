@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -1243,6 +1243,24 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 2466",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2480-119",
+      "kind": "bill",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "date": "2026-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480",
+      "source": "Congress.gov",
+      "summary": "Presented to President.",
+      "identifier": "H.R. 2480",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -9613,24 +9631,6 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 2385",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2480-119",
-      "kind": "bill",
-      "title": "Securing Semiconductor Supply Chains Act of 2025",
-      "date": "2026-12-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480",
-      "source": "Congress.gov",
-      "summary": "Message on Senate action sent to the House.",
-      "identifier": "H.R. 2480",
       "chamber": "house",
       "documentType": null,
       "tags": [],

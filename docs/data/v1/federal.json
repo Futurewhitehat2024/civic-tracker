@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "schemaVersion": "1.1.0",
   "dataset": "federal",
   "items": [
@@ -127,7 +127,7 @@
       "identifier": "2026-25902",
       "chamber": null,
       "documentType": "Rule",
-      "commentsCloseOn": null,
+      "commentsCloseOn": "2027-02-19",
       "effectiveOn": "2027-06-01",
       "agencies": [
         "State Department"
@@ -602,8 +602,8 @@
       "identifier": "2026-25973",
       "chamber": null,
       "documentType": "Proposed Rule",
-      "commentsCloseOn": "2027-03-22",
-      "effectiveOn": "2027-02-19",
+      "commentsCloseOn": "2027-02-19",
+      "effectiveOn": null,
       "agencies": [
         "Federal Communications Commission"
       ],
@@ -628,8 +628,8 @@
       "identifier": "2026-25976",
       "chamber": null,
       "documentType": "Proposed Rule",
-      "commentsCloseOn": "2027-02-19",
-      "effectiveOn": "2027-01-20",
+      "commentsCloseOn": "2027-01-20",
+      "effectiveOn": null,
       "agencies": [
         "Federal Communications Commission"
       ],
@@ -2936,6 +2936,24 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 2466",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2480-119",
+      "kind": "bill",
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "date": "2026-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480",
+      "source": "Congress.gov",
+      "summary": "Presented to President.",
+      "identifier": "H.R. 2480",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -13850,24 +13868,6 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 2385",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2480-119",
-      "kind": "bill",
-      "title": "Securing Semiconductor Supply Chains Act of 2025",
-      "date": "2026-12-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480",
-      "source": "Congress.gov",
-      "summary": "Message on Senate action sent to the House.",
-      "identifier": "H.R. 2480",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -77242,6 +77242,24 @@
       }
     },
     {
+      "id": "sres-684-119",
+      "kind": "bill",
+      "title": "A resolution recognizing the 56th anniversary of Earth Day and the leadership of its founder, Senator Gaylord Nelson.",
+      "date": "2026-04-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/684",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Environment and Public Works. (text: CR S1938)",
+      "identifier": "S.Res. 684",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hconres-87-119",
       "kind": "bill",
       "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
@@ -85468,6 +85486,24 @@
       }
     },
     {
+      "id": "hr-6910-119",
+      "kind": "bill",
+      "title": "United States International Development Corporation Chief Development Officer Act",
+      "date": "2025-12-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6910",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.R. 6910",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6806-119",
       "kind": "bill",
       "title": "Antisemitism Response and Prevention Act of 2025",
@@ -88654,6 +88690,24 @@
       }
     },
     {
+      "id": "sres-502-119",
+      "kind": "bill",
+      "title": "A resolution recognizing November 2025 as \"National Family Caregivers Month\".",
+      "date": "2025-11-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/502",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8209; text: CR S8208)",
+      "identifier": "S.Res. 502",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5996-119",
       "kind": "bill",
       "title": "Veterans Healthcare Improvement Act",
@@ -90085,6 +90139,24 @@
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Res. 821",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-455-119",
+      "kind": "bill",
+      "title": "A resolution commending and congratulating the Summerlin South Little League baseball team on winning the 2025 Little League World Series United States Championship.",
+      "date": "2025-10-16",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/455",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S7159; text: CR S7158-7159)",
+      "identifier": "S.Res. 455",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -122242,6 +122314,24 @@
       }
     },
     {
+      "id": "s-5595-118",
+      "kind": "bill",
+      "title": "A bill to amend the Act of June 22, 1948.",
+      "date": "2024-12-19",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5595",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 5595",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5611-118",
       "kind": "bill",
       "title": "SHIPS for America Act of 2024",
@@ -135256,6 +135346,24 @@
       }
     },
     {
+      "id": "hr-2670-118",
+      "kind": "bill",
+      "title": "National Defense Authorization Act for Fiscal Year 2024",
+      "date": "2023-12-22",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2670",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No: 118-31.",
+      "identifier": "H.R. 2670",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-950-118",
       "kind": "bill",
       "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2023",
@@ -136560,6 +136668,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
       "identifier": "H.R. 6348",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6329-118",
+      "kind": "bill",
+      "title": "Open Source Intelligence Availability Act",
+      "date": "2023-11-09",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6329",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Intelligence (Permanent Select).",
+      "identifier": "H.R. 6329",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -161184,6 +161310,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 1338",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1441-117",
+      "kind": "bill",
+      "title": "No Guns for Abusers Act of 2021",
+      "date": "2021-04-28",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1441",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 1441",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,0 +1,30 @@
+{
+  "id": "sres-482-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-21T16:49:04-05:00",
+      "action": "changed",
+      "hash": "4873f28b7b06bac629d3e11c352f8144dbf349e26b0a7fcb1848798edee9c163",
+      "previousHash": "2548d24837ac9d47729a1bc820709463b13fc35df2e0c37926143d0cd96c506b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

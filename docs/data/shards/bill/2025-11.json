@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -973,6 +973,24 @@
       "source": "Congress.gov",
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8208; text: CR S8208)",
       "identifier": "S.Res. 501",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-502-119",
+      "kind": "bill",
+      "title": "A resolution recognizing November 2025 as \"National Family Caregivers Month\".",
+      "date": "2025-11-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/502",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8209; text: CR S8208)",
+      "identifier": "S.Res. 502",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

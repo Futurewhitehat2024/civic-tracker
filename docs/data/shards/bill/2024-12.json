@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T15:10:58-05:00",
+  "updated": "2026-12-21T16:49:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T15:10:58-05:00"
+    "asOf": "2026-12-21T16:49:04-05:00"
   },
   "items": [
     {
@@ -361,6 +361,24 @@
       "source": "Congress.gov",
       "summary": "Held at the desk.",
       "identifier": "S. 432",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5595-118",
+      "kind": "bill",
+      "title": "A bill to amend the Act of June 22, 1948.",
+      "date": "2024-12-19",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5595",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 5595",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
