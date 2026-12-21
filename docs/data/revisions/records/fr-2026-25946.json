@@ -102,6 +102,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-21T15:10:58-05:00",
+      "action": "changed",
+      "hash": "19e59d9f62f459d1ba6f2a94d89c685877189d1df71f1333faedcfa4927d1ee3",
+      "previousHash": "d86a92ce04378f7f1f7f8c0f011bfc418ec098ace2805c630fb112b493e5c4e7",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/RHS_FRDOC_0001-0637"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

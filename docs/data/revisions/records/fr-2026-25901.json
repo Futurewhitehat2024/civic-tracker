@@ -102,6 +102,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-21T15:10:58-05:00",
+      "action": "changed",
+      "hash": "64a73acc2e4e57dd02d1003af2af9c78c23b5b9e2035e76ada2cc5173430d9ed",
+      "previousHash": "34b4d7ab45fa920a31603aceebdee89d7af3585b294f37390a662823d3039003",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FWS-HQ-IA-2026-4424-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

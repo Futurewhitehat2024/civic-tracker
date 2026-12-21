@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -767,6 +767,24 @@
       }
     },
     {
+      "id": "s-5155-118",
+      "kind": "bill",
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "date": "2024-09-24",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5155",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 5155",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5160-118",
       "kind": "bill",
       "title": "A bill to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
@@ -1495,6 +1513,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "identifier": "S. 5063",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5069-118",
+      "kind": "bill",
+      "title": "United States Postal Service Shipping Equity Act",
+      "date": "2024-09-17",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5069",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 5069",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

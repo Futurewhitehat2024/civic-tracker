@@ -102,6 +102,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-21T15:10:58-05:00",
+      "action": "changed",
+      "hash": "309dfeedcdf2f46cbc9416ac7ef83b4d3ae33c28b597263c70e39fee2fc29472",
+      "previousHash": "f1bcc7a4e57f23edd90578a94530d0604a54d96d3a9579304545a1d5a2564b79",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA-2026-N-14105-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

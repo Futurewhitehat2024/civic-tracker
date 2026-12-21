@@ -107,6 +107,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-21T15:10:58-05:00",
+      "action": "changed",
+      "hash": "e852b0dad6a5a977f26d18fa468f69e330f1f5aa3b332b2f55e702ff4dd2a984",
+      "previousHash": "0ff86e903d9ea4a3fccbe748e88150d6fa161db6c0c6b1d2994f23cc1b36f650",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NOAA-NMFS-2025-1164-0035"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

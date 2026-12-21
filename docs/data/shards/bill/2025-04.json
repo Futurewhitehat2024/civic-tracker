@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -731,6 +731,24 @@
       }
     },
     {
+      "id": "sres-184-119",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of April 2025 as \"National Child Abuse Prevention Month\", and the goals and ideals of National Child Abuse Prevention Month.",
+      "date": "2025-04-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/184",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2643; text: CR S2668-2669)",
+      "identifier": "S.Res. 184",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3033-119",
       "kind": "bill",
       "title": "Protecting the Mailing of Firearms Act",
@@ -1081,6 +1099,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 3009",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3011-119",
+      "kind": "bill",
+      "title": "United States Postal Service Shipping Equity Act",
+      "date": "2025-04-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3011",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 3011",
       "chamber": "house",
       "documentType": null,
       "tags": [],

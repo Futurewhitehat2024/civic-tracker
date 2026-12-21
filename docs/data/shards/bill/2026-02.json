@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -1225,6 +1225,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "S. 3828",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3841-119",
+      "kind": "bill",
+      "title": "Last Sale Valuation Act of 2026",
+      "date": "2026-02-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3841",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 3841",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -235,6 +235,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 8123",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1139-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"National Middle-Level Education Month\".",
+      "date": "2026-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1139",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 1139",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2171,6 +2189,24 @@
       }
     },
     {
+      "id": "hres-1103-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of the week beginning March 2, 2026, as \"School Social Work Week\".",
+      "date": "2026-03-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1103",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 1103",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3979-119",
       "kind": "bill",
       "title": "Taiwan and American Space Assistance Act of 2026",
@@ -2233,6 +2269,24 @@
       "source": "Congress.gov",
       "summary": "Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 47 - 53. Record Vote Number: 46. (consideration: CR S796)",
       "identifier": "S.J.Res. 104",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-626-119",
+      "kind": "bill",
+      "title": "A resolution designating March 6, 2026, as \"National Speech and Debate Education Day\".",
+      "date": "2026-03-04",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/626",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S851; text: CR S804)",
+      "identifier": "S.Res. 626",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

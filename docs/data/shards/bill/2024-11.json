@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -271,6 +271,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Small Business.",
       "identifier": "H.R. 10246",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1593-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of December 16, 2024, as the \"National Day of Awareness for Missing and Murdered Black Women and Girls\".",
+      "date": "2024-11-21",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1593",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1593",
       "chamber": "house",
       "documentType": null,
       "tags": [],

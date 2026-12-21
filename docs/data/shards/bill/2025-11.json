@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -731,6 +731,24 @@
       }
     },
     {
+      "id": "hres-895-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of November 20, 2025, through December 20, 2025, as \"National Survivors of Homicide Victims Awareness Month\".",
+      "date": "2025-11-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/895",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 895",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-896-119",
       "kind": "bill",
       "title": "Expressing support for designating November 2025 as \"National Career Development Month\".",
@@ -757,6 +775,24 @@
       "source": "Congress.gov",
       "summary": "Committee on Small Business and Entrepreneurship. Hearings held.",
       "identifier": "S. 495",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-504-119",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of November 20, 2025, through December 20, 2025, as \"National Survivors of Homicide Victims Awareness Month\".",
+      "date": "2025-11-19",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/504",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S8242-8243)",
+      "identifier": "S.Res. 504",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

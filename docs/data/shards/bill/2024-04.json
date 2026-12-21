@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -830,6 +830,24 @@
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S.Res. 627",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5202-118",
+      "kind": "bill",
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "date": "2024-04-05",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5202",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 372.",
+      "identifier": "H.R. 5202",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

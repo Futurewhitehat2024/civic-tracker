@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T07:15:48-05:00",
+  "updated": "2026-12-21T15:10:58-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T07:15:48-05:00"
+    "asOf": "2026-12-21T15:10:58-05:00"
   },
   "items": [
     {
@@ -821,6 +821,24 @@
       }
     },
     {
+      "id": "hr-1625-119",
+      "kind": "bill",
+      "title": "Haiti Economic Lift Program Extension Act of 2025",
+      "date": "2025-02-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1625",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 1625",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1626-119",
       "kind": "bill",
       "title": "Edward J. Dwight, Jr., Congressional Gold Medal Act of 2025",
@@ -955,6 +973,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 741",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-742-119",
+      "kind": "bill",
+      "title": "Haiti Economic Lift Program Extension Act of 2025",
+      "date": "2025-02-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/742",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 742",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
