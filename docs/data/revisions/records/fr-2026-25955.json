@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "07532832a2ee31a73d088f6f8c03a940f75693c88e07c43df6d60f301e505477",
+      "previousHash": "81ef086e657a8ba8a4232303556930bc801db0380db5353a5c499b5d4b42a46d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

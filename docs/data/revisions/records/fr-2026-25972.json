@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "9f3dd05054e9bf610dd5d5c07646a046a2ba2c95ab7f5ec0e33565f75450c2f5",
+      "previousHash": "f1bcc7a4e57f23edd90578a94530d0604a54d96d3a9579304545a1d5a2564b79",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

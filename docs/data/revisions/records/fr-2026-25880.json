@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25880/foreign-terrorist-organization-designation-of-maniac-murder-cult"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "d3ae0f05a11076c73d420857fa5f9f6795bf935e8a24c5aef48c9dd148ab56c5",
+      "previousHash": "7f1386c09ebf38155ca7e93afe7f28cd921acdf066d7336a87c7ac487013ba73",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25889/agency-information-collection-activity-under-omb-review-title-vi-as-it-applies-to-fta-grant-programs"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "a1b611b28cb827156bdc245626201e4c05d4a1281d2e1549bbc34f7e4edf1e82",
+      "previousHash": "a2564745bcbc2326e153230e76ac625e0cfc2bc42f7f02ac1a92cf60e98f3336",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

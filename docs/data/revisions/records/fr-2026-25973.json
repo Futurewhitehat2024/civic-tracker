@@ -80,6 +80,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "d6332e2b4576bd1ead40edf264da0965cd3704edb10d85715d1025397ca34026",
+      "previousHash": "f037c7997db1292b45e5879764e68290cf79884f4c204ee08babed17dcd3286d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

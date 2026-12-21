@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25859/notice-of-ofac-sanctions-action"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "f51b563243b10171705ca5090c08215a853042488fa045df40cbe9a92a886dcb",
+      "previousHash": "1e80632a600827ddb0e6fd35c0d52edd80bbe08f545b7c5c64d8520625662866",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

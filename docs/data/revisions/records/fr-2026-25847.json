@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25847/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "a4517a0bc1b124b537f81fdb83fc3a08989db809516c749bf2ecbf5b73868f46",
+      "previousHash": "f31f86cf7c32ae5db4b19f875d29bebd0622f5d81da9f1f2d21d8689a4171b16",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25919/citric-acid-and-certain-citrate-salts-from-belgium-final-results-of-antidumping-duty-administrative"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "3bf2afb1c9626edc5e4fa151a87f7e5c6db6533eea30ca24a4751daadf1426c3",
+      "previousHash": "30b177ef829b6e38c7d5dd75b4dd6a25525bffe52edecc3a94430b1d55ff0572",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

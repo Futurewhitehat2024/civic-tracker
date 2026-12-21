@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25954/paper-file-folders-from-the-peoples-republic-of-china-initiation-of-circumvention-inquiries-on-the"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "2116be5a4b39d044350e10f1bc2f5420b72558dccf23e86febb2f245543894d7",
+      "previousHash": "50c52cda62a7fc0f5ff9c0bd7d80af1c1514c24274b67a4a8907b2c319fa602e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

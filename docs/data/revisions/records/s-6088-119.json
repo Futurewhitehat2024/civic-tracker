@@ -161,6 +161,31 @@
           "to": "Export Controls Modernization Act of 2026"
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "ea2def8c7ee94ae9692e08d45b4eb55d2e19233f99885b062a34bb5277820f73",
+      "previousHash": "0738c0d253d17e1943d5c9ce71c0af6ce5d4cc2b38e8901cb30badab096a9190",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

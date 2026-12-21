@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25950/agency-information-collection-activities-submission-for-omb-review-comment-request"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "331e0246fd0e707051f01fedf7977df5ab569c06cb008539bbb0f645cbb64fd0",
+      "previousHash": "86387c79bc7a1c719639d6cff894d49a89680e2991913746b18cae3bb9344753",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

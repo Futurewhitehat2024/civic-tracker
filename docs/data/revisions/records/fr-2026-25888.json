@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25888/agency-information-collection-activity-under-omb-review-metropolitan-and-statewide-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "e477736bc5cee23804bd7ce3802700c0125c1ef0cc4526ec7d52fe36cd444a44",
+      "previousHash": "9c45a3287aff1e78bced0c0ea31b56e35d4da04a30bf0ca9ee89031193347c62",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

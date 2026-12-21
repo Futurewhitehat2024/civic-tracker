@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25887/agency-information-collection-activity-under-omb-review-pre-award-post-delivery-audit-requirements"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "1fe324a6f49e08f138224f0ed3f398257515131e13dc1db607f1f16d83f80f43",
+      "previousHash": "83ed5d9fcc4532d897acea74b13b1a79771780defae3bf7129afa1dd62599b09",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

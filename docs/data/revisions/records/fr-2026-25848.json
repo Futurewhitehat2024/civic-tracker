@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25848/agency-information-collection-activities-comment-request"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "0bf2a814470077da3a9ed814e678fd5ab93a1e35fe0cbd8bca7a1c902e59f5c5",
+      "previousHash": "655290d0c77f2fee1374d4fe1751f2fccf91cb8501270b735eb247bdc02e02c7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

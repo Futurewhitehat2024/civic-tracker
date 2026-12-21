@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25886/prevention-of-alcohol-misuse-and-prohibited-drug-use-in-transit-operations"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "16914ce53bc7c0f58d3a17e83e7b9cf5f1bc063268ee3b7bb5746476873a6d1e",
+      "previousHash": "2bb1754b204a9579a0aed8afedd93c44fefebfa63bda05fe476d231e590bf5d7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25914/dodge-and-cox-funds-and-dodge-and-cox"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "46ddedac1ce3684660616761140344c087c15eb6d110b236703d7056342e6b34",
+      "previousHash": "c9a825457b67591f2f904943a673c552e0d6edcfd6e85afa796dc411e55b85fe",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25900/bulk-manufacturer-of-controlled-substances-application-noramco"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "215c5654cde058f16252c13a8fc32a974f48bfce61942b3ecf589a273f33bba5",
+      "previousHash": "3579eb3e909578aef811b6a0f7020f2e5e7703cdf82b59e1878c2890abe2b7a9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

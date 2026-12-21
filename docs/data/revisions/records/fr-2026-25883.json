@@ -71,6 +71,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25883/announcement-of-the-under-secretary-of-war-personnel-and-readinesss-issuance-of-memorandum-regarding"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "863df9359a5303c34bfe1cc81ca8093c837995e649324e586c02c265f9470c8b",
+      "previousHash": "63a48f4ac257be6610c43ae96bb94d09e746c76a0066ae871b3dd704d222e482",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

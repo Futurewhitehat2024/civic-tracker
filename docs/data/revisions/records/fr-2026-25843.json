@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25843/columbia-gas-transmission-llc"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "adfcf6895bdbb38ccc87013225c53ef5945b6ebde1a939079c761b24bd6a1f83",
+      "previousHash": "51941bdf9617bf01d23f137a657f49346ebbc19f768e547d2d9dde48117b60f4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

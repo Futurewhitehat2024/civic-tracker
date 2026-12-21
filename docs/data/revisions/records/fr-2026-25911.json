@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25911/safety-zones-fireworks-displays-in-the-uscg-east-district-philadelphia-pa"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "1443973651cb3421448d1507dbc434737741550f90a4cd60745131fe0136d8ef",
+      "previousHash": "61c730cc8b40d7318f86a3c2297917a28ad1c6faa28bdfedae71b360c642b591",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

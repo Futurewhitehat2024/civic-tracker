@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25882/specially-designated-global-terrorist-designations-of-saad-bin-atef-al-awlaki-and-ibrahim-ahmed"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "0b733bca552e60b3bbfd38895c2ecf0896e1f5a60e258e7c6ac606816e645617",
+      "previousHash": "23efbff319d71fa4890421b42fea74291d2534e7a88d34de2c95bdde360e2190",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

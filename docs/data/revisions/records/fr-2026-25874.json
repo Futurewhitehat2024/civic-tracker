@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25874/self-regulatory-organizations-notice-of-filing-and-immediate-effectiveness-of-a-proposed-rule-change"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "006d897929fbc3b9cf91c65229aa0e3cf2468ef3bc859b16312773a2db6cbdd2",
+      "previousHash": "0542ed47e405ccc7645b6f09301f7fe57ed07808363dcfba1af9eb751e5a1479",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

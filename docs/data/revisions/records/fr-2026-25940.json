@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25940/cook-inlet-lng-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for-the"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "92b62cf9f53b6dbeade94c4fc91c49a802bad3714608266c6d81d0d840cad0a1",
+      "previousHash": "a30143d64a3a6ea25a712251fcb3dd0d76e2e42b68e451ef4baada0446f41c51",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

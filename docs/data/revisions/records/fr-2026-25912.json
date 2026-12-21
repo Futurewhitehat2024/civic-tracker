@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25912/agency-information-collection-activities-notice-of-request-for-extension-of-a-currently-approved"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "8cd3b72753502fb26f494e59439f6b04c216a0bf84215dc636b15bc5c9a3feef",
+      "previousHash": "8025a33cc97aa61eca3855cc8de96a08849dfe84cfa1d4c862200b5f1b4d92a3",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

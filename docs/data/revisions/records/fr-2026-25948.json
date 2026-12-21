@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/21/2026-25948/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-new-jersey"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T07:15:48-05:00",
+      "action": "changed",
+      "hash": "977ed5d43a0206fb085ba8493f4ad99cf64e01aaf58a548bb6b54e1057556116",
+      "previousHash": "46ddc07625f4b7cacfcce3d08b402b6b7baf0885c378993bbf164e65e1581ffd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
