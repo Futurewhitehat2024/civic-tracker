@@ -131,6 +131,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 5,
+      "at": "2026-12-21T03:45:14-05:00",
+      "action": "changed",
+      "hash": "ea2def8c7ee94ae9692e08d45b4eb55d2e19233f99885b062a34bb5277820f73",
+      "previousHash": "7a9cd11aba2053712cb5cb3a3c2f1bf35e606eee1b1b84048d08072323ba7893",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to require the Under Secretary of Commerce for Industry and Security to require a license for the export, reexport, or in-country transfer of certain integrated circuits, and for other purposes.",
+          "to": "Export Controls Modernization Act of 2026"
+        }
+      }
     }
   ]
 }

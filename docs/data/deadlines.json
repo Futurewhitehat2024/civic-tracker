@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "deadlines",
-  "updated": "2026-12-20T21:34:34-05:00",
+  "updated": "2026-12-21T03:45:14-05:00",
   "source": {
     "id": "federal-register",
     "name": "Federal Register",
     "attribution": "Federal Register, National Archives and Records Administration",
     "termsUrl": "https://www.federalregister.gov/reader-aids/policy/legal-status",
-    "asOf": "2026-12-20T21:34:34-05:00"
+    "asOf": "2026-12-21T03:45:14-05:00"
   },
   "items": [
     {
@@ -124,6 +124,44 @@
       ],
       "agencyTags": [
         "legal-services-corporation"
+      ]
+    },
+    {
+      "id": "fr-2026-25902-effective",
+      "recordId": "fr-2026-25902",
+      "kind": "effective",
+      "date": "2027-06-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "State Department"
+      ],
+      "agencyTags": [
+        "state-department"
+      ]
+    },
+    {
+      "id": "fr-2026-25903-effective",
+      "recordId": "fr-2026-25903",
+      "kind": "effective",
+      "date": "2027-06-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Export Administration Regulations: Combined Space Reform (CSR)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "industry-and-security-bureau"
       ]
     },
     {
@@ -320,6 +358,44 @@
       ],
       "agencyTags": [
         "international-trade-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25972-comment-due",
+      "recordId": "fr-2026-25972",
+      "kind": "comment_due",
+      "date": "2027-03-22",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25973-comment-due",
+      "recordId": "fr-2026-25973",
+      "kind": "comment_due",
+      "date": "2027-03-22",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
       ]
     },
     {
@@ -566,6 +642,310 @@
         "centers-for-disease-control-and-prevention"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/CDC-2026-1882-0001"
+    },
+    {
+      "id": "fr-2026-25855-comment-due",
+      "recordId": "fr-2026-25855",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Proposed Collection; Comment Request; Extension",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25855/agency-information-collection-activities-proposed-collection-comment-request-extension",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Federal Trade Commission"
+      ],
+      "agencyTags": [
+        "federal-trade-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25857-comment-due",
+      "recordId": "fr-2026-25857",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: 60-Day Notice of Proposed Information Collection: Build America Buy America Waiver Form",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25857/60-day-notice-of-proposed-information-collection-build-america-buy-america-waiver-form",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Housing and Urban Development Department"
+      ],
+      "agencyTags": [
+        "housing-and-urban-development-department"
+      ]
+    },
+    {
+      "id": "fr-2026-25866-comment-due",
+      "recordId": "fr-2026-25866",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Information Collections Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25866/information-collections-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25867-comment-due",
+      "recordId": "fr-2026-25867",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25867/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25868-comment-due",
+      "recordId": "fr-2026-25868",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Information Collection Being Reviewed by the Federal Communications Commission Under Delegated Authority",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25868/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25887-comment-due",
+      "recordId": "fr-2026-25887",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activity Under OMB Review: Pre-Award, Post-Delivery Audit Requirements Under Buy America.",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25887/agency-information-collection-activity-under-omb-review-pre-award-post-delivery-audit-requirements",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Transit Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25888-comment-due",
+      "recordId": "fr-2026-25888",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activity Under OMB Review: Metropolitan and Statewide and Nonmetropolitan Transportation Planning",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25888/agency-information-collection-activity-under-omb-review-metropolitan-and-statewide-and",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Transit Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25889-comment-due",
+      "recordId": "fr-2026-25889",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activity Under OMB Review: Title VI as It Applies to FTA Grant Programs",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25889/agency-information-collection-activity-under-omb-review-title-vi-as-it-applies-to-fta-grant-programs",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Transit Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-transit-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25890-comment-due",
+      "recordId": "fr-2026-25890",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; NOAA Financial Assistance Performance Progress Reports",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25890/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25891-comment-due",
+      "recordId": "fr-2026-25891",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Observer Programs' Information That Can Be Gathered Only Through Questions",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25891/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25900-comment-due",
+      "recordId": "fr-2026-25900",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Bulk Manufacturer of Controlled Substances Application: Noramco",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25900/bulk-manufacturer-of-controlled-substances-application-noramco",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Justice Department",
+        "Drug Enforcement Administration"
+      ],
+      "agencyTags": [
+        "justice-department",
+        "drug-enforcement-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25903-comment-due",
+      "recordId": "fr-2026-25903",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Export Administration Regulations: Combined Space Reform (CSR)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "industry-and-security-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-25946-comment-due",
+      "recordId": "fr-2026-25946",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Notice of an Extension of a Currently Approved Information Collection: OMB No.: 0575-0043, Self-Help Technical Assistance Grants",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25946/notice-of-an-extension-of-a-currently-approved-information-collection-omb-no-0575-0043-self-help",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Agriculture Department",
+        "Rural Housing Service"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "rural-housing-service"
+      ]
+    },
+    {
+      "id": "fr-2026-25973-effective",
+      "recordId": "fr-2026-25973",
+      "kind": "effective",
+      "date": "2027-02-19",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25976-comment-due",
+      "recordId": "fr-2026-25976",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: 1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-26064-comment-due",
+      "recordId": "fr-2026-26064",
+      "kind": "comment_due",
+      "date": "2027-02-19",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Social Security Administration"
+      ],
+      "agencyTags": [
+        "social-security-administration"
+      ]
     },
     {
       "id": "fr-2026-21563-effective",
@@ -4571,6 +4951,46 @@
       ]
     },
     {
+      "id": "fr-2026-25922-comment-due",
+      "recordId": "fr-2026-25922",
+      "kind": "comment_due",
+      "date": "2027-02-04",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Notice of Intent To Prepare Resource Management Plans in Southern Utah and an Associated Environmental Impact Statement",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25922/notice-of-intent-to-prepare-resource-management-plans-in-southern-utah-and-an-associated",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Land Management Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "land-management-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-25955-comment-due",
+      "recordId": "fr-2026-25955",
+      "kind": "comment_due",
+      "date": "2027-02-04",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ]
+    },
+    {
       "id": "fr-2026-24242-comment-due",
       "recordId": "fr-2026-24242",
       "kind": "comment_due",
@@ -4708,6 +5128,26 @@
         "food-and-drug-administration"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FDA-2026-N-3565-0001"
+    },
+    {
+      "id": "fr-2026-25892-comment-due",
+      "recordId": "fr-2026-25892",
+      "kind": "comment_due",
+      "date": "2027-02-02",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Agriculture Department",
+        "Food and Nutrition Administration"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "food-and-nutrition-administration"
+      ]
     },
     {
       "id": "fr-2026-21058-effective",
@@ -5642,6 +6082,44 @@
         "federal-aviation-administration"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-16138-0001"
+    },
+    {
+      "id": "fr-2026-25945-comment-due",
+      "recordId": "fr-2026-25945",
+      "kind": "comment_due",
+      "date": "2027-02-01",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Notice Announcing Upward Bound Program Competition",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Education Department"
+      ],
+      "agencyTags": [
+        "education-department"
+      ]
+    },
+    {
+      "id": "fr-2026-25953-effective",
+      "recordId": "fr-2026-25953",
+      "kind": "effective",
+      "date": "2027-02-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Juneau International Airport Rock Dump Fuel Terminal Reconstruction Project in Juneau, Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25953/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
     },
     {
       "id": "fr-2026-24169-comment-due",
@@ -7510,6 +7988,399 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-15293-0001"
     },
     {
+      "id": "fr-2026-25844-comment-due",
+      "recordId": "fr-2026-25844",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Qualification of Drivers; Exemption Applications; Hearing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25844/qualification-of-drivers-exemption-applications-hearing",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25845-comment-due",
+      "recordId": "fr-2026-25845",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25845/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25846-comment-due",
+      "recordId": "fr-2026-25846",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25846/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25847-comment-due",
+      "recordId": "fr-2026-25847",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25847/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25894-comment-due",
+      "recordId": "fr-2026-25894",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Information Collection: Regulatory Issue Summary, Importance of Giving the NRC Advance Notice of Intent To Pursue License Renewal",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25894/information-collection-regulatory-issue-summary-importance-of-giving-the-nrc-advance-notice-of",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Nuclear Regulatory Commission"
+      ],
+      "agencyTags": [
+        "nuclear-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25895-effective",
+      "recordId": "fr-2026-25895",
+      "kind": "effective",
+      "date": "2027-01-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and Precious Coral Fisheries in Hawaii",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25899-comment-due",
+      "recordId": "fr-2026-25899",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Importer of Controlled Substances Application: Janssen Pharmaceuticals Inc.",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25899/importer-of-controlled-substances-application-janssen-pharmaceuticals-inc",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Justice Department",
+        "Drug Enforcement Administration"
+      ],
+      "agencyTags": [
+        "justice-department",
+        "drug-enforcement-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25901-comment-due",
+      "recordId": "fr-2026-25901",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Foreign Endangered Species; Receipt of Permit Applications",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25901/foreign-endangered-species-receipt-of-permit-applications",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Fish and Wildlife Service"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "fish-and-wildlife-service"
+      ]
+    },
+    {
+      "id": "fr-2026-25904-effective",
+      "recordId": "fr-2026-25904",
+      "kind": "effective",
+      "date": "2027-01-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Regulations for Grazing Administration, Exclusive of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Interior Department",
+        "Office of the Secretary",
+        "Land Management Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "land-management-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-25906-comment-due",
+      "recordId": "fr-2026-25906",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "agencyTags": [
+        "energy-department"
+      ]
+    },
+    {
+      "id": "fr-2026-25907-comment-due",
+      "recordId": "fr-2026-25907",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities: Submission to OMB for Review and Approval; Public Comment Request; Healthy Start Evaluation and Quality Improvement, OMB No. 0915-0338-Revision",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25907/agency-information-collection-activities-submission-to-omb-for-review-and-approval-public-comment",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Health Resources and Services Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "health-resources-and-services-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25924-comment-due",
+      "recordId": "fr-2026-25924",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25924/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25928-comment-due",
+      "recordId": "fr-2026-25928",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25928/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25929-comment-due",
+      "recordId": "fr-2026-25929",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fees",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25930-comment-due",
+      "recordId": "fr-2026-25930",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25930/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25950-comment-due",
+      "recordId": "fr-2026-25950",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities: Submission for OMB Review; Comment Request",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25950/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Health and Human Services Department",
+        "Centers for Medicare & Medicaid Services"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "centers-for-medicare-medicaid-services"
+      ]
+    },
+    {
+      "id": "fr-2026-25963-effective",
+      "recordId": "fr-2026-25963",
+      "kind": "effective",
+      "date": "2027-01-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25965-comment-due",
+      "recordId": "fr-2026-25965",
+      "kind": "comment_due",
+      "date": "2027-01-20",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25971-effective",
+      "recordId": "fr-2026-25971",
+      "kind": "effective",
+      "date": "2027-01-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Federal Management Regulation; Disposition of Federal Firearms",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "General Services Administration"
+      ],
+      "agencyTags": [
+        "general-services-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25976-effective",
+      "recordId": "fr-2026-25976",
+      "kind": "effective",
+      "date": "2027-01-20",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: 1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Federal Communications Commission"
+      ],
+      "agencyTags": [
+        "federal-communications-commission"
+      ]
+    },
+    {
       "id": "fr-2026-21319-effective",
       "recordId": "fr-2026-21319",
       "kind": "effective",
@@ -9089,6 +9960,24 @@
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24730/change-in-rates-and-classifications-of-general-applicability-for-competitive-products",
       "source": "Federal Register",
       "documentType": "Notice",
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-25931-effective",
+      "recordId": "fr-2026-25931",
+      "kind": "effective",
+      "date": "2027-01-17",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: International Competitive Services: Discontinuation of Airmail M-bags and Changes to International Priority Airmail Service",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25931/international-competitive-services-discontinuation-of-airmail-m-bags-and-changes-to-international",
+      "source": "Federal Register",
+      "documentType": "Rule",
       "agencies": [
         "Postal Service"
       ],
@@ -13261,6 +14150,26 @@
       ]
     },
     {
+      "id": "fr-2026-25944-comment-due",
+      "recordId": "fr-2026-25944",
+      "kind": "comment_due",
+      "date": "2027-01-05",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
       "id": "fr-2026-22306-effective",
       "recordId": "fr-2026-22306",
       "kind": "effective",
@@ -15113,6 +16022,26 @@
       "regulationsGovUrl": "https://www.regulations.gov/commenton/HRSA-2026-0067-0001"
     },
     {
+      "id": "fr-2026-25959-effective",
+      "recordId": "fr-2026-25959",
+      "kind": "effective",
+      "date": "2027-01-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
       "id": "fr-2026-23212-comment-due",
       "recordId": "fr-2026-23212",
       "kind": "comment_due",
@@ -15347,6 +16276,26 @@
       "official": true,
       "title": "Effective date: Safety Zone; Fireworks Display, Ohio River Mile Marker 73 to 74, Wellsburg, WV",
       "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25816/safety-zone-fireworks-display-ohio-river-mile-marker-73-to-74-wellsburg-wv",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Homeland Security Department",
+        "Coast Guard"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-25910-effective",
+      "recordId": "fr-2026-25910",
+      "kind": "effective",
+      "date": "2026-12-31",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Safety Zone; Lower Mississippi River, Natchez, MS",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25910/safety-zone-lower-mississippi-river-natchez-ms",
       "source": "Federal Register",
       "documentType": "Rule",
       "agencies": [
@@ -17256,6 +18205,24 @@
         "consumer-product-safety-commission"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/CPSC-2010-0028-0110"
+    },
+    {
+      "id": "fr-2026-25905-comment-due",
+      "recordId": "fr-2026-25905",
+      "kind": "comment_due",
+      "date": "2026-12-28",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: New Postal Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25905/new-postal-products",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Postal Regulatory Commission"
+      ],
+      "agencyTags": [
+        "postal-regulatory-commission"
+      ]
     },
     {
       "id": "fr-2026-24054-comment-due",
@@ -19291,6 +20258,66 @@
       ],
       "agencyTags": [
         "postal-regulatory-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-25913-effective",
+      "recordId": "fr-2026-25913",
+      "kind": "effective",
+      "date": "2026-12-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Agriculture Department",
+        "Commodity Credit Corporation"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "commodity-credit-corporation"
+      ]
+    },
+    {
+      "id": "fr-2026-25943-effective",
+      "recordId": "fr-2026-25943",
+      "kind": "effective",
+      "date": "2026-12-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Health and Human Services Department",
+        "Food and Drug Administration"
+      ],
+      "agencyTags": [
+        "health-and-human-services-department",
+        "food-and-drug-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25944-effective",
+      "recordId": "fr-2026-25944",
+      "kind": "effective",
+      "date": "2026-12-21",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "National Oceanic and Atmospheric Administration"
+      ],
+      "agencyTags": [
+        "commerce-department",
+        "national-oceanic-and-atmospheric-administration"
       ]
     },
     {
@@ -23160,6 +24187,26 @@
       "agencyTags": [
         "commerce-department",
         "national-oceanic-and-atmospheric-administration"
+      ]
+    },
+    {
+      "id": "fr-2026-25892-effective",
+      "recordId": "fr-2026-25892",
+      "kind": "effective",
+      "date": "2026-12-04",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Agriculture Department",
+        "Food and Nutrition Administration"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "food-and-nutrition-administration"
       ]
     },
     {

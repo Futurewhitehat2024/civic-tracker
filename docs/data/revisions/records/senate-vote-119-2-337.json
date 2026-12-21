@@ -80,6 +80,31 @@
           "to": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00337.xml"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T03:45:14-05:00",
+      "action": "changed",
+      "hash": "a2bc836cfac914e6e3aeda06d0ef2413005a9fff0c2925d96405376a0c1bfc60",
+      "previousHash": "9bcec7479a4b6f8662a64698191c2ebd5ae7bbf99e0171221667dc8fec184c79",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
