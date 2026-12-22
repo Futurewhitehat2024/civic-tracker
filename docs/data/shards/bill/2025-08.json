@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -649,6 +649,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 4849",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4862-119",
+      "kind": "bill",
+      "title": "LOAN Act",
+      "date": "2025-08-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4862",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 4862",
       "chamber": "house",
       "documentType": null,
       "tags": [],

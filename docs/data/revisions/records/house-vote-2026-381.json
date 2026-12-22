@@ -1,0 +1,85 @@
+{
+  "id": "house-vote-2026-381",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "added",
+      "hash": "758f1a4663aadcade234dd87633acaf0cb34b2430cd2a7a1b7e181bb2073e24e",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "house"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "id": {
+          "from": null,
+          "to": "house-vote-2026-381"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Roll 381"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "republican": {
+              "yea": 159,
+              "nay": 9,
+              "present": 0,
+              "notVoting": 50
+            },
+            "democratic": {
+              "yea": 0,
+              "nay": 164,
+              "present": 0,
+              "notVoting": 49
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "House Clerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Failed. yeas 159, nays 173, present 0, not voting 100."
+        },
+        "title": {
+          "from": null,
+          "to": "On Motion to Suspend the Rules and Pass: S 2440 — To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clerk.house.gov/evs/2026/roll381.xml"
+        }
+      }
+    }
+  ]
+}

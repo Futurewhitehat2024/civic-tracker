@@ -425,6 +425,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 18,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "changed",
+      "hash": "50093f7ee9dff33858eb7c65143971228cbb5479984ebb4c3747cdf33ebd1a22",
+      "previousHash": "bbaa2a4192be4c9735883a61890f3a3c255c72d9b2e2a2185a2240e6137e46b2",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-17",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Held at the desk.",
+          "to": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 159 - 173 (Roll no. 381)."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

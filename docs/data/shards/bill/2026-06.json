@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -1136,6 +1136,24 @@
       "summary": "Read twice and referred to the Committee on Indian Affairs.",
       "identifier": "S. 4869",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9383-119",
+      "kind": "bill",
+      "title": "Small Business and Consumer Credit Act of 2026",
+      "date": "2026-06-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9383",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 9383",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -2738,6 +2756,24 @@
       "summary": "Read twice and referred to the Committee on Armed Services.",
       "identifier": "S. 4693",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-191-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to provide that Congress and the States shall have certain authority to regulate and limit contributions and spending in campaigns for elections for public office, elections for public office, and ballot initiatives and referendums.",
+      "date": "2026-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/191",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 191",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

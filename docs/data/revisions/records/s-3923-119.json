@@ -425,6 +425,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 18,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "changed",
+      "hash": "fb1b39361d5502dfe8351556b7d9606987b723ecc1a39f77e99fcf2e736c0e18",
+      "previousHash": "9746a0137550b005da8b634cfe30bc6ec3f8f5c30ab100b297557596ba1a1081",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-11-12",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Held at the desk.",
+          "to": "Motion to reconsider laid on the table Agreed to without objection."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -100,6 +100,46 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 5,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "changed",
+      "hash": "a407dcceade73b47c15b06f286608e10fe9c8c9f73f28b48c8211a2a6d63eb35",
+      "previousHash": "edd20922b2f72302a81ac44e70c37ef4ba085da0c324f3b43623f4096732664d",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-16",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Referred to the House Committee on Oversight and Government Reform.",
+          "to": "The title of the measure was amended. Agreed to without objection."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community.",
+          "to": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community."
+        }
+      }
     }
   ]
 }

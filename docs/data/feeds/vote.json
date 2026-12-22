@@ -1,15 +1,129 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "vote",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "vote",
     "name": "Votes",
     "attribution": "Each record names the official source it came from.",
     "termsUrl": "https://futurewhitehat2024.github.io/civic-tracker/coverage.html",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
+    {
+      "id": "house-vote-2026-381",
+      "kind": "vote",
+      "title": "On Motion to Suspend the Rules and Pass: S 2440 — To direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes",
+      "date": "2026-12-21",
+      "url": "https://clerk.house.gov/evs/2026/roll381.xml",
+      "source": "House Clerk",
+      "summary": "Failed. yeas 159, nays 173, present 0, not voting 100.",
+      "identifier": "Roll 381",
+      "chamber": "house",
+      "documentType": null,
+      "partyTallies": {
+        "republican": {
+          "yea": 159,
+          "nay": 9,
+          "present": 0,
+          "notVoting": 50
+        },
+        "democratic": {
+          "yea": 0,
+          "nay": 164,
+          "present": 0,
+          "notVoting": 49
+        },
+        "independent": {
+          "yea": 0,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 1
+        }
+      },
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "house-vote-2026-382",
+      "kind": "vote",
+      "title": "On Motion to Suspend the Rules and Pass: S 6088 — Export Controls Modernization Act",
+      "date": "2026-12-21",
+      "url": "https://clerk.house.gov/evs/2026/roll382.xml",
+      "source": "House Clerk",
+      "summary": "Passed. yeas 331, nays 0, present 0, not voting 101.",
+      "identifier": "Roll 382",
+      "chamber": "house",
+      "documentType": null,
+      "partyTallies": {
+        "republican": {
+          "yea": 166,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 52
+        },
+        "democratic": {
+          "yea": 165,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 48
+        },
+        "independent": {
+          "yea": 0,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 1
+        }
+      },
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "house-vote-2026-383",
+      "kind": "vote",
+      "title": "On Motion to Suspend the Rules and Concur in the Senate Amendments: H R 6504 — Haiti Economic Lift Program Extension Act",
+      "date": "2026-12-21",
+      "url": "https://clerk.house.gov/evs/2026/roll383.xml",
+      "source": "House Clerk",
+      "summary": "Failed. yeas 182, nays 150, present 0, not voting 100.",
+      "identifier": "Roll 383",
+      "chamber": "house",
+      "documentType": null,
+      "partyTallies": {
+        "republican": {
+          "yea": 167,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 51
+        },
+        "democratic": {
+          "yea": 15,
+          "nay": 150,
+          "present": 0,
+          "notVoting": 48
+        },
+        "independent": {
+          "yea": 0,
+          "nay": 0,
+          "present": 0,
+          "notVoting": 1
+        }
+      },
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "senate-vote-119-2-331",
       "kind": "vote",

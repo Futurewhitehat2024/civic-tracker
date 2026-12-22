@@ -1,0 +1,30 @@
+{
+  "id": "hconres-129-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "changed",
+      "hash": "50c054fec96bc6504f51c492242451205f201de027eacd417871718c9806924b",
+      "previousHash": "0e6918b47fe2c30380db8b382ca943c0f6d3fffdce22691b08b37852459e63f9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

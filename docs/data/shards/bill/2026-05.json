@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -109,6 +109,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 582.",
       "identifier": "H.R. 7891",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9024-119",
+      "kind": "bill",
+      "title": "Harry Lew and Danny Chen Military Justice Reform Act",
+      "date": "2026-05-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9024",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.R. 9024",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -271,6 +289,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 580.",
       "identifier": "H.R. 9010",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9012-119",
+      "kind": "bill",
+      "title": "Affordable Housing Credit Carryback Act",
+      "date": "2026-05-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9012",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 9012",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2144,24 +2180,6 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 8760",
       "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-71-119",
-      "kind": "bill",
-      "title": "Baby Changing on Board Act",
-      "date": "2026-05-12",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
-      "source": "Congress.gov",
-      "summary": "Held at the desk.",
-      "identifier": "S. 71",
-      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

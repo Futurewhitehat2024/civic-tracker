@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -677,6 +677,24 @@
       }
     },
     {
+      "id": "hr-7464-119",
+      "kind": "bill",
+      "title": "TEMP Act",
+      "date": "2026-03-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7464",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
+      "identifier": "H.R. 7464",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7514-119",
       "kind": "bill",
       "title": "Rural Health Care Facilities Revitalization Act",
@@ -1046,24 +1064,6 @@
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1369-1370)",
       "identifier": "S. 4152",
       "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5688-119",
-      "kind": "bill",
-      "title": "Non-Domiciled CDL Integrity Act",
-      "date": "2026-03-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5688",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 35 - 26.",
-      "identifier": "H.R. 5688",
-      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

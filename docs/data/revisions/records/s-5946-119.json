@@ -175,6 +175,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "changed",
+      "hash": "e553b5b20fc4bbd231ad2366007680efc39d5b0275fb959afe4d690c69fe6e8d",
+      "previousHash": "8b273948dce1c3d4a899546343b686d93f667e82c445739c3d308edd600e0bb1",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
+          "to": "761st Tank Battalion Congressional Gold Medal Act"
+        }
+      }
     }
   ]
 }

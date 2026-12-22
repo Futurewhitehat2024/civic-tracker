@@ -1,0 +1,85 @@
+{
+  "id": "house-vote-2026-383",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "added",
+      "hash": "2b629c1ccc7e51ae0394bb4b7faeff07ee667fd79905d7dfdb7c54356eb93268",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "house"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "id": {
+          "from": null,
+          "to": "house-vote-2026-383"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Roll 383"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "republican": {
+              "yea": 167,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 51
+            },
+            "democratic": {
+              "yea": 15,
+              "nay": 150,
+              "present": 0,
+              "notVoting": 48
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "House Clerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Failed. yeas 182, nays 150, present 0, not voting 100."
+        },
+        "title": {
+          "from": null,
+          "to": "On Motion to Suspend the Rules and Concur in the Senate Amendments: H R 6504 — Haiti Economic Lift Program Extension Act"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clerk.house.gov/evs/2026/roll383.xml"
+        }
+      }
+    }
+  ]
+}

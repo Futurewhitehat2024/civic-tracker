@@ -1,53 +1,55 @@
 {
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "items": [
     {
       "id": "congress-bills",
       "name": "Congress.gov bills",
       "lastRun": "2026-12-21T23:06:33-05:00",
-      "records": 226,
-      "errors": [],
+      "records": 500,
+      "errors": [
+        "api.congress.gov failed after 3 attempts: ReadTimeout"
+      ],
       "stale": false,
       "staleAfterHours": 36,
       "alarm": null,
-      "latestRecordDate": "2026-12-20",
-      "recordCount": 7637
+      "latestRecordDate": "2026-12-21",
+      "recordCount": 7694
     },
     {
       "id": "federal-register",
       "name": "Federal Register",
-      "lastRun": "2026-12-21T23:06:33-05:00",
-      "records": 117,
+      "lastRun": "2026-12-22T06:59:57-05:00",
+      "records": 231,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 36,
+      "alarm": null,
+      "latestRecordDate": "2026-12-22",
+      "recordCount": 2886
+    },
+    {
+      "id": "house-votes",
+      "name": "House roll-call votes",
+      "lastRun": "2026-12-22T06:59:57-05:00",
+      "records": 3,
       "errors": [],
       "stale": false,
       "staleAfterHours": 36,
       "alarm": null,
       "latestRecordDate": "2026-12-21",
-      "recordCount": 2772
-    },
-    {
-      "id": "house-votes",
-      "name": "House roll-call votes",
-      "lastRun": "2026-12-21T23:06:33-05:00",
-      "records": 0,
-      "errors": [],
-      "stale": false,
-      "staleAfterHours": 36,
-      "alarm": null,
-      "latestRecordDate": "2026-12-17",
-      "recordCount": 63
+      "recordCount": 66
     },
     {
       "id": "rates",
       "name": "Interest rates",
-      "lastRun": "2026-12-21T23:06:33-05:00",
+      "lastRun": "2026-12-22T06:59:57-05:00",
       "records": 9,
       "errors": []
     },
     {
       "id": "senate-votes",
       "name": "Senate roll-call votes",
-      "lastRun": "2026-12-21T23:06:33-05:00",
+      "lastRun": "2026-12-22T06:59:57-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -59,14 +61,14 @@
     {
       "id": "treasury",
       "name": "Treasury Fiscal Data",
-      "lastRun": "2026-12-21T23:06:33-05:00",
+      "lastRun": "2026-12-22T06:59:57-05:00",
       "records": 38,
       "errors": []
     },
     {
       "id": "usaspending",
       "name": "USAspending",
-      "lastRun": "2026-12-21T23:06:33-05:00",
+      "lastRun": "2026-12-22T06:59:57-05:00",
       "records": 22,
       "errors": []
     }

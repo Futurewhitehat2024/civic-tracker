@@ -1,0 +1,85 @@
+{
+  "id": "house-vote-2026-382",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-22T06:59:57-05:00",
+      "action": "added",
+      "hash": "883f5b1f33c2755e67a79f173ad6b6d1f4a5c906c6293b08513d0ad890ff6842",
+      "previousHash": null,
+      "changed": [
+        "chamber",
+        "date",
+        "id",
+        "identifier",
+        "kind",
+        "partyTallies",
+        "source",
+        "summary",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "chamber": {
+          "from": null,
+          "to": "house"
+        },
+        "date": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "id": {
+          "from": null,
+          "to": "house-vote-2026-382"
+        },
+        "identifier": {
+          "from": null,
+          "to": "Roll 382"
+        },
+        "kind": {
+          "from": null,
+          "to": "vote"
+        },
+        "partyTallies": {
+          "from": null,
+          "to": {
+            "republican": {
+              "yea": 166,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 52
+            },
+            "democratic": {
+              "yea": 165,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 48
+            },
+            "independent": {
+              "yea": 0,
+              "nay": 0,
+              "present": 0,
+              "notVoting": 1
+            }
+          }
+        },
+        "source": {
+          "from": null,
+          "to": "House Clerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Passed. yeas 331, nays 0, present 0, not voting 101."
+        },
+        "title": {
+          "from": null,
+          "to": "On Motion to Suspend the Rules and Pass: S 6088 — Export Controls Modernization Act"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clerk.house.gov/evs/2026/roll382.xml"
+        }
+      }
+    }
+  ]
+}

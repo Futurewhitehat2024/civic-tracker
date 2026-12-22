@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -1063,6 +1063,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Emergency Management and Technology.",
       "identifier": "H.R. 3002",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3005-119",
+      "kind": "bill",
+      "title": "Global Fragility Reauthorization Act",
+      "date": "2025-04-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3005",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.R. 3005",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2611,6 +2629,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 2787",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2788-119",
+      "kind": "bill",
+      "title": "End DWI Act of 2025",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2788",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Highways and Transit.",
+      "identifier": "H.R. 2788",
       "chamber": "house",
       "documentType": null,
       "tags": [],

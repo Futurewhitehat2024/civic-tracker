@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T23:06:33-05:00",
+  "updated": "2026-12-22T06:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T23:06:33-05:00"
+    "asOf": "2026-12-22T06:59:57-05:00"
   },
   "items": [
     {
@@ -2261,6 +2261,24 @@
       }
     },
     {
+      "id": "hr-9744-119",
+      "kind": "bill",
+      "title": "Family Grocery and Farmer Relief Act",
+      "date": "2026-07-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9744",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, Small Business, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9744",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9746-119",
       "kind": "bill",
       "title": "Biomass Facility Construction Act",
@@ -2503,24 +2521,6 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
       "identifier": "H.R. 9603",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9604-119",
-      "kind": "bill",
-      "title": "Less Bureaucracy, Better Tribal Education Act",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9604",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 15.",
-      "identifier": "H.R. 9604",
       "chamber": "house",
       "documentType": null,
       "tags": [],
