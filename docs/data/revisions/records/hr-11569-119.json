@@ -30,6 +30,31 @@
           "to": "Protecting Medicare Beneficiaries with Pre-Existing Conditions Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "382e9dcd188b18eaf4c6d3722fe7b1a9681f6b2d2aee5983b5aa587806125a6c",
+      "previousHash": "025206a6f967a3da7b80728422dc2fe61313830f9c37e810fab9ca3962d50ad5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

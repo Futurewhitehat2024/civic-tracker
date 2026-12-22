@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/2788"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "5bb7c848eac1bf03725dd861a5b78812c3a4002a6e1c7d478628a20dc341d5ce",
+      "previousHash": "b5c1d7b27e764b3d9c32c3226d93551c9cfba9127c376b9e59339d763204591b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

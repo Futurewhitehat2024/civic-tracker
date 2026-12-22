@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/11583"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "2f67f6058a19d73c1270e5328944b03542ea0e3184b2009571141cb832829ea6",
+      "previousHash": "df7818dc9e28e207fb60cd774cece75352703bb4690115e2d0df151b8c31ef87",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

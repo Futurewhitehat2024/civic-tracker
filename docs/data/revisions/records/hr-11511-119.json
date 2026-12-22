@@ -30,6 +30,31 @@
           "to": "PFAS Polluter Pays Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "14282fc930e8e166d72c260b802f7bdf254629156e400b6462215888576c3fad",
+      "previousHash": "028659de58ba65546a22b1e840a3d91d5a172d49ecf4d3b8582c381ed07ddfd9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

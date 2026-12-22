@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -19,6 +19,132 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Rules.",
       "identifier": "H.Con.Res. 130",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-223-119",
+      "kind": "bill",
+      "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 223",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-224-119",
+      "kind": "bill",
+      "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 224",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-225-119",
+      "kind": "bill",
+      "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 225",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-226-119",
+      "kind": "bill",
+      "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 226",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-227-119",
+      "kind": "bill",
+      "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 227",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-228-119",
+      "kind": "bill",
+      "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.J.Res. 228",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11424-119",
+      "kind": "bill",
+      "title": "Sam Graves Water Resources Development Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 11424",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -623,6 +749,60 @@
       }
     },
     {
+      "id": "hr-1628-119",
+      "kind": "bill",
+      "title": "761st Tank Battalion Congressional Gold Medal Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 1628",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1964-119",
+      "kind": "bill",
+      "title": "Las Cruces Bataan Memorial Clinic Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1964",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 1964",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2071-119",
+      "kind": "bill",
+      "title": "Save Our Shrimpers Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2071",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 2071",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2159-119",
       "kind": "bill",
       "title": "Count the Crimes to Cut Act",
@@ -631,6 +811,24 @@
       "source": "Congress.gov",
       "summary": "Message on Senate action sent to the House.",
       "identifier": "H.R. 2159",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2252-119",
+      "kind": "bill",
+      "title": "North Dakota Trust Lands Completion Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2252",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 2252",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -659,6 +857,60 @@
       }
     },
     {
+      "id": "hr-2317-119",
+      "kind": "bill",
+      "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 2317",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2488-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2488",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 2488",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-255-119",
+      "kind": "bill",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 255",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3100-119",
       "kind": "bill",
       "title": "CHILD Act of 2026",
@@ -667,6 +919,42 @@
       "source": "Congress.gov",
       "summary": "Message on Senate action sent to the House.",
       "identifier": "H.R. 3100",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3307-119",
+      "kind": "bill",
+      "title": "Eastern Mediterranean Gateway Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 3307",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-375-119",
+      "kind": "bill",
+      "title": "Continued Rapid Ohia Death Response Act of 2025",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/375",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 375",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -695,6 +983,186 @@
       }
     },
     {
+      "id": "hr-4283-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4283",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4283",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4288-119",
+      "kind": "bill",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4288",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4288",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4465-119",
+      "kind": "bill",
+      "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4465",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4465",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4499-119",
+      "kind": "bill",
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4499",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4499",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4523-119",
+      "kind": "bill",
+      "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4523",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4523",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4584-119",
+      "kind": "bill",
+      "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4584",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 4584",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5174-119",
+      "kind": "bill",
+      "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5174",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 5174",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5182-119",
+      "kind": "bill",
+      "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5182",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 5182",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5210-119",
+      "kind": "bill",
+      "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5210",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 5210",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5645-119",
+      "kind": "bill",
+      "title": "Pray Safe Act of 2025",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 5645",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5688-119",
       "kind": "bill",
       "title": "Non-Domiciled CDL Integrity Act",
@@ -703,6 +1171,42 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 822.",
       "identifier": "H.R. 5688",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6006-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6006",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 6006",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6099-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 6099",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -749,6 +1253,24 @@
       }
     },
     {
+      "id": "hr-6963-119",
+      "kind": "bill",
+      "title": "To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6963",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 6963",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7273-119",
       "kind": "bill",
       "title": "NASA Authorization Act",
@@ -767,6 +1289,24 @@
       }
     },
     {
+      "id": "hr-7365-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7365",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 7365",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7448-119",
       "kind": "bill",
       "title": "Modernizing and Improving the National Terrorism Advisory System Act of 2026",
@@ -775,6 +1315,78 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 826.",
       "identifier": "H.R. 7448",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8225-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 8225",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8326-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 8326",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8419-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 8419",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8481-119",
+      "kind": "bill",
+      "title": "Kayleigh’s Law Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8481",
+      "source": "Congress.gov",
+      "summary": "Presented to President.",
+      "identifier": "H.R. 8481",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -821,6 +1433,60 @@
       }
     },
     {
+      "id": "hr-8945-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 8945",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8999-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 8999",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9026-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 9026",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9237-119",
       "kind": "bill",
       "title": "Major Richard Star Take Care of America’s Veterans Act",
@@ -829,6 +1495,24 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 9237",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9570-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9570",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 9570",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -929,6 +1613,24 @@
       }
     },
     {
+      "id": "s-1052-119",
+      "kind": "bill",
+      "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1052",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1052",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1262-119",
       "kind": "bill",
       "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
@@ -1019,6 +1721,42 @@
       }
     },
     {
+      "id": "s-1787-119",
+      "kind": "bill",
+      "title": "Dolores River National Conservation Area and Special Management Area Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1787",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1787",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1874-119",
+      "kind": "bill",
+      "title": "Title VIII Nursing Workforce Reauthorization Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1874",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1874",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1924-119",
       "kind": "bill",
       "title": "Improving Mental Health Access for Students Act",
@@ -1027,6 +1765,24 @@
       "source": "Congress.gov",
       "summary": "Held at the desk.",
       "identifier": "S. 1924",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2019-119",
+      "kind": "bill",
+      "title": "TRAPS Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 2019",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1163,6 +1919,24 @@
       }
     },
     {
+      "id": "s-4110-119",
+      "kind": "bill",
+      "title": "EMPOWER for Health Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 4110",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4668-119",
       "kind": "bill",
       "title": "Protect College Sports Act of 2026",
@@ -1181,6 +1955,78 @@
       }
     },
     {
+      "id": "s-4846-119",
+      "kind": "bill",
+      "title": "TAAP Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 4846",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5241-119",
+      "kind": "bill",
+      "title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5241",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 5241",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-527-119",
+      "kind": "bill",
+      "title": "Prescription Pricing for the People Act of 2025",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 527",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5416-119",
+      "kind": "bill",
+      "title": "A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5416",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 5416",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5691-119",
       "kind": "bill",
       "title": "Memorializing Peace Corps Service Act",
@@ -1189,6 +2035,78 @@
       "source": "Congress.gov",
       "summary": "Motion to reconsider laid on the table Agreed to without objection.",
       "identifier": "S. 5691",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5780-119",
+      "kind": "bill",
+      "title": "A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5780",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 5780",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-6084-119",
+      "kind": "bill",
+      "title": "Space Ready Let's Go Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 6084",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-6085-119",
+      "kind": "bill",
+      "title": "NDO Fairness Act",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6085",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 6085",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-6088-119",
+      "kind": "bill",
+      "title": "Export Controls Modernization Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "source": "Congress.gov",
+      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
+      "identifier": "S. 6088",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1235,267 +2153,15 @@
       }
     },
     {
-      "id": "hjres-223-119",
+      "id": "s-8-119",
       "kind": "bill",
-      "title": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223",
+      "title": "American Glove Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
       "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 223",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hjres-224-119",
-      "kind": "bill",
-      "title": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 224",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hjres-225-119",
-      "kind": "bill",
-      "title": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 225",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hjres-226-119",
-      "kind": "bill",
-      "title": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 226",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hjres-227-119",
-      "kind": "bill",
-      "title": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 227",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hjres-228-119",
-      "kind": "bill",
-      "title": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.J.Res. 228",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-255-119",
-      "kind": "bill",
-      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 255",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-3307-119",
-      "kind": "bill",
-      "title": "Eastern Mediterranean Gateway Act",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Voice Vote.",
-      "identifier": "H.R. 3307",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4465-119",
-      "kind": "bill",
-      "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4465",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4465",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4499-119",
-      "kind": "bill",
-      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4499",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4499",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4523-119",
-      "kind": "bill",
-      "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4523",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4523",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4584-119",
-      "kind": "bill",
-      "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4584",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4584",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5174-119",
-      "kind": "bill",
-      "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5174",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 5174",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5182-119",
-      "kind": "bill",
-      "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5182",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 5182",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5210-119",
-      "kind": "bill",
-      "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5210",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 5210",
-      "chamber": "house",
+      "summary": "Held at the desk.",
+      "identifier": "S. 8",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -1531,24 +2197,6 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 10",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-2019-119",
-      "kind": "bill",
-      "title": "TRAPS Act",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2019",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "S. 2019",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1613,24 +2261,6 @@
       }
     },
     {
-      "id": "s-6088-119",
-      "kind": "bill",
-      "title": "Export Controls Modernization Act of 2026",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-      "source": "Congress.gov",
-      "summary": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "identifier": "S. 6088",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "s-7-119",
       "kind": "bill",
       "title": "A bill to direct the Administrator of General Services to provide to the Board of Regents of the Smithsonian Institution the right of first refusal for the transfer of the Orville Wright Federal Building site in Washington, District of Columbia, to the Smithsonian Institution for the Smithsonian American Women's History Museum.",
@@ -1639,24 +2269,6 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 7",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-8-119",
-      "kind": "bill",
-      "title": "American Glove Act of 2026",
-      "date": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/8",
-      "source": "Congress.gov",
-      "summary": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "identifier": "S. 8",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1765,42 +2377,6 @@
       "source": "Congress.gov",
       "summary": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
       "identifier": "S.Res. 977",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-11424-119",
-      "kind": "bill",
-      "title": "Sam Graves Water Resources Development Act of 2026",
-      "date": "2026-12-19",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 11424",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-1874-119",
-      "kind": "bill",
-      "title": "Title VIII Nursing Workforce Reauthorization Act of 2026",
-      "date": "2026-12-19",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1874",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "S. 1874",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -2081,24 +2657,6 @@
       }
     },
     {
-      "id": "hr-1628-119",
-      "kind": "bill",
-      "title": "761st Tank Battalion Congressional Gold Medal Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 1628",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-1681-119",
       "kind": "bill",
       "title": "Expediting Federal Broadband Deployment Reviews Act",
@@ -2189,24 +2747,6 @@
       }
     },
     {
-      "id": "hr-1964-119",
-      "kind": "bill",
-      "title": "Las Cruces Bataan Memorial Clinic Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1964",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 1964",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-1993-119",
       "kind": "bill",
       "title": "25th Anniversary of 9/11 Commemorative Coin Act",
@@ -2215,24 +2755,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 1993",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2071-119",
-      "kind": "bill",
-      "title": "Save Our Shrimpers Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2071",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 2071",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2279,24 +2801,6 @@
       }
     },
     {
-      "id": "hr-2252-119",
-      "kind": "bill",
-      "title": "North Dakota Trust Lands Completion Act of 2026",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2252",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "H.R. 2252",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-226-119",
       "kind": "bill",
       "title": "Eastern Band of Cherokee Historic Lands Reacquisition Act",
@@ -2333,24 +2837,6 @@
       }
     },
     {
-      "id": "hr-2317-119",
-      "kind": "bill",
-      "title": "Northern Nevada Economic Development and Conservation Act of 2026",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
-      "source": "Congress.gov",
-      "summary": "Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.",
-      "identifier": "H.R. 2317",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-2466-119",
       "kind": "bill",
       "title": "To designate the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the \"Jay P. Larson Post Office Building\".",
@@ -2377,24 +2863,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 2480",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-2488-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2488",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 2488",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2531,42 +2999,6 @@
       }
     },
     {
-      "id": "hr-375-119",
-      "kind": "bill",
-      "title": "Continued Rapid Ohia Death Response Act of 2025",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/375",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 375",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4283-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4283",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4283",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-4284-119",
       "kind": "bill",
       "title": "Small Cemetery Conveyance Act",
@@ -2575,24 +3007,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 4284",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-4288-119",
-      "kind": "bill",
-      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D. Tillman VA Clinic\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4288",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 4288",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2747,24 +3161,6 @@
       }
     },
     {
-      "id": "hr-5645-119",
-      "kind": "bill",
-      "title": "Pray Safe Act of 2025",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 5645",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-5682-119",
       "kind": "bill",
       "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
@@ -2819,24 +3215,6 @@
       }
     },
     {
-      "id": "hr-6006-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the \"Tuskegee Airmen Memorial Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6006",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 6006",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-6007-119",
       "kind": "bill",
       "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J. Gallopo VA Clinic\".",
@@ -2863,24 +3241,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 6020",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-6099-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 6099",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -3017,24 +3377,6 @@
       }
     },
     {
-      "id": "hr-6963-119",
-      "kind": "bill",
-      "title": "To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney C. Hamilton Sr. VA Clinic\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6963",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 6963",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-6995-119",
       "kind": "bill",
       "title": "To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the \"Jeremy Malone Post Office\".",
@@ -3043,24 +3385,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 6995",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-7365-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the \"Colonel Edward Shames Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7365",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 7365",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -3143,60 +3467,6 @@
       }
     },
     {
-      "id": "hr-8225-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 8225",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-8326-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 8326",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-8419-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 8419",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-8463-119",
       "kind": "bill",
       "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
@@ -3215,24 +3485,6 @@
       }
     },
     {
-      "id": "hr-8481-119",
-      "kind": "bill",
-      "title": "Kayleigh’s Law Act of 2026",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8481",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Voice Vote.",
-      "identifier": "H.R. 8481",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-8658-119",
       "kind": "bill",
       "title": "Indian Health Service Emergency Claims Parity Act",
@@ -3241,60 +3493,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 8658",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-8945-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 8945",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-8999-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 8999",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9026-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 9026",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -3359,24 +3557,6 @@
       }
     },
     {
-      "id": "hr-9570-119",
-      "kind": "bill",
-      "title": "To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the \"Francis C. Flaherty Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9570",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "H.R. 9570",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "s-1051-119",
       "kind": "bill",
       "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act",
@@ -3385,24 +3565,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "S. 1051",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-1052-119",
-      "kind": "bill",
-      "title": "A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1052",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "S. 1052",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3547,24 +3709,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "S. 1759",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-1787-119",
-      "kind": "bill",
-      "title": "Dolores River National Conservation Area and Special Management Area Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1787",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 1787",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -4025,24 +4169,6 @@
       }
     },
     {
-      "id": "s-4110-119",
-      "kind": "bill",
-      "title": "EMPOWER for Health Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4110",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "S. 4110",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "s-432-119",
       "kind": "bill",
       "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act",
@@ -4133,24 +4259,6 @@
       }
     },
     {
-      "id": "s-4846-119",
-      "kind": "bill",
-      "title": "TAAP Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4846",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 4846",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "s-4850-119",
       "kind": "bill",
       "title": "Diversity Jurisdiction Inflation Adjustment Act",
@@ -4177,78 +4285,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "S. 494",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-5241-119",
-      "kind": "bill",
-      "title": "A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the \"John Madden Memorial Post Office\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5241",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 5241",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-527-119",
-      "kind": "bill",
-      "title": "Prescription Pricing for the People Act of 2025",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/527",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 527",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-5416-119",
-      "kind": "bill",
-      "title": "A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the \"Detective Allan Reddins Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5416",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 5416",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-5780-119",
-      "kind": "bill",
-      "title": "A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5780",
-      "source": "Congress.gov",
-      "summary": "Passed Senate without amendment by Unanimous Consent.",
-      "identifier": "S. 5780",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -4699,42 +4735,6 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 6083",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-6084-119",
-      "kind": "bill",
-      "title": "Space Ready Let's Go Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6084",
-      "source": "Congress.gov",
-      "summary": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "identifier": "S. 6084",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-6085-119",
-      "kind": "bill",
-      "title": "NDO Fairness Act",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6085",
-      "source": "Congress.gov",
-      "summary": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
-      "identifier": "S. 6085",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

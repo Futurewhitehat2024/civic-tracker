@@ -30,6 +30,31 @@
           "to": "Health Savings Account Expansion Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "27ff9118d52198c64677954ac0a454ab193f731690638a98bb2c69a59c2ed417",
+      "previousHash": "323d809c253c9cf4b0d8a548863f3169cdf24f3bc0d12bad407f289e7d850ef4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

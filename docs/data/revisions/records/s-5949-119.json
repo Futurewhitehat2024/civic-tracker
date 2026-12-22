@@ -30,6 +30,31 @@
           "to": "Ensuring Patient Access to Critical Breakthrough Products Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "564eafa9c420225cfa91ad476e82058fb19c5254095cc20b9b65498f944044bd",
+      "previousHash": "67bd40ab527f69f3f2b444191850d01fa88185c624fb46405d18c6da8aab2704",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

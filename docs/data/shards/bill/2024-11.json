@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -587,6 +587,24 @@
       }
     },
     {
+      "id": "hr-10173-118",
+      "kind": "bill",
+      "title": "Get Toxic Substances Out of Schools Act of 2024",
+      "date": "2024-11-20",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10173",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 10173",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1449-118",
       "kind": "bill",
       "title": "CLEAN Act",
@@ -667,6 +685,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Small Business and Entrepreneurship.",
       "identifier": "S. 5357",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5363-118",
+      "kind": "bill",
+      "title": "Get Toxic Substances Out of Schools Act of 2024",
+      "date": "2024-11-20",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5363",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 5363",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

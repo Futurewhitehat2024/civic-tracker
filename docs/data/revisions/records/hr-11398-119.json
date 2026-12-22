@@ -30,6 +30,31 @@
           "to": "PAID Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "61a3047b467d126e865df39abb2f642bc8504dfe70ee0ec2c9e602c77341c931",
+      "previousHash": "15497265e72e04496bafc5add709edcf5c1be4ddafb4acb7f698f7057d9c1b06",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

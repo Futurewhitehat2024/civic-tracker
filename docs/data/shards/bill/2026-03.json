@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -379,6 +379,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 4272",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sjres-158-119",
+      "kind": "bill",
+      "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to the Government of the United Arab Emirates of certain defense articles and services.",
+      "date": "2026-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/158",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Foreign Relations.",
+      "identifier": "S.J.Res. 158",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1063,6 +1081,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1369-1370)",
       "identifier": "S. 4152",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sjres-137-119",
+      "kind": "bill",
+      "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sale to the Government of Israel of certain defense articles and services.",
+      "date": "2026-03-19",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/137",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Foreign Relations.",
+      "identifier": "S.J.Res. 137",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

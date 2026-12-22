@@ -30,6 +30,31 @@
           "to": "FIELD Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "50a9578f7dd142d9ec894ad6816e20bde4e46eb2a35516f24bb70501efe2d645",
+      "previousHash": "02e1f801e4297b9a9efb6a27473235d2de4e39d554ac6f65b12db5d8192a225a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

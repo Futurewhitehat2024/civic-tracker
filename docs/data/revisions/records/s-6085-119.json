@@ -206,6 +206,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "805c5309ddd13bcdc57c6ffb2a8898e01a9c57e582300a0f6af43e77555c9f23",
+      "previousHash": "89ad18a0ba922503c79991ebe2d937fc8c9f972cb977876bc4c8053673a95637",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-18",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+          "to": "Held at the desk."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

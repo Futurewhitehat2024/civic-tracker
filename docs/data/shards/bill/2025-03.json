@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -937,6 +937,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on House Administration.",
       "identifier": "H.R. 2352",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2354-119",
+      "kind": "bill",
+      "title": "Restoring Temporary to TANF Act",
+      "date": "2025-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2354",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 2354",
       "chamber": "house",
       "documentType": null,
       "tags": [],

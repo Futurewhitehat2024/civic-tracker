@@ -30,6 +30,31 @@
           "to": "Resilient Parks Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "aefcec69ffc10ba30899d9d0ccf3bc6a88437b46b4b14f41d40f48f781603561",
+      "previousHash": "4f7a3744301997433e4428402a220733d776db41ac85f4c6b052fcc6a00190ad",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

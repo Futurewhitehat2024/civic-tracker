@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -812,6 +812,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 5733",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2993-119",
+      "kind": "bill",
+      "title": "Protect Our Prosecutors and Judges Act of 2025",
+      "date": "2025-10-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2993",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2993",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

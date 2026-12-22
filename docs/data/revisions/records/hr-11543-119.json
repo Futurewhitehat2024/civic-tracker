@@ -30,6 +30,31 @@
           "to": "Recovering America’s Wildlife Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "fe6a0a6fbefdf9cbaf00381412796bf0cc5a4d1edf3f284ef3ec346373c769b5",
+      "previousHash": "53e6c0be7c07b96e9902c2dd629fe78668dc4fe51ea17169c6a84722b96bd25d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

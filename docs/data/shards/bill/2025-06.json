@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -1865,6 +1865,24 @@
       }
     },
     {
+      "id": "hr-3908-119",
+      "kind": "bill",
+      "title": "National Emergencies Reform Act of 2025",
+      "date": "2025-06-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3908",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "identifier": "H.R. 3908",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3939-119",
       "kind": "bill",
       "title": "RISE Act",
@@ -2215,6 +2233,24 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported by the Yeas and Nays: 35 - 0.",
       "identifier": "H.R. 3259",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3477-119",
+      "kind": "bill",
+      "title": "Ensuring Airline Resiliency to Reduce Delays and Cancellations Act",
+      "date": "2025-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3477",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported by the Yeas and Nays: 57 - 7.",
+      "identifier": "H.R. 3477",
       "chamber": "house",
       "documentType": null,
       "tags": [],

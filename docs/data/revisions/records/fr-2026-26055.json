@@ -117,6 +117,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "387dcbad0d6dd87b3d7d8150a2f939b1d995e9fdba288ec4d35700d1e18e143c",
+      "previousHash": "7dac797a9ec2f673bed53c4b626a53119113045c92719363f366cb884002be38",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": "https://www.regulations.gov/commenton/FDA_FRDOC_0001-14676",
+          "to": "https://www.regulations.gov/commenton/FDA-2025-N-1225-0016"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

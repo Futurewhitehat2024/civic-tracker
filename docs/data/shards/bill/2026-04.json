@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -325,6 +325,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on the Judiciary. (text: CR S2179)",
       "identifier": "S.Res. 717",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-719-119",
+      "kind": "bill",
+      "title": "A resolution celebrating the 154th anniversary of Arbor Day.",
+      "date": "2026-04-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/719",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2160; text: CR S2180)",
+      "identifier": "S.Res. 719",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

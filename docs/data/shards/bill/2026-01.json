@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -1811,6 +1811,24 @@
       }
     },
     {
+      "id": "hr-6939-119",
+      "kind": "bill",
+      "title": "Bycatch Reduction and Research Act of 2026",
+      "date": "2026-01-06",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6939",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Natural Resources.",
+      "identifier": "H.R. 6939",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6944-119",
       "kind": "bill",
       "title": "To require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.",
@@ -1891,6 +1909,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 3580",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sjres-101-119",
+      "kind": "bill",
+      "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to Taiwan of certain defense articles and services.",
+      "date": "2026-01-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/101",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Foreign Relations.",
+      "identifier": "S.J.Res. 101",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

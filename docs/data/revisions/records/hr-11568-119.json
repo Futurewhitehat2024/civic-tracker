@@ -30,6 +30,31 @@
           "to": "Data Center Tax Accountability and Disclosure Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "70b8b78d0af557a7ce2966b8697d9cbcdad198a868a93fed5fa63e9a326fe7e9",
+      "previousHash": "59c5c09454cf01cfd38c0cee773f58b0e8cb820336eb9d6a0da8df705f2a2bc5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

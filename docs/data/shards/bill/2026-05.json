@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -1865,6 +1865,24 @@
       }
     },
     {
+      "id": "sres-737-119",
+      "kind": "bill",
+      "title": "A resolution recognizing National Foster Care Month as an opportunity to raise awareness about the challenges of children in the foster care system and to encourage Congress to implement policies to improve the lives of children in the foster care system.",
+      "date": "2026-05-14",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/737",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2313; text: CR S2312-2313)",
+      "identifier": "S.Res. 737",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2267-119",
       "kind": "bill",
       "title": "NICS Data Reporting Act of 2026",
@@ -2215,6 +2233,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 8728",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1273-119",
+      "kind": "bill",
+      "title": "Honoring mothers, and recognizing the significance of motherhood and the impact mothers have on raising the next generation, on the occasion of Mother's Day.",
+      "date": "2026-05-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1273",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 1273",
       "chamber": "house",
       "documentType": null,
       "tags": [],

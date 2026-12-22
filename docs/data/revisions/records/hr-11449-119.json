@@ -30,6 +30,31 @@
           "to": "CTEP Reauthorization and Russian Nuclear Energy Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "48eb96dd2a9632f5c71933f94df860abdbc1b8502c83067914f4787d6886befb",
+      "previousHash": "86d7f093711bd9d68a3a913da433eb9e33947535930d94ea46df52f276a73e6f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

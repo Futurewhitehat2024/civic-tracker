@@ -30,6 +30,31 @@
           "to": "Affordable Drug Manufacturing Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "52088ccb833ac8f6c8a1be6555976aa3de6d6cc18c4f113e7e463b6b40dbcfdc",
+      "previousHash": "aacafb84fc4bb3f5921e6bb0217778fe6fffbb9f024a93d8cde8ba51cb83bc9e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

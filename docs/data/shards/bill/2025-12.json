@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T12:56:15-05:00",
+  "updated": "2026-12-22T14:59:57-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T12:56:15-05:00"
+    "asOf": "2026-12-22T14:59:57-05:00"
   },
   "items": [
     {
@@ -371,6 +371,24 @@
       }
     },
     {
+      "id": "s-3579-119",
+      "kind": "bill",
+      "title": "Bycatch Reduction and Research Act of 2025",
+      "date": "2025-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3579",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 3579",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3632-119",
       "kind": "bill",
       "title": "Power Plant Reliability Act of 2025",
@@ -397,6 +415,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 358.",
       "identifier": "H.R. 5778",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6793-119",
+      "kind": "bill",
+      "title": "Public Shipyard Workforce Protection Act of 2025",
+      "date": "2025-12-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6793",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Armed Services, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 6793",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -794,6 +830,24 @@
       "summary": "Held at the desk.",
       "identifier": "S. 719",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-105-119",
+      "kind": "bill",
+      "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to \"North Dakota Field Office Record of Decision and Approved Resource Management Plan\".",
+      "date": "2025-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/105",
+      "source": "Congress.gov",
+      "summary": "Became Public Law No: 119-49.",
+      "identifier": "H.J.Res. 105",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

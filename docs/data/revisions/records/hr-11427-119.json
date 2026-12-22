@@ -30,6 +30,31 @@
           "to": "Justice For Journalists Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "469350c9bfaf4511af41155b9ee434b175796d2967e1bb37463c5ee8d6ee9469",
+      "previousHash": "3731a4ca5c5c7c6846a48524ca777a7218cd26105f7d69f2436fe98fcc64d4ff",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "AI Safety Commission Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "38ea61b4805bb326ec186edbd65348da42bcc8e015a8e0d4894c8f423eee53ec",
+      "previousHash": "4d9cfdc5fb1a9cd7a48bdd273cefc2dd96fc42aea9345b84eba7ebe127449449",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

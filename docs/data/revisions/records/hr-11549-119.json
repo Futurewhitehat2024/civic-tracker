@@ -30,6 +30,31 @@
           "to": "Caregiver Financial Relief Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T14:59:57-05:00",
+      "action": "changed",
+      "hash": "232d2077bb36869d7079a5bc53752a52b915c702cb0be6153c52e7d0676efea6",
+      "previousHash": "27362a5d4a4a18777c89b55b0162872d0224588aca95c9ce40041242d8d3f46c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
