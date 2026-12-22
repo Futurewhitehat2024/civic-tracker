@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25967/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "124204a0966e06e4f2b31d00e6a54e0f1824d720b84549ec123e1504fa1077e1",
+      "previousHash": "9e25a7cc12a8af4714fe0c18a82274a645b624aa0138a7aecd3b5101afb29023",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NRC-2026-5842-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26082/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-dead"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "2ab08c178d0301dbf7b6a2146c3134c01e1f8bb1c8e3bbef7a243ac1170b362b",
+      "previousHash": "8ee98dd07130cccbfe8723ca7511c62c49e04b79c75918ce8a256cec7c3f0112",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

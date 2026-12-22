@@ -80,6 +80,41 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25968/2026-community-development-revolving-loan-fund"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "2896d15251ea75b85b733e957b5a11e970bcd080f415190156f969b5772d424a",
+      "previousHash": "1eb6cc979932a435cf5312372813785508c78431b8ced8ee75adf353a9b9f27f",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": "2027-02-26",
+          "to": null
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NCUA_FRDOC_0001-0566"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

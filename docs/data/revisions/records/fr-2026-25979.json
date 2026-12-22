@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25979/notice-of-determinations-additional-culturally-significant-objects-being-imported-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "4dbc61378b48b1bed37d87fc25a2771d916244ea889737c66b213aed35fcb1cd",
+      "previousHash": "7a357bac2ad32b23282cbd01f4267935697664eaa6711c40c0d28ae123c00f9e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

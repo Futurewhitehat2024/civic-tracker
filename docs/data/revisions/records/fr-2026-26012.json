@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26012/notice-of-request-for-approval-of-a-new-information-collection-plant-protection-act-section-7721"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "6beab13923e5173b9259723adc1c42e6dfb929cd09748dd7be0802b43a476607",
+      "previousHash": "0818bd9deeddae79a85458279fa5d53801c533589bd10caad4063017570ac2fe",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/APHIS-2026-1750-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

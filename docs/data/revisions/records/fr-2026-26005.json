@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26005/self-regulatory-organizations-miax-pearl-llc-notice-of-filing-and-immediate-effectiveness-of-a"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "688c0b9c549900d731751b184b2c6806cfa3ce1ab6cbf9aedca3f5a2d41e3e1a",
+      "previousHash": "242b87ab90c5498763bd3f79d28c08bd05f36e3edf59a3c69bec83663321ad62",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25999/self-regulatory-organizations-miax-sapphire-llc-notice-of-filing-and-immediate-effectiveness-of-a"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "5bb3a23ad77a657af83447984bc1c6d707ee97b5e8d7e1a1e335738268296269",
+      "previousHash": "8d962a5fa6bf78c28ba301693234e0ac17d3d9c0cf62f5ffe5a6da0ea4be7264",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

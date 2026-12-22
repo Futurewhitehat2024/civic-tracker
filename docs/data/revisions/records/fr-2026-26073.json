@@ -77,6 +77,38 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "7f97b13eae6a4bc3294a56d940bbc8fc41483eb01714236c9b5b1e0eb6fe3c57",
+      "previousHash": "41dd5776625c4aefa79e606c680d6a95551f9313abb60b60121beaf0713df328",
+      "changed": [
+        "effectiveOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "effectiveOn": {
+          "from": "2027-01-05",
+          "to": "2027-01-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "bis"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

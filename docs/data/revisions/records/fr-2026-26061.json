@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26061/agency-information-collection-activities-comment-request-ez-audit-electronic-submission-of-9010"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "1f15118aa785ddbe7f1da382e00d94d2b4cd5535d720d4bdd769669b494c9271",
+      "previousHash": "2ca7c69ea72d99d877c6b456583f372a3756e92a3ce90bde03356605348b3848",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ED-2026-SCC-3697-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

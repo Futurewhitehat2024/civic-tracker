@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26026/amendments-to-safety-glazing-standards-incorporating-a-longstanding-waiver-for-rail-equipment-movers"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "f8e0d6a0f3654ef0b355c04d771bd4352a4e325e590f4472a374c461e232f82c",
+      "previousHash": "4b30aa939b0ec16699874ef76b75e0e0ff28259bf53c23bd5c98a6f5b2ee4eec",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FRA-2026-3340-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

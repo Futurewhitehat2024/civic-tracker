@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26058/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-bering-sea-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "183284395f4fbb425308b37ffffbbea57eb115cb7b1d42ef938a367f8699bbea",
+      "previousHash": "fb34a53eab539f1df13a7f4eb0c0d6c8e6bfee09a989980ce037b92c3c65e99e",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-06"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

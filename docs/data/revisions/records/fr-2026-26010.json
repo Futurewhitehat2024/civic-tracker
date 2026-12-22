@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "6af846e58df1e642830116345cf4efe702a800ee867743de10272549eed26d0d",
+      "previousHash": "114e5411846a5a7787c1cf11eb2783433d8d3f9b45fb9b48368bb1468652ff9b",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FNA-2026-0727-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

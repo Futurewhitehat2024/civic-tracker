@@ -82,6 +82,41 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "413a8707f8c94b34155ad4276ee9fb31a0c359b686fbedef158dc7637d221c26",
+      "previousHash": "36cff9b86d739537ade428b32fd1eb137e0aa9bdc276c2b1786d5eff60211a07",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": "2027-01-21",
+          "to": null
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FDA_FRDOC_0001-14676"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

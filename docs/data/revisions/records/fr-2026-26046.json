@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26046/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-gulf-of-alaska"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "899fd5111acd0a49193aa68ba202774a3e8f3d04afe417529a3243b378a3e64f",
+      "previousHash": "144c13420225576f32f5aa1c77716303d0280bc49a21cc73a76c586ab21d72a7",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-01-06"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

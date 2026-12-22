@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "da3391faad7852083e6883cfac1c05461ebfc20983f01aa842c2180653c39584",
+      "previousHash": "601b65406ff3b8c98a2f6d739fc4e248281345d4b93fd14f5e43d3a2d2f4cff8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

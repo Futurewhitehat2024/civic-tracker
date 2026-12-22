@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26030/medicare-and-medicaid-programs-application-from-the-center-for-improvement-in-healthcare-quality-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "ff4ee3dbf5ffa8913de0b7d0f89fb279f7732e89d9ef6ec0a47597d41571cbce",
+      "previousHash": "36aa644dd9179f8784e5443bcdaefd2dc456cf50a66d1ab4a07498c9180e2683",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CMS_FRDOC_0001-4520"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

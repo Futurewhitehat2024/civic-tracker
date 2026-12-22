@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26028/agency-information-collection-activities-comment-request-national-science-foundation-stem-talent"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "3ae54c240480bfe75bb8889b1db04d9ca967295685fff5a064c5cfd7332336eb",
+      "previousHash": "ec9bb3d8c98b794c5e3dca411321c3df81cffc2cbd21c218f2e33cdd40f399e1",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NSF_FRDOC_0001-3657"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26050/eastern-gas-transmission-and-storage-inc-notice-of-scoping-period-requesting-comments-on"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "f78d4154021db471d1fadefc5074bac38ea21b0005fa5a4db2267bdf43c19b1c",
+      "previousHash": "194904f88268c30fafe32844d1a0b2efe5049724dc667f2ad025e20351765b91",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

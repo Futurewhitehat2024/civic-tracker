@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25988/agency-information-collection-activities-comment-request-americorps-external-reviewer-survey"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "13e9228681272cb16afb86122025535941ffb33f2c43677c6d3c6ec83435224c",
+      "previousHash": "05302657b1a123c19090a43702eaa2e4cdc0862b065ee2f94ecc8a5b4bbdd558",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CNCS-2026-0463-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

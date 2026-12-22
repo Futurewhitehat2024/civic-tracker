@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26054/fisheries-of-the-gulf-of-america-southeast-data-assessment-and-review-public-meeting"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "56f73d0f76ca5c7f4a58ab73c9d133b1d2dbeca2dc69376bec7e5ea98e90a655",
+      "previousHash": "bc6b89585594e2fa3f40b9a4d40e5b3c0191999a1b1aff8c72fcc6f9b9e32671",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

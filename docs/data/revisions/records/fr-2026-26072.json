@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "62615fd4338ad411f183e10be17063e2817c0aeef151fb6a7593f574411320c0",
+      "previousHash": "28a6e892aa263d1a0ead46a737acbc4bc7f2052554bbe8db89562ed8da1ba98a",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

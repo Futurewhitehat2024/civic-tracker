@@ -410,6 +410,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 17,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "7cd0da1242298d01d8c623398ca1e397adda0acc7fa5f7f9eec07a1f5311c27e",
+      "previousHash": "8bc2fc0ed75b15893651e5cc8acfa2b7b5725e4ce1e9caad881d4e3ac2254fd1",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-20",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+          "to": "Message on Senate action sent to the House."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

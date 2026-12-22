@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26015/rescinding-regulations-related-to-nondiscrimination-in-federally-assisted-programs-or-activities"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "e7931baca33d7f34b674dccc2b4ec9540eea753f08371b6d9bd7ae91ba79c908",
+      "previousHash": "9f27a07f24bce94d27fb79e58e7e965295204e7f896251baf26835b9964c4189",
+      "changed": [
+        "effectiveOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "effectiveOn": {
+          "from": "2025-05-16",
+          "to": "2027-06-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

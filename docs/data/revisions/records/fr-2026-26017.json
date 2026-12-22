@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "60020db5db37d5e7a523a831a96226671a38d3f050d61f65d5718ac3ed92870c",
+      "previousHash": "f7ebe4657da58bf4fbb14c767f03dee296ecba91f5ae053d78b7ee8590010697",
+      "changed": [
+        "effectiveOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "effectiveOn": {
+          "from": "2025-05-16",
+          "to": "2027-06-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-25985/proposed-data-collection-submitted-for-public-comment-and-recommendations"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "ebde535f9ccfd4296e82ef497717901b53ae802cf254101b7783567437d1f006",
+      "previousHash": "63f2441ed1acc5e7c22cfa1f04f5fefe533f6dbde159481fd4269ccf56331004",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

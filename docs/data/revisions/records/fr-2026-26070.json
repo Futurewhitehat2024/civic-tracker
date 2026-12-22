@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26070/small-entity-size-standards-under-the-regulatory-flexibility-act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "e03f658c1e8a7712036fb64ce40fc752a020287738836e021a886422e0c3946e",
+      "previousHash": "c8d8df086fffc7cbb1333114a900890e5e509a06f4cd0e323f2c1e2f3b4d2cc1",
+      "changed": [
+        "commentsCloseOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "commentsCloseOn": {
+          "from": "2027-02-10",
+          "to": "2027-01-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26049/eastern-shore-natural-gas-company-notice-of-schedule-for-the-preparation-of-an-environmental"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "b94856719c59ad29f03c6e4a133d281be44fa681d1bbd5ca3a4c7ce137b93018",
+      "previousHash": "0a6ef8d67f7cd7c25225b157ae1849652743a83907c79c7a42c9baec8550171a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

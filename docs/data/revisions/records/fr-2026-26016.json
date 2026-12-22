@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/22/2026-26016/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "2c1f627ec3b0f08dd4ab1ce31eb7dd2b37a1ac29cdf69f4c4b2497a27878d2e6",
+      "previousHash": "477dddc6aa92d5055c02ae8bada8809fe748e5cb0d20bc1096d1bcbd32702243",
+      "changed": [
+        "effectiveOn",
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "effectiveOn": {
+          "from": "2025-05-16",
+          "to": "2027-06-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

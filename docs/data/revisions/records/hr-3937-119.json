@@ -440,6 +440,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 18,
+      "at": "2026-12-22T12:56:15-05:00",
+      "action": "changed",
+      "hash": "0180e90beea073d748499f354a61cef4c496dedef86b04366965537a4961d415",
+      "previousHash": "f4c043f8d654b2ea0a8ce9830f79ca46f74fc144f6a59de35b40a537ebe63e07",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-18",
+          "to": "2026-12-21"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Passed Senate with amendments by Unanimous Consent.",
+          "to": "Message on Senate action sent to the House."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
