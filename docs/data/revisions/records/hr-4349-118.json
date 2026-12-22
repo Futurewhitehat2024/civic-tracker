@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/4349"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T23:06:33-05:00",
+      "action": "changed",
+      "hash": "3a35a65bc82ee43624a1fb0a3437b8e9b734f6b8e8a317d05727e6b7359cab56",
+      "previousHash": "519735b3eb03440dfd57966381b344fc13b0a0ad91b9cdc76ab7f836332649b6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

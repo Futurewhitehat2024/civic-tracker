@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/2142"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T23:06:33-05:00",
+      "action": "changed",
+      "hash": "0e19112ff4a9b876fcc1b8547f6b23e24bd471427b3b07049c1a9cefaa61d080",
+      "previousHash": "ff6fdba471d02dd9186aa2c5af2c5c3d2924a3ccf41035419663ac252a650c89",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

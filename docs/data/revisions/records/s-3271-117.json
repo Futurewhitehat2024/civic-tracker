@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/3271"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T23:06:33-05:00",
+      "action": "changed",
+      "hash": "3eab6edefee41a11024609c223aabf18b3fa6dbc0b120d5a979207c0cb6f82b8",
+      "previousHash": "86f93d3ad22b722dab9da6912ac50d8c026ae66109a8ecdc288dc1033a08ceb7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
