@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T16:49:04-05:00",
+  "updated": "2026-12-21T21:39:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T16:49:04-05:00"
+    "asOf": "2026-12-21T21:39:02-05:00"
   },
   "items": [
     {
@@ -33221,6 +33221,24 @@
       }
     },
     {
+      "id": "hr-10650-119",
+      "kind": "bill",
+      "title": "American Glove Act of 2026",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10650",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.R. 10650",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10663-119",
       "kind": "bill",
       "title": "Domestic Violence SAFE Notice Act",
@@ -64045,6 +64063,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "H.R. 3062",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5484-119",
+      "kind": "bill",
+      "title": "National Flood Insurance Program Reauthorization and Reform Act of 2025",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5484",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "identifier": "H.R. 5484",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -106643,6 +106679,24 @@
       }
     },
     {
+      "id": "s-2142-118",
+      "kind": "bill",
+      "title": "National Flood Insurance Program Reauthorization and Reform Act of 2023",
+      "date": "2024-03-12",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2142",
+      "source": "Congress.gov",
+      "summary": "Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings printed: S.Hrg. 118-548.",
+      "identifier": "S. 2142",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3912-118",
       "kind": "bill",
       "title": "Election Worker and Polling Place Protection Act",
@@ -114913,6 +114967,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 4384",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4349-118",
+      "kind": "bill",
+      "title": "National Flood Insurance Program Reauthorization and Reform Act of 2023",
+      "date": "2023-06-26",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4349",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "identifier": "H.R. 4349",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -131123,6 +131195,24 @@
       }
     },
     {
+      "id": "s-3271-117",
+      "kind": "bill",
+      "title": "Criminal Judicial Administration Act of 2021",
+      "date": "2021-11-29",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3271",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary. (text: CR S8782)",
+      "identifier": "S. 3271",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5958-117",
       "kind": "bill",
       "title": "Increasing Penalties for Offshore Polluters Act",
@@ -133183,6 +133273,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 4283",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2694-117",
+      "kind": "bill",
+      "title": "Criminal Judicial Administration Act of 2021",
+      "date": "2021-06-24",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2694",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 2694",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-21T16:49:04-05:00",
+  "updated": "2026-12-21T21:39:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-21T16:49:04-05:00"
+    "asOf": "2026-12-21T21:39:02-05:00"
   },
   "items": [
     {
@@ -415,6 +415,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "H.R. 3062",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5484-119",
+      "kind": "bill",
+      "title": "National Flood Insurance Program Reauthorization and Reform Act of 2025",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5484",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+      "identifier": "H.R. 5484",
       "chamber": "house",
       "documentType": null,
       "tags": [],

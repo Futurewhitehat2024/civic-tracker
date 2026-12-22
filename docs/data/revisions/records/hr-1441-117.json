@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/1441"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-21T21:39:02-05:00",
+      "action": "changed",
+      "hash": "5f3348649470115aa5752e338e239289abf1e088707005814a27fbd0b00c1fd5",
+      "previousHash": "1aea2ed86e0fccfa692279178d61b3edc670a4872012f7ff1337b20cad5594aa",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
