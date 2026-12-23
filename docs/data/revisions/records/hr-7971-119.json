@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/7971"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T22:35:51-05:00",
+      "action": "changed",
+      "hash": "51af57b03b73e5ca440b86743e0b6dc87a5b14dc388d12090695efb3e5a74da4",
+      "previousHash": "99ece9acf270d61ee2c905da266bfbc18747258dc2e5025d724dd4b8370d4973",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

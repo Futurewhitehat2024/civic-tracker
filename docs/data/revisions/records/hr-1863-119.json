@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/1863"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T22:35:51-05:00",
+      "action": "changed",
+      "hash": "3155e608dfdab6ed6670abdf99514e67df8ff141647870c956c109e38d450a95",
+      "previousHash": "57a433c16caf7c05c4824f61453a70184fb8fedc204e0ba12d4cd3dcb005cffc",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

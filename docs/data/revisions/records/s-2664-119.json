@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/2664"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T22:35:51-05:00",
+      "action": "changed",
+      "hash": "38e10c629415323576d980f9e795a2b1accbfa2fe8798645a4a2d749543d41b1",
+      "previousHash": "b4fc1bc5b0ae202a99c0663d2ccbcea7a8137981a42967dd9fb8a9cafb803a62",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
