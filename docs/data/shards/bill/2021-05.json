@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -505,6 +505,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Labor.",
       "identifier": "H.R. 3185",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3194-117",
+      "kind": "bill",
+      "title": "Fairness for Farm Workers Act",
+      "date": "2021-05-13",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3194",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Labor.",
+      "identifier": "H.R. 3194",
       "chamber": "house",
       "documentType": null,
       "tags": [],

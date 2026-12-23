@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -1459,6 +1459,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 418.",
       "identifier": "H.R. 2869",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3360-119",
+      "kind": "bill",
+      "title": "Driver Technology and Pedestrian Safety Act of 2025",
+      "date": "2026-02-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3360",
+      "source": "Congress.gov",
+      "summary": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+      "identifier": "H.R. 3360",
       "chamber": "house",
       "documentType": null,
       "tags": [],

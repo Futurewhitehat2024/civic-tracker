@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -119,6 +119,24 @@
       }
     },
     {
+      "id": "hr-8578-117",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2022",
+      "date": "2022-07-28",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8578",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 8578",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3719-117",
       "kind": "bill",
       "title": "Southwestern Power Administration Fund Establishment Act",
@@ -127,6 +145,24 @@
       "source": "Congress.gov",
       "summary": "Committee on Energy and Natural Resources. Hearings held. Hearings printed: S.Hrg. 117-473.",
       "identifier": "S. 3719",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4679-117",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2022",
+      "date": "2022-07-28",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4679",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 4679",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

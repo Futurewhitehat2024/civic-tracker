@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -1388,6 +1388,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6637; text: CR S6653)",
       "identifier": "S.Res. 394",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-117-119",
+      "kind": "bill",
+      "title": "Relating to a national emergency by the President on July 30, 2025.",
+      "date": "2025-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/117",
+      "source": "Congress.gov",
+      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
+      "identifier": "H.J.Res. 117",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

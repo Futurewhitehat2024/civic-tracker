@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -703,6 +703,24 @@
       "source": "Congress.gov",
       "summary": "Sponsor introductory remarks on measure. (CR H5383)",
       "identifier": "H.R. 6172",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6204-118",
+      "kind": "bill",
+      "title": "See the Board Act",
+      "date": "2023-11-03",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6204",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 6204",
       "chamber": "house",
       "documentType": null,
       "tags": [],

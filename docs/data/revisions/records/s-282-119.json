@@ -260,6 +260,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 11,
+      "at": "2026-12-23T12:51:47-05:00",
+      "action": "changed",
+      "hash": "099276b293b6edc68829fe195236b920cffdf4ab2123a725ba054a7bc2f71568",
+      "previousHash": "7fd16fd732f97420d723409614ceb1e978b2eec243ce62bdbabd98e2f2d76c89",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-21",
+          "to": "2026-12-22"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Motion to reconsider laid on the table Agreed to without objection.",
+          "to": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

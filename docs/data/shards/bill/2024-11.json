@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -667,6 +667,24 @@
       "source": "Congress.gov",
       "summary": "Subcommittee Hearings Held",
       "identifier": "H.R. 9969",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-837-118",
+      "kind": "bill",
+      "title": "Reaffirming the ties between the United States and the Philippines.",
+      "date": "2024-11-20",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/837",
+      "source": "Congress.gov",
+      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
+      "identifier": "H.Res. 837",
       "chamber": "house",
       "documentType": null,
       "tags": [],

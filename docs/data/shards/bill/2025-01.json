@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -2287,6 +2287,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Foreign Relations.",
       "identifier": "S. 49",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-51-119",
+      "kind": "bill",
+      "title": "Washington, D.C. Admission Act",
+      "date": "2025-01-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/51",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 51",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

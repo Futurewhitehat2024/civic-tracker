@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -965,6 +965,24 @@
       }
     },
     {
+      "id": "hr-3116-118",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2023",
+      "date": "2023-05-12",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3116",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
+      "identifier": "H.R. 3116",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3249-118",
       "kind": "bill",
       "title": "Protecting Circuit Boards and Substrates Act",
@@ -1603,6 +1621,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1474",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1410-118",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2023",
+      "date": "2023-05-03",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1410",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 1410",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

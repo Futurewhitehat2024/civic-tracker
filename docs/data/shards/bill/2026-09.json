@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -1541,6 +1541,24 @@
       }
     },
     {
+      "id": "s-5517-119",
+      "kind": "bill",
+      "title": "Fort Bragg Land Transfer for Veterans Act",
+      "date": "2026-09-24",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5517",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Armed Services.",
+      "identifier": "S. 5517",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5526-119",
       "kind": "bill",
       "title": "Agricultural Act of 2026",
@@ -1945,6 +1963,24 @@
       "source": "Congress.gov",
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4947)",
       "identifier": "S.Res. 888",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-896-119",
+      "kind": "bill",
+      "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
+      "date": "2026-09-23",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)",
+      "identifier": "S.Res. 896",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -2377,6 +2413,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 642.",
       "identifier": "S. 2767",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2801-119",
+      "kind": "bill",
+      "title": "Canterbury Shaker Village National Heritage Area Study Authorization Act",
+      "date": "2026-09-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2801",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 643.",
+      "identifier": "S. 2801",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

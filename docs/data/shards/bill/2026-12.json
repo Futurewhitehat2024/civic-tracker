@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -1325,6 +1325,24 @@
       }
     },
     {
+      "id": "s-282-119",
+      "kind": "bill",
+      "title": "Katahdin Woods and Waters National Monument Access Act",
+      "date": "2026-12-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+      "source": "Congress.gov",
+      "summary": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+      "identifier": "S. 282",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hconres-130-119",
       "kind": "bill",
       "title": "Expressing the sense of Congress that the public disclosure of confidential national security information by members and staff of Congress should result in a criminal referral to the Department of Justice or a referral to the appropriate ethics committee, and for other purposes.",
@@ -2413,24 +2431,6 @@
       "source": "Congress.gov",
       "summary": "Motion to reconsider laid on the table Agreed to without objection.",
       "identifier": "S. 277",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-282-119",
-      "kind": "bill",
-      "title": "Katahdin Woods and Waters National Monument Access Act",
-      "date": "2026-12-21",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
-      "source": "Congress.gov",
-      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
-      "identifier": "S. 282",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -5971,7 +5971,7 @@
     {
       "id": "hr-11561-119",
       "kind": "bill",
-      "title": "To amend the Public Health Service Act to limit the liability of health care professionals who volunteer to provide health care services in response to a disaster.",
+      "title": "Good Samaritan Health Professionals Act of 2026",
       "date": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11561",
       "source": "Congress.gov",
@@ -5989,7 +5989,7 @@
     {
       "id": "hr-11562-119",
       "kind": "bill",
-      "title": "To require interstate reciprocity of medical professional liability insurance coverage and physician licensure with respect to childhood cancer treatment.",
+      "title": "Coverage Reciprocity for Pediatric Oncology Services Act of 2026",
       "date": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11562",
       "source": "Congress.gov",
@@ -7789,7 +7789,7 @@
     {
       "id": "hr-11497-119",
       "kind": "bill",
-      "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+      "title": "Federal AI Regulator Act",
       "date": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
       "source": "Congress.gov",
@@ -7807,7 +7807,7 @@
     {
       "id": "hr-11498-119",
       "kind": "bill",
-      "title": "To amend the Higher Education Act of 1965 to require institutions of higher education, as a condition of participating in programs under title IV of such Act, to annually conduct a survey to measure student experiences with discrimination at such institutions, and for other purposes.",
+      "title": "Creating Positive College Campus Racial Climates Act",
       "date": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11498",
       "source": "Congress.gov",
@@ -8311,7 +8311,7 @@
     {
       "id": "hr-11526-119",
       "kind": "bill",
-      "title": "To enable students and other individuals who relocate to a different State to receive mental health professional services via telemedicine, and for other purposes.",
+      "title": "Protecting Access to Therapy for Higher Education Students Act",
       "date": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11526",
       "source": "Congress.gov",
@@ -11389,7 +11389,7 @@
     {
       "id": "hr-11406-119",
       "kind": "bill",
-      "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+      "title": "International Artificial Intelligence Safety Act of 2026",
       "date": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
       "source": "Congress.gov",
@@ -11407,7 +11407,7 @@
     {
       "id": "hr-11407-119",
       "kind": "bill",
-      "title": "To amend title II of the Social Security Act to place limitations on recovery of overpayments.",
+      "title": "Social Security Overpayment Fairness Act",
       "date": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11407",
       "source": "Congress.gov",
@@ -11425,7 +11425,7 @@
     {
       "id": "hr-11408-119",
       "kind": "bill",
-      "title": "To establish the National Nature Assessment Office to provide regular, comprehensive assessments and updates of the status and trends of nature in the United States and people's relation to nature, and for other purposes.",
+      "title": "National Nature Assessment Act of 2026",
       "date": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11408",
       "source": "Congress.gov",

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -1693,6 +1693,24 @@
       "source": "Congress.gov",
       "summary": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-430, Part I.",
       "identifier": "H.R. 179",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2405-119",
+      "kind": "bill",
+      "title": "The White Oak Resilience Act",
+      "date": "2026-01-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2405",
+      "source": "Congress.gov",
+      "summary": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-434, Part I.",
+      "identifier": "H.R. 2405",
       "chamber": "house",
       "documentType": null,
       "tags": [],

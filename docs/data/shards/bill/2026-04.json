@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -173,6 +173,24 @@
       }
     },
     {
+      "id": "hr-8643-119",
+      "kind": "bill",
+      "title": "Financial Access Protection Act",
+      "date": "2026-04-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8643",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 8643",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-1241-119",
       "kind": "bill",
       "title": "Of inquiry requesting the President of the United States to furnish certain information to the House of Representatives relating to access to and usage of NUMIDENT, death information, and other personally identifiable information in the possession of the Social Security Administration by an individual acting for or on behalf of the Department of Government Efficiency.",
@@ -217,6 +235,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Select Committee on Intelligence.",
       "identifier": "S. 4444",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4450-119",
+      "kind": "bill",
+      "title": "Financial Access Protection Act",
+      "date": "2026-04-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4450",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "identifier": "S. 4450",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1531,6 +1567,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works. (Sponsor introductory remarks on measure: CR S1859)",
       "identifier": "S. 4350",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4351-119",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2026",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4351",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 4351",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

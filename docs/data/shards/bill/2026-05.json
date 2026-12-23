@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T06:46:13-05:00",
+  "updated": "2026-12-23T12:51:47-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T06:46:13-05:00"
+    "asOf": "2026-12-23T12:51:47-05:00"
   },
   "items": [
     {
@@ -721,6 +721,42 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 9008",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1316-119",
+      "kind": "bill",
+      "title": "Expressing the sense of the House of Representatives to reduce traffic fatalities to zero by 2050.",
+      "date": "2026-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1316",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.Res. 1316",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1317-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of May 24 as \"National Aviation Maintenance Technician Day\" or \"National AMT Day\" to commemorate the work of aviation maintenance professionals.",
+      "date": "2026-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1317",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.Res. 1317",
       "chamber": "house",
       "documentType": null,
       "tags": [],
