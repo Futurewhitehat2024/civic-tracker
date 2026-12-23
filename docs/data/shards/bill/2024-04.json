@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -217,6 +217,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
       "identifier": "H.R. 8085",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1157-118",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2024, as \"National Lineman Appreciation Day\".",
+      "date": "2024-04-26",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1157",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
+      "identifier": "H.Res. 1157",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -848,6 +866,24 @@
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S.Res. 627",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3446-118",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2023",
+      "date": "2024-04-05",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3446",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 367.",
+      "identifier": "H.R. 3446",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "f350dd356d43312026c05f669900fb98049730b2c30c0ce3b3bd7a3f700c4783",
+      "previousHash": "b758b4eeb3630359723792f44bd4f2db29f22b4a7715c584776fcce4b3c1e521",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33361"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

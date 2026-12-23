@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1019,6 +1019,24 @@
       }
     },
     {
+      "id": "hres-1271-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 7, 2024, as \"National Gun Violence Awareness Day\" and June 2024 as \"National Gun Violence Awareness Month\".",
+      "date": "2024-06-03",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1271",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1271",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4441-118",
       "kind": "bill",
       "title": "Capital for Beginning Farmers and Ranchers Act of 2024",
@@ -1027,6 +1045,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 4441",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-716-118",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of June 7, 2024, as \"National Gun Violence Awareness Day\" and June 2024 as \"National Gun Violence Awareness Month\".",
+      "date": "2024-06-03",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/716",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S3934)",
+      "identifier": "S.Res. 716",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

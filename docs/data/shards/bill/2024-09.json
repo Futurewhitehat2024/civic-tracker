@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1171,6 +1171,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Accountability.",
       "identifier": "H.Res. 1472",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1475-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2024 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2024-09-19",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1475",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Accountability.",
+      "identifier": "H.Res. 1475",
       "chamber": "house",
       "documentType": null,
       "tags": [],

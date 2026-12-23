@@ -67,6 +67,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26093/certain-railway-tank-cars-and-subassemblies-thereof-from-mexico-postponement-of-preliminary"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "c8700908f4fe65433e860f911d847b528edaf016cdabb158adacc1c6b13459e6",
+      "previousHash": "94706c823cc73861763dde69824021bdaccc726a259b4902346a78493990e528",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "896932b616493d4351eaae2ffa4d00c95592f1d6c09e153c3e9050d4d7bbba84",
+      "previousHash": "d41084f99debb01d3b810378be95fe039bf3d43870e2283392c59fc47f534619",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

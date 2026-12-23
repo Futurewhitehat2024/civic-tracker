@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26161/notice-of-intended-repatriation-san-diego-state-university-san-diego-ca"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "67e0ee541b78cba94daacfa89d1c856fed8da99f5cf1eba8ddecbf589b89ad16",
+      "previousHash": "0793377e4dd9d77bd0e34f32a4242b0d6dfcda730e9423d8d24fc25c4c0e0c3b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

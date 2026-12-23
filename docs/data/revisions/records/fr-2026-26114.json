@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26114/agency-information-collection-activities-comment-request-teacher-education-assistance-for-college"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "29a0f7c686d5bb7da49126ca5194f8de0b09be5376f532f8a61fc59b0f9f615b",
+      "previousHash": "5b833c40c4c40d75de95d5872586a19d0ac4db90b82c19e8c714846e36bfea55",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/ED-2026-SCC-3730-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

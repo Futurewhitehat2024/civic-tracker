@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -91,6 +91,42 @@
       "source": "Congress.gov",
       "summary": "Held at the desk.",
       "identifier": "S. 3309",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8148-117",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2022",
+      "date": "2022-06-17",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8148",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Labor.",
+      "identifier": "H.R. 8148",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4429-117",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2022",
+      "date": "2022-06-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4429",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4429",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

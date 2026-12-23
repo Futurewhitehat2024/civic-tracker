@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26175/determination-pursuant-to-section-102-of-the-illegal-immigration-reform-and-immigrant-responsibility"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "e315dff5b0b3e14acadc5be95bc27788f9220e09307a4980f588b000c508b61d",
+      "previousHash": "e33fb7f38ced34e09066257c3f02772b742d0eeef8bb2c9a51ff093c15d21076",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

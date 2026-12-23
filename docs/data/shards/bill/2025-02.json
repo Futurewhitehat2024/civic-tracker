@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -3233,6 +3233,24 @@
       }
     },
     {
+      "id": "hres-128-119",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2025 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2025-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/128",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 128",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-537-119",
       "kind": "bill",
       "title": "Protecting Access for Hunters and Anglers Act of 2025",
@@ -4331,6 +4349,24 @@
       }
     },
     {
+      "id": "hres-115-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"Career and Technical Education Month\".",
+      "date": "2025-02-06",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/115",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H510)",
+      "identifier": "H.Res. 115",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-455-119",
       "kind": "bill",
       "title": "Protecting Sensitive Locations Act",
@@ -4763,6 +4799,24 @@
       }
     },
     {
+      "id": "hr-835-119",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2025-02-05",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/835",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "H.R. 835",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-986-119",
       "kind": "bill",
       "title": "Marsh-Billings-Rockefeller National Historical Park Establishment Act Amendments Act of 2025",
@@ -4807,6 +4861,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
       "identifier": "S. 347",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-408-119",
+      "kind": "bill",
+      "title": "Job Protection Act",
+      "date": "2025-02-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/408",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 408",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

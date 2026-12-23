@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/1606"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "8b90985c0848bb9c5a0a022b4c9ace0c2c20836944d10e050b6f22358deea496",
+      "previousHash": "e974348bccd047b0e7b1589b273a02c642550636dc15853740bbc4b8c7c7b6b1",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26125/procurement-list-deletions"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "f3181c05cbada69c92efce2533f00bc2be5cf762362c3f2bfa39594c81bf435e",
+      "previousHash": "daa74128c7facd9c4f044bc5c6395886e24bbe1fcfe8267c9c3b4e6978250b6d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

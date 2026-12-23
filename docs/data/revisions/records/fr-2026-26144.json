@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26144/notice-of-inventory-completion-university-of-california-berkeley-berkeley-ca"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "e7f577f9f544a137289904964ffe0f2967211d73107f18d1ba230a10a8156368",
+      "previousHash": "dc60ad6460c23e7ca0aae8d73622a0737f05fca8583d01ac6679cde130d100cc",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

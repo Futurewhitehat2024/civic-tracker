@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "64f37eae5a0c67971ad2b1a9161056418000166a50937e242458df806fc7360a",
+      "previousHash": "20854049ae3cee93945f1a187dfd37d40af57d82c4637c5cb5b74a8b28a460db",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

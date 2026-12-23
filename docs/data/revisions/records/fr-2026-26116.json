@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26116/southern-oklahoma-railroad-llc-operation-exemption-in-carter-county-okla"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "754541c266f2ec6bcbd63ab6062986c397742b70332dbeb15f9a8b86a2992b3d",
+      "previousHash": "2cd24b233730c9665cb6aac57104ebd8e6e243533638ac5202ea480a99fb698d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

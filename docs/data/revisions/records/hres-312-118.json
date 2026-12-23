@@ -1,0 +1,30 @@
+{
+  "id": "hres-312-118",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "a8564572153e218b5d37e4fb447351c03795d49359b7badc1f331e0565425db6",
+      "previousHash": "fd322c06071b73c8e96aaaa42c3e3bcccecd029180dad4c148d558c7e65554f5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

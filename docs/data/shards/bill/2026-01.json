@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1343,6 +1343,24 @@
       }
     },
     {
+      "id": "hr-580-119",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act of 2025",
+      "date": "2026-01-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/580",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 381.",
+      "identifier": "H.R. 580",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6088-119",
       "kind": "bill",
       "title": "Restoring Food Security for American Families and Farmers Act of 2025",
@@ -1729,6 +1747,24 @@
       "source": "Congress.gov",
       "summary": "Reported by the Committee on Natural Resources. H. Rept. 119-432, Part I.",
       "identifier": "H.R. 435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6622-119",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2025",
+      "date": "2026-01-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6622",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 8.",
+      "identifier": "H.R. 6622",
       "chamber": "house",
       "documentType": null,
       "tags": [],

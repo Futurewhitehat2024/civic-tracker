@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "9059a30bb1435c00e57f19317805053148e9a617d1e58655912f5a5207ca5afd",
+      "previousHash": "305aa67eed8a335d52c9f094adcd65532105c44b80e44a0659ad28ab98638b16",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/IRS_FRDOC_0001-2442"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

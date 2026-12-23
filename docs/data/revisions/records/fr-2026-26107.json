@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26107/endangered-and-threatened-species-issuance-of-enhancement-of-survival-and-incidental-take-permits"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "0254f9f44a74988335156e8684bd0ea9ecba0187b356a0c78f9ed9bef901c6ee",
+      "previousHash": "07ab3dee547552cf4c8450b0edfb32c47fe9b106c863275434633f1a4f00e201",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

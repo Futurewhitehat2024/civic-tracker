@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26101/welded-stainless-pressure-pipe-from-india-preliminary-results-of-antidumping-duty-administrative"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "2a4758d46f424d79bd982dec9fc484ad1df2c53eda194afee03de444f4f0e686",
+      "previousHash": "54caa005f4e2beb87385c5355f573d49ae7e23c18cde34fafa2a1999a8cb0401",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

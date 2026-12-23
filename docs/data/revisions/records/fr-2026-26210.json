@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26210/viking-gas-transmission-company-notice-of-request-under-blanket-authorization-and-establishing"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "a877058a4a07f92e877dcdcfab1fd5f77aca4cfdcff9866811cbdec1e9f86172",
+      "previousHash": "4ad61c86db4f58a2717e9bb7f47114bf0c3a2183b53fbb343dba366712f05ea3",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

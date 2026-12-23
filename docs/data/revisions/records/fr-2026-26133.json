@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "4a1a9cf9e889068334f61c7b8401c2dcbeb3a6daef15408352cc4216f94580e5",
+      "previousHash": "e31687eec31fa9ae9f9b4b862279c5b84bb82339a77be9391992baa24023f051",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

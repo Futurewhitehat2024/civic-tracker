@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -199,6 +199,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Europe, Energy, the Environment and Cyber.",
       "identifier": "H.R. 4873",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-456-117",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2021-08-04",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/456",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Asia, the Pacific, Central Asia and Nonproliferation.",
+      "identifier": "H.Res. 456",
       "chamber": "house",
       "documentType": null,
       "tags": [],

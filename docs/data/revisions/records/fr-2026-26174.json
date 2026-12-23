@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26174/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "2762a9a6d2359595fab4bf86d17a072e193290fb2dfe0d97f552bc4dc7eefdb0",
+      "previousHash": "7d0fd3774a6eeb84400d6bf91ce9314cae4342fcecb3efe3de3da47ee3e43b07",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

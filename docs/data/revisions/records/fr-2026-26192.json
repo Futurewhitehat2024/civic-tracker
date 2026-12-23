@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "330505e385198039f4cbb75bdc4105c408f1fd75be19d6bfdb8b0b89f244705a",
+      "previousHash": "b096e17a8c4f609b7d2145e6c77c04917f8c8b5e06386fcb0dacdf4373cb8a15",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EBSA-2026-0562-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

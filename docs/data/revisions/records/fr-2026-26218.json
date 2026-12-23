@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26218/designation-of-areas-for-air-quality-planning-purposes-california-sacramento-metro-ozone"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "d9fc570a12b1e0a90cba10b8d32ddc714a56e8fd8ce9f3565128bcf209a27be2",
+      "previousHash": "6089b79f1017ea4874fcb749c4027bf1916332dbef26ee140c8c65f7a5d5b7c5",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33367"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

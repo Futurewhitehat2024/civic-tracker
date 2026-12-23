@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -164,6 +164,24 @@
       "summary": "Referred to the House Committee on Science, Space, and Technology.",
       "identifier": "H.R. 9022",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4981-117",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2022",
+      "date": "2022-09-28",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4981",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 4981",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -397,6 +415,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
       "identifier": "H.R. 8503",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1380-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2022 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2022-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1380",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Reform.",
+      "identifier": "H.Res. 1380",
       "chamber": "house",
       "documentType": null,
       "tags": [],

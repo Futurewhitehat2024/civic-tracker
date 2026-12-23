@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26209/notice-of-availability-of-the-environmental-assessment-for-the-proposed-revisions-to-the-blanket"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "8bb1b09f9c5b825a7e3ea7338334b55444386e77c03283bca9eed636a069a6f8",
+      "previousHash": "27018a97d0a6e0533c46baa6504c70271e8e5d72371f01984294162427a4092f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

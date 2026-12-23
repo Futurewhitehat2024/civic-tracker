@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26164/notice-of-intended-repatriation-university-of-illinois-urbana-champaign-champaign-il"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "62e1fc89f19e53d9d071ae82308cf171f28bc6e2e7873489a427cc9e109466d1",
+      "previousHash": "45ebcfac56973c5bec36e7f9d5ddcaff44b3a430da3a4e9f90bbf682e9e825ee",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

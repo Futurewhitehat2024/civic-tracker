@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26173/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-215"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "160d8dbc8e00155c234881970d1ed0097c35f6d4d999b9e6cb47ee72b2019d3c",
+      "previousHash": "934a421b5b1decee20c9a5c1e0f2533f2931e44aec8d25d85f0e2bda33ca9dfd",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DARS_FRDOC_0001-1661"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26152/mine-safety-and-health-research-advisory-committee-notice-of-charter-renewal"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "3fce9791761ad5949501793764f23efd7efae58fbe464cbd306a417f2ee387df",
+      "previousHash": "cf44d76f7d5c9c12f2e1c21ba84f57623c04a7fd6dda940fb13b2e89aab7d030",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

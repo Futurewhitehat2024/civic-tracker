@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26165/rescission-of-social-security-acquiescence-ruling-88-41"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "c3bad53830b544581a3944d94801724b676f49a0d4ca8a45f22563db6f8f1ad5",
+      "previousHash": "52915d74fc93acfe3ca723c0b303c31d4f29ab6cb77879fb8f015acf6bd238d2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

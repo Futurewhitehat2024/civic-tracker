@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -227,6 +227,24 @@
       }
     },
     {
+      "id": "s-326-119",
+      "kind": "bill",
+      "title": "American Music Fairness Act",
+      "date": "2025-01-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/326",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 326",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-336-119",
       "kind": "bill",
       "title": "Disaster Mitigation and Tax Parity Act of 2025",
@@ -379,6 +397,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 794",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-799-119",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2025",
+      "date": "2025-01-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/799",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 799",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1541,6 +1577,24 @@
       }
     },
     {
+      "id": "s-101-119",
+      "kind": "bill",
+      "title": "Nuclear Waste Informed Consent Act",
+      "date": "2025-01-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/101",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 101",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-376-119",
       "kind": "bill",
       "title": "Historic Roadways Protection Act",
@@ -1909,6 +1963,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Appropriations, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 374",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-33-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of Korean American Day.",
+      "date": "2025-01-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/33",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 33",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2450,6 +2522,24 @@
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 240",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-29-119",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2025",
+      "date": "2025-01-07",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/29",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 29",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

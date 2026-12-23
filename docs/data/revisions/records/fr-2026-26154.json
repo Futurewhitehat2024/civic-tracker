@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26154/notice-of-inventory-completion-california-department-of-transportation-marysville-ca"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "c880dc3d062f50f5058cd483416cbde8479cde1afd7b8b91b76cdc79ee99b74e",
+      "previousHash": "5d6e6305b713db9e8740d67c04012b72199c4499dfe253d14a737f278e9574f2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

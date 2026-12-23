@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -164,6 +164,24 @@
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 672.",
       "identifier": "S. 2801",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-69-117",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2021",
+      "date": "2022-12-15",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/69",
+      "source": "Congress.gov",
+      "summary": "Motion to Discharge Committee filed by Mr. Mooney. Petition No: 117-18.",
+      "identifier": "H.R. 69",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

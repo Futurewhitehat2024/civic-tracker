@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1541,6 +1541,24 @@
       }
     },
     {
+      "id": "hr-6260-119",
+      "kind": "bill",
+      "title": "Keeping Violent Offenders Off Our Streets Act of 2025",
+      "date": "2026-05-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6260",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 6260",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4553-119",
       "kind": "bill",
       "title": "Aaron Salter, Jr., Responsible Body Armor Possession Act",
@@ -2143,6 +2161,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Agriculture, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 8798",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1252-119",
+      "kind": "bill",
+      "title": "Resolution memorializing law enforcement officers killed in the line of duty.",
+      "date": "2026-05-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1252",
+      "source": "Congress.gov",
+      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
+      "identifier": "H.Res. 1252",
       "chamber": "house",
       "documentType": null,
       "tags": [],

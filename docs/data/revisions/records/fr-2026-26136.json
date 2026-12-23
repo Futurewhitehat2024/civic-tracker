@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "fd8d51afbf28b011cd58945a756260cda4dfa897b6597103de01692aedf368f9",
+      "previousHash": "0666c11d57965ee253ab5331a54fd7ae35a959ddac85ed63b9beb126cdde5cda",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

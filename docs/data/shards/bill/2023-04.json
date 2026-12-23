@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -209,6 +209,24 @@
       }
     },
     {
+      "id": "hr-2953-118",
+      "kind": "bill",
+      "title": "FAIR Act of 2023",
+      "date": "2023-04-27",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2953",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 2953",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2983-118",
       "kind": "bill",
       "title": "Fresh Start Act of 2023",
@@ -236,6 +254,24 @@
       "summary": "Sponsor introductory remarks on measure. (CR H2080)",
       "identifier": "H.Res. 296",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1376-118",
+      "kind": "bill",
+      "title": "Forced Arbitration Injustice Repeal Act",
+      "date": "2023-04-27",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1376",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1376",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -1145,6 +1181,24 @@
       }
     },
     {
+      "id": "sres-163-118",
+      "kind": "bill",
+      "title": "A resolution supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2023-04-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/163",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Homeland Security and Governmental Affairs. (text: CR S1214-1215)",
+      "identifier": "S.Res. 163",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2648-118",
       "kind": "bill",
       "title": "Protecting Horses from Soring Act of 2023",
@@ -1153,6 +1207,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 2648",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-302-118",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2023, as \"National Lineman Appreciation Day\".",
+      "date": "2023-04-17",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/302",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 302",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1315,6 +1387,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Accountability.",
       "identifier": "H.Res. 286",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-287-118",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2023-04-10",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/287",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 287",
       "chamber": "house",
       "documentType": null,
       "tags": [],

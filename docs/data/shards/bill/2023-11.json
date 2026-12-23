@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -605,6 +605,24 @@
       }
     },
     {
+      "id": "hres-855-118",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2023-11-10",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/855",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.Res. 855",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6329-118",
       "kind": "bill",
       "title": "Open Source Intelligence Availability Act",
@@ -613,6 +631,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Intelligence (Permanent Select).",
       "identifier": "H.R. 6329",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6358-118",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2023",
+      "date": "2023-11-09",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6358",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and the Workforce.",
+      "identifier": "H.R. 6358",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -650,6 +686,24 @@
       "summary": "Referred to the House Committee on Veterans' Affairs.",
       "identifier": "H.Res. 859",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3283-118",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2023",
+      "date": "2023-11-09",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3283",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 3283",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -839,6 +893,24 @@
       }
     },
     {
+      "id": "s-3212-118",
+      "kind": "bill",
+      "title": "Federal Firearm Licensing Act",
+      "date": "2023-11-02",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3212",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3212",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3213-118",
       "kind": "bill",
       "title": "Tech Safety for Victims of Domestic Violence, Dating Violence, Sexual Assault, and Stalking Act",
@@ -848,6 +920,24 @@
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 3213",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6154-118",
+      "kind": "bill",
+      "title": "Responsible Gun Ownership Licensing Act",
+      "date": "2023-11-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6154",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 6154",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

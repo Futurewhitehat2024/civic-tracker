@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26139/notice-of-inventory-completion-nassau-county-department-of-parks-recreation-and-museums-garvies"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "542d806c7c93999b1f5ce54435eb99e64af88a77d5844372f2694cb49b2cf775",
+      "previousHash": "b937ef2fa4387496b7422c771a7bf67e64620243cd170ca43b2a819fd5a4332c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

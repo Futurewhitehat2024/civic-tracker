@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1721,6 +1721,24 @@
       }
     },
     {
+      "id": "hres-337-119",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2025, as \"National Lineman Appreciation Day\".",
+      "date": "2025-04-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/337",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 337",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2910-119",
       "kind": "bill",
       "title": "Youth Workforce Readiness Act of 2025",
@@ -2297,6 +2315,24 @@
       }
     },
     {
+      "id": "s-1097-119",
+      "kind": "bill",
+      "title": "Interagency Patent Coordination and Improvement Act of 2025",
+      "date": "2025-04-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1097",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 41.",
+      "identifier": "S. 1097",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1406-119",
       "kind": "bill",
       "title": "SOAR Act of 2025",
@@ -2801,6 +2837,24 @@
       }
     },
     {
+      "id": "hres-322-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/322",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 322",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1364-119",
       "kind": "bill",
       "title": "Supporting American Allies Act",
@@ -2827,6 +2881,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1389",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1392-119",
+      "kind": "bill",
+      "title": "Ocean Regional Opportunity and Innovation Act of 2025",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1392",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 1392",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3169,6 +3241,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1326",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1332-119",
+      "kind": "bill",
+      "title": "Raise the Wage Act of 2025",
+      "date": "2025-04-08",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1332",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1332",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -4187,6 +4277,24 @@
       }
     },
     {
+      "id": "hres-289-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of April 2025 as \"Second Chance Month\".",
+      "date": "2025-04-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/289",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 289",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1047-119",
       "kind": "bill",
       "title": "Assisting Small Businesses Not Fraudsters Act",
@@ -4213,6 +4321,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
       "identifier": "S. 1093",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1222-119",
+      "kind": "bill",
+      "title": "Financial Freedom Act of 2025",
+      "date": "2025-04-01",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1222",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1222",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

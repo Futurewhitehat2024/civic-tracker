@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26182/agency-information-collection-activity-conflicting-interests-certification-for-proprietary-schools"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "4ad914d32333bb3a125a141dfb2484e7e59aeca32a7cb00209e810b89b80111a",
+      "previousHash": "f7a4117586824539bbd78f61a9954f27656ca3573fee7fd95e9ecf738f328582",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/VA-2026-VACO-0001-0531"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

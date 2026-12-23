@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -263,6 +263,24 @@
       }
     },
     {
+      "id": "hres-1461-117",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2022-11-11",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1461",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.Res. 1461",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9282-117",
       "kind": "bill",
       "title": "Veterans Protection from Fraud Act",
@@ -469,6 +487,42 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 3820",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3900-117",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2021",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3900",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 3900",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3929-117",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3929",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 3929",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -757,6 +811,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 5431",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5456-117",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5456",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 5456",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1343,6 +1415,24 @@
       }
     },
     {
+      "id": "hr-8534-117",
+      "kind": "bill",
+      "title": "Responsible Gun Ownership Licensing Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8534",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 8534",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8830-117",
       "kind": "bill",
       "title": "Law Enforcement Scenario-Based Training for Safety and De-Escalation Act of 2022",
@@ -1423,6 +1513,78 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.Res. 1066",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1144-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 3, 2022, as \"National Gun Violence Awareness Day\" and June 2022 as \"National Gun Violence Awareness Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1144",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 1144",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-437-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 4, 2021, as \"National Gun Violence Awareness Day\" and June 2021 as \"National Gun Violence Awareness Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/437",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 437",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-787-117",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/787",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.Res. 787",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-924-117",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2022 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/924",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 924",
       "chamber": "house",
       "documentType": null,
       "tags": [],

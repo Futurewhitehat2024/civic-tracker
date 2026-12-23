@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -2225,6 +2225,24 @@
       }
     },
     {
+      "id": "s-1041-119",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act",
+      "date": "2026-07-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1041",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1041",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5037-119",
       "kind": "bill",
       "title": "MediKids Act",
@@ -2647,6 +2665,24 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 39 - 0.",
       "identifier": "H.R. 3108",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5587-119",
+      "kind": "bill",
+      "title": "HEATS Act",
+      "date": "2026-07-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5587",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "identifier": "H.R. 5587",
       "chamber": "house",
       "documentType": null,
       "tags": [],

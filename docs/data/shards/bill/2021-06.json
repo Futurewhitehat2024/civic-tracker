@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -245,6 +245,24 @@
       }
     },
     {
+      "id": "s-2090-117",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2021-06-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2090",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2090",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3895-117",
       "kind": "bill",
       "title": "College Athlete Right to Organize Act",
@@ -380,6 +398,24 @@
       "summary": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 227. (CR S3981)",
       "identifier": "H.R. 7",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-259-117",
+      "kind": "bill",
+      "title": "A resolution remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Community Party, and for other purposes.",
+      "date": "2021-06-08",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/259",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Relations. (text: CR S3989-3990)",
+      "identifier": "S.Res. 259",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

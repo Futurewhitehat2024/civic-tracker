@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -515,6 +515,24 @@
       }
     },
     {
+      "id": "hres-721-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2023 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2023-09-21",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/721",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Accountability.",
+      "identifier": "H.Res. 721",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2878-118",
       "kind": "bill",
       "title": "Flexibility for Workers Education Act",
@@ -929,6 +947,24 @@
       }
     },
     {
+      "id": "hr-5435-118",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2023-09-13",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5435",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 5435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5446-118",
       "kind": "bill",
       "title": "Justice for Angel Families Act",
@@ -974,6 +1010,24 @@
       "summary": "Referred to the House Committee on Natural Resources.",
       "identifier": "H.R. 5453",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2776-118",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2023-09-13",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2776",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2776",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

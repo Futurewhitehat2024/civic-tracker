@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -443,6 +443,24 @@
       }
     },
     {
+      "id": "s-294-117",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act",
+      "date": "2021-02-08",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/294",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 294",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-42-117",
       "kind": "bill",
       "title": "A resolution honoring the memories of the victims of the senseless attack at Marjory Stoneman Douglas High School on February 14, 2018.",
@@ -541,6 +559,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 190",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-205-117",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2021-02-03",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/205",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 205",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -650,6 +686,24 @@
       "summary": "Referred to the Subcommittee on Environment and Climate Change.",
       "identifier": "H.R. 62",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-170-117",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act",
+      "date": "2021-02-02",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/170",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 170",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

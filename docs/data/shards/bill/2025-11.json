@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -145,6 +145,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Financial Services.",
       "identifier": "H.R. 6256",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6258-119",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2025-11-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6258",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 6258",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -415,6 +433,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 3236",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3256-119",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2025-11-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3256",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3256",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1261,6 +1297,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Veterans' Affairs.",
       "identifier": "H.R. 5994",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-871-119",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2025-11-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/871",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Rules, Armed Services, the Judiciary, Energy and Commerce, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 871",
       "chamber": "house",
       "documentType": null,
       "tags": [],

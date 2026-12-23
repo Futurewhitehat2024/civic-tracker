@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "dd1d326039508d050acb3f98b536e587aea6c7d89b8ee1c4fca7d72eafedce3b",
+      "previousHash": "8f73621ea3a44962f386e73b21674a6307ddc524bd8a25a4efab9afc34dbc238",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

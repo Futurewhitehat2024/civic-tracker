@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26143/notice-of-inventory-completion-university-of-nevada-reno-museum-of-people-place-and-time-reno-nv"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "fe73bdbfe7c4324608912e98afa598e7710a2d4317359b0f68bb78367a06b0ee",
+      "previousHash": "dec788e672ec562c05cfa403ddba9b78e922aa8d482ebc3b4e3f9d0a24ecced0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

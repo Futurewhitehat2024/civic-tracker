@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "schemaVersion": "1.1.0",
   "dataset": "federal",
   "items": [
@@ -186,6 +186,7 @@
         "treasury-department",
         "internal-revenue-service"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/IRS_FRDOC_0001-2442",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -242,6 +243,7 @@
         "agriculture-department",
         "agricultural-marketing-service"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/AMS_FRDOC_0001-2791",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -326,6 +328,7 @@
         "labor-department",
         "employee-benefits-security-administration"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EBSA-2026-0562-0001",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -462,6 +465,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33364",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -572,6 +576,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33359",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -626,6 +631,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33367",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -680,6 +686,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33360",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -706,6 +713,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33361",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -760,6 +768,7 @@
       "agencyTags": [
         "environmental-protection-agency"
       ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/EPA-R05-OAR-2024-0546-0015",
       "tags": [],
       "jurisdiction": {
         "level": "federal",
@@ -10388,7 +10397,7 @@
     {
       "id": "hr-11552-119",
       "kind": "bill",
-      "title": "To remove administrative barriers to participation of Indian tribes in Federal child welfare programs and increase Federal funding for tribal child welfare programs, and for other purposes.",
+      "title": "Tribal Family Fairness Act",
       "date": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11552",
       "source": "Congress.gov",
@@ -72080,6 +72089,24 @@
       }
     },
     {
+      "id": "s-1041-119",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act",
+      "date": "2026-07-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1041",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1041",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5037-119",
       "kind": "bill",
       "title": "MediKids Act",
@@ -72502,6 +72529,24 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 39 - 0.",
       "identifier": "H.R. 3108",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5587-119",
+      "kind": "bill",
+      "title": "HEATS Act",
+      "date": "2026-07-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5587",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "identifier": "H.R. 5587",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -78506,6 +78551,24 @@
       }
     },
     {
+      "id": "hr-6260-119",
+      "kind": "bill",
+      "title": "Keeping Violent Offenders Off Our Streets Act of 2025",
+      "date": "2026-05-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6260",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 6260",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4553-119",
       "kind": "bill",
       "title": "Aaron Salter, Jr., Responsible Body Armor Possession Act",
@@ -79108,6 +79171,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Agriculture, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 8798",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1252-119",
+      "kind": "bill",
+      "title": "Resolution memorializing law enforcement officers killed in the line of duty.",
+      "date": "2026-05-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1252",
+      "source": "Congress.gov",
+      "summary": "Motion to reconsider laid on the table Agreed to without objection.",
+      "identifier": "H.Res. 1252",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -81188,6 +81269,24 @@
       }
     },
     {
+      "id": "hr-8423-119",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2026",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8423",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 8423",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8424-119",
       "kind": "bill",
       "title": "Promoting Access to Local Agriculture Act of 2026",
@@ -81260,6 +81359,24 @@
       }
     },
     {
+      "id": "s-4356-119",
+      "kind": "bill",
+      "title": "Protecting Moms and Babies Against Climate Change Act",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4356",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4356",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4365-119",
       "kind": "bill",
       "title": "FAFSA Verification Efficiency Act",
@@ -81304,6 +81421,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Transportation and Infrastructure.",
       "identifier": "H.Res. 1188",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1199-119",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2026, as \"National Lineman Appreciation Day\".",
+      "date": "2026-04-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1199",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 1199",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -81952,6 +82087,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.Res. 1171",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1173-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of April 2026 as \"Second Chance Month\".",
+      "date": "2026-04-14",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1173",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1173",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -85850,6 +86003,24 @@
       }
     },
     {
+      "id": "hr-7583-119",
+      "kind": "bill",
+      "title": "BE HEARD in the Workplace Act",
+      "date": "2026-02-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7583",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, House Administration, Oversight and Government Reform, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 7583",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2148-119",
       "kind": "bill",
       "title": "Veteran Caregiver Reeducation, Reemployment, and Retirement Act",
@@ -86002,6 +86173,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.Res. 1061",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1063-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"Career and Technical Education Month\".",
+      "date": "2026-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1063",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 1063",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -86668,6 +86857,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 7480",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1052-119",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2026 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2026-02-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1052",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1052",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -88928,6 +89135,24 @@
       }
     },
     {
+      "id": "hr-580-119",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act of 2025",
+      "date": "2026-01-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/580",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 381.",
+      "identifier": "H.R. 580",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6088-119",
       "kind": "bill",
       "title": "Restoring Food Security for American Families and Farmers Act of 2025",
@@ -89314,6 +89539,24 @@
       "source": "Congress.gov",
       "summary": "Reported by the Committee on Natural Resources. H. Rept. 119-432, Part I.",
       "identifier": "H.R. 435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6622-119",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2025",
+      "date": "2026-01-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6622",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 8.",
+      "identifier": "H.R. 6622",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -89828,6 +90071,24 @@
       }
     },
     {
+      "id": "hr-845-119",
+      "kind": "bill",
+      "title": "Pet and Livestock Protection Act",
+      "date": "2025-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/845",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 845",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-960-119",
       "kind": "bill",
       "title": "Expressing support for the designation of November 2025 as \"National Lung Cancer Awareness Month\" and expressing support for early detection and treatment of lung cancer.",
@@ -90052,6 +90313,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "identifier": "S. 3519",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3544-119",
+      "kind": "bill",
+      "title": "Federal Firearm Licensing Act",
+      "date": "2025-12-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3544",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3544",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -90458,6 +90737,24 @@
       }
     },
     {
+      "id": "hr-6626-119",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2025",
+      "date": "2025-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6626",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 6626",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-939-119",
       "kind": "bill",
       "title": "Impeaching Donald John Trump, President of the United States for high crimes and misdemeanors.",
@@ -90484,6 +90781,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 3442",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3460-119",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2025",
+      "date": "2025-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3460",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 3460",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -92204,6 +92519,24 @@
       }
     },
     {
+      "id": "hr-6258-119",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2025-11-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6258",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 6258",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6280-119",
       "kind": "bill",
       "title": "Access to Genetic Counselor Services Act of 2025",
@@ -92464,6 +92797,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 3236",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3256-119",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2025-11-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3256",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3256",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -93320,6 +93671,24 @@
       }
     },
     {
+      "id": "hres-871-119",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2025-11-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/871",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Rules, Armed Services, the Judiciary, Energy and Commerce, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 871",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1872-119",
       "kind": "bill",
       "title": "Critical Infrastructure Manufacturing Feasibility Act",
@@ -94040,6 +94409,24 @@
       }
     },
     {
+      "id": "s-3002-119",
+      "kind": "bill",
+      "title": "Pay Our Military Act of 2025",
+      "date": "2025-10-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3002",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Appropriations by unanimous consent.",
+      "identifier": "S. 3002",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3077-119",
       "kind": "bill",
       "title": "Safer Supervision Act of 2025",
@@ -94436,6 +94823,24 @@
       }
     },
     {
+      "id": "s-3046-119",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2025",
+      "date": "2025-10-23",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3046",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3046",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-824-119",
       "kind": "bill",
       "title": "Recognizing the religious and historical significance of the festival of Diwali.",
@@ -94598,6 +95003,24 @@
       }
     },
     {
+      "id": "hr-5761-119",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2025",
+      "date": "2025-10-14",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5761",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 5761",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5733-119",
       "kind": "bill",
       "title": "Community Mental Wellness Worker Training Act",
@@ -94607,6 +95030,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 5733",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1333-119",
+      "kind": "bill",
+      "title": "Strengthening Child Exploitation Enforcement Act",
+      "date": "2025-10-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1333",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1333",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -94642,6 +95083,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Con.Res. 56",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5708-119",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2025-10-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5708",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Financial Services, Ways and Means, the Judiciary, Education and Workforce, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 5708",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -95156,6 +95615,24 @@
       }
     },
     {
+      "id": "hr-5542-119",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2025-09-23",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5542",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.R. 5542",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5547-119",
       "kind": "bill",
       "title": "To amend the Elementary and Secondary Education Act of 1965 to provide for additional activities, resources, and data collection with respect to English learners, and for other purposes.",
@@ -95444,6 +95921,24 @@
       }
     },
     {
+      "id": "hres-753-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2025 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/753",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 753",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5355-119",
       "kind": "bill",
       "title": "Ian Kalvinskas Pediatric Liver Cancer Early Detection and Screening Act",
@@ -95722,6 +96217,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Rules.",
       "identifier": "H.Res. 730",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-733-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of the week of September 20 through September 27, 2025, as \"National Estuaries Week\".",
+      "date": "2025-09-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/733",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Natural Resources.",
+      "identifier": "H.Res. 733",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -96398,6 +96911,24 @@
       }
     },
     {
+      "id": "s-2799-119",
+      "kind": "bill",
+      "title": "Forced Arbitration Injustice Repeal Act",
+      "date": "2025-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2799",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2799",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-386-119",
       "kind": "bill",
       "title": "A resolution designating the week of September 14 through September 20, 2025, as \"Community School Coordinators Appreciation Week\".",
@@ -96496,6 +97027,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Natural Resources.",
       "identifier": "H.R. 5327",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5328-119",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2025",
+      "date": "2025-09-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5328",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committees on Energy and Commerce, Education and Workforce, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 5328",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -97262,6 +97811,24 @@
       }
     },
     {
+      "id": "s-2729-119",
+      "kind": "bill",
+      "title": "Nationwide Right To Unionize Act",
+      "date": "2025-09-04",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2729",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 2729",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-280-119",
       "kind": "bill",
       "title": "COAL Act of 2025",
@@ -97504,6 +98071,42 @@
       "source": "Congress.gov",
       "summary": "Star Print ordered on the measure.",
       "identifier": "S. 1489",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2688-119",
+      "kind": "bill",
+      "title": "District of Columbia National Guard Home Rule Act",
+      "date": "2025-09-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2688",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Armed Services.",
+      "identifier": "S. 2688",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2689-119",
+      "kind": "bill",
+      "title": "District of Columbia Police Home Rule Act",
+      "date": "2025-09-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2689",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 2689",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -105128,6 +105731,24 @@
       }
     },
     {
+      "id": "hres-470-119",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2025-06-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/470",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.Res. 470",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1957-119",
       "kind": "bill",
       "title": "No Place for LGBTQ+ Hate Act",
@@ -105172,6 +105793,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 3696",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-457-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 6, 2025, as \"National Gun Violence Awareness Day\" and June 2025 as \"National Gun Violence Awareness Month\".",
+      "date": "2025-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/457",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H2412-2414)",
+      "identifier": "H.Res. 457",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -110546,6 +111185,24 @@
       }
     },
     {
+      "id": "hres-337-119",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2025, as \"National Lineman Appreciation Day\".",
+      "date": "2025-04-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/337",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 337",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2910-119",
       "kind": "bill",
       "title": "Youth Workforce Readiness Act of 2025",
@@ -111122,6 +111779,24 @@
       }
     },
     {
+      "id": "s-1097-119",
+      "kind": "bill",
+      "title": "Interagency Patent Coordination and Improvement Act of 2025",
+      "date": "2025-04-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1097",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 41.",
+      "identifier": "S. 1097",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1406-119",
       "kind": "bill",
       "title": "SOAR Act of 2025",
@@ -111626,6 +112301,24 @@
       }
     },
     {
+      "id": "hres-322-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/322",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 322",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1364-119",
       "kind": "bill",
       "title": "Supporting American Allies Act",
@@ -111652,6 +112345,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1389",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1392-119",
+      "kind": "bill",
+      "title": "Ocean Regional Opportunity and Innovation Act of 2025",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1392",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 1392",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -111994,6 +112705,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1326",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1332-119",
+      "kind": "bill",
+      "title": "Raise the Wage Act of 2025",
+      "date": "2025-04-08",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1332",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1332",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -113012,6 +113741,24 @@
       }
     },
     {
+      "id": "hres-289-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of April 2025 as \"Second Chance Month\".",
+      "date": "2025-04-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/289",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 289",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1047-119",
       "kind": "bill",
       "title": "Assisting Small Businesses Not Fraudsters Act",
@@ -113038,6 +113785,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 37.",
       "identifier": "S. 1093",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1222-119",
+      "kind": "bill",
+      "title": "Financial Freedom Act of 2025",
+      "date": "2025-04-01",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1222",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1222",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -113308,6 +114073,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1202",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1211-119",
+      "kind": "bill",
+      "title": "AID Youth Employment Act",
+      "date": "2025-03-31",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1211",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S1926-1930)",
+      "identifier": "S. 1211",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -113948,6 +114731,24 @@
       }
     },
     {
+      "id": "s-1187-119",
+      "kind": "bill",
+      "title": "Deerfield River Wild and Scenic River Study Act of 2025",
+      "date": "2025-03-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1187",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 1187",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1197-119",
       "kind": "bill",
       "title": "SNAP Reform and Upward Mobility Act of 2025",
@@ -114398,6 +115199,24 @@
       }
     },
     {
+      "id": "s-1152-119",
+      "kind": "bill",
+      "title": "Rhode Island Fishermen's Fairness Act of 2025",
+      "date": "2025-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1152",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (Sponsor introductory remarks on measure: CR S1874-1875)",
+      "identifier": "S. 1152",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1156-119",
       "kind": "bill",
       "title": "Food Secure Strikers Act of 2025",
@@ -114758,6 +115577,24 @@
       }
     },
     {
+      "id": "s-1115-119",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2025-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1115",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1115",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1117-119",
       "kind": "bill",
       "title": "Quality Loss Adjustment Improvement for Farmers Act",
@@ -114838,6 +115675,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.J.Res. 80",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2295-119",
+      "kind": "bill",
+      "title": "WING Act of 2025",
+      "date": "2025-03-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2295",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 2295",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -121760,6 +122615,24 @@
       }
     },
     {
+      "id": "hres-128-119",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2025 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2025-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/128",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 128",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-537-119",
       "kind": "bill",
       "title": "Protecting Access for Hunters and Anglers Act of 2025",
@@ -122858,6 +123731,24 @@
       }
     },
     {
+      "id": "hres-115-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"Career and Technical Education Month\".",
+      "date": "2025-02-06",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/115",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H510)",
+      "identifier": "H.Res. 115",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-455-119",
       "kind": "bill",
       "title": "Protecting Sensitive Locations Act",
@@ -123290,6 +124181,24 @@
       }
     },
     {
+      "id": "hr-835-119",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2025-02-05",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/835",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "H.R. 835",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-986-119",
       "kind": "bill",
       "title": "Marsh-Billings-Rockefeller National Historical Park Establishment Act Amendments Act of 2025",
@@ -123334,6 +124243,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 6.",
       "identifier": "S. 347",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-408-119",
+      "kind": "bill",
+      "title": "Job Protection Act",
+      "date": "2025-02-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/408",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 408",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -123920,6 +124847,24 @@
       }
     },
     {
+      "id": "s-326-119",
+      "kind": "bill",
+      "title": "American Music Fairness Act",
+      "date": "2025-01-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/326",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 326",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-336-119",
       "kind": "bill",
       "title": "Disaster Mitigation and Tax Parity Act of 2025",
@@ -124072,6 +125017,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 794",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-799-119",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2025",
+      "date": "2025-01-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/799",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 799",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -125234,6 +126197,24 @@
       }
     },
     {
+      "id": "s-101-119",
+      "kind": "bill",
+      "title": "Nuclear Waste Informed Consent Act",
+      "date": "2025-01-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/101",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 101",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-376-119",
       "kind": "bill",
       "title": "Historic Roadways Protection Act",
@@ -125602,6 +126583,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Appropriations, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 374",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-33-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of Korean American Day.",
+      "date": "2025-01-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/33",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 33",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -126143,6 +127142,24 @@
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 240",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-29-119",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2025",
+      "date": "2025-01-07",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/29",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 29",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -127736,6 +128753,24 @@
       }
     },
     {
+      "id": "hr-3230-118",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act of 2023",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3230",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 741.",
+      "identifier": "H.R. 3230",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3283-118",
       "kind": "bill",
       "title": "Facilitating DIGITAL Applications Act",
@@ -127816,6 +128851,24 @@
       "source": "Congress.gov",
       "summary": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 118-912, Part I.",
       "identifier": "H.R. 5015",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5401-118",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5401",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 5401",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -128068,6 +129121,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 5585",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5589-118",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5589",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 5589",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -128536,6 +129607,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Trade.",
       "identifier": "H.R. 9013",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9070-118",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act of 2024",
+      "date": "2024-12-17",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9070",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 9070",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -129472,6 +130561,24 @@
       "source": "Congress.gov",
       "summary": "Held at the desk.",
       "identifier": "S. 4477",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5430-118",
+      "kind": "bill",
+      "title": "Blue Ridge Fire Safety Act of 2024",
+      "date": "2024-12-05",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5430",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 5430",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -130598,6 +131705,24 @@
       }
     },
     {
+      "id": "hr-1279-118",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2023",
+      "date": "2024-11-14",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1279",
+      "source": "Congress.gov",
+      "summary": "Motion to Discharge Committee filed by Mr. Steube. Petition No: 118-19. (<a href=\"https://clerk.house.gov/DischargePetition/2024111419?Page=2&CongressNum=118\">Discharge petition</a> text with signatures.)",
+      "identifier": "H.R. 1279",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10119-118",
       "kind": "bill",
       "title": "SBA IT Modernization Reform Act of 2024",
@@ -130660,6 +131785,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Ways and Means.",
       "identifier": "H.R. 10116",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8205-118",
+      "kind": "bill",
+      "title": "Keeping Violent Offenders Off Our Streets Act",
+      "date": "2024-11-12",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8205",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 8205",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -130750,6 +131893,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Veterans' Affairs.",
       "identifier": "H.Res. 1566",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1567-118",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2024-11-08",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1567",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Accountability, and in addition to the Committees on Rules, Armed Services, the Judiciary, Energy and Commerce, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 1567",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -132388,6 +133549,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Accountability.",
       "identifier": "H.Res. 1472",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1475-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2024 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2024-09-19",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1475",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Accountability.",
+      "identifier": "H.Res. 1475",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -134414,6 +135593,24 @@
       }
     },
     {
+      "id": "s-150-118",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act of 2023",
+      "date": "2024-07-15",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/150",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 150",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-412-118",
       "kind": "bill",
       "title": "SHIELD Act of 2023",
@@ -135998,6 +137195,24 @@
       }
     },
     {
+      "id": "hres-1271-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 7, 2024, as \"National Gun Violence Awareness Day\" and June 2024 as \"National Gun Violence Awareness Month\".",
+      "date": "2024-06-03",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1271",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1271",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4441-118",
       "kind": "bill",
       "title": "Capital for Beginning Farmers and Ranchers Act of 2024",
@@ -136006,6 +137221,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 4441",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-716-118",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of June 7, 2024, as \"National Gun Violence Awareness Day\" and June 2024 as \"National Gun Violence Awareness Month\".",
+      "date": "2024-06-03",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/716",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S3934)",
+      "identifier": "S.Res. 716",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -136690,6 +137923,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 8397",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1226-118",
+      "kind": "bill",
+      "title": "Resolution memorializing law enforcement officers killed in the line of duty.",
+      "date": "2024-05-14",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1226",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1226",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -137420,6 +138671,24 @@
       }
     },
     {
+      "id": "hres-1157-118",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2024, as \"National Lineman Appreciation Day\".",
+      "date": "2024-04-26",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1157",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
+      "identifier": "H.Res. 1157",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8118-118",
       "kind": "bill",
       "title": "ACERO Act of 2024",
@@ -138041,6 +139310,24 @@
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S.Res. 627",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3446-118",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2023",
+      "date": "2024-04-05",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3446",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 367.",
+      "identifier": "H.R. 3446",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -139508,6 +140795,24 @@
       }
     },
     {
+      "id": "hres-1013-118",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2024 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2024-02-14",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1013",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1013",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7336-118",
       "kind": "bill",
       "title": "Equal Federal Funding for the District of Columbia Act",
@@ -139742,6 +141047,24 @@
       }
     },
     {
+      "id": "hr-7194-118",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2024",
+      "date": "2024-02-02",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7194",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Environment, Manufacturing, and Critical Materials.",
+      "identifier": "H.R. 7194",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7195-118",
       "kind": "bill",
       "title": "Protecting the Mailing of Firearms Act",
@@ -139787,6 +141110,24 @@
       "summary": "Referred to the House Committee on Education and the Workforce.",
       "identifier": "H.Res. 993",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3725-118",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2024",
+      "date": "2024-02-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3725",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 3725",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -142118,6 +143459,24 @@
       }
     },
     {
+      "id": "hres-855-118",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2023-11-10",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/855",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.Res. 855",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6329-118",
       "kind": "bill",
       "title": "Open Source Intelligence Availability Act",
@@ -142126,6 +143485,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Intelligence (Permanent Select).",
       "identifier": "H.R. 6329",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6358-118",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2023",
+      "date": "2023-11-09",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6358",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and the Workforce.",
+      "identifier": "H.R. 6358",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -142163,6 +143540,24 @@
       "summary": "Referred to the House Committee on Veterans' Affairs.",
       "identifier": "H.Res. 859",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3283-118",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2023",
+      "date": "2023-11-09",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3283",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 3283",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -142352,6 +143747,24 @@
       }
     },
     {
+      "id": "s-3212-118",
+      "kind": "bill",
+      "title": "Federal Firearm Licensing Act",
+      "date": "2023-11-02",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3212",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3212",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3213-118",
       "kind": "bill",
       "title": "Tech Safety for Victims of Domestic Violence, Dating Violence, Sexual Assault, and Stalking Act",
@@ -142361,6 +143774,24 @@
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 3213",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6154-118",
+      "kind": "bill",
+      "title": "Responsible Gun Ownership Licensing Act",
+      "date": "2023-11-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6154",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 6154",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -143540,6 +144971,24 @@
       }
     },
     {
+      "id": "hres-721-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2023 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2023-09-21",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/721",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Accountability.",
+      "identifier": "H.Res. 721",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2878-118",
       "kind": "bill",
       "title": "Flexibility for Workers Education Act",
@@ -143954,6 +145403,24 @@
       }
     },
     {
+      "id": "hr-5435-118",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2023-09-13",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5435",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 5435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5446-118",
       "kind": "bill",
       "title": "Justice for Angel Families Act",
@@ -143999,6 +145466,24 @@
       "summary": "Referred to the House Committee on Natural Resources.",
       "identifier": "H.R. 5453",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2776-118",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2023-09-13",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2776",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2776",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -145042,6 +146527,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
       "identifier": "H.R. 4290",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4832-118",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2023",
+      "date": "2023-07-28",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4832",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 4832",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -146150,6 +147653,24 @@
       }
     },
     {
+      "id": "s-2424-118",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2023",
+      "date": "2023-07-20",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2424",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 2424",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2435-118",
       "kind": "bill",
       "title": "Improving Access to Nutrition Act of 2023",
@@ -146428,6 +147949,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 2365",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-728-118",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2023-07-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/728",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 134.",
+      "identifier": "S. 728",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -147878,6 +149417,42 @@
       }
     },
     {
+      "id": "s-2041-118",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2023-06-15",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2041",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 2041",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4123-118",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2023",
+      "date": "2023-06-14",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4123",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 4123",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-4138-118",
       "kind": "bill",
       "title": "Federal Prisons Accountability Act of 2023",
@@ -148436,6 +150011,24 @@
       }
     },
     {
+      "id": "sres-237-118",
+      "kind": "bill",
+      "title": "A resolution remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2023-06-06",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/237",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Relations. (text: CR S1984-1985)",
+      "identifier": "S.Res. 237",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1644-118",
       "kind": "bill",
       "title": "7(a) Loan Agent Oversight Act",
@@ -148616,6 +150209,42 @@
       }
     },
     {
+      "id": "hres-462-118",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2023-06-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/462",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.Res. 462",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-231-118",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of June 2, 2023, as \"National Gun Violence Awareness Day\" and June 2023 as \"National Gun Violence Awareness Month\".",
+      "date": "2023-06-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/231",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S1901)",
+      "identifier": "S.Res. 231",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2796-118",
       "kind": "bill",
       "title": "Promoting Opportunities for Non-Traditional Capital Formation Act",
@@ -148634,6 +150263,24 @@
       }
     },
     {
+      "id": "hr-3769-118",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2023",
+      "date": "2023-05-31",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3769",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 3769",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3775-118",
       "kind": "bill",
       "title": "Corey Adams Searchlight Act",
@@ -148642,6 +150289,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 3775",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-459-118",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 2, 2023, as \"National Gun Violence Awareness Day\" and June 2023 as \"National Gun Violence Awareness Month\".",
+      "date": "2023-05-31",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/459",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 459",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -149030,6 +150695,24 @@
       }
     },
     {
+      "id": "hr-3302-118",
+      "kind": "bill",
+      "title": "Protecting Moms and Babies Against Climate Change Act",
+      "date": "2023-05-19",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3302",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 3302",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3311-118",
       "kind": "bill",
       "title": "Coastal Broadband Deployment Act",
@@ -149120,6 +150803,24 @@
       }
     },
     {
+      "id": "hr-3492-118",
+      "kind": "bill",
+      "title": "Gun Owner Registration Information Protection Act",
+      "date": "2023-05-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3492",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 3492",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3494-118",
       "kind": "bill",
       "title": "Extinction Prevention Act of 2023",
@@ -149200,6 +150901,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1675",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1680-118",
+      "kind": "bill",
+      "title": "Gun Owner Registration Information Protection Act",
+      "date": "2023-05-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1680",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 1680",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -149426,6 +151145,42 @@
       }
     },
     {
+      "id": "s-1645-118",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2023",
+      "date": "2023-05-17",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1645",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1645",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1646-118",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2023",
+      "date": "2023-05-17",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1646",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1646",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1661-118",
       "kind": "bill",
       "title": "Strength in Diversity Act of 2023",
@@ -149498,6 +151253,24 @@
       }
     },
     {
+      "id": "hres-363-118",
+      "kind": "bill",
+      "title": "Resolution memorializing law enforcement officers killed in the line of duty",
+      "date": "2023-05-15",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/363",
+      "source": "Congress.gov",
+      "summary": "The title of the measure was amended. Agreed to without objection.",
+      "identifier": "H.Res. 363",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1593-118",
       "kind": "bill",
       "title": "Extending WIC for New Moms Act",
@@ -149524,6 +151297,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Rules and Administration.",
       "identifier": "S. 1596",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1601-118",
+      "kind": "bill",
+      "title": "Protecting Moms and Babies Against Climate Change Act",
+      "date": "2023-05-15",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1601",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1601",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -150686,6 +152477,24 @@
       }
     },
     {
+      "id": "hr-2953-118",
+      "kind": "bill",
+      "title": "FAIR Act of 2023",
+      "date": "2023-04-27",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2953",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 2953",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2983-118",
       "kind": "bill",
       "title": "Fresh Start Act of 2023",
@@ -150713,6 +152522,24 @@
       "summary": "Sponsor introductory remarks on measure. (CR H2080)",
       "identifier": "H.Res. 296",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1376-118",
+      "kind": "bill",
+      "title": "Forced Arbitration Injustice Repeal Act",
+      "date": "2023-04-27",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1376",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1376",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -151622,6 +153449,24 @@
       }
     },
     {
+      "id": "sres-163-118",
+      "kind": "bill",
+      "title": "A resolution supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2023-04-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/163",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Homeland Security and Governmental Affairs. (text: CR S1214-1215)",
+      "identifier": "S.Res. 163",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2648-118",
       "kind": "bill",
       "title": "Protecting Horses from Soring Act of 2023",
@@ -151630,6 +153475,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 2648",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-302-118",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2023, as \"National Lineman Appreciation Day\".",
+      "date": "2023-04-17",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/302",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 302",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -151792,6 +153655,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Accountability.",
       "identifier": "H.Res. 286",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-287-118",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2023-04-10",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/287",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 287",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -152080,6 +153961,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 1085",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1103-118",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act",
+      "date": "2023-03-30",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1103",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1103",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -153944,6 +155843,24 @@
       }
     },
     {
+      "id": "s-640-118",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2023-03-02",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/640",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 640",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hjres-36-118",
       "kind": "bill",
       "title": "Proposing a balanced budget amendment to the Constitution of the United States.",
@@ -153998,6 +155915,24 @@
       }
     },
     {
+      "id": "hr-1301-118",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2023-03-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/1301",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Accountability, and in addition to the Committees on Financial Services, Ways and Means, the Judiciary, Education and the Workforce, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 1301",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1302-118",
       "kind": "bill",
       "title": "Gun Records Restoration and Preservation Act",
@@ -154007,6 +155942,24 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 1302",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-582-118",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2023",
+      "date": "2023-03-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/582",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 582",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -155158,6 +157111,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 926",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-120-118",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2023 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2023-02-09",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/120",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 120",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -157724,6 +159695,24 @@
       }
     },
     {
+      "id": "hr-69-117",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2021",
+      "date": "2022-12-15",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/69",
+      "source": "Congress.gov",
+      "summary": "Motion to Discharge Committee filed by Mr. Mooney. Petition No: 117-18.",
+      "identifier": "H.R. 69",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9583-117",
       "kind": "bill",
       "title": "Matthew Lawrence Perna Act of 2022",
@@ -158498,6 +160487,24 @@
       }
     },
     {
+      "id": "hres-1461-117",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2022-11-11",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1461",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.Res. 1461",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9282-117",
       "kind": "bill",
       "title": "Veterans Protection from Fraud Act",
@@ -158704,6 +160711,42 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 3820",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3900-117",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2021",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3900",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 3900",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3929-117",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3929",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 3929",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -158992,6 +161035,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 5431",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5456-117",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5456",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 5456",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -159578,6 +161639,24 @@
       }
     },
     {
+      "id": "hr-8534-117",
+      "kind": "bill",
+      "title": "Responsible Gun Ownership Licensing Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8534",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 8534",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8830-117",
       "kind": "bill",
       "title": "Law Enforcement Scenario-Based Training for Safety and De-Escalation Act of 2022",
@@ -159658,6 +161737,78 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.Res. 1066",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1144-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 3, 2022, as \"National Gun Violence Awareness Day\" and June 2022 as \"National Gun Violence Awareness Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1144",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 1144",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-437-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 4, 2021, as \"National Gun Violence Awareness Day\" and June 2021 as \"National Gun Violence Awareness Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/437",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 437",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-787-117",
+      "kind": "bill",
+      "title": "Recognizing the service of all District of Columbia veterans, condemning the denial of voting representation in Congress and full local self-government for veterans and their families who are District of Columbia residents, and calling for statehood for the District of Columbia through the enactment of the Washington, D.C. Admission Act (H.R. 51 and S. 51), particularly in light of the service of District of Columbia veterans in every American war.",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/787",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.Res. 787",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-924-117",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2022 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/924",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 924",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -159802,6 +161953,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Labor.",
       "identifier": "H.Res. 1441",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9195-117",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2022",
+      "date": "2022-10-18",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9195",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 9195",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -160100,6 +162269,24 @@
       }
     },
     {
+      "id": "s-4981-117",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2022",
+      "date": "2022-09-28",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4981",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 4981",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-4118-117",
       "kind": "bill",
       "title": "Break the Cycle of Violence Act",
@@ -160324,6 +162511,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
       "identifier": "H.R. 8503",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1380-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2022 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2022-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1380",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Reform.",
+      "identifier": "H.Res. 1380",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -161558,6 +163763,42 @@
       }
     },
     {
+      "id": "hr-8148-117",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2022",
+      "date": "2022-06-17",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8148",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Labor.",
+      "identifier": "H.R. 8148",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4429-117",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2022",
+      "date": "2022-06-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4429",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4429",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-682-117",
       "kind": "bill",
       "title": "A resolution designating June 15, 2022, as \"World Elder Abuse Awareness Day\" and the month of June as \"Elder Abuse Awareness Month\".",
@@ -161810,6 +164051,24 @@
       }
     },
     {
+      "id": "s-4263-117",
+      "kind": "bill",
+      "title": "Federal Firearm Licensing Act",
+      "date": "2022-05-19",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4263",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 4263",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4230-117",
       "kind": "bill",
       "title": "Strength in Diversity Act of 2022",
@@ -161854,6 +164113,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Labor.",
       "identifier": "H.R. 7785",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7766-117",
+      "kind": "bill",
+      "title": "Trust the Science Act",
+      "date": "2022-05-13",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7766",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Natural Resources.",
+      "identifier": "H.R. 7766",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -162278,6 +164555,24 @@
       }
     },
     {
+      "id": "hres-1059-117",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2022, as National Lineman Appreciation Day.",
+      "date": "2022-04-15",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1059",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy.",
+      "identifier": "H.Res. 1059",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7517-117",
       "kind": "bill",
       "title": "Guaranteeing Overtime for Truckers Act",
@@ -162656,6 +164951,24 @@
       }
     },
     {
+      "id": "hr-963-117",
+      "kind": "bill",
+      "title": "FAIR Act of 2022",
+      "date": "2022-03-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/963",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 963",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3866-117",
       "kind": "bill",
       "title": "Ocean Regional Opportunity and Innovation Act of 2022",
@@ -162682,6 +164995,24 @@
       "source": "Congress.gov",
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Voice Vote. (consideration: CR S1248; text: CR S1255-1256)",
       "identifier": "S.Res. 551",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-623-117",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2021",
+      "date": "2022-03-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/623",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 623",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -163682,6 +166013,24 @@
       }
     },
     {
+      "id": "hr-5230-117",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2021-12-07",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5230",
+      "source": "Congress.gov",
+      "summary": "Subcommittee Hearings Held.",
+      "identifier": "H.R. 5230",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6139-117",
       "kind": "bill",
       "title": "Responsible Budgeting Act",
@@ -164582,6 +166931,42 @@
       }
     },
     {
+      "id": "hr-2708-117",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2021",
+      "date": "2021-10-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2708",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Antitrust, Commercial, and Administrative Law.",
+      "identifier": "H.R. 2708",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2751-117",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2021",
+      "date": "2021-10-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2751",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 2751",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2834-117",
       "kind": "bill",
       "title": "Protecting Miranda Rights for Kids Act",
@@ -164762,6 +167147,24 @@
       }
     },
     {
+      "id": "hr-5567-117",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2021",
+      "date": "2021-10-14",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5567",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee for Indigenous Peoples of the United States.",
+      "identifier": "H.R. 5567",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5504-117",
       "kind": "bill",
       "title": "Urban Waters Federal Partnership Act of 2021",
@@ -164888,6 +167291,24 @@
       }
     },
     {
+      "id": "s-2985-117",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2021",
+      "date": "2021-10-07",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2985",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 2985",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-416-117",
       "kind": "bill",
       "title": "A resolution designating the week of October 17 through 23, 2021, as \"National Chemistry Week\".",
@@ -164897,6 +167318,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6993; text: CR S7005)",
       "identifier": "S.Res. 416",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2884-117",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Through Improvements to Patent Litigation Act",
+      "date": "2021-09-30",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2884",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+      "identifier": "H.R. 2884",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -164960,6 +167399,42 @@
       }
     },
     {
+      "id": "s-2900-117",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2021-09-29",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2900",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 2900",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5325-117",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2021-09-22",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5325",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.R. 5325",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2804-117",
       "kind": "bill",
       "title": "Early Participation in Regulations Act of 2021",
@@ -164968,6 +167443,60 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "S. 2804",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hconres-52-117",
+      "kind": "bill",
+      "title": "Government Shutdown Prevention Act of 2021",
+      "date": "2021-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-concurrent-resolution/52",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.Con.Res. 52",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-672-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2021 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2021-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/672",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Reform.",
+      "identifier": "H.Res. 672",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2760-117",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2021-09-20",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2760",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 2760",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -165274,6 +167803,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Europe, Energy, the Environment and Cyber.",
       "identifier": "H.R. 4873",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-456-117",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2021-08-04",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/456",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Asia, the Pacific, Central Asia and Nonproliferation.",
+      "identifier": "H.Res. 456",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -166112,6 +168659,24 @@
       }
     },
     {
+      "id": "s-2090-117",
+      "kind": "bill",
+      "title": "Disarm Hate Act",
+      "date": "2021-06-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2090",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2090",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3895-117",
       "kind": "bill",
       "title": "College Athlete Right to Organize Act",
@@ -166247,6 +168812,24 @@
       "summary": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 227. (CR S3981)",
       "identifier": "H.R. 7",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-259-117",
+      "kind": "bill",
+      "title": "A resolution remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Community Party, and for other purposes.",
+      "date": "2021-06-08",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/259",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Relations. (text: CR S3989-3990)",
+      "identifier": "S.Res. 259",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -166678,6 +169261,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Antitrust, Commercial, and Administrative Law.",
       "identifier": "H.R. 1776",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1827-117",
+      "kind": "bill",
+      "title": "Gun Owner Registration Information Protection Act",
+      "date": "2021-05-18",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1827",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 1827",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -167246,6 +169847,24 @@
       }
     },
     {
+      "id": "hres-140-117",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2021 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2021-04-28",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/140",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.Res. 140",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1373-117",
       "kind": "bill",
       "title": "SAME Act",
@@ -167354,6 +169973,24 @@
       }
     },
     {
+      "id": "s-1334-117",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2021",
+      "date": "2021-04-22",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1334",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 1334",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1338-117",
       "kind": "bill",
       "title": "Equal Access to Justice for Victims of Gun Violence Act",
@@ -167390,6 +170027,24 @@
       }
     },
     {
+      "id": "s-1247-117",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2021",
+      "date": "2021-04-20",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1247",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1247",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1195-117",
       "kind": "bill",
       "title": "Workplace Violence Prevention for Health Care and Social Service Workers Act",
@@ -167398,6 +170053,42 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "H.R. 1195",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-325-117",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2021, as National Lineman Appreciation Day.",
+      "date": "2021-04-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/325",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy.",
+      "identifier": "H.Res. 325",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-326-117",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2021-04-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/326",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Communications and Technology.",
+      "identifier": "H.Res. 326",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -167480,6 +170171,24 @@
       }
     },
     {
+      "id": "sres-158-117",
+      "kind": "bill",
+      "title": "A resolution supporting the goals and ideals of National Public Safety Telecommunicators Week.",
+      "date": "2021-04-15",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/158",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Homeland Security and Governmental Affairs. (text: CR S1991-1992)",
+      "identifier": "S.Res. 158",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1108-117",
       "kind": "bill",
       "title": "Keep Americans Safe Act",
@@ -167542,6 +170251,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Environment and Climate Change.",
       "identifier": "H.R. 2397",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2490-117",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2021-04-13",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2490",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Labor.",
+      "identifier": "H.R. 2490",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -168002,6 +170729,24 @@
       }
     },
     {
+      "id": "hr-701-117",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act",
+      "date": "2021-03-22",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/701",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Antitrust, Commercial, and Administrative Law.",
+      "identifier": "H.R. 701",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-748-117",
       "kind": "bill",
       "title": "Ethan's Law",
@@ -168245,6 +170990,24 @@
       "summary": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "H.R. 842",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-702-117",
+      "kind": "bill",
+      "title": "Gun Owner Registration Information Protection Act",
+      "date": "2021-03-11",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/702",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 702",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -168812,6 +171575,24 @@
       }
     },
     {
+      "id": "s-505-117",
+      "kind": "bill",
+      "title": "Forced Arbitration Injustice Repeal Act",
+      "date": "2021-03-01",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/505",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 505",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sjres-9-117",
       "kind": "bill",
       "title": "A joint resolution proposing an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices.",
@@ -169262,6 +172043,24 @@
       }
     },
     {
+      "id": "s-294-117",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act",
+      "date": "2021-02-08",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/294",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 294",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-42-117",
       "kind": "bill",
       "title": "A resolution honoring the memories of the victims of the senseless attack at Marjory Stoneman Douglas High School on February 14, 2018.",
@@ -169360,6 +172159,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 190",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-205-117",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2021-02-03",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/205",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 205",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -169478,6 +172295,24 @@
       }
     },
     {
+      "id": "s-170-117",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act",
+      "date": "2021-02-02",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/170",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 170",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-656-117",
       "kind": "bill",
       "title": "District of Columbia Police Home Rule Act",
@@ -169559,6 +172394,24 @@
       "summary": "Referred to the House Committee on Education and Labor.",
       "identifier": "H.R. 614",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-105-117",
+      "kind": "bill",
+      "title": "Government Shutdown Prevention Act of 2021",
+      "date": "2021-01-28",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/105",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 105",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

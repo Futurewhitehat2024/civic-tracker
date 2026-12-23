@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -199,6 +199,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1202",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1211-119",
+      "kind": "bill",
+      "title": "AID Youth Employment Act",
+      "date": "2025-03-31",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1211",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S1926-1930)",
+      "identifier": "S. 1211",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -839,6 +857,24 @@
       }
     },
     {
+      "id": "s-1187-119",
+      "kind": "bill",
+      "title": "Deerfield River Wild and Scenic River Study Act of 2025",
+      "date": "2025-03-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1187",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 1187",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1197-119",
       "kind": "bill",
       "title": "SNAP Reform and Upward Mobility Act of 2025",
@@ -1289,6 +1325,24 @@
       }
     },
     {
+      "id": "s-1152-119",
+      "kind": "bill",
+      "title": "Rhode Island Fishermen's Fairness Act of 2025",
+      "date": "2025-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1152",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (Sponsor introductory remarks on measure: CR S1874-1875)",
+      "identifier": "S. 1152",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1156-119",
       "kind": "bill",
       "title": "Food Secure Strikers Act of 2025",
@@ -1649,6 +1703,24 @@
       }
     },
     {
+      "id": "s-1115-119",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2025-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1115",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 1115",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1117-119",
       "kind": "bill",
       "title": "Quality Loss Adjustment Improvement for Farmers Act",
@@ -1729,6 +1801,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.J.Res. 80",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2295-119",
+      "kind": "bill",
+      "title": "WING Act of 2025",
+      "date": "2025-03-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2295",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 2295",
       "chamber": "house",
       "documentType": null,
       "tags": [],

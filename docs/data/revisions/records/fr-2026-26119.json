@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26119/request-of-nominations-us-preventive-services-task-force"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "68f8e2a9dfa973d91dd964a6d573e7541aecaaff5863a0973ad4eee0064725e5",
+      "previousHash": "467f7b8e3038af110877098a4b3de4b287766d24a62cc1265eb26e1fad8c8203",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

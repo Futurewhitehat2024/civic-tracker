@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -145,6 +145,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Labor.",
       "identifier": "H.Res. 1441",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9195-117",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2022",
+      "date": "2022-10-18",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9195",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 9195",
       "chamber": "house",
       "documentType": null,
       "tags": [],

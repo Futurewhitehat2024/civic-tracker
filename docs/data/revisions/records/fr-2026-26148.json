@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26148/notice-of-proposed-reinterment-baylor-universitys-mayborn-museum-complex-waco-tx"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "d265b2ae85481dd9156d6b4b5bbaca0480d796e7be02a0c6c42ab498c1863cf7",
+      "previousHash": "ccec421e51ff007e4f898dd0364f908048287b79b27b554c357865b1c55d2e5a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

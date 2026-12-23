@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -749,6 +749,24 @@
       }
     },
     {
+      "id": "hr-7583-119",
+      "kind": "bill",
+      "title": "BE HEARD in the Workplace Act",
+      "date": "2026-02-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7583",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, House Administration, Oversight and Government Reform, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 7583",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2148-119",
       "kind": "bill",
       "title": "Veteran Caregiver Reeducation, Reemployment, and Retirement Act",
@@ -901,6 +919,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.Res. 1061",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1063-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"Career and Technical Education Month\".",
+      "date": "2026-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1063",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 1063",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1567,6 +1603,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 7480",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1052-119",
+      "kind": "bill",
+      "title": "Expressing support for designation of the month of February 2026 as \"National Teen Dating Violence Awareness and Prevention Month\".",
+      "date": "2026-02-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1052",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1052",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,0 +1,30 @@
+{
+  "id": "hr-7543-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "f55a12c48c6009f2b326e7acb1f239cc995e3a93f57570f8ec311335804f6e9d",
+      "previousHash": "602d0875a97cf5498547638327916aba7f7cc5238f4dcde42ddccf8db9f0f2ff",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

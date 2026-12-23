@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26129/self-regulatory-organizations-nyse-american-llc-notice-of-designation-of-a-longer-period-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "799d22c44c32157ded01b138ac6ef255f32377c173bd8fd4b0027cf33d14c23f",
+      "previousHash": "e168b1e0b11da0695bf7d17839b9ddade95dd628d27fbaffd43b0eaf5c69eb5e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

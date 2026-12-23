@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26109/cvc-psec-private-secondaries-fund-and-cvc-secondary-partners-us-llc"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "1574b935a485300c9efa935c20f50f7b953b99ebc124e5a8d3a08e76e2ff35c9",
+      "previousHash": "013cdd09e2e511aaf436bd3e62bd710a354f779e375f68d1f5c3404a1bf706f8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

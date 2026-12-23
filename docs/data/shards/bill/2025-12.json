@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -281,6 +281,24 @@
       }
     },
     {
+      "id": "hr-845-119",
+      "kind": "bill",
+      "title": "Pet and Livestock Protection Act",
+      "date": "2025-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/845",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 845",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-960-119",
       "kind": "bill",
       "title": "Expressing support for the designation of November 2025 as \"National Lung Cancer Awareness Month\" and expressing support for early detection and treatment of lung cancer.",
@@ -505,6 +523,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "identifier": "S. 3519",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3544-119",
+      "kind": "bill",
+      "title": "Federal Firearm Licensing Act",
+      "date": "2025-12-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3544",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3544",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -911,6 +947,24 @@
       }
     },
     {
+      "id": "hr-6626-119",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2025",
+      "date": "2025-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6626",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 6626",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-939-119",
       "kind": "bill",
       "title": "Impeaching Donald John Trump, President of the United States for high crimes and misdemeanors.",
@@ -937,6 +991,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 3442",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3460-119",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2025",
+      "date": "2025-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3460",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 3460",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

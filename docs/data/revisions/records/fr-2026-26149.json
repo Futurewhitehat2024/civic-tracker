@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26149/notice-of-intended-repatriation-research-laboratories-of-archaeology-university-of-north-carolina-at"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "9770a3fdc5d4cc76ad8c223e7fda8c0a383420c482d09dbd687f6e3a1d8701d5",
+      "previousHash": "a115e03c977a16cfbd7795ba344ea5ed15759721b4f0240e6a49a47e48cbd0fe",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

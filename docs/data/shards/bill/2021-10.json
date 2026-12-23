@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -317,6 +317,42 @@
       }
     },
     {
+      "id": "hr-2708-117",
+      "kind": "bill",
+      "title": "Sunshine for Regulatory Decrees and Settlements Act of 2021",
+      "date": "2021-10-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2708",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Antitrust, Commercial, and Administrative Law.",
+      "identifier": "H.R. 2708",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2751-117",
+      "kind": "bill",
+      "title": "PFAS Accountability Act of 2021",
+      "date": "2021-10-19",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2751",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on the Constitution, Civil Rights, and Civil Liberties.",
+      "identifier": "H.R. 2751",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2834-117",
       "kind": "bill",
       "title": "Protecting Miranda Rights for Kids Act",
@@ -497,6 +533,24 @@
       }
     },
     {
+      "id": "hr-5567-117",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2021",
+      "date": "2021-10-14",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5567",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee for Indigenous Peoples of the United States.",
+      "identifier": "H.R. 5567",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5504-117",
       "kind": "bill",
       "title": "Urban Waters Federal Partnership Act of 2021",
@@ -613,6 +667,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 2979",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2985-117",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2021",
+      "date": "2021-10-07",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2985",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 2985",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

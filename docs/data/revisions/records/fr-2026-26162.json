@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26162/notice-of-inventory-completion-university-of-texas-at-austin-texas-archeological-research-laboratory"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "89c8adb3424060d698b0f9ac9bdbe711e558c399a49dff092f460ed9a5187532",
+      "previousHash": "414cb8d4ad95e023b9aa51261972d9fc498fec331f0b817463bbdc0de7a581df",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

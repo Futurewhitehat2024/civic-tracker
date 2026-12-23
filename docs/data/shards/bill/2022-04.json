@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -163,6 +163,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Livestock and Foreign Agriculture.",
       "identifier": "H.R. 7291",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1059-117",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2022, as National Lineman Appreciation Day.",
+      "date": "2022-04-15",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1059",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy.",
+      "identifier": "H.Res. 1059",
       "chamber": "house",
       "documentType": null,
       "tags": [],

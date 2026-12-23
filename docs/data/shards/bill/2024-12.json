@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -623,6 +623,24 @@
       }
     },
     {
+      "id": "hr-3230-118",
+      "kind": "bill",
+      "title": "Unfunded Mandates Accountability and Transparency Act of 2023",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3230",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 741.",
+      "identifier": "H.R. 3230",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3283-118",
       "kind": "bill",
       "title": "Facilitating DIGITAL Applications Act",
@@ -703,6 +721,24 @@
       "source": "Congress.gov",
       "summary": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 118-912, Part I.",
       "identifier": "H.R. 5015",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5401-118",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5401",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 5401",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -955,6 +991,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 5585",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5589-118",
+      "kind": "bill",
+      "title": "9/11 Memorial and Museum Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5589",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 5589",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1423,6 +1477,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Trade.",
       "identifier": "H.R. 9013",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9070-118",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act of 2024",
+      "date": "2024-12-17",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9070",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 9070",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2359,6 +2431,24 @@
       "source": "Congress.gov",
       "summary": "Held at the desk.",
       "identifier": "S. 4477",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5430-118",
+      "kind": "bill",
+      "title": "Blue Ridge Fire Safety Act of 2024",
+      "date": "2024-12-05",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5430",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
+      "identifier": "S. 5430",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -821,6 +821,42 @@
       }
     },
     {
+      "id": "s-2041-118",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2023-06-15",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2041",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 2041",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4123-118",
+      "kind": "bill",
+      "title": "Parental Notification and Intervention Act of 2023",
+      "date": "2023-06-14",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4123",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 4123",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-4138-118",
       "kind": "bill",
       "title": "Federal Prisons Accountability Act of 2023",
@@ -1379,6 +1415,24 @@
       }
     },
     {
+      "id": "sres-237-118",
+      "kind": "bill",
+      "title": "A resolution remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2023-06-06",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/237",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Relations. (text: CR S1984-1985)",
+      "identifier": "S.Res. 237",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1644-118",
       "kind": "bill",
       "title": "7(a) Loan Agent Oversight Act",
@@ -1550,6 +1604,42 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 3788",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-462-118",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2023-06-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/462",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.Res. 462",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-231-118",
+      "kind": "bill",
+      "title": "A resolution expressing support for the designation of June 2, 2023, as \"National Gun Violence Awareness Day\" and June 2023 as \"National Gun Violence Awareness Month\".",
+      "date": "2023-06-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/231",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S1901)",
+      "identifier": "S.Res. 231",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

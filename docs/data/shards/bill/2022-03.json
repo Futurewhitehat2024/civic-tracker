@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -137,6 +137,24 @@
       }
     },
     {
+      "id": "hr-963-117",
+      "kind": "bill",
+      "title": "FAIR Act of 2022",
+      "date": "2022-03-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/963",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "H.R. 963",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3866-117",
       "kind": "bill",
       "title": "Ocean Regional Opportunity and Innovation Act of 2022",
@@ -163,6 +181,24 @@
       "source": "Congress.gov",
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Voice Vote. (consideration: CR S1248; text: CR S1255-1256)",
       "identifier": "S.Res. 551",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-623-117",
+      "kind": "bill",
+      "title": "Sunshine Protection Act of 2021",
+      "date": "2022-03-16",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/623",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 623",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

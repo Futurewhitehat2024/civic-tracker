@@ -1,15 +1,33 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
+    {
+      "id": "hr-2884-117",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Through Improvements to Patent Litigation Act",
+      "date": "2021-09-30",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2884",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+      "identifier": "H.R. 2884",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "s-2908-117",
       "kind": "bill",
@@ -65,6 +83,42 @@
       }
     },
     {
+      "id": "s-2900-117",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2021-09-29",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2900",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 2900",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5325-117",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2021-09-22",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5325",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.R. 5325",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2804-117",
       "kind": "bill",
       "title": "Early Participation in Regulations Act of 2021",
@@ -73,6 +127,60 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "S. 2804",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hconres-52-117",
+      "kind": "bill",
+      "title": "Government Shutdown Prevention Act of 2021",
+      "date": "2021-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-concurrent-resolution/52",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.Con.Res. 52",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-672-117",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2021 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2021-09-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/672",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Reform.",
+      "identifier": "H.Res. 672",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2760-117",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2021-09-20",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2760",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 2760",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

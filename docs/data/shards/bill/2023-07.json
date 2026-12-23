@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -181,6 +181,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on General Farm Commodities, Risk Management, and Credit.",
       "identifier": "H.R. 4290",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4832-118",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2023",
+      "date": "2023-07-28",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4832",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Health.",
+      "identifier": "H.R. 4832",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1289,6 +1307,24 @@
       }
     },
     {
+      "id": "s-2424-118",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2023",
+      "date": "2023-07-20",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2424",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 2424",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2435-118",
       "kind": "bill",
       "title": "Improving Access to Nutrition Act of 2023",
@@ -1567,6 +1603,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 2365",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-728-118",
+      "kind": "bill",
+      "title": "Paycheck Fairness Act",
+      "date": "2023-07-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/728",
+      "source": "Congress.gov",
+      "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 134.",
+      "identifier": "S. 728",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

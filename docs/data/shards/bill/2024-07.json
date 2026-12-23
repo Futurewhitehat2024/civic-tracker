@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -470,6 +470,24 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 9047",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-150-118",
+      "kind": "bill",
+      "title": "Affordable Prescriptions for Patients Act of 2023",
+      "date": "2024-07-15",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/150",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 150",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

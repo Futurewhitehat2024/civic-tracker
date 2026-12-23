@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26166/movement-of-fresh-persian-lime-fruit-for-consumption-from-hawaii-into-the-continental-united-states"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "b8e371dbc1b25bb6b3b44ac51707e6b4ee1e0dce58586869041e28514152fd50",
+      "previousHash": "21fcd71e3e75b9f96c647da245af95f2a87bbd64bd72e71fe72135b453588d49",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

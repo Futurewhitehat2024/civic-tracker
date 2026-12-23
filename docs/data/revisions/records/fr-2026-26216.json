@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26216/massachusetts-bay-transportation-authoritys-request-to-amend-its-positive-train-control-safety-plan"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "c7322a63de1b13cd9c04641989ab9b1d7dac47a09b73a6eacbc82d703a44de22",
+      "previousHash": "1621858e9e4ab4f950624b2c97f94d24b49620f61149bd068bfffe5efda7893a",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FRA-2010-0030-0147"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -253,6 +253,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 246.",
       "identifier": "S. 2978",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3002-119",
+      "kind": "bill",
+      "title": "Pay Our Military Act of 2025",
+      "date": "2025-10-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3002",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Appropriations by unanimous consent.",
+      "identifier": "S. 3002",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -659,6 +677,24 @@
       }
     },
     {
+      "id": "s-3046-119",
+      "kind": "bill",
+      "title": "Gang Activity Reporting Act of 2025",
+      "date": "2025-10-23",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3046",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3046",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-824-119",
       "kind": "bill",
       "title": "Recognizing the religious and historical significance of the festival of Diwali.",
@@ -821,6 +857,24 @@
       }
     },
     {
+      "id": "hr-5761-119",
+      "kind": "bill",
+      "title": "Fair Warning Act of 2025",
+      "date": "2025-10-14",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5761",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 5761",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5733-119",
       "kind": "bill",
       "title": "Community Mental Wellness Worker Training Act",
@@ -830,6 +884,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 5733",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1333-119",
+      "kind": "bill",
+      "title": "Strengthening Child Exploitation Enforcement Act",
+      "date": "2025-10-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1333",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 1333",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -865,6 +937,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Con.Res. 56",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5708-119",
+      "kind": "bill",
+      "title": "Federal Employees Civil Relief Act",
+      "date": "2025-10-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5708",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committees on Financial Services, Ways and Means, the Judiciary, Education and Workforce, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 5708",
       "chamber": "house",
       "documentType": null,
       "tags": [],

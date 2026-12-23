@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -1523,6 +1523,24 @@
       }
     },
     {
+      "id": "hr-8423-119",
+      "kind": "bill",
+      "title": "Energy Consumer Protection Act of 2026",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8423",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 8423",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8424-119",
       "kind": "bill",
       "title": "Promoting Access to Local Agriculture Act of 2026",
@@ -1595,6 +1613,24 @@
       }
     },
     {
+      "id": "s-4356-119",
+      "kind": "bill",
+      "title": "Protecting Moms and Babies Against Climate Change Act",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4356",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4356",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4365-119",
       "kind": "bill",
       "title": "FAFSA Verification Efficiency Act",
@@ -1639,6 +1675,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Transportation and Infrastructure.",
       "identifier": "H.Res. 1188",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1199-119",
+      "kind": "bill",
+      "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2026, as \"National Lineman Appreciation Day\".",
+      "date": "2026-04-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1199",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.Res. 1199",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2287,6 +2341,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.Res. 1171",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1173-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of April 2026 as \"Second Chance Month\".",
+      "date": "2026-04-14",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1173",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.Res. 1173",
       "chamber": "house",
       "documentType": null,
       "tags": [],

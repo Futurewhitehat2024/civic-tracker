@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26225/60-day-notice-of-proposed-information-collection-community-compass-technical-assistance-needs"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "8e5287c50335fb2f4eff1b0f3ac9f14cca6d19236200d98e8cf4a52b4c948ad8",
+      "previousHash": "01278a6276d1bdf0ef65a9119602ec7785fd2d12ee6b7043995ebb5ceaa5c4fb",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/HUD-2026-2113-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

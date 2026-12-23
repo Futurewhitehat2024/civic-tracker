@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -3575,6 +3575,24 @@
       }
     },
     {
+      "id": "hres-470-119",
+      "kind": "bill",
+      "title": "Remembering the victims of the 1989 Tiananmen Square massacre and condemning the continued and intensifying crackdown on human rights and basic freedoms within the People's Republic of China, including the Hong Kong Special Administrative Region, by the Chinese Communist Party, and for other purposes.",
+      "date": "2025-06-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/470",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.Res. 470",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1957-119",
       "kind": "bill",
       "title": "No Place for LGBTQ+ Hate Act",
@@ -3619,6 +3637,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 3696",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-457-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of June 6, 2025, as \"National Gun Violence Awareness Day\" and June 2025 as \"National Gun Violence Awareness Month\".",
+      "date": "2025-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/457",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H2412-2414)",
+      "identifier": "H.Res. 457",
       "chamber": "house",
       "documentType": null,
       "tags": [],

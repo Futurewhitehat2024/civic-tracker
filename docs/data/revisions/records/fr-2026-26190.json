@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/23/2026-26190/southern-california-annual-firework-events-for-the-los-angeles-long-beach-captain-of-the-port-zone"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T14:41:09-05:00",
+      "action": "changed",
+      "hash": "5aa27100ef09b87b36538d1be9d3ee59f0cf5543ef5315a1c47f4d05f3c2efaf",
+      "previousHash": "1721c2d1c483b2594f5c412ba0c541cdf9d4027f2a04ca4dac6eb4025d005e36",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

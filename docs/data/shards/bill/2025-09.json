@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T12:51:47-05:00",
+  "updated": "2026-12-23T14:41:09-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T12:51:47-05:00"
+    "asOf": "2026-12-23T14:41:09-05:00"
   },
   "items": [
     {
@@ -289,6 +289,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 5614",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5542-119",
+      "kind": "bill",
+      "title": "End Government Shutdowns Act",
+      "date": "2025-09-23",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5542",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Appropriations.",
+      "identifier": "H.R. 5542",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -587,6 +605,24 @@
       }
     },
     {
+      "id": "hres-753-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of September 2025 as \"Peace Month\" and calling on Congress to take action to promote peace.",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/753",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 753",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5355-119",
       "kind": "bill",
       "title": "Ian Kalvinskas Pediatric Liver Cancer Early Detection and Screening Act",
@@ -865,6 +901,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Rules.",
       "identifier": "H.Res. 730",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-733-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of the week of September 20 through September 27, 2025, as \"National Estuaries Week\".",
+      "date": "2025-09-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/733",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Natural Resources.",
+      "identifier": "H.Res. 733",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1541,6 +1595,24 @@
       }
     },
     {
+      "id": "s-2799-119",
+      "kind": "bill",
+      "title": "Forced Arbitration Injustice Repeal Act",
+      "date": "2025-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2799",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2799",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-386-119",
       "kind": "bill",
       "title": "A resolution designating the week of September 14 through September 20, 2025, as \"Community School Coordinators Appreciation Week\".",
@@ -1639,6 +1711,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Natural Resources.",
       "identifier": "H.R. 5327",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5328-119",
+      "kind": "bill",
+      "title": "Indian Programs Advance Appropriations Act of 2025",
+      "date": "2025-09-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5328",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committees on Energy and Commerce, Education and Workforce, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 5328",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2405,6 +2495,24 @@
       }
     },
     {
+      "id": "s-2729-119",
+      "kind": "bill",
+      "title": "Nationwide Right To Unionize Act",
+      "date": "2025-09-04",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2729",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 2729",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-280-119",
       "kind": "bill",
       "title": "COAL Act of 2025",
@@ -2647,6 +2755,42 @@
       "source": "Congress.gov",
       "summary": "Star Print ordered on the measure.",
       "identifier": "S. 1489",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2688-119",
+      "kind": "bill",
+      "title": "District of Columbia National Guard Home Rule Act",
+      "date": "2025-09-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2688",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Armed Services.",
+      "identifier": "S. 2688",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2689-119",
+      "kind": "bill",
+      "title": "District of Columbia Police Home Rule Act",
+      "date": "2025-09-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2689",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 2689",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
