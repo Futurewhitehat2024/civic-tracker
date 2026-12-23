@@ -110,6 +110,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 5,
+      "at": "2026-12-23T03:41:18-05:00",
+      "action": "changed",
+      "hash": "c61d9d29d11d10f7bf872be536503c351db3861d525bce2a351105ed91ca34c0",
+      "previousHash": "7ad8712b65d3ed5ff519b7efb5ba6df09d6e20043250429cd9666658fb4f5d6e",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "Non-Domiciled CDL Integrity Act",
+          "to": "Dalilah’s Law"
+        }
+      }
     }
   ]
 }

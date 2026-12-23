@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T22:35:51-05:00",
+  "updated": "2026-12-23T03:41:18-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T22:35:51-05:00"
+    "asOf": "2026-12-23T03:41:18-05:00"
   },
   "items": [
     {
@@ -433,6 +433,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 4196",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-651-118",
+      "kind": "bill",
+      "title": "A resolution designating April 2024 as \"Preserving and Protecting Local News Month\" and recognizing the importance and significance of local news.",
+      "date": "2024-04-18",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/651",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S2888-2889)",
+      "identifier": "S.Res. 651",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T22:35:51-05:00",
+  "updated": "2026-12-23T03:41:18-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T22:35:51-05:00"
+    "asOf": "2026-12-23T03:41:18-05:00"
   },
   "items": [
     {
@@ -1063,6 +1063,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 6093",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-615-118",
+      "kind": "bill",
+      "title": "Protecting Access for Hunters and Anglers Act of 2023",
+      "date": "2024-05-01",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/615",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 615",
       "chamber": "house",
       "documentType": null,
       "tags": [],

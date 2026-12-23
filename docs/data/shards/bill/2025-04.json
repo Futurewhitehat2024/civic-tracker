@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T22:35:51-05:00",
+  "updated": "2026-12-23T03:41:18-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T22:35:51-05:00"
+    "asOf": "2026-12-23T03:41:18-05:00"
   },
   "items": [
     {
@@ -3485,6 +3485,24 @@
       }
     },
     {
+      "id": "sres-157-119",
+      "kind": "bill",
+      "title": "A resolution designating April 2025 as \"National Native Plant Month\".",
+      "date": "2025-04-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/157",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2447-2448)",
+      "identifier": "S.Res. 157",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2026-119",
       "kind": "bill",
       "title": "Ending Major Borderland Environmental Ruin from Wildfires (EMBER) Act",
@@ -4249,6 +4267,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 1232",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-152-119",
+      "kind": "bill",
+      "title": "A resolution designating April 2025 as \"Preserving and Protecting Local News Month\" and recognizing the importance and significance of local news.",
+      "date": "2025-04-01",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/152",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary. (text: CR S2098-2099)",
+      "identifier": "S.Res. 152",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

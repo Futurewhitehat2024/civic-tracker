@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T22:35:51-05:00",
+  "updated": "2026-12-23T03:41:18-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T22:35:51-05:00"
+    "asOf": "2026-12-23T03:41:18-05:00"
   },
   "items": [
     {
@@ -110,6 +110,24 @@
       "summary": "Referred to the House Committee on Foreign Affairs.",
       "identifier": "H.R. 7611",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-596-117",
+      "kind": "bill",
+      "title": "A resolution designating April 2022 as \"Preserving and Protecting Local News Month\" and recognizing the importance and significance of local news.",
+      "date": "2022-04-27",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/596",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary.",
+      "identifier": "S.Res. 596",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

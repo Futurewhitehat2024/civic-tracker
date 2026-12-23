@@ -177,6 +177,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-23T03:41:18-05:00",
+      "action": "changed",
+      "hash": "9455d11cc3a8a53ce91d86cdea0671d78fa56aaabc46eae387ebbf83a22e0cd1",
+      "previousHash": "58e5dd082363fc7638d6325352c10c3391cfc2e91274373775c6bcf983566510",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": "https://www.regulations.gov/commenton/NHTSA_FRDOC_0001-3064",
+          "to": "https://www.regulations.gov/commenton/NHTSA-2026-2707-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

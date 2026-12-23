@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T22:35:51-05:00",
+  "updated": "2026-12-23T03:41:18-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T22:35:51-05:00"
+    "asOf": "2026-12-23T03:41:18-05:00"
   },
   "items": [
     {
@@ -164,6 +164,24 @@
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 5202",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8595-119",
+      "kind": "bill",
+      "title": "Making appropriations for national security, Department of State, and related programs for the fiscal year ending September 30, 2027, and for other purposes.",
+      "date": "2026-07-29",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8595",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 8595",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -2665,6 +2683,24 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.",
       "identifier": "H.R. 7651",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9368-119",
+      "kind": "bill",
+      "title": "Voter ID Act",
+      "date": "2026-07-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9368",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 653.",
+      "identifier": "H.R. 9368",
       "chamber": "house",
       "documentType": null,
       "tags": [],
