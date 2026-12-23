@@ -30,6 +30,31 @@
           "to": "ROOT CAUSE Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "c166382d996f69ffbe64f131dc7f245ca8dc4c55c90c6df975d840679193214a",
+      "previousHash": "9a546410fa0e66c2dd6442c9a5084bb96a22b86ebd5496f1122e510df7003503",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

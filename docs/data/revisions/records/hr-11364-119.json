@@ -30,6 +30,31 @@
           "to": "SCREEN Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "e6d122cd0c334f534c66f4a7388772bfff465ea27c83938245b992e91886feb6",
+      "previousHash": "4ff77879528329e415658dfb65dd9c9cf62f783371d6baffbc98296365d8d057",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

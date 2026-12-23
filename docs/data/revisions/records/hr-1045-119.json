@@ -225,6 +225,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 10,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "f94697e885164e7fbbc0e4cd15a172742174231e938798f0bae270aed1d0ce8f",
+      "previousHash": "2d93d871e450bfa936494cfd4fec5cd2fea5b25c39b83324df561efb830d9249",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-16",
+          "to": "2026-12-22"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Message on Senate action sent to the House.",
+          "to": "Presented to President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "KEEP Medicaid Coverage Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "7cda95083dfa52e1f61c97920326ba5b4d447b57b2e2884d1ac948f8a1224193",
+      "previousHash": "321c624fb6e7b984a3e71e3340460d83cbc283ad307d1ae2a5a9e078a2daf4fe",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

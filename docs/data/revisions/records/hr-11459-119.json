@@ -30,6 +30,31 @@
           "to": "STRIDE Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "daf7af89f7ceeb2d09c6fa80e917ae1a9dfb3f597ff24dedd5b1e6481e1b438e",
+      "previousHash": "d2ca52a6fc9e8aea468362729646ace880fe4546f9a486d8f72f288f1c808872",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

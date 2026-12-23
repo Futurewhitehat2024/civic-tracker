@@ -30,6 +30,31 @@
           "to": "Connecting Community Behavioral Health Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "4eb4b0348faa1d363b863a540060bc759265fbee82c5556f5d42ce907dc4e80e",
+      "previousHash": "02a0f3f3aae303790d4ff8c5d098f33471d627ccea54fcb52bcafdc1eba906d4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

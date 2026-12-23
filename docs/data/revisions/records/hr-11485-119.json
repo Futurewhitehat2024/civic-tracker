@@ -30,6 +30,31 @@
           "to": "Quantum-GUARD Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "72eb9a23611aa4937677ad83d3a46288d4a42a10e2e39fd59ae777600525767b",
+      "previousHash": "ac15247c91fefb29bd66815dbcab8b31cecf12ed1165dbc3ecdc6ac8aa3e610b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

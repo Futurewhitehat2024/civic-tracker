@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-resolution/596"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "33e463431e54523a3bb45bffbab5a4bea0843accf4eb11a648198943aca06ab2",
+      "previousHash": "7be034da93940eb34a5275599a040afcd69225900332427d689952b255d2a66d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

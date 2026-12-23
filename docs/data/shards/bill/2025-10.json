@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-23T03:41:18-05:00",
+  "updated": "2026-12-23T06:46:13-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-23T03:41:18-05:00"
+    "asOf": "2026-12-23T06:46:13-05:00"
   },
   "items": [
     {
@@ -703,6 +703,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 5791",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-647-119",
+      "kind": "bill",
+      "title": "Ensuring Veterans’ Final Resting Place Act of 2025",
+      "date": "2025-10-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/647",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 295.",
+      "identifier": "H.R. 647",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -30,6 +30,31 @@
           "to": "Payments Modernization Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "de6afcfe9648c432bffa150ab14e3f5b806ef4c02a3db3c013b5ab3b7542da73",
+      "previousHash": "03968f000b035a2773c40e5f56a41ec2ffe0d5881ca6f70ea8258df1c2d0d20b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

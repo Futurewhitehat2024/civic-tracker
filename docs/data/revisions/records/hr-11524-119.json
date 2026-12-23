@@ -30,6 +30,31 @@
           "to": "Advancing Grid Storage Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "11dd0233e2b42ea58dfdfabad5e9811e48605a14b0526f8237b53740a721f878",
+      "previousHash": "73cb8e0c8eb82f50e642bae21a8a2ae5d7f75c6033fb8da5bdd252cc42693d6e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

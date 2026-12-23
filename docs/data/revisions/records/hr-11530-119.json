@@ -30,6 +30,31 @@
           "to": "Boosting EXIM In Sub-Saharan Africa Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T06:46:13-05:00",
+      "action": "changed",
+      "hash": "ff29dd83afdd49f9341f0895e0b3791b3b827865f5a3a5d31be3fb34c5f8c540",
+      "previousHash": "e132993e16dd796d1c7954dabedca443b32fa3541fcc0d1bb16abb73f9627e78",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
