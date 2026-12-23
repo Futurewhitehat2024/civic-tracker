@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/3477"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "d64802f58e0af5885a73671231dcfe1d8b2f60a0d344af91ef3ea87b5a136ba1",
+      "previousHash": "339ef27860e706bd9cb0c59ee61863eba349352b01604ae2f4655547397fed1e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

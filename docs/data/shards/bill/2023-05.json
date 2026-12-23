@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -1739,6 +1739,24 @@
       }
     },
     {
+      "id": "hr-3078-118",
+      "kind": "bill",
+      "title": "Sunlight in Workplace Harassment Act",
+      "date": "2023-05-02",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3078",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 3078",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1404-118",
       "kind": "bill",
       "title": "Chaco Cultural Heritage Area Protection Act of 2023",
@@ -1802,6 +1820,24 @@
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 1339",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1393-118",
+      "kind": "bill",
+      "title": "Sunlight in Workplace Harassment Act",
+      "date": "2023-05-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1393",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "identifier": "S. 1393",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

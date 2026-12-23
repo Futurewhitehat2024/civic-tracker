@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/2354"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "f01236652f901df22cc2d017de6a79f769a036c57489f0600fe822f7abd98064",
+      "previousHash": "a5dddad0829a15eb484527bbb81573878084fe5e08cd2174bc316f4d9fa8e2f9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

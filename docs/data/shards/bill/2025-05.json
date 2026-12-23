@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -677,6 +677,24 @@
       }
     },
     {
+      "id": "hr-3541-119",
+      "kind": "bill",
+      "title": "See the Board Act",
+      "date": "2025-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3541",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 3541",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3544-119",
       "kind": "bill",
       "title": "Supreme Court Tenure Establishment and Retirement Modernization Act of 2025",
@@ -793,6 +811,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Foreign Affairs.",
       "identifier": "H.R. 3565",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3567-119",
+      "kind": "bill",
+      "title": "Put School Counselors Where They’re Needed Act",
+      "date": "2025-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3567",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 3567",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1333,6 +1369,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 3435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3436-119",
+      "kind": "bill",
+      "title": "Law Enforcement Education Grant Program Act of 2025",
+      "date": "2025-05-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3436",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 3436",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2117,6 +2171,24 @@
       }
     },
     {
+      "id": "s-1712-119",
+      "kind": "bill",
+      "title": "Criminal History Access Act of 2025",
+      "date": "2025-05-12",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1712",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1712",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1714-119",
       "kind": "bill",
       "title": "Disabled Veterans Housing Support Act",
@@ -2459,6 +2531,24 @@
       }
     },
     {
+      "id": "s-1694-119",
+      "kind": "bill",
+      "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
+      "date": "2025-05-08",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 1694",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1697-119",
       "kind": "bill",
       "title": "RAISE Act of 2025",
@@ -2611,6 +2701,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 3246",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3262-119",
+      "kind": "bill",
+      "title": "NURSE Act",
+      "date": "2025-05-07",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3262",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 3262",
       "chamber": "house",
       "documentType": null,
       "tags": [],

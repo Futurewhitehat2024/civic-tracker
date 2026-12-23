@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/101"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "dbc622794cf4e121591024a5361f9f6e5caba0ea2aa161a4f9082959f79b82f7",
+      "previousHash": "29d510bed96854bef6480a4a579f499bb917b94baaf2b2e3c35e49c1f790e599",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

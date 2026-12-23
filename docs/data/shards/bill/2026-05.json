@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -775,6 +775,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Armed Services.",
       "identifier": "S. 4633",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4639-119",
+      "kind": "bill",
+      "title": "IRS Whistleblower Program Improvement Act",
+      "date": "2026-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4639",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4639",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1793,6 +1811,24 @@
       }
     },
     {
+      "id": "s-4528-119",
+      "kind": "bill",
+      "title": "IGNITE HBCU Excellence Act",
+      "date": "2026-05-14",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4528",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4528",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4532-119",
       "kind": "bill",
       "title": "Small Business Wildfire Smoke Recovery Act",
@@ -2035,6 +2071,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Financial Services.",
       "identifier": "H.R. 8789",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8791-119",
+      "kind": "bill",
+      "title": "IGNITE HBCU Excellence Act",
+      "date": "2026-05-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8791",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 8791",
       "chamber": "house",
       "documentType": null,
       "tags": [],

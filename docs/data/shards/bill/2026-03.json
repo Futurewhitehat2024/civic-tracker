@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -389,6 +389,24 @@
       }
     },
     {
+      "id": "s-4276-119",
+      "kind": "bill",
+      "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026",
+      "date": "2026-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4276",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 4276",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sjres-158-119",
       "kind": "bill",
       "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to the Government of the United Arab Emirates of certain defense articles and services.",
@@ -451,6 +469,42 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 5663",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6422-119",
+      "kind": "bill",
+      "title": "American Water Stewardship Act",
+      "date": "2026-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6422",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 6422",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6480-119",
+      "kind": "bill",
+      "title": "To direct the Administrator of General Services to submit a report to Congress on the state of the real estate portfolio of the Public Building Service, and for other purposes.",
+      "date": "2026-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6480",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 6480",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1568,6 +1622,24 @@
       "summary": "Referred to the House Committee on Armed Services.",
       "identifier": "H.R. 7932",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4071-119",
+      "kind": "bill",
+      "title": "Child Care Tax Benefit Outreach and Assistance Act",
+      "date": "2026-03-12",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4071",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4071",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

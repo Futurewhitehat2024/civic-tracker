@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/108"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "ef7e3936e62b4b697422cd9bdf23d5e07d07d4432f3c519142a2a8010f6cd5b6",
+      "previousHash": "8f6e7da174076a8606dec9794ad3a9f5cb7b79bdcb3c3f22158c0fa1448cdd55",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

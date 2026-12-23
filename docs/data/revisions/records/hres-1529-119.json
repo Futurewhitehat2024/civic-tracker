@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/1529"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "8bfc44b34d615412ddf72576e5a3f311dc6f2ca3caf49d4c2b781b4a2fb36d16",
+      "previousHash": "ad27fd68a12a1bde9db5e3c912f07be4fdc1298f13ab7b0e399ceb67efd7d603",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

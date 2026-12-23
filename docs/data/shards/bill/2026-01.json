@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -200,6 +200,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S397; text: CR S382)",
       "identifier": "S.Res. 594",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7268-119",
+      "kind": "bill",
+      "title": "CLEAN–UP Act",
+      "date": "2026-01-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7268",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Water Resources and Environment.",
+      "identifier": "H.R. 7268",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

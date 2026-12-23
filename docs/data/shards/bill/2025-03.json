@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -1657,6 +1657,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1117",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1118-119",
+      "kind": "bill",
+      "title": "Water Intelligence, Security, and Cyber Threat Protection Act of 2025",
+      "date": "2025-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1118",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 1118",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -4573,6 +4591,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 1856",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1863-119",
+      "kind": "bill",
+      "title": "Royalty Transparency Act",
+      "date": "2025-03-05",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1863",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 1863",
       "chamber": "house",
       "documentType": null,
       "tags": [],

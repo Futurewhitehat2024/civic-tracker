@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -379,6 +379,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 9464",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9481-119",
+      "kind": "bill",
+      "title": "RETURN Act",
+      "date": "2026-06-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9481",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 9481",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -793,6 +811,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 4880",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4881-119",
+      "kind": "bill",
+      "title": "Unlocking Low-Income Taxpayer Clinic Funding Act",
+      "date": "2026-06-24",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4881",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4881",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1955,6 +1991,24 @@
       }
     },
     {
+      "id": "s-4744-119",
+      "kind": "bill",
+      "title": "Take Care of America’s Veterans Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4744",
+      "source": "Congress.gov",
+      "summary": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.",
+      "identifier": "S. 4744",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4755-119",
       "kind": "bill",
       "title": "DEEP Act",
@@ -1963,6 +2017,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 4755",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4761-119",
+      "kind": "bill",
+      "title": "Tax Court Parity Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4761",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4761",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -2305,6 +2377,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 9216",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9222-119",
+      "kind": "bill",
+      "title": "Drain the Swamp Act",
+      "date": "2026-06-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9222",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, House Administration, Ways and Means, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9222",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2989,6 +3079,24 @@
       "source": "Congress.gov",
       "summary": "Committee on Indian Affairs. Hearings held.",
       "identifier": "S. 2871",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4675-119",
+      "kind": "bill",
+      "title": "Sergeant Dave Crete FORGOTTEN Veterans Act of 2026",
+      "date": "2026-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4675",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "S. 4675",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

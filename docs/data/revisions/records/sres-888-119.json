@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-resolution/888"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "18e774c8be4887fb769a57a9f82742c14cbfc17629567e682963377975b75233",
+      "previousHash": "3d65eaf4132b12b1890846e86188e255b1a29459f8e279516b16a351b51e1399",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

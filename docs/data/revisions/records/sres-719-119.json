@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-resolution/719"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-22T20:15:26-05:00",
+      "action": "changed",
+      "hash": "d8e049e6f90078d96b50bb62104b9e77bb88862f5b235c7a56de15fa1096dcf7",
+      "previousHash": "b5e1beb1d5c5d794444f9cffd10f77bb2a4e844eaa2d73cba436f5d5490d6905",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

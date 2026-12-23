@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -595,6 +595,42 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
       "identifier": "H.R. 6956",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7959-119",
+      "kind": "bill",
+      "title": "IRS Whistleblower Program Improvement Act",
+      "date": "2026-04-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7959",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "identifier": "H.R. 7959",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7971-119",
+      "kind": "bill",
+      "title": "Taxpayer Experience Improvement Act",
+      "date": "2026-04-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7971",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "identifier": "H.R. 7971",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1217,6 +1253,24 @@
       }
     },
     {
+      "id": "hr-8439-119",
+      "kind": "bill",
+      "title": "Commission on Natural Disaster Risk Management and Insurance Act",
+      "date": "2026-04-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8439",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 8439",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8447-119",
       "kind": "bill",
       "title": "Protecting America from Seasonal and Pandemic Influenza Act of 2026",
@@ -1460,6 +1514,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 8425",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4350-119",
+      "kind": "bill",
+      "title": "Southeast New England Program Authorization Act of 2026",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4350",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works. (Sponsor introductory remarks on measure: CR S1859)",
+      "identifier": "S. 4350",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -1783,6 +1855,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Border Security and Enforcement.",
       "identifier": "H.R. 8267",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8295-119",
+      "kind": "bill",
+      "title": "Protecting Families from Fertility Fraud Act of 2026",
+      "date": "2026-04-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8295",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 8295",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2575,6 +2665,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 8179",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8187-119",
+      "kind": "bill",
+      "title": "To amend title 51, United States Code, to direct the Administrator of the National Aeronautics and Space Administration to seek to establish the initial elements of a lunar outpost, and for other purposes.",
+      "date": "2026-04-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8187",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 8187",
       "chamber": "house",
       "documentType": null,
       "tags": [],

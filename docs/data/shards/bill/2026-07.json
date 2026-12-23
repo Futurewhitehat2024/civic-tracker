@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -20,6 +20,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 9988",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5173-119",
+      "kind": "bill",
+      "title": "Fairness in Foreign Filing Act",
+      "date": "2026-07-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5173",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5173",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -254,6 +272,78 @@
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 9821",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5141-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to improve the notice and review procedure with respect to multi-year bans on claiming credits.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5141",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5141",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5142-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to improve the process for providing refunds to taxpayers.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5142",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5142",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5143-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to modify procedural requirements for penalties and disallowance periods.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5143",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5143",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5144-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to eliminate installment agreement fees for certain individuals.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5144",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5144",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -685,6 +775,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
       "identifier": "S. 4723",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5133-119",
+      "kind": "bill",
+      "title": "Preventing Tax Fraud and Identity Theft Act",
+      "date": "2026-07-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5133",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5133",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1567,6 +1675,42 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 5071",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5072-119",
+      "kind": "bill",
+      "title": "Taxpayer Transparency and Notice Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5072",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5072",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5073-119",
+      "kind": "bill",
+      "title": "Tax Complexity and Fraud Prevention Review Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5073",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5073",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -2711,6 +2855,24 @@
       }
     },
     {
+      "id": "s-4200-119",
+      "kind": "bill",
+      "title": "Douglas County Economic Development and Conservation Act",
+      "date": "2026-07-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4200",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "identifier": "S. 4200",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4239-119",
       "kind": "bill",
       "title": "Plug Offshore Wells Act",
@@ -3259,6 +3421,24 @@
       "source": "Congress.gov",
       "summary": "Became Public Law No: 119-101.",
       "identifier": "H.R. 6644",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9622-119",
+      "kind": "bill",
+      "title": "Modernizing Aeronautical Standards Act",
+      "date": "2026-07-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9622",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 9622",
       "chamber": "house",
       "documentType": null,
       "tags": [],

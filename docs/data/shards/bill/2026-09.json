@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -2027,6 +2027,24 @@
       }
     },
     {
+      "id": "hr-10512-119",
+      "kind": "bill",
+      "title": "Child Care Tax Benefit Outreach and Assistance Act",
+      "date": "2026-09-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10512",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 10512",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10518-119",
       "kind": "bill",
       "title": "Diversify Act",
@@ -2071,6 +2089,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 10522",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10526-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
+      "date": "2026-09-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10526",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.R. 10526",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -3305,6 +3341,24 @@
       }
     },
     {
+      "id": "hr-9616-119",
+      "kind": "bill",
+      "title": "EMRTAI Authorization Act of 2026",
+      "date": "2026-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9616",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 9616",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9617-119",
       "kind": "bill",
       "title": "CHARM Act",
@@ -3565,6 +3619,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 10382",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10383-119",
+      "kind": "bill",
+      "title": "To require the Secretary of the Army to expedite the completion of agreements with non-Federal interests for beneficial use of dredged material from federally authorized harbors in the State of Ohio, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10383",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10383",
       "chamber": "house",
       "documentType": null,
       "tags": [],

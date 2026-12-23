@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -2927,6 +2927,24 @@
       }
     },
     {
+      "id": "hr-10387-119",
+      "kind": "bill",
+      "title": "To amend the Water Resources Development Act of 2000 to authorize the Secretary of the Army to carry out additional Great Lakes fishery and ecosystem restoration projects not eligible under current policy of the Department of the Army, and for other purposes.",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10387",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR E1001)",
+      "identifier": "H.R. 10387",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10640-119",
       "kind": "bill",
       "title": "Urban Health Transformation Act of 2026",
@@ -2953,6 +2971,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 10642",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10643-119",
+      "kind": "bill",
+      "title": "H–1B Visa Fraud Crackdown Act",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10643",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 10643",
       "chamber": "house",
       "documentType": null,
       "tags": [],

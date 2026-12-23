@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -379,6 +379,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 3579",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-571-119",
+      "kind": "bill",
+      "title": "A resolution remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.",
+      "date": "2025-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/571",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8893; text: CR S8925-8926)",
+      "identifier": "S.Res. 571",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1757,6 +1775,24 @@
       }
     },
     {
+      "id": "s-3317-119",
+      "kind": "bill",
+      "title": "Water Resources Technical Assistance Review Act of 2025",
+      "date": "2025-12-03",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3317",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 3317",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3329-119",
       "kind": "bill",
       "title": "United States Cadet Nurse Corps Service Recognition Act of 2025",
@@ -2198,6 +2234,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 6364",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1195-119",
+      "kind": "bill",
+      "title": "Pershing County Economic Development and Conservation Act",
+      "date": "2025-12-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1195",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-237.",
+      "identifier": "S. 1195",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-22T14:59:57-05:00",
+  "updated": "2026-12-22T20:15:26-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-22T14:59:57-05:00"
+    "asOf": "2026-12-22T20:15:26-05:00"
   },
   "items": [
     {
@@ -757,6 +757,24 @@
       "source": "Congress.gov",
       "summary": "Message on Senate action sent to the House.",
       "identifier": "H.R. 1628",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1829-119",
+      "kind": "bill",
+      "title": "Apache County and Navajo County Conveyance Act of 2026",
+      "date": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
+      "source": "Congress.gov",
+      "summary": "Message on Senate action sent to the House.",
+      "identifier": "H.R. 1829",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2683,24 +2701,6 @@
       "source": "Congress.gov",
       "summary": "Presented to President.",
       "identifier": "H.R. 1706",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-1829-119",
-      "kind": "bill",
-      "title": "Apache County and Navajo County Conveyance Act of 2026",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1829",
-      "source": "Congress.gov",
-      "summary": "Passed Senate with an amendment by Unanimous Consent.",
-      "identifier": "H.R. 1829",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -33941,6 +33941,24 @@
       }
     },
     {
+      "id": "hr-10387-119",
+      "kind": "bill",
+      "title": "To amend the Water Resources Development Act of 2000 to authorize the Secretary of the Army to carry out additional Great Lakes fishery and ecosystem restoration projects not eligible under current policy of the Department of the Army, and for other purposes.",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10387",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR E1001)",
+      "identifier": "H.R. 10387",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10640-119",
       "kind": "bill",
       "title": "Urban Health Transformation Act of 2026",
@@ -33967,6 +33985,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on the Judiciary, Financial Services, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 10642",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10643-119",
+      "kind": "bill",
+      "title": "H–1B Visa Fraud Crackdown Act",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10643",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 10643",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -36371,6 +36407,24 @@
       }
     },
     {
+      "id": "hr-10512-119",
+      "kind": "bill",
+      "title": "Child Care Tax Benefit Outreach and Assistance Act",
+      "date": "2026-09-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10512",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 10512",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10518-119",
       "kind": "bill",
       "title": "Diversify Act",
@@ -36415,6 +36469,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 10522",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10526-119",
+      "kind": "bill",
+      "title": "To designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the \"Officer Blake A. Reynolds Post Office Building\".",
+      "date": "2026-09-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10526",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.R. 10526",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -37649,6 +37721,24 @@
       }
     },
     {
+      "id": "hr-9616-119",
+      "kind": "bill",
+      "title": "EMRTAI Authorization Act of 2026",
+      "date": "2026-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9616",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 9616",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9617-119",
       "kind": "bill",
       "title": "CHARM Act",
@@ -37909,6 +37999,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 10382",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10383-119",
+      "kind": "bill",
+      "title": "To require the Secretary of the Army to expedite the completion of agreements with non-Federal interests for beneficial use of dredged material from federally authorized harbors in the State of Ohio, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10383",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10383",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -40637,6 +40745,24 @@
       }
     },
     {
+      "id": "s-5272-119",
+      "kind": "bill",
+      "title": "Recover COVID Unemployment Fraud in Banks Act",
+      "date": "2026-08-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5272",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5272",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4097-119",
       "kind": "bill",
       "title": "State-Based Education Loan Awareness Act",
@@ -40889,6 +41015,24 @@
       }
     },
     {
+      "id": "s-5173-119",
+      "kind": "bill",
+      "title": "Fairness in Foreign Filing Act",
+      "date": "2026-07-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5173",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5173",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5175-119",
       "kind": "bill",
       "title": "Fast Tracking European Investment in Ukraine’s Defense Act",
@@ -41114,6 +41258,78 @@
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 9821",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5141-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to improve the notice and review procedure with respect to multi-year bans on claiming credits.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5141",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5141",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5142-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to improve the process for providing refunds to taxpayers.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5142",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5142",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5143-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to modify procedural requirements for penalties and disallowance periods.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5143",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5143",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5144-119",
+      "kind": "bill",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to eliminate installment agreement fees for certain individuals.",
+      "date": "2026-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5144",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5144",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -41545,6 +41761,24 @@
       "source": "Congress.gov",
       "summary": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 518.",
       "identifier": "S. 4723",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5133-119",
+      "kind": "bill",
+      "title": "Preventing Tax Fraud and Identity Theft Act",
+      "date": "2026-07-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5133",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5133",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -42427,6 +42661,42 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 5071",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5072-119",
+      "kind": "bill",
+      "title": "Taxpayer Transparency and Notice Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5072",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5072",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5073-119",
+      "kind": "bill",
+      "title": "Tax Complexity and Fraud Prevention Review Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5073",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5073",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -43571,6 +43841,24 @@
       }
     },
     {
+      "id": "s-4200-119",
+      "kind": "bill",
+      "title": "Douglas County Economic Development and Conservation Act",
+      "date": "2026-07-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4200",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held.",
+      "identifier": "S. 4200",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4239-119",
       "kind": "bill",
       "title": "Plug Offshore Wells Act",
@@ -44119,6 +44407,24 @@
       "source": "Congress.gov",
       "summary": "Became Public Law No: 119-101.",
       "identifier": "H.R. 6644",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9622-119",
+      "kind": "bill",
+      "title": "Modernizing Aeronautical Standards Act",
+      "date": "2026-07-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9622",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 9622",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -44777,6 +45083,24 @@
       }
     },
     {
+      "id": "hr-9481-119",
+      "kind": "bill",
+      "title": "RETURN Act",
+      "date": "2026-06-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9481",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 9481",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9482-119",
       "kind": "bill",
       "title": "Health and Location Data Protection Act of 2026",
@@ -45181,6 +45505,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 4880",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4881-119",
+      "kind": "bill",
+      "title": "Unlocking Low-Income Taxpayer Clinic Funding Act",
+      "date": "2026-06-24",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4881",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4881",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -46343,6 +46685,24 @@
       }
     },
     {
+      "id": "s-4744-119",
+      "kind": "bill",
+      "title": "Take Care of America’s Veterans Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4744",
+      "source": "Congress.gov",
+      "summary": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.",
+      "identifier": "S. 4744",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4755-119",
       "kind": "bill",
       "title": "DEEP Act",
@@ -46351,6 +46711,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 4755",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4761-119",
+      "kind": "bill",
+      "title": "Tax Court Parity Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4761",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4761",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -46693,6 +47071,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 9216",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9222-119",
+      "kind": "bill",
+      "title": "Drain the Swamp Act",
+      "date": "2026-06-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9222",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, House Administration, Ways and Means, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9222",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -47377,6 +47773,24 @@
       "source": "Congress.gov",
       "summary": "Committee on Indian Affairs. Hearings held.",
       "identifier": "S. 2871",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4675-119",
+      "kind": "bill",
+      "title": "Sergeant Dave Crete FORGOTTEN Veterans Act of 2026",
+      "date": "2026-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4675",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "S. 4675",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -48367,6 +48781,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Armed Services.",
       "identifier": "S. 4633",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4639-119",
+      "kind": "bill",
+      "title": "IRS Whistleblower Program Improvement Act",
+      "date": "2026-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4639",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4639",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -49385,6 +49817,24 @@
       }
     },
     {
+      "id": "s-4528-119",
+      "kind": "bill",
+      "title": "IGNITE HBCU Excellence Act",
+      "date": "2026-05-14",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4528",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 4528",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4532-119",
       "kind": "bill",
       "title": "Small Business Wildfire Smoke Recovery Act",
@@ -49627,6 +50077,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Financial Services.",
       "identifier": "H.R. 8789",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8791-119",
+      "kind": "bill",
+      "title": "IGNITE HBCU Excellence Act",
+      "date": "2026-05-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8791",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 8791",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -50807,6 +51275,42 @@
       }
     },
     {
+      "id": "hr-7959-119",
+      "kind": "bill",
+      "title": "IRS Whistleblower Program Improvement Act",
+      "date": "2026-04-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7959",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "identifier": "H.R. 7959",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7971-119",
+      "kind": "bill",
+      "title": "Taxpayer Experience Improvement Act",
+      "date": "2026-04-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7971",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "identifier": "H.R. 7971",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8538-119",
       "kind": "bill",
       "title": "Save America’s Family Forests Act of 2026",
@@ -51419,6 +51923,24 @@
       }
     },
     {
+      "id": "hr-8439-119",
+      "kind": "bill",
+      "title": "Commission on Natural Disaster Risk Management and Insurance Act",
+      "date": "2026-04-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8439",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 8439",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8447-119",
       "kind": "bill",
       "title": "Protecting America from Seasonal and Pandemic Influenza Act of 2026",
@@ -51662,6 +52184,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 8425",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4350-119",
+      "kind": "bill",
+      "title": "Southeast New England Program Authorization Act of 2026",
+      "date": "2026-04-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4350",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works. (Sponsor introductory remarks on measure: CR S1859)",
+      "identifier": "S. 4350",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -51985,6 +52525,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Border Security and Enforcement.",
       "identifier": "H.R. 8267",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8295-119",
+      "kind": "bill",
+      "title": "Protecting Families from Fertility Fraud Act of 2026",
+      "date": "2026-04-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8295",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 8295",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -52787,6 +53345,24 @@
       }
     },
     {
+      "id": "hr-8187-119",
+      "kind": "bill",
+      "title": "To amend title 51, United States Code, to direct the Administrator of the National Aeronautics and Space Administration to seek to establish the initial elements of a lunar outpost, and for other purposes.",
+      "date": "2026-04-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8187",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 8187",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-1151-119",
       "kind": "bill",
       "title": "Expressing support for the designation of the weeks of March 29, 2026, through April 11, 2026, as National Young Audiences Arts for Learning Week.",
@@ -53183,6 +53759,24 @@
       }
     },
     {
+      "id": "s-4276-119",
+      "kind": "bill",
+      "title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026",
+      "date": "2026-03-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4276",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Indian Affairs.",
+      "identifier": "S. 4276",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sjres-158-119",
       "kind": "bill",
       "title": "A joint resolution providing for congressional disapproval of the proposed foreign military sales to the Government of the United Arab Emirates of certain defense articles and services.",
@@ -53245,6 +53839,42 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 5663",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6422-119",
+      "kind": "bill",
+      "title": "American Water Stewardship Act",
+      "date": "2026-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6422",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 6422",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6480-119",
+      "kind": "bill",
+      "title": "To direct the Administrator of General Services to submit a report to Congress on the state of the real estate portfolio of the Public Building Service, and for other purposes.",
+      "date": "2026-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6480",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "H.R. 6480",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -54362,6 +54992,24 @@
       "summary": "Referred to the House Committee on Armed Services.",
       "identifier": "H.R. 7932",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4071-119",
+      "kind": "bill",
+      "title": "Child Care Tax Benefit Outreach and Assistance Act",
+      "date": "2026-03-12",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4071",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 4071",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -57053,6 +57701,24 @@
       }
     },
     {
+      "id": "hr-7416-119",
+      "kind": "bill",
+      "title": "Methane Monitoring Science Act of 2026",
+      "date": "2026-02-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7416",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.R. 7416",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-7417-119",
       "kind": "bill",
       "title": "Women’s Heart Health Expansion Act of 2026",
@@ -57926,6 +58592,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S397; text: CR S382)",
       "identifier": "S.Res. 594",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7268-119",
+      "kind": "bill",
+      "title": "CLEAN–UP Act",
+      "date": "2026-01-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7268",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Water Resources and Environment.",
+      "identifier": "H.R. 7268",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -60041,6 +60725,24 @@
       }
     },
     {
+      "id": "sres-571-119",
+      "kind": "bill",
+      "title": "A resolution remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.",
+      "date": "2025-12-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/571",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8893; text: CR S8925-8926)",
+      "identifier": "S.Res. 571",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3632-119",
       "kind": "bill",
       "title": "Power Plant Reliability Act of 2025",
@@ -61409,6 +62111,24 @@
       }
     },
     {
+      "id": "s-3317-119",
+      "kind": "bill",
+      "title": "Water Resources Technical Assistance Review Act of 2025",
+      "date": "2025-12-03",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3317",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 3317",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3329-119",
       "kind": "bill",
       "title": "United States Cadet Nurse Corps Service Recognition Act of 2025",
@@ -61850,6 +62570,24 @@
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 6364",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1195-119",
+      "kind": "bill",
+      "title": "Pershing County Economic Development and Conservation Act",
+      "date": "2025-12-02",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1195",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 119-237.",
+      "identifier": "S. 1195",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -68267,6 +69005,24 @@
       }
     },
     {
+      "id": "s-2664-119",
+      "kind": "bill",
+      "title": "Skilled Workforce Act",
+      "date": "2025-08-01",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2664",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 2664",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-911-119",
       "kind": "bill",
       "title": "Chief Herbert D. Proffitt Act of 2025",
@@ -68527,6 +69283,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 2530",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2557-119",
+      "kind": "bill",
+      "title": "Epstein Files Transparency Act",
+      "date": "2025-07-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2557",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2557",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -75845,6 +76619,24 @@
       }
     },
     {
+      "id": "hr-3541-119",
+      "kind": "bill",
+      "title": "See the Board Act",
+      "date": "2025-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3541",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 3541",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-3544-119",
       "kind": "bill",
       "title": "Supreme Court Tenure Establishment and Retirement Modernization Act of 2025",
@@ -75961,6 +76753,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Foreign Affairs.",
       "identifier": "H.R. 3565",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3567-119",
+      "kind": "bill",
+      "title": "Put School Counselors Where They’re Needed Act",
+      "date": "2025-05-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3567",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 3567",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -76501,6 +77311,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Oversight and Government Reform.",
       "identifier": "H.R. 3435",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3436-119",
+      "kind": "bill",
+      "title": "Law Enforcement Education Grant Program Act of 2025",
+      "date": "2025-05-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3436",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 3436",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -77285,6 +78113,24 @@
       }
     },
     {
+      "id": "s-1712-119",
+      "kind": "bill",
+      "title": "Criminal History Access Act of 2025",
+      "date": "2025-05-12",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1712",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1712",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1714-119",
       "kind": "bill",
       "title": "Disabled Veterans Housing Support Act",
@@ -77627,6 +78473,24 @@
       }
     },
     {
+      "id": "s-1694-119",
+      "kind": "bill",
+      "title": "DHS Restrictions on Confucius Institutes and Chinese Entities of Concern Act",
+      "date": "2025-05-08",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1694",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 1694",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1697-119",
       "kind": "bill",
       "title": "RAISE Act of 2025",
@@ -77779,6 +78643,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 3246",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3262-119",
+      "kind": "bill",
+      "title": "NURSE Act",
+      "date": "2025-05-07",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3262",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 3262",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -84593,6 +85475,24 @@
       }
     },
     {
+      "id": "s-1118-119",
+      "kind": "bill",
+      "title": "Water Intelligence, Security, and Cyber Threat Protection Act of 2025",
+      "date": "2025-03-25",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1118",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works.",
+      "identifier": "S. 1118",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1119-119",
       "kind": "bill",
       "title": "FRIDGE Act of 2025",
@@ -87499,6 +88399,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 1856",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1863-119",
+      "kind": "bill",
+      "title": "Royalty Transparency Act",
+      "date": "2025-03-05",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1863",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 1863",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -95825,6 +96743,24 @@
       }
     },
     {
+      "id": "hjres-12-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to limit the number of terms that a Member of Congress may serve.",
+      "date": "2025-01-06",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/12",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 12",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-214-119",
       "kind": "bill",
       "title": "District of Columbia Legislative Home Rule Act",
@@ -98786,6 +99722,24 @@
       "summary": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "H.R. 9769",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5472-118",
+      "kind": "bill",
+      "title": "Criminal History Access Act of 2024",
+      "date": "2024-12-11",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5472",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 5472",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -119837,6 +120791,24 @@
       }
     },
     {
+      "id": "hr-3078-118",
+      "kind": "bill",
+      "title": "Sunlight in Workplace Harassment Act",
+      "date": "2023-05-02",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3078",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 3078",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1404-118",
       "kind": "bill",
       "title": "Chaco Cultural Heritage Area Protection Act of 2023",
@@ -119900,6 +120872,24 @@
       "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "H.R. 1339",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1393-118",
+      "kind": "bill",
+      "title": "Sunlight in Workplace Harassment Act",
+      "date": "2023-05-01",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1393",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "identifier": "S. 1393",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
