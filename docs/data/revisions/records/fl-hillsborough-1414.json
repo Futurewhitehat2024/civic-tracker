@@ -1,0 +1,70 @@
+{
+  "id": "fl-hillsborough-1414",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:41:26-05:00",
+      "action": "added",
+      "hash": "e5ccbc3f6f718a2e9db3ab4d2baa1387c69f1ed6f7e76ad2d09b7d3f78208b99",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-08"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-hillsborough-1414"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1414"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12057"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Hillsborough County Legistar"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "BOCC Land Use"
+        },
+        "url": {
+          "from": null,
+          "to": "https://hillsboroughcounty.legistar1.com/hillsboroughcounty/meetings/2026/12/1414_A_BOCC_Land_Use_26-12-08_Agenda.pdf"
+        }
+      }
+    }
+  ]
+}

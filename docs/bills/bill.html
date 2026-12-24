@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,11 +11,17 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/bills/bill.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bill">
+  <meta name="twitter:description" content="One bill: status, sponsors, votes, and the official source.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"One bill: status, sponsors, votes, and the official source."},{"@type":"GovernmentService","name":"Bill","url":"https://govwatcher.pages.dev/bills/bill.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Bill</title>
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="bills.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
 <body data-page-title="Bill" data-bills-page="detail">
@@ -35,7 +41,7 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load this bill file.</p></noscript>
+    <noscript><p class="empty">Bill records are published in the bills file. Interactive filters need scripts.</p></noscript>
     <h1>Bill</h1>
     <p class="note"><a href="index.html">All bills</a></p>
     <div id="bill" aria-live="polite"></div>

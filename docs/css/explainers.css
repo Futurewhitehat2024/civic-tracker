@@ -33,6 +33,10 @@
   background: var(--gw-nv, var(--rule));
 }
 
+.tally-yea-339 { flex: 237 1 0; }
+.tally-nay-339 { flex: 180 1 0; }
+.tally-nv-339 { flex: 15 1 0; }
+
 .gw-widget[data-theme="dark"] .tally-nay {
   background-image: repeating-linear-gradient(
     -45deg,

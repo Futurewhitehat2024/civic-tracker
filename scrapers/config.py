@@ -27,6 +27,8 @@ HOST_INTERVAL_SECONDS = {
     "clerk.house.gov": 1.0,
     "www.senate.gov": 1.0,
     "disclosures-clerk.house.gov": 1.0,
+    "sam.gov": 0.8,
+    "webapi.legistar.com": 0.6,
 }
 DEFAULT_INTERVAL_SECONDS = 1.0
 

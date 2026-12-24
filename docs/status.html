@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,10 +11,16 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/status.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Status">
+  <meta name="twitter:description" content="Last run, record counts, and errors for each source.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Last run, record counts, and errors for each source."},{"@type":"GovernmentService","name":"Status","url":"https://govwatcher.pages.dev/status.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Status</title>
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <script src="js/theme.js"></script>
 </head>
 <body data-page-title="Status">
@@ -33,12 +39,12 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load this feed.</p></noscript>
+    <noscript><p class="empty">Published notes on this page stay readable. Live feed rows fill in when scripts run.</p></noscript>
     <h1>Scraper status</h1>
     <p data-disclosure="d1-micro">Information only. May be delayed or inaccurate. Verify at the source. Not advice.</p>
     <p class="lead">Last run, records collected, and errors reported by each scraper.</p>
     <p class="note"><a href="coverage.html">Coverage and freshness</a> lists each official source, when it last ran, and the terms for the data.</p>
-    <p id="updated" class="note">Loading…</p>
+    <p id="updated" class="note">Collector status from the latest completed run.</p>
     <div id="feed" aria-live="polite"></div>
   </main>
   <footer class="site-footer wrap">

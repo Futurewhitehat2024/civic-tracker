@@ -41,10 +41,10 @@
     var moon = btn.querySelector(".moon");
     var sun = btn.querySelector(".sun");
     if (moon) {
-      moon.style.display = theme === "dark" ? "none" : "";
+      moon.hidden = theme === "dark";
     }
     if (sun) {
-      sun.style.display = theme === "dark" ? "" : "none";
+      sun.hidden = theme !== "dark";
     }
     btn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
   }
@@ -99,12 +99,79 @@
     return btn;
   }
 
+  function currentPath() {
+    var path = location.pathname.replace(/\\/g, "/");
+    if (path.endsWith("/")) {
+      path += "index.html";
+    }
+    return path;
+  }
+
+  function navItems() {
+    return [
+      ["Briefing", "index.html"],
+      ["Contracts & Awards", "money/awards.html"],
+      ["Rulemaking", "federal.html"],
+      ["Legislation", "bills/index.html"],
+      ["Florida Counties", "place/index.html"],
+      ["Coverage", "coverage.html"],
+      ["Search", "search.html"],
+    ];
+  }
+
+  function unifyNav(header) {
+    var nav = header.querySelector('nav[aria-label="Primary"]');
+    if (!nav) {
+      nav = document.createElement("nav");
+      nav.setAttribute("aria-label", "Primary");
+      header.appendChild(nav);
+    }
+    var path = currentPath();
+    nav.replaceChildren();
+    navItems().forEach(function (pair) {
+      var link = document.createElement("a");
+      link.href = rel(pair[1]);
+      link.textContent = pair[0];
+      var target = pair[1];
+      var current =
+        path.endsWith("/" + target) ||
+        (target === "index.html" && (path.endsWith("/index.html") || path.endsWith("/"))) ||
+        (target === "money/index.html" && path.indexOf("/money/") !== -1) ||
+        (target === "federal.html" && path.indexOf("/federal") !== -1) ||
+        (target === "bills/index.html" && path.indexOf("/bills/") !== -1) ||
+        (target === "place/index.html" && path.indexOf("/place/") !== -1) ||
+        (target === "coverage.html" && path.indexOf("coverage") !== -1) ||
+        (target === "search.html" && path.indexOf("search") !== -1) ||
+        (target === "money/awards.html" && path.indexOf("awards") !== -1);
+      if (current) {
+        link.setAttribute("aria-current", "page");
+      }
+      nav.appendChild(link);
+    });
+  }
+
   function upgradeHeader() {
     var header = document.querySelector("header.site-header, header.masthead");
-    if (!header || header.getAttribute("data-chrome") === "ready") {
+    if (!header) {
+      header = document.createElement("header");
+      header.className = "site-header wrap";
+      var brand = document.createElement("a");
+      brand.className = "site-name";
+      brand.href = rel("index.html");
+      brand.setAttribute("data-site-name", "");
+      header.appendChild(brand);
+      var skip = document.querySelector(".skip-link");
+      if (skip && skip.parentNode) {
+        skip.parentNode.insertBefore(header, skip.nextSibling);
+      } else {
+        document.body.insertBefore(header, document.body.firstChild);
+      }
+    }
+    if (header.getAttribute("data-chrome") === "ready") {
       return;
     }
     header.setAttribute("data-chrome", "ready");
+    unifyNav(header);
     var brand = header.querySelector("[data-site-name], .brand-name, .site-name");
     if (brand) {
       splitBrand(brand);
@@ -113,12 +180,16 @@
     actions.className = "mast-actions";
     var search = document.createElement("a");
     search.className = "btn btn-ghost";
-    search.href = rel("search/index.html");
+    search.href = rel("search.html");
     search.textContent = "Search";
+    var alerts = document.createElement("a");
+    alerts.className = "btn btn-ghost";
+    alerts.href = rel("alerts.html");
+    alerts.textContent = "Get alerts";
     var start = document.createElement("a");
     start.className = "btn btn-primary";
-    start.href = rel("coverage.html");
-    start.textContent = "Start Monitoring";
+    start.href = rel("watch.html");
+    start.textContent = "Start monitoring";
     var menu = document.createElement("button");
     menu.type = "button";
     menu.className = "icon-btn menu-btn";
@@ -129,6 +200,7 @@
       header.classList.toggle("nav-open");
     });
     actions.appendChild(search);
+    actions.appendChild(alerts);
     actions.appendChild(themeButton());
     actions.appendChild(start);
     actions.appendChild(menu);
@@ -143,7 +215,7 @@
     var bar = document.createElement("div");
     bar.className = "utility";
     bar.innerHTML =
-      '<div class="utility-inner"><div class="l"><span class="mono" data-utility-date></span><span class="sep"></span><span style="display:inline-flex;align-items:center;gap:7px"><span class="dot"></span><span data-utility-health>Checking collectors</span></span></div><div class="r"><span class="hide-m">Jurisdiction</span><div class="seg" id="jur"><button type="button" data-j="all">Federal + Florida</button><button type="button" data-j="federal">Federal</button><button type="button" data-j="florida">Florida</button></div></div></div>';
+      '<div class="utility-inner"><div class="l"><span class="mono" data-utility-date></span><span class="sep"></span><span class="utility-health"><span class="dot"></span><span data-utility-health>Checking collectors</span></span></div><div class="r"><span class="hide-m">Jurisdiction</span><div class="seg" id="jur"><button type="button" data-j="all">Federal + Florida</button><button type="button" data-j="federal">Federal</button><button type="button" data-j="florida">Florida</button></div></div></div>';
     var header = document.querySelector("header.site-header, header.masthead");
     if (header && header.parentNode) {
       header.parentNode.insertBefore(bar, header);
@@ -223,12 +295,15 @@
     if (header && header.parentNode) {
       header.parentNode.insertBefore(host, header.nextSibling);
     }
-    fetch(asset("data/federal.json"), { cache: "no-cache" })
+    fetch(asset("data/federal-recent.json"), { cache: "no-cache" })
       .then(function (res) {
         return res.ok ? res.json() : { items: [] };
       })
       .then(function (feed) {
         var items = Array.isArray(feed.items) ? feed.items.slice() : [];
+        if (window.CivicDedupe) {
+          items = CivicDedupe.unique(items);
+        }
         items.sort(function (a, b) {
           return String(b.date || "").localeCompare(String(a.date || ""));
         });
@@ -263,7 +338,38 @@
       });
   }
 
+  function polishFooter() {
+    var nav = document.querySelector('nav[aria-label="Legal"]');
+    if (!nav) {
+      return;
+    }
+    var order = ["Disclaimer", "Privacy", "Terms"];
+    var links = Array.prototype.slice.call(nav.querySelectorAll("a"));
+    order.reverse().forEach(function (label) {
+      var match = links.filter(function (link) {
+        return link.textContent.trim() === label;
+      })[0];
+      if (match) {
+        nav.insertBefore(match, nav.firstChild);
+      }
+    });
+  }
+
+  function ensureFavicon() {
+    if (document.querySelector('link[rel="icon"][href$="favicon.ico"]')) {
+      return;
+    }
+    var icon = document.createElement("link");
+    icon.rel = "icon";
+    icon.href = rel("favicon.ico");
+    icon.type = "image/x-icon";
+    document.head.appendChild(icon);
+  }
+
+  document.body.classList.add("page-shell");
+  ensureFavicon();
   upgradeHeader();
   utilityBar();
   ticker();
+  polishFooter();
 })();

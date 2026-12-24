@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T22:39:34-05:00",
+  "updated": "2026-12-23T23:41:39-05:00",
   "schemaVersion": "1.1.0",
   "states": [
     {
       "code": "FL",
       "name": "Florida",
-      "status": "in_test",
+      "status": "live",
       "counties": [
         {
           "name": "Alachua",
@@ -130,7 +130,7 @@
           "name": "Broward",
           "fullName": "Broward County, FL",
           "fips": "12011",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12021",
             "12051",
@@ -144,7 +144,13 @@
             "12086",
             "12099"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/broward/events",
+              "portal": "https://broward.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Calhoun",
@@ -238,7 +244,7 @@
           "name": "Collier",
           "fullName": "Collier County, FL",
           "fips": "12021",
-          "status": "in_test",
+          "status": "live",
           "borders": [
             "12011",
             "12051",
@@ -260,11 +266,6 @@
               "tenant": "colliercofl",
               "api": "https://colliercofl.api.civicclerk.com/v1/Events",
               "portal": "https://colliercofl.portal.civicclerk.com/"
-            },
-            {
-              "type": "iqm2_rss",
-              "url": "https://colliercountyfl.iqm2.com/Services/RSS.aspx?Feed=Calendar",
-              "note": "Legacy meeting-calendar RSS. CivicClerk is the current official portal."
             }
           ]
         },
@@ -624,7 +625,7 @@
           "name": "Hillsborough",
           "fullName": "Hillsborough County, FL",
           "fips": "12057",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12049",
             "12081",
@@ -640,7 +641,13 @@
             "12103",
             "12105"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/hillsboroughcounty/events",
+              "portal": "https://hillsboroughcounty.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Holmes",
@@ -782,7 +789,7 @@
           "name": "Lee",
           "fullName": "Lee County, FL",
           "fips": "12071",
-          "status": "in_test",
+          "status": "live",
           "borders": [
             "12015",
             "12021",
@@ -973,7 +980,7 @@
           "name": "Miami-Dade",
           "fullName": "Miami-Dade County, FL",
           "fips": "12086",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12011",
             "12021",
@@ -985,7 +992,13 @@
             "12021",
             "12087"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "granicus",
+              "api": "https://miamidade.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+              "portal": "https://miamidade.granicus.com/ViewPublisher.php?view_id=3"
+            }
+          ]
         },
         {
           "name": "Monroe",
@@ -1073,7 +1086,7 @@
           "name": "Orange",
           "fullName": "Orange County, FL",
           "fips": "12095",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12009",
             "12069",
@@ -1091,7 +1104,13 @@
             "12117",
             "12127"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "meetings-html",
+              "api": "https://netapps.ocfl.net/Mod/meetings/1",
+              "portal": "https://netapps.ocfl.net/Mod/meetings/1"
+            }
+          ]
         },
         {
           "name": "Osceola",
@@ -1123,7 +1142,7 @@
           "name": "Palm Beach",
           "fullName": "Palm Beach County, FL",
           "fips": "12099",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12011",
             "12043",
@@ -1139,7 +1158,13 @@
             "12085",
             "12093"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "agenda-html",
+              "api": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
+              "portal": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx"
+            }
+          ]
         },
         {
           "name": "Pasco",
@@ -1167,7 +1192,7 @@
           "name": "Pinellas",
           "fullName": "Pinellas County, FL",
           "fips": "12103",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12057",
             "12101"
@@ -1177,7 +1202,13 @@
             "12057",
             "12101"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "granicus",
+              "api": "https://pinellas.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+              "portal": "https://pinellas.granicus.com/ViewPublisher.php?view_id=1"
+            }
+          ]
         },
         {
           "name": "Polk",
@@ -1296,7 +1327,7 @@
           "name": "Sarasota",
           "fullName": "Sarasota County, FL",
           "fips": "12115",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12015",
             "12027",
@@ -1308,7 +1339,13 @@
             "12027",
             "12081"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "granicus",
+              "api": "https://sarasotacounty.granicus.com/ViewPublisherRSS.php?view_id=52&mode=agendas",
+              "portal": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52"
+            }
+          ]
         },
         {
           "name": "Seminole",
@@ -1508,9 +1545,16 @@
     }
   ],
   "summary": {
-    "inTest": [
+    "live": [
+      "12011",
       "12021",
-      "12071"
+      "12057",
+      "12071",
+      "12086",
+      "12095",
+      "12099",
+      "12103",
+      "12115"
     ],
     "listed": [
       "12001",
@@ -1518,7 +1562,6 @@
       "12005",
       "12007",
       "12009",
-      "12011",
       "12013",
       "12015",
       "12017",
@@ -1539,7 +1582,6 @@
       "12051",
       "12053",
       "12055",
-      "12057",
       "12059",
       "12061",
       "12063",
@@ -1553,22 +1595,17 @@
       "12081",
       "12083",
       "12085",
-      "12086",
       "12087",
       "12089",
       "12091",
       "12093",
-      "12095",
       "12097",
-      "12099",
       "12101",
-      "12103",
       "12105",
       "12107",
       "12109",
       "12111",
       "12113",
-      "12115",
       "12117",
       "12119",
       "12121",
@@ -1579,6 +1616,7 @@
       "12131",
       "12133"
     ],
-    "live": []
+    "liveCount": 9,
+    "listedCount": 58
   }
 }

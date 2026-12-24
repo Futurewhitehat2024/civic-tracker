@@ -549,7 +549,7 @@ def _document(
     nav = _nav(prefix, depth)
     script_block = f"\n  {script_tags}" if script_tags else ""
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -559,6 +559,7 @@ def _document(
   <link rel="stylesheet" href="{prefix}css/site.css">
   <link rel="stylesheet" href="{prefix}r/record.css">
   <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{prefix}favicon.ico" sizes="32x32">
   <link rel="manifest" href="{prefix}manifest.webmanifest">{head_extra}
   <script src="{prefix}js/theme.js"></script>
 </head>

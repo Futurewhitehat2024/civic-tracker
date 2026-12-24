@@ -117,6 +117,23 @@ class PoliteClient:
             raise HttpError(f"{self._host(url)} returned JSON that was not an object")
         return payload
 
+    def get_json_value(
+        self,
+        url: str,
+        *,
+        params: list[tuple[str, str]] | dict[str, str] | None = None,
+        headers: dict[str, str] | None = None,
+    ) -> dict | list:
+        """GET JSON that may be an object or an array, such as a Legistar events list."""
+        response = self.get(url, params=params, headers=headers)
+        try:
+            payload = response.json()
+        except ValueError as exc:
+            raise HttpError(f"{self._host(url)} returned a response that was not JSON") from exc
+        if not isinstance(payload, (dict, list)):
+            raise HttpError(f"{self._host(url)} returned JSON that was not an object or array")
+        return payload
+
     def post_json(
         self,
         url: str,

@@ -58,6 +58,9 @@ class RouteClient:
             return _load("usaspending_agencies.json")
         raise AssertionError(url)
 
+    def get_json(self, url: str, *, params=None, headers=None) -> dict:
+        return {"_embedded": {"results": []}}
+
 
 def test_run_publishes_organization_awards(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr("scrapers.sources.usaspending.flag_enabled", lambda name: True)

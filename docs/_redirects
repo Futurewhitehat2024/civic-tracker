@@ -1,1 +1,20 @@
 # Public routes are served from this folder.
+/trades / 301
+/trades.html / 301
+/trades/* / 301
+/search /search.html 301
+/search/ /search.html 301
+/feeds /widgets/feeds/index.html 301
+/feeds.html /widgets/feeds/index.html 301
+/widgets /widgets/embed.html 301
+/widgets.html /widgets/embed.html 301
+/stories /r/stories/index.html 301
+/stories.html /r/stories/index.html 301
+/rates /money/rates.html 301
+/rates.html /money/rates.html 301
+/bills /bills/index.html 301
+/bills.html /bills/index.html 301
+/place /place/index.html 301
+/place.html /place/index.html 301
+/money /money/index.html 301
+/money.html /money/index.html 301

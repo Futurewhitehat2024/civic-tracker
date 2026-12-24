@@ -2,6 +2,8 @@
 
 Rows are organizations, agencies, and NAICS sectors. A recipient name that does
 not look like an organization is left out, so this feed is not a person list.
+Florida place-of-performance awards are collected beside the national totals.
+Public SAM.gov links are added when a UEI is present.
 """
 
 import logging
@@ -13,6 +15,7 @@ from scrapers.context import Outcome, RunContext
 from scrapers.flags import flag_enabled
 from scrapers.http_client import HttpError
 from scrapers.records import feed_path, publish_records
+from scrapers.sources.sam_gov import entity_url, exclusion_for_uei
 
 log = logging.getLogger(__name__)
 
@@ -26,7 +29,8 @@ FLAG = "money.awards"
 SOURCE_LABEL = "USAspending"
 CONTRACT_CODES = ["A", "B", "C", "D"]
 GRANT_CODES = ["02", "03", "04", "05"]
-AWARD_LIMIT = 6
+AWARD_LIMIT = 20
+FLORIDA_LIMIT = 15
 CATEGORY_LIMIT = 5
 TWOPLACES = Decimal("0.01")
 _ORG = re.compile(
@@ -44,8 +48,12 @@ _AWARD_FIELDS = [
     "NAICS Code",
     "Description",
     "Start Date",
+    "Last Modified Date",
     "generated_internal_id",
     "agency_slug",
+    "Place of Performance State Code",
+    "Place of Performance County Name",
+    "Recipient UEI",
 ]
 
 
@@ -56,8 +64,20 @@ def run_usaspending(ctx: RunContext) -> Outcome:
     window = trailing_year(ctx.today)
     outcome = Outcome(checked=False)
     try:
-        contracts = ctx.client.post_json(SEARCH_URL, body=_award_body(window, CONTRACT_CODES))
-        grants = ctx.client.post_json(SEARCH_URL, body=_award_body(window, GRANT_CODES))
+        contracts = ctx.client.post_json(
+            SEARCH_URL, body=_award_body(window, CONTRACT_CODES, AWARD_LIMIT)
+        )
+        grants = ctx.client.post_json(
+            SEARCH_URL, body=_award_body(window, GRANT_CODES, AWARD_LIMIT)
+        )
+        florida_contracts = ctx.client.post_json(
+            SEARCH_URL,
+            body=_award_body(window, CONTRACT_CODES, FLORIDA_LIMIT, state="FL"),
+        )
+        florida_grants = ctx.client.post_json(
+            SEARCH_URL,
+            body=_award_body(window, GRANT_CODES, FLORIDA_LIMIT, state="FL"),
+        )
         agencies = ctx.client.post_json(AGENCY_URL, body=_category_body(window))
         naics = ctx.client.post_json(NAICS_URL, body=_category_body(window))
         items = build_award_items(
@@ -66,7 +86,13 @@ def run_usaspending(ctx: RunContext) -> Outcome:
             agencies=agencies,
             naics=naics,
             window=window,
+            florida_contracts=florida_contracts,
+            florida_grants=florida_grants,
         )
+        try:
+            items = enrich_with_sam(ctx, items)
+        except Exception as exc:  # Public SAM.gov search is optional.
+            log.info("SAM.gov enrichment skipped: %s", exc)
     except (HttpError, ValueError) as exc:
         outcome.errors.append(str(exc))
         return outcome
@@ -108,12 +134,26 @@ def build_award_items(
     agencies: dict,
     naics: dict,
     window: tuple[date, date],
+    florida_contracts: dict | None = None,
+    florida_grants: dict | None = None,
 ) -> list[dict]:
     as_of = window[1].isoformat()
     period = f"{window[0].isoformat()} to {as_of}"
     items: list[dict] = []
-    items.extend(_awards(contracts, "award", "contract", as_of, period))
-    items.extend(_awards(grants, "grant", "grant", as_of, period))
+    seen: set[str] = set()
+    for payload, kind, label, limit, place in (
+        (contracts, "award", "contract", AWARD_LIMIT, None),
+        (grants, "grant", "grant", AWARD_LIMIT, None),
+        (florida_contracts, "award", "contract", FLORIDA_LIMIT, "FL"),
+        (florida_grants, "grant", "grant", FLORIDA_LIMIT, "FL"),
+    ):
+        if not payload:
+            continue
+        for item in _awards(payload, kind, label, as_of, period, limit, place):
+            if item["id"] in seen:
+                continue
+            seen.add(item["id"])
+            items.append(item)
     for row in _results(agencies)[:CATEGORY_LIMIT]:
         name = _text(row.get("name"))
         slug = _text(row.get("agency_slug"))
@@ -132,6 +172,7 @@ def build_award_items(
                 "url": f"https://www.usaspending.gov/agency/{slug}",
                 "source": SOURCE_LABEL,
                 "asOf": as_of,
+                "place": "United States",
                 "summary": f"Award obligations for {period}. USAspending awarding-agency total.",
             }
         )
@@ -153,6 +194,7 @@ def build_award_items(
                 "url": EXPLORER,
                 "source": SOURCE_LABEL,
                 "asOf": as_of,
+                "place": "United States",
                 "summary": (
                     f"NAICS {code} obligations for {period}. "
                     "NAICS titles follow the Census classification. "
@@ -165,10 +207,42 @@ def build_award_items(
     return items
 
 
-def _awards(payload: dict, kind: str, label: str, as_of: str, period: str) -> list[dict]:
+def enrich_with_sam(ctx: RunContext, items: list[dict]) -> list[dict]:
+    """Attach public SAM.gov entity links. Skip quietly when the public search fails."""
+    checked = 0
+    for item in items:
+        uei = item.get("recipientUei")
+        if not isinstance(uei, str) or not uei.strip():
+            continue
+        key = uei.strip().upper()
+        item["samUrl"] = entity_url(key)
+        if checked >= 8:
+            item["samExclusion"] = (
+                "Public SAM.gov entity page linked. "
+                "Exclusion search was not repeated for every row."
+            )
+            continue
+        hit = exclusion_for_uei(ctx.client, key)
+        checked += 1
+        if hit:
+            item["samExclusion"] = "Listed on the public SAM.gov exclusions search"
+        else:
+            item["samExclusion"] = "No public SAM.gov exclusion match for this UEI"
+    return items
+
+
+def _awards(
+    payload: dict,
+    kind: str,
+    label: str,
+    as_of: str,
+    period: str,
+    limit: int,
+    place: str | None,
+) -> list[dict]:
     items: list[dict] = []
     for row in _results(payload):
-        if len(items) >= AWARD_LIMIT:
+        if len(items) >= limit:
             break
         company = _text(row.get("Recipient Name"))
         agency = _text(row.get("Awarding Agency"))
@@ -179,24 +253,45 @@ def _awards(payload: dict, kind: str, label: str, as_of: str, period: str) -> li
         if not is_organization(company):
             continue
         naics = _text(row.get("NAICS Code"))
+        state = _text(row.get("Place of Performance State Code")) or place
+        county = _text(row.get("Place of Performance County Name"))
+        modified = _day(row.get("Last Modified Date")) or _day(row.get("Start Date")) or as_of
         item = {
             "id": f"usa-{kind}-{identifier}",
             "kind": kind,
             "title": company,
             "company": company,
             "agency": agency,
-            "date": as_of,
+            "date": modified,
             "amount": amount,
             "unit": "USD",
             "url": f"https://www.usaspending.gov/award/{identifier}",
             "source": SOURCE_LABEL,
             "asOf": as_of,
             "summary": _summary(label, period, row),
+            "place": _place_label(state, county),
         }
+        start = _day(row.get("Start Date"))
+        if start:
+            item["startDate"] = start
+        uei = _text(row.get("Recipient UEI"))
+        if uei:
+            item["recipientUei"] = uei
+            item["samUrl"] = entity_url(uei)
         if naics and naics.isdigit():
             item["naics"] = naics
         items.append(item)
     return items
+
+
+def _place_label(state: str | None, county: str | None) -> str:
+    if county and state:
+        return f"{county} County, {state}"
+    if state == "FL":
+        return "Florida"
+    if state:
+        return state
+    return "United States"
 
 
 def _summary(label: str, period: str, row: dict) -> str:
@@ -215,14 +310,23 @@ def _period(window: tuple[date, date]) -> dict[str, str]:
     return {"start_date": window[0].isoformat(), "end_date": window[1].isoformat()}
 
 
-def _award_body(window: tuple[date, date], codes: list[str]) -> dict:
+def _award_body(
+    window: tuple[date, date],
+    codes: list[str],
+    limit: int,
+    *,
+    state: str | None = None,
+) -> dict:
+    filters: dict = {
+        "time_period": [_period(window)],
+        "award_type_codes": codes,
+    }
+    if state:
+        filters["place_of_performance_locations"] = [{"country": "USA", "state": state}]
     return {
-        "filters": {
-            "time_period": [_period(window)],
-            "award_type_codes": codes,
-        },
+        "filters": filters,
         "fields": _AWARD_FIELDS,
-        "limit": AWARD_LIMIT,
+        "limit": limit,
         "page": 1,
         "sort": "Award Amount",
         "order": "desc",
@@ -249,6 +353,16 @@ def _text(value: object) -> str | None:
         return None
     text = value.strip()
     return text or None
+
+
+def _day(value: object) -> str | None:
+    text = _text(value)
+    if not text or len(text) < 10:
+        return None
+    day = text[:10]
+    if day[4] != "-" or day[7] != "-":
+        return None
+    return day
 
 
 def _money(value: object) -> str | None:

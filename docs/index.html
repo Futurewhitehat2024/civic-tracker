@@ -4,17 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo:start -->
-  <meta name="description" content="Federal bills, votes, orders, and Federal Register items.">
+  <meta name="description" content="Daily briefing of federal rules, contracts, bills, and Florida county coverage.">
   <link rel="canonical" href="https://govwatcher.pages.dev/">
   <meta property="og:title" content="Home">
-  <meta property="og:description" content="Federal bills, votes, orders, and Federal Register items.">
+  <meta property="og:description" content="Daily briefing of federal rules, contracts, bills, and Florida county coverage.">
   <meta property="og:url" content="https://govwatcher.pages.dev/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Home">
+  <meta name="twitter:description" content="Daily briefing of federal rules, contracts, bills, and Florida county coverage.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Daily briefing of federal rules, contracts, bills, and Florida county coverage."},{"@type":"GovernmentService","name":"Home","url":"https://govwatcher.pages.dev/","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}},{"@type":"Dataset","name":"Home","description":"Daily briefing of federal rules, contracts, bills, and Florida county coverage.","url":"https://govwatcher.pages.dev/","creator":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Home</title>
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="manifest" href="manifest.webmanifest">
   <script src="js/theme.js"></script>
 </head>
@@ -33,13 +39,18 @@
     </nav>
   </header>
   <main id="content">
-    <noscript><p class="empty wrap">JavaScript is required to fill the briefing from the public feeds.</p></noscript>
+    <noscript><p class="empty wrap">The briefing below is the published snapshot. Interactive filters need a browser with scripts enabled.</p></noscript>
     <section class="hero" id="briefing">
       <div class="wrap">
         <div>
           <span class="eyebrow">Executive Civic &amp; Financial Briefing</span>
           <h1>Every rule, contract and county vote, <em>before</em> it moves your world.</h1>
           <p class="lede"><span data-site-name></span> reads the official record — Federal Register rulemaking, Congress and the Florida Legislature, federal awards, and Florida county coverage — and turns it into one daily briefing that links every item to its source.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="watch.html">Start monitoring</a>
+            <a class="btn btn-ghost" href="alerts.html">Get alerts</a>
+            <a class="btn btn-ghost" href="account.html">Create free account</a>
+          </div>
           <form class="searchbar" id="home-search" role="search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
             <input id="home-q" type="search" name="q" placeholder="Search bills, rules, awards…" aria-label="Search bills, rules, awards or counties">
@@ -60,10 +71,10 @@
             <button class="chip" type="button" data-source="congress">Congress.gov</button>
           </div>
           <div class="trust">
-            <div><b id="trust-bills">—</b> Congress.gov bills</div>
-            <div><b id="trust-fr">—</b> Federal Register records</div>
-            <div><b id="trust-votes">—</b> House &amp; Senate roll calls</div>
-            <div><b id="trust-counties">67</b> Florida counties</div>
+            <div><b id="trust-bills">8,011</b> Congress.gov bills</div>
+            <div><b id="trust-fr">3,028</b> Federal Register records</div>
+            <div><b id="trust-votes">150</b> House &amp; Senate roll calls</div>
+            <div><b id="trust-counties">9</b> counties with live meetings</div>
           </div>
         </div>
         <aside class="brief" aria-label="Executive briefing card">
@@ -76,9 +87,9 @@
             </div>
           </div>
           <div class="brief-stats">
-            <div><div class="k"><i style="background:var(--cobalt)"></i>Federal actions</div><div class="v"><span id="sFed">—</span></div></div>
-            <div><div class="k"><i style="background:var(--emerald)"></i>Florida bills</div><div class="v"><span id="sFl">—</span></div></div>
-            <div><div class="k"><i style="background:var(--amber)"></i>Award rows</div><div class="v"><span id="sSam">—</span></div></div>
+            <div><div class="k"><i class="swatch-cobalt"></i>Federal actions</div><div class="v"><span id="sFed">0</span></div></div>
+            <div><div class="k"><i class="swatch-emerald"></i>Florida bills</div><div class="v"><span id="sFl">0</span></div></div>
+            <div><div class="k"><i class="swatch-amber"></i>Award rows</div><div class="v"><span id="sSam">0</span></div></div>
           </div>
           <div class="chart" id="chart"></div>
           <div class="alerts">
@@ -92,10 +103,10 @@
     <section>
       <div class="wrap kpis-wrap">
         <div class="kpis">
-          <div class="kpi"><div class="k">Congress.gov bills tracked</div><div class="v" id="kpi-bills">—</div><div class="foot"><span class="delta up">From collector status</span><svg class="spark" id="spark-bills"></svg></div></div>
-          <div class="kpi"><div class="k">Federal Register records</div><div class="v" id="kpi-fr">—</div><div class="foot"><span class="delta up">From collector status</span><svg class="spark" id="spark-fr"></svg></div></div>
-          <div class="kpi"><div class="k">House &amp; Senate roll-call votes</div><div class="v" id="kpi-votes">—</div><div class="foot"><span class="delta">Published roll calls</span><svg class="spark" id="spark-votes"></svg></div></div>
-          <div class="kpi"><div class="k">Jurisdictions covered</div><div class="v" id="kpi-geo">68 <small>Federal + 67 FL counties</small></div><div class="foot"><span class="delta up">Coverage file</span><svg class="spark" id="spark-geo"></svg></div></div>
+          <div class="kpi"><div class="k">Congress.gov bills tracked</div><div class="v" id="kpi-bills">8,011</div><div class="foot"><span class="delta up">From collector status</span><svg class="spark" id="spark-bills"></svg></div></div>
+          <div class="kpi"><div class="k">Federal Register records</div><div class="v" id="kpi-fr">3,028</div><div class="foot"><span class="delta up">From collector status</span><svg class="spark" id="spark-fr"></svg></div></div>
+          <div class="kpi"><div class="k">House &amp; Senate roll-call votes</div><div class="v" id="kpi-votes">150</div><div class="foot"><span class="delta">Published roll calls</span><svg class="spark" id="spark-votes"></svg></div></div>
+          <div class="kpi"><div class="k">Live meeting counties</div><div class="v" id="kpi-geo">9 <small>of 67 Florida counties</small></div><div class="foot"><span class="delta up">Coverage file</span><svg class="spark" id="spark-geo"></svg></div></div>
         </div>
       </div>
     </section>
@@ -118,7 +129,7 @@
                 <button type="button" data-f="county">Counties</button>
               </div>
             </div>
-            <div id="priority-list"></div>
+            <div id="priority-list"><!-- prerender:priority:start --><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Florida Legislature</span></div><h4><a data-official="1" href="bills/bill.html?id=fl-2026-sb100">Florida Statutes</a></h4><p data-official="1">Florida Senate description: Adopting the Florida Statutes 2026 and designating the portions that are to constitute the official law of the state. The Florida Statutes 2026 are effective immediately upon publication. Gene</p><div class="meta">Florida Legislature · 2025-12-03 · SB 100</div></div><div class="side"><div class="val">SB 100</div><a class="pill solid" href="bills/bill.html?id=fl-2026-sb100">Open record</a></div></article><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Florida Legislature</span></div><h4><a data-official="1" href="bills/bill.html?id=fl-2026-sb52">Security Services at Places of Worship</a></h4><p data-official="1">Florida Senate description: Providing an exemption from licensure requirements for certain volunteers who provide armed security services for places of worship. The Senate page lists an effective date of 7/1/2026 and Cha</p><div class="meta">Florida Legislature · 2025-09-16 · CS/SB 52</div></div><div class="side"><div class="val">CS/SB 52</div><a class="pill solid" href="bills/bill.html?id=fl-2026-sb52">Open record</a></div></article><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Federal Register</span></div><h4><a data-official="1" href="r/federal_register/fr-2026-26112.html">Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions</a></h4><p data-official="1">The Environmental Protection Agency (EPA or Agency) is finalizing a rule to extend certain compliance dates applicable to certain entities subject to the regulation of trichloroethylene (TCE) under the Toxic Substances C</p><div class="meta">Federal Register · 2026-12-23 · 2026-26112</div></div><div class="side"><div class="val">2026-26112</div><a class="pill solid" href="r/federal_register/fr-2026-26112.html">Open record</a></div></article><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Federal Register</span></div><h4><a data-official="1" href="r/federal_register/fr-2026-26133.html">Extension of Tolerances for Emergency Exemptions; Multiple Chemicals</a></h4><p data-official="1">This regulation extends time-limited tolerances for residues of clothianidin, kasugamycin, and methyl bromide in or on various commodities as identified in this document. The preexisting time- limited tolerances, which e</p><div class="meta">Federal Register · 2026-12-23 · 2026-26133</div></div><div class="side"><div class="val">2026-26133</div><a class="pill solid" href="r/federal_register/fr-2026-26133.html">Open record</a></div></article><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Federal Register</span></div><h4><a data-official="1" href="r/federal_register/fr-2026-26134.html">Officials; Purchasing of Property and Services</a></h4><p data-official="1">The Postal Service is amending the Bylaws of the Board of Governors to clarify existing practice and formalize the selection of the Supplier Disagreement Resolution Officials. The Postal Service is also revising its purc</p><div class="meta">Federal Register · 2026-12-23 · 2026-26134</div></div><div class="side"><div class="val">2026-26134</div><a class="pill solid" href="r/federal_register/fr-2026-26134.html">Open record</a></div></article><article class="pcard"><div><div class="eye"><span class="cat">Record</span><span class="src">Federal Register</span></div><h4><a data-official="1" href="r/federal_register/fr-2026-26135.html">Passenger Equipment Safety Standards; Standards for High-Speed Trainsets</a></h4><p data-official="1">This final rule completes the establishment of safety standards for Tier III (high-speed) passenger equipment and modernizes and updates safety requirements generally applicable to all passenger equipment. The rule imple</p><div class="meta">Federal Register · 2026-12-23 · 2026-26135</div></div><div class="side"><div class="val">2026-26135</div><a class="pill solid" href="r/federal_register/fr-2026-26135.html">Open record</a></div></article><!-- prerender:priority:end --></div>
           </div>
           <div class="panel">
             <div class="panel-head">
@@ -133,14 +144,14 @@
                 <p class="cap">Florida is highlighted against the national map. County shading follows the coverage file.</p>
               </div>
             </div>
-            <div class="legend"><span>Listed</span><i style="background:var(--map-1)"></i><i style="background:var(--map-2)"></i><i style="background:var(--map-3)"></i><i style="background:var(--map-4)"></i><i style="background:var(--map-5)"></i><span>In test</span></div>
+            <div class="legend"><span>Listed</span><i class="swatch-1"></i><i class="swatch-2"></i><i class="swatch-3"></i><i class="swatch-4"></i><i class="swatch-5"></i><span>Live meetings</span></div>
             <div class="ranks" id="county-ranks"></div>
             <p class="fallback-note" id="county-fallback"></p>
             <div class="deadlines">
-              <div class="panel-head" style="padding:0 0 8px;border:0"><h3>Upcoming deadlines</h3><a href="widgets/deadlines.html">All deadlines</a></div>
+              <div class="panel-head compact"><h3>Upcoming deadlines</h3><a href="widgets/deadlines.html">All deadlines</a></div>
               <div id="deadline-list"></div>
             </div>
-            <div class="cov"><div><b id="cov-counties">67</b>FL counties mapped</div><div><b id="cov-packs">2</b>county packs in test</div><div><b id="cov-federal">1</b>federal layer</div></div>
+            <div class="cov"><div><b id="cov-counties">67</b>FL counties listed</div><div><b id="cov-packs">9</b>live meeting feeds</div><div><b id="cov-federal">1</b>federal layer</div></div>
           </div>
         </div>
       </div>
@@ -150,12 +161,32 @@
       <div class="wrap">
         <div class="sec-head">
           <div><span class="eyebrow">Structured Data</span><h2>Recent awards and regulatory notices</h2></div>
-          <div class="right"><a class="btn btn-ghost" href="data/v1/federal.csv">Export CSV</a></div>
+          <div class="right"><a class="btn btn-ghost" href="money/awards.html">View all</a> <a class="btn btn-ghost" href="data/v1/federal.csv">Export CSV</a></div>
         </div>
+        <form id="award-filters" class="filters cols-2">
+          <label>Search awards and notices
+            <input id="award-q" type="search" name="q" autocomplete="off">
+          </label>
+          <label>Jurisdiction
+            <select id="award-place" name="place">
+              <option value="">All places</option>
+              <option value="FL">Florida</option>
+              <option value="US">United States</option>
+            </select>
+          </label>
+        </form>
         <div class="panel tbl-wrap">
-          <table>
-            <thead><tr><th>Record</th><th>Source</th><th>Agency</th><th>Jurisdiction</th><th class="r">Value / Window</th><th>Status</th><th class="r">Record</th></tr></thead>
-            <tbody id="awards-body"></tbody>
+          <table id="awards-table">
+            <thead><tr>
+              <th><button type="button" class="sort" data-sort="title">Record</button></th>
+              <th><button type="button" class="sort" data-sort="source">Source</button></th>
+              <th><button type="button" class="sort" data-sort="agency">Agency</button></th>
+              <th><button type="button" class="sort" data-sort="place">Jurisdiction</button></th>
+              <th class="r"><button type="button" class="sort" data-sort="amount">Value / Window</button></th>
+              <th>Status</th>
+              <th class="r">Record</th>
+            </tr></thead>
+            <tbody id="awards-body"><!-- prerender:awards:start --><tr><td><div class="tt"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0576RL01830_8900_-NONE-_-NONE-">BATTELLE MEMORIAL INSTITUTE</a></div><div class="id">usa-award-CONT_AWD_DEAC0576RL01830_8900_-NONE-_-NONE- · 2026-12-22</div></td><td><span class="src">USAspending</span></td><td>Department of Energy</td><td>WA</td><td class="r val">31.3 billion USD</td><td><span class="badge awarded">Awarded</span></td><td class="r"><a class="pill" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0576RL01830_8900_-NONE-_-NONE-">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-">UT-BATTELLE LLC</a></div><div class="id">usa-award-CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE- · 2026-12-21</div></td><td><span class="src">USAspending</span></td><td>Department of Energy</td><td>TN</td><td class="r val">43.3 billion USD</td><td><span class="badge awarded">Awarded</span></td><td class="r"><a class="pill" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-">LAWRENCE LIVERMORE NATIONAL SECURITY, LLC</a></div><div class="id">usa-award-CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE- · 2026-12-21</div></td><td><span class="src">USAspending</span></td><td>Department of Energy</td><td>CA</td><td class="r val">42.3 billion USD</td><td><span class="badge awarded">Awarded</span></td><td class="r"><a class="pill" href="https://www.usaspending.gov/award/CONT_AWD_DEAC5207NA27344_8900_-NONE-_-NONE-">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DTFA0102D03006CALL0001_6920_DTFA0102D03006_6920">HARRIS CORPORATION</a></div><div class="id">usa-award-CONT_AWD_DTFA0102D03006CALL0001_6920_DTFA0102D03006_6920 · 2026-12-21</div></td><td><span class="src">USAspending</span></td><td>Department of Transportation</td><td>Florida</td><td class="r val">1.6 billion USD</td><td><span class="badge awarded">Awarded</span></td><td class="r"><a class="pill" href="https://www.usaspending.gov/award/CONT_AWD_DTFA0102D03006CALL0001_6920_DTFA0102D03006_6920">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DENA0003525_8900_-NONE-_-NONE-">NATIONAL TECHNOLOGY &amp; ENGINEERING SOLUTIONS OF SANDIA, LLC</a></div><div class="id">usa-award-CONT_AWD_DENA0003525_8900_-NONE-_-NONE- · 2026-12-16</div></td><td><span class="src">USAspending</span></td><td>Department of Energy</td><td>NM</td><td class="r val">44.4 billion USD</td><td><span class="badge awarded">Awarded</span></td><td class="r"><a class="pill" href="https://www.usaspending.gov/award/CONT_AWD_DENA0003525_8900_-NONE-_-NONE-">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date">Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions</a></div><div class="id">fr-2026-26112 · 2026-12-23</div></td><td><span class="src">Federal Register</span></td><td>Agency listed on the official record</td><td>United States</td><td class="r val">Rule</td><td><span class="badge awarded">Published</span></td><td class="r"><a class="pill" href="https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals">Extension of Tolerances for Emergency Exemptions; Multiple Chemicals</a></div><div class="id">fr-2026-26133 · 2026-12-23</div></td><td><span class="src">Federal Register</span></td><td>Agency listed on the official record</td><td>United States</td><td class="r val">Rule</td><td><span class="badge awarded">Published</span></td><td class="r"><a class="pill" href="https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals">Open</a></td></tr><tr><td><div class="tt"><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26134/officials-purchasing-of-property-and-services">Officials; Purchasing of Property and Services</a></div><div class="id">fr-2026-26134 · 2026-12-23</div></td><td><span class="src">Federal Register</span></td><td>Agency listed on the official record</td><td>United States</td><td class="r val">Rule</td><td><span class="badge awarded">Published</span></td><td class="r"><a class="pill" href="https://www.federalregister.gov/documents/2026/12/23/2026-26134/officials-purchasing-of-property-and-services">Open</a></td></tr><!-- prerender:awards:end --></tbody>
           </table>
         </div>
       </div>
@@ -182,13 +213,13 @@
           <div class="tier feat">
             <div class="name">Florida coverage</div>
             <h3>Florida, county by county</h3>
-            <p class="desc">All 67 Florida counties are listed. Collier and Lee address lookup is available from the place page.</p>
+            <p class="desc">All 67 Florida counties are listed. Live meeting and agenda feeds currently cover 9 counties. Address lookup remains available for Collier and Lee.</p>
             <ul>
               <li>County coverage file and district lookup</li>
               <li>Florida Legislature bills on the bills page</li>
               <li>Meeting records appear when the county feed is populated</li>
             </ul>
-            <a class="btn btn-primary" href="coverage.html">Review coverage</a>
+            <a class="btn btn-primary" href="watch.html">Start monitoring</a>
           </div>
           <div class="tier">
             <div class="name">Public data feeds</div>
@@ -226,6 +257,7 @@
   <script src="js/config.js"></script>
   <script src="js/flags.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/dedupe.js"></script>
   <script src="js/chrome.js"></script>
   <script src="js/intel-nav.js"></script>
   <script src="js/visuals.js"></script>

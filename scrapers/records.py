@@ -121,14 +121,17 @@ def validate_record(item: dict) -> dict:
         record["unit"] = _usd(item)
         if item.get("naics"):
             record["naics"] = _naics(item.get("naics"))
+        _copy_award_extras(item, record)
     elif kind == "agency":
         record["agency"] = _required(item, "agency")
         record["amount"] = _money(item.get("amount"), "amount")
         record["unit"] = _usd(item)
+        _copy_award_extras(item, record)
     elif kind == "naics":
         record["naics"] = _naics(item.get("naics"))
         record["amount"] = _money(item.get("amount"), "amount")
         record["unit"] = _usd(item)
+        _copy_award_extras(item, record)
     elif kind == "rate":
         record["amount"] = _rate(item.get("amount"))
         unit = _required(item, "unit")
@@ -138,6 +141,13 @@ def validate_record(item: dict) -> dict:
     else:
         raise ValueError(f"kind {kind!r} is not a money feed kind")
     return record
+
+
+def _copy_award_extras(item: dict, record: dict) -> None:
+    for field in ("place", "recipientUei", "samUrl", "samExclusion", "startDate"):
+        value = item.get(field)
+        if isinstance(value, str) and value.strip():
+            record[field] = value.strip()
 
 
 def _required(item: dict, field: str) -> str:

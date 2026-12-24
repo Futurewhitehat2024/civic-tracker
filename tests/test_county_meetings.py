@@ -17,9 +17,20 @@ class RouteClient:
         return self.payload
 
 
-def test_parse_sources_keeps_counties_out_of_all() -> None:
-    assert "collier-meetings" not in parse_sources("all")
-    assert parse_sources("counties") == ["collier-meetings", "lee-meetings"]
+def test_parse_sources_includes_live_county_collectors() -> None:
+    selected = parse_sources("all")
+    assert "collier-meetings" in selected
+    assert parse_sources("counties") == [
+        "collier-meetings",
+        "lee-meetings",
+        "miami-dade-meetings",
+        "broward-meetings",
+        "palm-beach-meetings",
+        "orange-meetings",
+        "hillsborough-meetings",
+        "pinellas-meetings",
+        "sarasota-meetings",
+    ]
 
 
 def test_florida_registry_lists_every_county() -> None:
@@ -27,15 +38,17 @@ def test_florida_registry_lists_every_county() -> None:
     counties = {row["fips"]: row for row in registry["counties"]}
     assert len(counties) == 67
     assert counties["12021"]["name"] == "Collier"
-    assert counties["12021"]["status"] == "in_test"
+    assert counties["12021"]["status"] == "live"
     assert counties["12071"]["name"] == "Lee"
     assert counties["12001"]["status"] == "listed"
     pack = county_pack("12021")
     assert pack[0] == "12021"
     assert "12071" in pack
     payload = coverage_payload("2026-11-25T21:00:00-05:00")
-    assert payload["summary"]["inTest"] == ["12021", "12071"]
-    assert payload["summary"]["live"] == []
+    assert "12021" in payload["summary"]["live"]
+    assert "12071" in payload["summary"]["live"]
+    assert payload["summary"]["liveCount"] == 9
+    assert payload["summary"]["listedCount"] == 58
 
 
 def test_map_event_sets_county_jurisdiction() -> None:

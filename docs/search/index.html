@@ -1,20 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo:start -->
-  <meta name="description" content="Search public bills, votes, and Federal Register documents.">
+  <meta name="description" content="Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings.">
   <link rel="canonical" href="https://govwatcher.pages.dev/search/index.html">
   <meta property="og:title" content="Search">
-  <meta property="og:description" content="Search public bills, votes, and Federal Register documents.">
+  <meta property="og:description" content="Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings.">
   <meta property="og:url" content="https://govwatcher.pages.dev/search/index.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Search">
+  <meta name="twitter:description" content="Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings."},{"@type":"GovernmentService","name":"Search","url":"https://govwatcher.pages.dev/search/index.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Search</title>
   <link rel="stylesheet" href="../css/site.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <link rel="manifest" href="../manifest.webmanifest">
   <script src="../js/theme.js"></script>
 </head>
@@ -36,8 +42,8 @@
   </header>
   <main id="content" class="wrap">
     <h1>Search public records</h1>
-    <p class="lead">Search bills, votes, executive orders, and Federal Register documents in the public feed. Each result opens the record page, which cites the official source.</p>
-    <p id="as-of" class="note">Loading the index…</p>
+    <p class="lead">Search Congress bills, Federal Register rules, USAspending awards, Florida bills, and county meeting records. Each result opens the record page, which cites the official source.</p>
+    <p id="as-of" class="note">Search uses the published record index.</p>
     <form id="search-form" class="filters" role="search">
       <label for="q">Bill number, title, or source
         <input id="q" type="search" name="q" autocomplete="off">
@@ -45,7 +51,7 @@
     </form>
     <div id="results" class="card" aria-live="polite"></div>
     <noscript>
-      <p class="empty">JavaScript is required to search. The <a href="../r/index.html">record index</a> lists the newest records without it.</p>
+      <p class="empty">Search needs a browser with scripts enabled. The <a href="../r/index.html">record index</a> lists the newest records without it.</p>
     </noscript>
   </main>
   <footer class="site-footer wrap">

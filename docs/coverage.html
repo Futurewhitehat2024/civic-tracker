@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,10 +11,16 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/coverage.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Coverage">
+  <meta name="twitter:description" content="Each public source, its terms, and its latest record date.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Each public source, its terms, and its latest record date."},{"@type":"GovernmentService","name":"Coverage","url":"https://govwatcher.pages.dev/coverage.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}},{"@type":"Dataset","name":"Coverage","description":"Each public source, its terms, and its latest record date.","url":"https://govwatcher.pages.dev/coverage.html","creator":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Coverage</title>
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <script src="js/theme.js"></script>
 </head>
 <body data-page-title="Coverage">
@@ -33,11 +39,13 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load this feed.</p></noscript>
+    <noscript><p class="empty">Coverage notes on this page stay readable without scripts. Live collector rows fill in when scripts run.</p></noscript>
+    <p class="page-kicker">Sources and freshness</p>
     <h1>Coverage and freshness</h1>
     <p data-disclosure="d1-micro">Information only. May be delayed or inaccurate. Verify at the source. Not advice.</p>
     <p class="lead">Each public source, the terms for using it, and whether its last completed run is inside the freshness window. Published records counts every record now in the feed. The status page counts the records from the last run. Record dates are the dates on the official records.</p>
-    <p id="updated" class="note">Loading…</p>
+    <p id="updated" class="note">Coverage is published with the latest collector run.</p>
+    <p class="lead" id="county-coverage-note">Florida county coverage distinguishes live meeting feeds from counties that currently have statewide and federal coverage only.</p>
     <div id="feed" aria-live="polite"></div>
   </main>
   <footer class="site-footer wrap">

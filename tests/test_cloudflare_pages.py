@@ -67,7 +67,7 @@ def test_headers_cover_security_and_cache_split() -> None:
 
 def test_trades_paths_are_absent_from_public_hosting() -> None:
     text = _read(DOCS / "_redirects")
-    assert "trades" not in text.lower()
+    assert "/trades / 301" in text
     assert not (DOCS / "trades.html").exists()
 
 

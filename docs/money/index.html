@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,10 +11,16 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/money/index.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Money">
+  <meta name="twitter:description" content="Federal spending, awards, and interest rates.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Federal spending, awards, and interest rates."},{"@type":"GovernmentService","name":"Money","url":"https://govwatcher.pages.dev/money/index.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Money</title>
   <link rel="stylesheet" href="../css/site.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
 <body data-page-title="Money">
@@ -33,14 +39,15 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to fill in the site name.</p></noscript>
+    <noscript><p class="empty">The site name is filled from the published configuration when scripts run.</p></noscript>
+    <p class="page-kicker">Federal money</p>
     <h1>Money</h1>
     <p class="lead">Official figures for federal receipts, outlays, debt, contract and grant awards, and published interest rates.</p>
-    <ul class="link-list">
-      <li><a href="spending.html">Federal spending</a> — Monthly Treasury Statement and Debt to the Penny, with a check that each published total matches its components.</li>
-      <li><a href="awards.html">Contract and grant awards</a> — organization, agency, and NAICS sector totals from USAspending.</li>
-      <li><a href="rates.html">Interest rates</a> — published Treasury average rates, SOFR, and the effective federal funds rate.</li>
-    </ul>
+    <div class="money-grid">
+      <a href="spending.html"><strong>Federal spending</strong><span>Monthly Treasury Statement and Debt to the Penny, with a check that each published total matches its components.</span></a>
+      <a href="awards.html"><strong>Contract and grant awards</strong><span>Organization, agency, Florida, and national award rows from USAspending, with public SAM.gov entity links when a UEI is published.</span></a>
+      <a href="rates.html"><strong>Interest rates</strong><span>Published Treasury average rates, SOFR, and the effective federal funds rate.</span></a>
+    </div>
     <p class="note">Spending and Treasury rates are copied from Treasury Fiscal Data. Award figures are copied from USAspending. SOFR and the federal funds rate are copied from the Federal Reserve Bank of New York. Each row links to the official record. Information only. It may be delayed or wrong. Verify at the source. Not advice.</p>
   </main>
   <footer class="site-footer wrap">

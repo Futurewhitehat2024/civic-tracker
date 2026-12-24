@@ -53,22 +53,25 @@ def county_jurisdiction(state: str, county_fips: str) -> dict:
     )
 
 
-def coverage_payload(updated: str) -> dict:
+def coverage_payload(updated: str, live_fips: set[str] | None = None) -> dict:
     registry = load_florida_counties()
     counties = []
     for raw in registry["counties"]:
+        status = raw["status"]
+        if live_fips is not None:
+            status = "live" if raw["fips"] in live_fips else "listed"
         counties.append(
             {
                 "name": raw["name"],
                 "fullName": raw["fullName"],
                 "fips": raw["fips"],
-                "status": raw["status"],
+                "status": status,
                 "borders": list(raw["borders"]),
                 "pack": list(raw["pack"]),
                 "sources": list(raw.get("sources") or []),
             }
         )
-    in_test = [row["fips"] for row in counties if row["status"] == "in_test"]
+    live = [row["fips"] for row in counties if row["status"] == "live"]
     listed = [row["fips"] for row in counties if row["status"] == "listed"]
     return {
         "updated": updated,
@@ -77,14 +80,15 @@ def coverage_payload(updated: str) -> dict:
             {
                 "code": "FL",
                 "name": "Florida",
-                "status": "in_test",
+                "status": "live" if live else "listed",
                 "counties": counties,
             }
         ],
         "summary": {
-            "inTest": in_test,
+            "live": live,
             "listed": listed,
-            "live": [],
+            "liveCount": len(live),
+            "listedCount": len(listed),
         },
     }
 

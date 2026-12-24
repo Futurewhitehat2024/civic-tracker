@@ -158,8 +158,8 @@ def test_public_coverage_omits_trade_only_sources_and_does_not_invent_dates(tmp_
     ids = [item["id"] for item in coverage["sources"]]
     assert "house-ptr" not in ids
     assert "senate-efd" not in ids
-    assert "collier-meetings" not in ids
-    assert "lee-meetings" not in ids
+    assert "collier-meetings" in ids
+    assert "lee-meetings" in ids
     assert "congress-bills" in ids
     bills = next(item for item in coverage["sources"] if item["id"] == "congress-bills")
     assert bills["latestRecordDate"] is None

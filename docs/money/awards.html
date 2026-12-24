@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,11 +11,17 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/money/awards.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Contract and grant awards">
+  <meta name="twitter:description" content="Award totals by organization, agency, or sector.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Award totals by organization, agency, or sector."},{"@type":"GovernmentService","name":"Contract and grant awards","url":"https://govwatcher.pages.dev/money/awards.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}},{"@type":"Dataset","name":"Contract and grant awards","description":"Award totals by organization, agency, or sector.","url":"https://govwatcher.pages.dev/money/awards.html","creator":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Contract and grant awards</title>
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="money.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
 <body class="wide" data-page-title="Contract and grant awards" data-flag="money.awards" data-feed="../data/awards.json">
@@ -37,8 +43,9 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load award figures.</p></noscript>
+    <noscript><p class="empty">Award rows below are the published USAspending snapshot. Sorting and filters need a browser with scripts enabled.</p></noscript>
     <div id="dashboard">
+      <p class="page-kicker">USAspending awards</p>
       <h1>Contract and grant awards</h1>
       <p class="lead">Largest contract and grant obligations reported to USAspending for organizations, plus totals by awarding agency and NAICS sector. The window is the 12 months ending on the date shown for each row.</p>
       <p class="note">Source: USAspending. An award is the amount the agency reported. It is not a finding about the recipient. Information only. It may be delayed or wrong. Verify at the source. Not advice.</p>
@@ -59,7 +66,7 @@
           </select>
         </label>
       </form>
-      <div id="feed" class="table-scroll" aria-live="polite"></div>
+      <div id="feed" class="table-scroll" aria-live="polite"><!-- prerender:awardfeed:start --><table class="money-table"><caption>USAspending obligations. Each name links to the official record.</caption><thead><tr><th>Record</th><th>Type</th><th>Agency or NAICS sector</th><th>Place</th><th>Amount</th><th>Date</th><th>SAM.gov</th></tr></thead><tbody><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/agency/department-of-agriculture">Department of Agriculture</a></th><td>agency</td><td>Department of Agriculture</td><td>United States</td><td class="num">179.4 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/agency/department-of-defense">Department of Defense</a></th><td>agency</td><td>Department of Defense</td><td>United States</td><td class="num">443.8 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/agency/department-of-health-and-human-services">Department of Health and Human Services</a></th><td>agency</td><td>Department of Health and Human Services</td><td>United States</td><td class="num">2050.6 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/agency/department-of-veterans-affairs">Department of Veterans Affairs</a></th><td>agency</td><td>Department of Veterans Affairs</td><td>United States</td><td class="num">325.2 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/agency/social-security-administration">Social Security Administration</a></th><td>agency</td><td>Social Security Administration</td><td>United States</td><td class="num">1739.4 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/explorer">Commercial and Institutional Building Construction</a></th><td>naics</td><td>236220</td><td>United States</td><td class="num">56.7 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/explorer">Ship Building and Repairing</a></th><td>naics</td><td>336611</td><td>United States</td><td class="num">43.8 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/explorer">Direct Health and Medical Insurance Carriers</a></th><td>naics</td><td>524114</td><td>United States</td><td class="num">49.5 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/explorer">Engineering Services</a></th><td>naics</td><td>541330</td><td>United States</td><td class="num">48.5 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/explorer">Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)</a></th><td>naics</td><td>541715</td><td>United States</td><td class="num">48.1 billion USD</td><td>2026-12-23</td><td>No UEI on this USAspending row</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0576RL01830_8900_-NONE-_-NONE-">BATTELLE MEMORIAL INSTITUTE</a></th><td>award</td><td>Department of Energy</td><td>WA</td><td class="num">31.3 billion USD</td><td>2026-12-22</td><td>SAM.gov entity</td></tr><tr><th scope="row"><a data-official="1" href="https://www.usaspending.gov/award/CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-">UT-BATTELLE LLC</a></th><td>award</td><td>Department of Energy</td><td>TN</td><td class="num">43.3 billion USD</td><td>2026-12-21</td><td>SAM.gov entity</td></tr></tbody></table><!-- prerender:awardfeed:end --></div>
     </div>
   </main>
   <footer class="site-footer wrap">
@@ -82,6 +89,7 @@
   </footer>
   <script src="../js/config.js"></script>
   <script src="../js/common.js"></script>
+  <script src="../js/dedupe.js"></script>
   <script src="../js/chrome.js"></script>
   <script src="../js/flags.js"></script>
   <script src="awards.js"></script>
