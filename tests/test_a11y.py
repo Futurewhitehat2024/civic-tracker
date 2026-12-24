@@ -137,7 +137,9 @@ def _contrast(foreground: str, background: str) -> float:
 
 def test_text_tokens_meet_wcag_aa_contrast() -> None:
     css = TOKENS.read_text(encoding="utf-8")
-    colors = dict(re.findall(r"--([a-z-]+):\s*(#[0-9a-fA-F]{6})", css))
+    root = re.search(r":root\s*\{(.*?)\}", css, flags=re.DOTALL)
+    assert root, "tokens.css must declare a :root palette"
+    colors = dict(re.findall(r"--([a-z-]+):\s*(#[0-9a-fA-F]{6})", root.group(1)))
     pairs = (
         ("ink", "paper"),
         ("muted", "paper"),

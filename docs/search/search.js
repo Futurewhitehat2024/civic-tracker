@@ -58,6 +58,16 @@
     }
   });
 
+  try {
+    var params = new URLSearchParams(location.search);
+    var initial = params.get("q");
+    if (initial) {
+      input.value = initial;
+    }
+  } catch (err) {
+    /* Query bootstrap is optional. */
+  }
+
   fetch("index.json", { cache: "no-cache" })
     .then(function (res) {
       if (!res.ok) {

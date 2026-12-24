@@ -315,7 +315,7 @@
   if (page === "Federal actions") {
     watchVotes();
   }
-  if (page === "Home") {
+  if (page === "Home" && document.querySelector("#latest-list")) {
     var statusFeed = load("data/status.json");
     if (statusFeed) {
       statusFeed.then(renderStrip).catch(function () {});

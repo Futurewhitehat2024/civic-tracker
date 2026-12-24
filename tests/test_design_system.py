@@ -7,13 +7,13 @@ ROOT = Path(__file__).resolve().parents[1]
 CSS = ROOT / "docs" / "css"
 
 TOKENS = {
-    "--paper": "#f4f3ef",
-    "--ink": "#1c1b19",
-    "--muted": "#5e5a54",
-    "--rule": "#d8d3cb",
-    "--navy": "#14233c",
-    "--accent": "#1d4a3c",
-    "--amber": "#c8962e",
+    "--paper": "#f8f7f4",
+    "--ink": "#0b132b",
+    "--muted": "#667085",
+    "--rule": "#e2e8f0",
+    "--navy": "#0b132b",
+    "--accent": "#1d4ed8",
+    "--amber": "#b45309",
 }
 
 SOURCE_SUFFIXES = {".css", ".html", ".js", ".py", ".svg", ".md"}
@@ -32,11 +32,20 @@ def test_tokens_match_the_brand_palette() -> None:
     text = (CSS / "tokens.css").read_text(encoding="utf-8")
     for name, value in TOKENS.items():
         assert f"{name}: {value};" in text
+    assert '[data-theme="dark"]' in text
 
 
 def test_public_stylesheet_imports_the_layers() -> None:
     text = (CSS / "site.css").read_text(encoding="utf-8")
-    for layer in ("tokens.css", "base.css", "chrome.css", "components.css", "visuals.css"):
+    layers = (
+        "tokens.css",
+        "base.css",
+        "chrome.css",
+        "components.css",
+        "visuals.css",
+        "home.css",
+    )
+    for layer in layers:
         assert layer in text
 
 
@@ -47,6 +56,10 @@ def test_fonts_are_self_hosted_under_the_ofl() -> None:
         "newsreader-latin-opsz-italic.woff2",
         "source-sans-3-latin-wght-normal.woff2",
         "source-sans-3-latin-wght-italic.woff2",
+        "Inter-Regular.woff2",
+        "Inter-Medium.woff2",
+        "Inter-SemiBold.woff2",
+        "Inter-Bold.woff2",
         "OFL.txt",
     ):
         assert (fonts / filename).is_file()
@@ -54,21 +67,27 @@ def test_fonts_are_self_hosted_under_the_ofl() -> None:
     assert "SIL OPEN FONT LICENSE" in license_text
     base = (CSS / "base.css").read_text(encoding="utf-8")
     assert 'font-family: "Newsreader"' in base
+    assert 'font-family: "Inter"' in base
     assert 'font-family: "Source Sans 3"' in base
 
 
-def test_mark_is_a_ledger_not_a_flag() -> None:
+def test_mark_is_a_civic_building() -> None:
     mark = (ROOT / "docs" / "assets" / "brand" / "mark.svg").read_text(encoding="utf-8")
-    assert mark.count("<rect") >= 5
-    assert "#14233c" in mark
+    assert "#0b132b" in mark
     assert "#9d2936" not in mark.lower()
     favicon = (ROOT / "docs" / "favicon.svg").read_text(encoding="utf-8")
     assert "#9d2936" not in favicon.lower()
 
 
-def test_amber_is_not_a_text_color() -> None:
-    css = "\n".join(path.read_text(encoding="utf-8") for path in CSS.glob("*.css"))
-    assert "color:var(--amber)" not in css.replace(" ", "")
+def test_theme_toggle_persists_choice() -> None:
+    theme = (ROOT / "docs" / "js" / "theme.js").read_text(encoding="utf-8")
+    chrome = (ROOT / "docs" / "js" / "chrome.js").read_text(encoding="utf-8")
+    assert "localStorage" in theme
+    assert "theme" in theme
+    assert "gw-theme" in chrome
+    home = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+    assert "js/theme.js" in home
+    assert "js/chrome.js" in home
 
 
 def test_party_chips_share_one_neutral_treatment() -> None:

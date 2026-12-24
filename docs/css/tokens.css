@@ -1,23 +1,74 @@
-/* Color, type, and measure tokens for the light civic publication.
-   Amber is only a chip fill behind ink text (new or changed). Never a text color.
-   Party labels share one neutral chip. Do not add red or blue party fills. */
+/* Concept B executive briefing tokens. Light is the default canvas. */
 
 :root {
-  --paper: #f4f3ef;
-  --bg: #f4f3ef;
-  --ink: #1c1b19;
-  --muted: #5e5a54;
-  --rule: #d8d3cb;
-  --line: #d8d3cb;
-  --navy: #14233c;
-  --accent: #1d4a3c;
-  --amber: #c8962e;
-  --card: #fffcf7;
-  --on-navy: #f4f3ef;
+  --paper: #f8f7f4;
+  --paper2: #f1efea;
+  --bg: #f8f7f4;
+  --card: #ffffff;
+  --ink: #0b132b;
+  --ink2: #1e293b;
+  --body: #3b4557;
+  --muted: #667085;
+  --faint: #98a2b3;
+  --rule: #e2e8f0;
+  --line: #e2e8f0;
+  --line2: #edeae4;
+  --navy: #0b132b;
+  --accent: #1d4ed8;
+  --cobalt: #1d4ed8;
+  --cobalt-soft: #eef3ff;
+  --emerald: #047857;
+  --emerald-soft: #e7f5ef;
+  --amber: #b45309;
+  --amber-soft: #fbf1e3;
+  --on-navy: #f8f7f4;
+  --shadow: 0 1px 2px rgba(11, 19, 43, 0.04), 0 8px 24px -12px rgba(11, 19, 43, 0.1);
+  --shadow-lg: 0 1px 2px rgba(11, 19, 43, 0.05), 0 24px 48px -24px rgba(11, 19, 43, 0.18);
+  --map-0: #eef1f6;
+  --map-1: #d6e2fb;
+  --map-2: #a9c2f5;
+  --map-3: #6e97ee;
+  --map-4: #3b6fe0;
+  --map-5: #1e3a8a;
+  --map-stroke: #ffffff;
   --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --sans: "Inter", "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
-  --wrap: 68rem;
-  --measure: 40rem;
-  --focus: var(--ink);
+  --wrap: 82.5rem;
+  --measure: 42rem;
+  --focus: var(--cobalt);
+}
+
+[data-theme="dark"] {
+  --paper: #060a11;
+  --paper2: #0a0f1a;
+  --bg: #060a11;
+  --card: #0c121e;
+  --ink: #f1f5f9;
+  --ink2: #e2e8f0;
+  --body: #b6c2d3;
+  --muted: #8a98ac;
+  --faint: #64748b;
+  --rule: rgba(148, 163, 184, 0.16);
+  --line: rgba(148, 163, 184, 0.16);
+  --line2: rgba(148, 163, 184, 0.1);
+  --navy: #111927;
+  --accent: #38bdf8;
+  --cobalt: #38bdf8;
+  --cobalt-soft: rgba(56, 189, 248, 0.12);
+  --emerald: #10b981;
+  --emerald-soft: rgba(16, 185, 129, 0.12);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.12);
+  --on-navy: #04111c;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+  --map-0: #141c2b;
+  --map-1: #15304a;
+  --map-2: #164e6e;
+  --map-3: #0e7490;
+  --map-4: #22a7c9;
+  --map-5: #67e8f9;
+  --map-stroke: #060a11;
+  --focus: var(--cobalt);
 }

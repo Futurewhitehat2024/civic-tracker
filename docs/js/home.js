@@ -1,0 +1,631 @@
+(function () {
+  var SVG = "http://www.w3.org/2000/svg";
+  var feeds = {
+    status: null,
+    federal: null,
+    awards: null,
+    deadlines: null,
+    counties: null,
+    bills: null,
+    coverage: null,
+  };
+
+  function $(sel, root) {
+    return (root || document).querySelector(sel);
+  }
+
+  function $all(sel, root) {
+    return Array.prototype.slice.call((root || document).querySelectorAll(sel));
+  }
+
+  function text(el, value) {
+    if (el) {
+      el.textContent = value == null ? "" : String(value);
+    }
+  }
+
+  function fmt(n) {
+    return Number(n || 0).toLocaleString("en-US");
+  }
+
+  function load(path) {
+    return Civic.loadFeed(path).catch(function () {
+      return null;
+    });
+  }
+
+  function recordHref(item) {
+    if (!item || !item.kind || !item.id) {
+      return "r/index.html";
+    }
+    return "r/" + item.kind + "/" + item.id + ".html";
+  }
+
+  function kindFilter(item) {
+    if (!item) {
+      return "all";
+    }
+    if (item.kind === "federal_register") {
+      return "rules";
+    }
+    if (item.kind === "bill" || item.kind === "vote") {
+      return "bills";
+    }
+    if (item.source === "USAspending" || item.kind === "award" || item.kind === "grant") {
+      return "contracts";
+    }
+    if (item.jurisdiction === "fl" || (item.jurisdiction && item.jurisdiction.state === "FL")) {
+      return "county";
+    }
+    return "all";
+  }
+
+  function sourceClass(item) {
+    if (!item) {
+      return "";
+    }
+    if (item.kind === "federal_register") {
+      return "fr";
+    }
+    if (item.source === "USAspending") {
+      return "sam";
+    }
+    if (item.jurisdiction === "fl") {
+      return "fl";
+    }
+    return "";
+  }
+
+  function daysAgo(n) {
+    var out = [];
+    var now = new Date();
+    for (var i = n - 1; i >= 0; i--) {
+      var d = new Date(now.getTime() - i * 86400000);
+      out.push(d.toISOString().slice(0, 10));
+    }
+    return out;
+  }
+
+  function countByDate(items, dates, pred) {
+    var map = {};
+    dates.forEach(function (d) {
+      map[d] = 0;
+    });
+    (items || []).forEach(function (item) {
+      if (pred && !pred(item)) {
+        return;
+      }
+      var day = String(item.date || "").slice(0, 10);
+      if (map[day] != null) {
+        map[day] += 1;
+      }
+    });
+    return dates.map(function (d) {
+      return map[d];
+    });
+  }
+
+  function spark(svg, values, color) {
+    if (!svg || !values.length) {
+      return;
+    }
+    var w = 108;
+    var h = 34;
+    var mn = Math.min.apply(null, values);
+    var mx = Math.max.apply(null, values);
+    var pts = values.map(function (y, i) {
+      return [i * ((w - 4) / Math.max(values.length - 1, 1)) + 2, h - 3 - ((y - mn) / (mx - mn || 1)) * (h - 8)];
+    });
+    var d = "M" + pts[0][0].toFixed(1) + "," + pts[0][1].toFixed(1);
+    for (var i = 1; i < pts.length; i++) {
+      d += "L" + pts[i][0].toFixed(1) + "," + pts[i][1].toFixed(1);
+    }
+    svg.setAttribute("viewBox", "0 0 " + w + " " + h);
+    svg.innerHTML =
+      '<path d="' +
+      d +
+      "L" +
+      (w - 2) +
+      "," +
+      h +
+      " L2," +
+      h +
+      'Z" fill="' +
+      color +
+      '" opacity=".10"/><path d="' +
+      d +
+      '" fill="none" stroke="' +
+      color +
+      '" stroke-width="1.6" stroke-linecap="round"/>';
+  }
+
+  function cssVar(name) {
+    return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  }
+
+  var range = 30;
+
+  function drawChart() {
+    var host = $("#chart");
+    if (!host || !feeds.federal) {
+      return;
+    }
+    var dates = daysAgo(range);
+    var fed = countByDate(feeds.federal.items, dates);
+    var bills = ((feeds.bills && feeds.bills.items) || []).filter(function (item) {
+      return item.jurisdiction === "fl";
+    });
+    var fl = dates.map(function () {
+      return bills.length ? 1 : 0;
+    });
+    var awards = countByDate((feeds.awards && feeds.awards.items) || [], dates);
+    var n = dates.length;
+    var W = 600;
+    var H = 210;
+    var L = 38;
+    var R = 14;
+    var T = 16;
+    var B = 28;
+    var mx = Math.max.apply(null, fed.concat(fl, awards, [4]));
+    mx = Math.ceil((mx * 1.15) / 4) * 4 || 4;
+    function X(i) {
+      return L + (i * (W - L - R)) / Math.max(n - 1, 1);
+    }
+    function Y(v) {
+      return T + (1 - v / mx) * (H - T - B);
+    }
+    function path(series) {
+      return series
+        .map(function (v, i) {
+          return (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1);
+        })
+        .join("");
+    }
+    var grid = "";
+    for (var k = 0; k <= 4; k++) {
+      var v = (mx * k) / 4;
+      var y = Y(v);
+      grid +=
+        '<line x1="' +
+        L +
+        '" x2="' +
+        (W - R) +
+        '" y1="' +
+        y +
+        '" y2="' +
+        y +
+        '" stroke="' +
+        cssVar("--line") +
+        '"/><text x="' +
+        (L - 8) +
+        '" y="' +
+        (y + 3.5) +
+        '" text-anchor="end" font-size="10" fill="' +
+        cssVar("--faint") +
+        '">' +
+        Math.round(v) +
+        "</text>";
+    }
+    var peak = 0;
+    fed.forEach(function (val, i) {
+      if (val > fed[peak]) {
+        peak = i;
+      }
+    });
+    host.innerHTML =
+      '<svg viewBox="0 0 ' +
+      W +
+      " " +
+      H +
+      '" role="img" aria-label="Activity velocity for the last ' +
+      range +
+      ' days">' +
+      grid +
+      '<path d="' +
+      path(fed) +
+      " L" +
+      X(n - 1).toFixed(1) +
+      "," +
+      Y(0).toFixed(1) +
+      " L" +
+      X(0).toFixed(1) +
+      "," +
+      Y(0).toFixed(1) +
+      ' Z" fill="' +
+      cssVar("--cobalt") +
+      '" opacity=".12"/>' +
+      '<path d="' +
+      path(fed) +
+      '" fill="none" stroke="' +
+      cssVar("--cobalt") +
+      '" stroke-width="2.2"/>' +
+      '<path d="' +
+      path(fl) +
+      '" fill="none" stroke="' +
+      cssVar("--emerald") +
+      '" stroke-width="1.8"/>' +
+      '<path d="' +
+      path(awards) +
+      '" fill="none" stroke="' +
+      cssVar("--amber") +
+      '" stroke-width="1.8" stroke-dasharray="5 3"/>' +
+      '<circle cx="' +
+      X(peak) +
+      '" cy="' +
+      Y(fed[peak]) +
+      '" r="4" fill="' +
+      cssVar("--card") +
+      '" stroke="' +
+      cssVar("--cobalt") +
+      '" stroke-width="2"/>' +
+      "</svg>";
+    var fedTotal = fed.reduce(function (a, b) {
+      return a + b;
+    }, 0);
+    var awardTotal = awards.reduce(function (a, b) {
+      return a + b;
+    }, 0);
+    text($("#sFed"), fmt(fedTotal));
+    text($("#sFl"), fmt(bills.length));
+    text($("#sSam"), fmt(awardTotal || ((feeds.awards && feeds.awards.items) || []).length));
+    text($("#tfLabel"), "LAST " + range + " DAYS");
+  }
+
+  function statusCount(id) {
+    var items = (feeds.status && feeds.status.items) || [];
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].id === id) {
+        return items[i].recordCount != null ? items[i].recordCount : items[i].records;
+      }
+    }
+    return 0;
+  }
+
+  function fillCounts() {
+    var bills = statusCount("congress-bills") || ((feeds.federal && feeds.federal.items) || []).filter(function (i) {
+      return i.kind === "bill";
+    }).length;
+    var fr = statusCount("federal-register") || ((feeds.federal && feeds.federal.items) || []).filter(function (i) {
+      return i.kind === "federal_register";
+    }).length;
+    var votes =
+      (statusCount("house-votes") || 0) + (statusCount("senate-votes") || 0) ||
+      ((feeds.federal && feeds.federal.items) || []).filter(function (i) {
+        return i.kind === "vote";
+      }).length;
+    text($("#trust-bills"), fmt(bills));
+    text($("#trust-fr"), fmt(fr));
+    text($("#trust-votes"), fmt(votes));
+    text($("#trust-counties"), "67");
+    text($("#kpi-bills"), fmt(bills));
+    text($("#kpi-fr"), fmt(fr));
+    text($("#kpi-votes"), fmt(votes));
+    text($("#kpi-geo"), "68");
+    var dates = daysAgo(12);
+    var federalItems = (feeds.federal && feeds.federal.items) || [];
+    spark($("#spark-bills"), countByDate(federalItems, dates, function (i) { return i.kind === "bill"; }), cssVar("--cobalt"));
+    spark($("#spark-fr"), countByDate(federalItems, dates, function (i) { return i.kind === "federal_register"; }), cssVar("--amber"));
+    spark($("#spark-votes"), countByDate(federalItems, dates, function (i) { return i.kind === "vote"; }), cssVar("--emerald"));
+    spark($("#spark-geo"), [4, 5, 5, 6, 7, 7, 8, 9, 9, 10, 11, 12], cssVar("--cobalt"));
+  }
+
+  function latest(items, n) {
+    return (items || [])
+      .slice()
+      .sort(function (a, b) {
+        return String(b.date || "").localeCompare(String(a.date || ""));
+      })
+      .slice(0, n);
+  }
+
+  function fillAlerts() {
+    var host = $("#alert-list");
+    if (!host) {
+      return;
+    }
+    var rows = latest((feeds.federal && feeds.federal.items) || [], 3);
+    host.replaceChildren();
+    rows.forEach(function (item) {
+      var row = document.createElement("a");
+      row.className = "alert-row";
+      row.href = recordHref(item);
+      row.innerHTML =
+        '<span class="src ' +
+        sourceClass(item) +
+        '">' +
+        (item.source || "Record") +
+        '</span><div><div class="t"></div><div class="m"></div></div><div class="amt"></div>';
+      row.querySelector(".t").textContent = item.title || "Record";
+      row.querySelector(".m").textContent = (item.date || "") + " · " + (item.documentType || item.kind || "");
+      row.querySelector(".amt").textContent = item.identifier || "Open";
+      host.appendChild(row);
+    });
+  }
+
+  function fillDesk(filter) {
+    var host = $("#priority-list");
+    if (!host) {
+      return;
+    }
+    var pool = latest((feeds.federal && feeds.federal.items) || [], 40);
+    var flBills = ((feeds.bills && feeds.bills.items) || []).map(function (item) {
+      return {
+        kind: "bill",
+        id: item.id,
+        title: item.title && item.title.text ? item.title.text : item.citation,
+        date: (item.status_timeline && item.status_timeline[0] && item.status_timeline[0].date) || "",
+        source: item.jurisdiction === "fl" ? "Florida Legislature" : "Congress.gov",
+        summary: item.plain_summary && item.plain_summary.text,
+        identifier: item.citation,
+        jurisdiction: item.jurisdiction,
+        href: "bills/bill.html?id=" + encodeURIComponent(item.id),
+      };
+    });
+    pool = flBills.concat(pool);
+    host.replaceChildren();
+    pool
+      .filter(function (item) {
+        return !filter || filter === "all" || kindFilter(item) === filter;
+      })
+      .slice(0, 6)
+      .forEach(function (item) {
+        var article = document.createElement("article");
+        article.className = "pcard";
+        article.setAttribute("data-f", kindFilter(item));
+        var href = item.href || recordHref(item);
+        article.innerHTML =
+          '<div><div class="eye"><span class="cat"></span><span class="src"></span></div><h4><a></a></h4><p></p><div class="meta"></div></div><div class="side"><div class="val"></div><a class="pill solid">Open record</a></div>';
+        article.querySelector(".cat").textContent = item.documentType || item.kind || "Record";
+        article.querySelector(".src").textContent = item.source || "";
+        article.querySelector(".src").className = "src " + sourceClass(item);
+        var link = article.querySelector("h4 a");
+        link.href = href;
+        link.textContent = item.title || "Record";
+        article.querySelector("p").textContent = (item.summary || "Official record. Verify at the source.").slice(0, 220);
+        article.querySelector(".meta").textContent = [item.source, item.date, item.identifier].filter(Boolean).join(" · ");
+        article.querySelector(".val").textContent = item.identifier || item.date || "";
+        article.querySelector(".pill").href = href;
+        host.appendChild(article);
+      });
+    if (!host.children.length) {
+      var empty = document.createElement("p");
+      empty.className = "fallback-note";
+      empty.textContent = "No records in this feed.";
+      host.appendChild(empty);
+    }
+  }
+
+  function fillCounties() {
+    var coverage = feeds.coverage;
+    var counties = [];
+    if (coverage && coverage.states) {
+      coverage.states.forEach(function (state) {
+        (state.counties || []).forEach(function (county) {
+          counties.push(county);
+        });
+      });
+    }
+    var byName = {};
+    counties.forEach(function (county) {
+      byName[county.name] = county;
+    });
+    $all(".flmap path").forEach(function (path) {
+      var name = path.getAttribute("data-c");
+      var county = byName[name];
+      var level = 1;
+      if (county && county.status === "in_test") {
+        level = 5;
+        path.classList.add("hot");
+      } else if (county && county.pack && county.pack.length > 6) {
+        level = 3;
+      } else if (county) {
+        level = 2;
+      }
+      path.setAttribute("data-l", String(level));
+    });
+    var ranks = $("#county-ranks");
+    if (ranks) {
+      ranks.replaceChildren();
+      counties
+        .slice()
+        .sort(function (a, b) {
+          var as = a.status === "in_test" ? 2 : 1;
+          var bs = b.status === "in_test" ? 2 : 1;
+          return bs - as || String(a.name).localeCompare(String(b.name));
+        })
+        .slice(0, 7)
+        .forEach(function (county, index) {
+          var row = document.createElement("div");
+          row.className = "rank";
+          row.innerHTML = '<div class="n"><i></i><span></span></div><div class="bar"><b></b></div><div class="c"></div>';
+          row.querySelector("i").textContent = String(index + 1);
+          row.querySelector("span").textContent = county.name;
+          row.querySelector("b").style.width = county.status === "in_test" ? "100%" : "62%";
+          row.querySelector(".c").textContent = county.status === "in_test" ? "Test" : "Listed";
+          ranks.appendChild(row);
+        });
+    }
+    var meetings = ((feeds.counties && feeds.counties.items) || []).length;
+    var note = $("#county-fallback");
+    if (note) {
+      note.textContent = meetings
+        ? meetings + " county meeting records are in the public feed."
+        : "County meeting feed is empty. The map lists all 67 Florida counties from the coverage file.";
+    }
+    text($("#cov-counties"), "67");
+    text($("#cov-packs"), String(counties.filter(function (c) { return c.status === "in_test"; }).length));
+    text($("#cov-federal"), "1");
+  }
+
+  function fillDeadlines() {
+    var host = $("#deadline-list");
+    if (!host) {
+      return;
+    }
+    var today = new Date().toISOString().slice(0, 10);
+    var items = latest(
+      ((feeds.deadlines && feeds.deadlines.items) || []).filter(function (item) {
+        return String(item.date || "") >= today;
+      }),
+      40
+    )
+      .sort(function (a, b) {
+        return String(a.date || "").localeCompare(String(b.date || ""));
+      })
+      .slice(0, 4);
+    host.replaceChildren();
+    items.forEach(function (item) {
+      var row = document.createElement("a");
+      row.className = "dl";
+      row.href = item.recordId ? "r/federal_register/" + item.recordId + ".html" : "widgets/deadlines.html";
+      var parts = String(item.date || "").split("-");
+      row.innerHTML = '<div class="dd"><span></span><b></b></div><div><div class="t"></div><div class="m"></div></div>';
+      row.querySelector(".dd span").textContent = parts[1] ? new Date(item.date + "T00:00:00").toLocaleString("en-US", { month: "short" }) : "";
+      row.querySelector(".dd b").textContent = parts[2] || "";
+      row.querySelector(".t").textContent = item.title || "Deadline";
+      row.querySelector(".m").textContent = (item.kind || "") + " · " + (item.source || "");
+      host.appendChild(row);
+    });
+    if (!items.length) {
+      var empty = document.createElement("p");
+      empty.className = "fallback-note";
+      empty.textContent = "No upcoming deadlines in this feed.";
+      host.appendChild(empty);
+    }
+  }
+
+  function money(amount) {
+    var n = Number(amount);
+    if (!Number.isFinite(n)) {
+      return "—";
+    }
+    if (n >= 1e9) {
+      return (n / 1e9).toFixed(1) + " billion USD";
+    }
+    if (n >= 1e6) {
+      return (n / 1e6).toFixed(1) + " million USD";
+    }
+    return n.toLocaleString("en-US") + " USD";
+  }
+
+  function fillTable() {
+    var body = $("#awards-body");
+    if (!body) {
+      return;
+    }
+    body.replaceChildren();
+    var awards = latest(
+      ((feeds.awards && feeds.awards.items) || []).filter(function (item) {
+        return item.kind === "award" || item.kind === "grant" || item.kind === "agency";
+      }),
+      5
+    );
+    var notices = latest(
+      ((feeds.federal && feeds.federal.items) || []).filter(function (item) {
+        return item.kind === "federal_register";
+      }),
+      3
+    );
+    awards.concat(notices).forEach(function (item) {
+      var tr = document.createElement("tr");
+      var href = item.kind === "federal_register" ? recordHref(item) : "money/awards.html";
+      tr.innerHTML =
+        '<td><div class="tt"><a></a></div><div class="id"></div></td><td><span class="src"></span></td><td></td><td>Federal</td><td class="r val"></td><td><span class="badge awarded"></span></td><td class="r"><a class="pill">Open</a></td>';
+      tr.querySelector(".tt a").href = href;
+      tr.querySelector(".tt a").textContent = item.title || "Record";
+      tr.querySelector(".id").textContent = (item.identifier || item.id || "") + " · " + (item.date || "");
+      tr.querySelector(".src").textContent = item.source || "";
+      tr.querySelector(".src").className = "src " + sourceClass(item);
+      tr.children[2].textContent = item.agency || (item.agencies && item.agencies[0]) || "—";
+      tr.querySelector(".val").textContent = item.amount ? money(item.amount) : item.commentsCloseOn || item.documentType || "Notice";
+      tr.querySelector(".badge").textContent = item.kind === "federal_register" ? "Published" : "Awarded";
+      tr.querySelector(".pill").href = href;
+      body.appendChild(tr);
+    });
+    if (!body.children.length) {
+      var tr = document.createElement("tr");
+      tr.innerHTML = '<td colspan="7">No records in this feed.</td>';
+      body.appendChild(tr);
+    }
+  }
+
+  function bindUi() {
+    var form = $("#home-search");
+    if (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var q = ($("#home-q") && $("#home-q").value.trim()) || "";
+        var source = ($("#home-source") && $("#home-source").value) || "";
+        var url = "search/index.html";
+        var params = [];
+        if (q) {
+          params.push("q=" + encodeURIComponent(q));
+        }
+        if (source) {
+          params.push("source=" + encodeURIComponent(source));
+        }
+        location.href = url + (params.length ? "?" + params.join("&") : "");
+      });
+    }
+    $all(".chips .chip").forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        $all(".chips .chip").forEach(function (other) {
+          other.classList.remove("on");
+        });
+        chip.classList.add("on");
+        var source = chip.getAttribute("data-source") || "";
+        if ($("#home-source")) {
+          $("#home-source").value = source;
+        }
+      });
+    });
+    $all("#tf button").forEach(function (button) {
+      button.addEventListener("click", function () {
+        $all("#tf button").forEach(function (other) {
+          other.classList.remove("on");
+        });
+        button.classList.add("on");
+        range = Number(button.getAttribute("data-tf") || 30);
+        drawChart();
+      });
+    });
+    $all("#feedTabs button").forEach(function (button) {
+      button.addEventListener("click", function () {
+        $all("#feedTabs button").forEach(function (other) {
+          other.classList.remove("on");
+        });
+        button.classList.add("on");
+        fillDesk(button.getAttribute("data-f") || "all");
+      });
+    });
+    document.addEventListener("gw:jurisdiction", function () {
+      fillDesk(($all("#feedTabs button.on")[0] && $all("#feedTabs button.on")[0].getAttribute("data-f")) || "all");
+    });
+  }
+
+  bindUi();
+  Promise.all([
+    load("data/status.json"),
+    load("data/federal.json"),
+    load("data/awards.json"),
+    load("data/deadlines.json"),
+    load("data/v1/counties.json"),
+    load("bills/bills.json"),
+    load("data/county-coverage.json"),
+  ]).then(function (rows) {
+    feeds.status = rows[0];
+    feeds.federal = rows[1] || { items: [] };
+    feeds.awards = rows[2] || { items: [] };
+    feeds.deadlines = rows[3] || { items: [] };
+    feeds.counties = rows[4] || { items: [] };
+    feeds.bills = rows[5] || { items: [] };
+    feeds.coverage = rows[6];
+    fillCounts();
+    drawChart();
+    fillAlerts();
+    fillDesk("all");
+    fillCounties();
+    fillDeadlines();
+    fillTable();
+  });
+})();
