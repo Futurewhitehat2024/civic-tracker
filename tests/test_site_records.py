@@ -172,9 +172,10 @@ def test_page_cites_source_escapes_text_and_has_share_card() -> None:
     assert 'rel="canonical"' in page
     assert "Not legal, financial, tax, insurance or investment advice" in page
     assert 'href="../../legal/terms.html"' in page
-    assert 'href="../../money/index.html"' in page
+    assert 'href="../../money/awards.html"' in page
     assert 'href="../../bills/index.html"' in page
     assert 'href="../../place/index.html"' in page
+    assert 'aria-label="Breadcrumb"' in page
     assert "U.S. government work" in page
     assert "Permanent link" in page
     assert "../../css/site.css" in page
@@ -182,7 +183,7 @@ def test_page_cites_source_escapes_text_and_has_share_card() -> None:
     assert "data-site-name></a>" in page
     assert "GovWatcher" not in page
     assert "Civic Tracker" not in page
-    assert "aria-current" not in page
+    assert 'aria-current="page"' in page
     for phrase in BANNED:
         assert phrase not in page.lower()
     assert "trades.json" not in page
@@ -256,7 +257,8 @@ def test_rebuild_removes_stale_pages_and_writes_an_index(tmp_path: Path) -> None
     index = (tmp_path / "index.html").read_text(encoding="utf-8")
     assert "Example Act" in index
     assert "On Passage" not in index
-    assert 'aria-current="page">Records</a>' in index
+    assert "Briefing" in index
+    assert 'aria-label="Breadcrumb"' in index
     catalog = json.loads((tmp_path / "catalog.json").read_text(encoding="utf-8"))
     assert catalog["items"][0]["href"] == "bill/hr-1-119.html"
     assert catalog["asOf"] == AS_OF

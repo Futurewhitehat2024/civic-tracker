@@ -46,7 +46,7 @@ Item fields:
 
 ## `counties.json`
 
-County meeting records use the federal item shape plus `kind` `meeting` and a county `jurisdiction`. `county-coverage.json` lists Florida counties and whether a collector is in test. These files stay off the public coverage map until a county is marked live.
+County meeting records use the federal item shape plus `kind` `meeting` and a county `jurisdiction`. `county-coverage.json` lists Florida counties and whether a live meeting collector is published. These files stay off the public coverage map until a county is marked live.
 
 Example item (not committed as data):
 

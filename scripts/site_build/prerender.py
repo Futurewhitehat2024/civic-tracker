@@ -23,6 +23,30 @@ AWARD_FEED = re.compile(
     r"<!-- prerender:awardfeed:start -->.*?<!-- prerender:awardfeed:end -->",
     re.DOTALL,
 )
+ALERTS = re.compile(
+    r"<!-- prerender:alerts:start -->.*?<!-- prerender:alerts:end -->",
+    re.DOTALL,
+)
+RANKS = re.compile(
+    r"<!-- prerender:countyranks:start -->.*?<!-- prerender:countyranks:end -->",
+    re.DOTALL,
+)
+DEADLINES = re.compile(
+    r"<!-- prerender:deadlines:start -->.*?<!-- prerender:deadlines:end -->",
+    re.DOTALL,
+)
+COVERAGE = re.compile(
+    r"<!-- prerender:coverage:start -->.*?<!-- prerender:coverage:end -->",
+    re.DOTALL,
+)
+STATUS = re.compile(
+    r"<!-- prerender:status:start -->.*?<!-- prerender:status:end -->",
+    re.DOTALL,
+)
+BILLS = re.compile(
+    r"<!-- prerender:bills:start -->.*?<!-- prerender:bills:end -->",
+    re.DOTALL,
+)
 
 
 def _load(path: Path) -> dict:
@@ -175,12 +199,20 @@ def _awards_table(root: Path) -> str:
         item
         for item in (_load(root / "docs" / "data" / "awards.json").get("items") or [])
         if isinstance(item, dict)
-    ][:12]
+    ]
     rows = []
     for item in items:
         href = item.get("url") or "awards.html"
         agency = item.get("agency") or item.get("naics") or "Listed on the official record"
-        sam = "SAM.gov entity" if item.get("samUrl") else "No UEI on this USAspending row"
+        sam_url = item.get("samUrl")
+        if sam_url:
+            sam = (
+                f'<a data-official="1" href="{_esc(sam_url)}">SAM.gov entity</a>'
+                ' · <a href="https://sam.gov/search/?index=ex">Exclusions</a>'
+                ' · <a href="https://sam.gov/search/?index=opp">Opportunities</a>'
+            )
+        else:
+            sam = "No UEI on this USAspending row"
         rows.append(
             "<tr>"
             '<th scope="row">'
@@ -208,6 +240,165 @@ def _fill(pattern: re.Pattern[str], start: str, body: str, end: str, text: str) 
     return pattern.sub(start + body + end, text, count=1)
 
 
+def _alerts_html(root: Path) -> str:
+    items = (_load(root / "docs" / "data" / "federal-recent.json").get("items") or [])[:4]
+    parts = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        href = f"r/{item.get('kind')}/{item.get('id')}.html"
+        parts.append(
+            f'<a class="alert-row" href="{_esc(href)}">'
+            f'<span>{_esc(item.get("title"))}</span>'
+            f'<time>{_esc(item.get("date"))}</time></a>'
+        )
+    return "".join(parts) or '<p class="fallback-note">No records in this feed.</p>'
+
+
+def _ranks_html(root: Path) -> str:
+    coverage = _load(root / "docs" / "data" / "county-coverage.json")
+    rows = []
+    for state in coverage.get("states") or []:
+        rows.extend(state.get("counties") or [])
+    live = [row for row in rows if isinstance(row, dict) and row.get("status") == "live"]
+    live.sort(key=lambda row: str(row.get("name") or ""))
+    parts = []
+    for index, county in enumerate(live, start=1):
+        name = county.get("name") or ""
+        slug = str(name).lower().replace(".", "").replace(" ", "-")
+        parts.append(
+            '<div class="rank">'
+            f'<div class="n"><i>{index}</i><span>'
+            f'<a href="place/{_esc(slug)}.html">{_esc(name)}</a></span></div>'
+            '<div class="bar"><b class="live"></b></div>'
+            '<div class="c">Live</div></div>'
+        )
+    return "".join(parts)
+
+
+def _deadlines_html(root: Path) -> str:
+    items = (_load(root / "docs" / "data" / "deadlines-recent.json").get("items") or [])[:5]
+    parts = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        record_id = item.get("recordId") or item.get("id")
+        href = f"r/federal_register/{record_id}.html"
+        due = item.get("commentsCloseOn") or item.get("date") or ""
+        parts.append(
+            f'<p class="meta"><a href="{_esc(href)}">{_esc(item.get("title"))}</a>'
+            f" · {_esc(due)}</p>"
+        )
+    return "".join(parts) or '<p class="fallback-note">No records in this feed.</p>'
+
+
+def _coverage_html(root: Path) -> str:
+    payload = _load(root / "docs" / "data" / "coverage.json")
+    hidden = {"house-ptr", "senate-efd"}
+    sources = [
+        source
+        for source in (payload.get("sources") or [])
+        if isinstance(source, dict) and source.get("id") not in hidden
+    ]
+    rows = []
+    for source in sources:
+        status = "Turned off." if source.get("enabled") is False else (
+            source.get("alarm") or "Stale." if source.get("stale") else "Current."
+        )
+        terms = source.get("termsUrl") or ""
+        terms_html = (
+            f'<a href="{_esc(terms)}">Terms for {_esc(source.get("name"))}</a>'
+            if terms
+            else "Terms not published"
+        )
+        source_url = source.get("sourceUrl") or ""
+        name = _esc(source.get("name") or source.get("id"))
+        name_html = f'<a href="{_esc(source_url)}">{name}</a>' if source_url else name
+        rows.append(
+            "<tr>"
+            f"<td>{name_html}<div class=\"note\">{_esc(source.get('attribution'))}</div></td>"
+            f"<td>{_esc(source.get('lastRun') or 'Never')}</td>"
+            f"<td>{_esc(source.get('latestRecordDate') or 'No dated record')}</td>"
+            "<td>"
+            + _esc(
+                source.get("recordCount")
+                if source.get("recordCount") is not None
+                else "Not counted"
+            )
+            + "</td>"
+            f"<td>{_esc(status)}</td>"
+            f"<td>{terms_html}</td>"
+            "</tr>"
+        )
+    return (
+        '<div class="table-scroll" role="region" aria-label="Official sources and freshness">'
+        "<table><caption class=\"note\">Official sources and freshness</caption>"
+        "<thead><tr><th>Source</th><th>Last run</th><th>Latest record</th>"
+        "<th>Published records</th><th>Status</th><th>Terms</th></tr></thead><tbody>"
+        + "".join(rows)
+        + "</tbody></table></div>"
+    )
+
+
+def _status_html(root: Path) -> str:
+    payload = _load(root / "docs" / "data" / "status.json")
+    hidden = {"house-ptr", "senate-efd"}
+    rows = []
+    for item in payload.get("items") or []:
+        if not isinstance(item, dict) or item.get("id") in hidden:
+            continue
+        records = item.get("records")
+        record_text = str(records) if isinstance(records, int) else "Not published"
+        if item.get("enabled") is False:
+            freshness = "Turned off."
+        elif item.get("stale") and item.get("alarm"):
+            freshness = str(item.get("alarm"))
+        elif item.get("stale"):
+            freshness = "Stale."
+        elif item.get("stale") is False:
+            freshness = "Current."
+        else:
+            freshness = "Not checked."
+        errors = item.get("errors") if isinstance(item.get("errors"), list) else []
+        rows.append(
+            "<tr>"
+            f"<td>{_esc(item.get('name') or item.get('id'))}</td>"
+            f"<td>{_esc(item.get('lastRun') or 'Never')}</td>"
+            f"<td>{_esc(record_text)}</td>"
+            f"<td>{_esc(freshness)}</td>"
+            f"<td>{_esc('; '.join(str(err) for err in errors if err) or 'None')}</td>"
+            "</tr>"
+        )
+    return (
+        '<div class="table-scroll" role="region" aria-label="Scraper status">'
+        "<table><thead><tr><th>Scraper</th><th>Last run</th><th>Records</th>"
+        "<th>Freshness</th><th>Errors</th></tr></thead><tbody>"
+        + "".join(rows)
+        + "</tbody></table></div>"
+    )
+
+
+def _bills_html(root: Path) -> str:
+    items = (_load(root / "docs" / "bills" / "bills.json").get("items") or [])[:24]
+    parts = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        title = item.get("title") if isinstance(item.get("title"), dict) else {}
+        href = "bill.html?id=" + str(item.get("id") or "")
+        source = title.get("source_url") or ""
+        source_html = (
+            f' · <a data-official="1" href="{_esc(source)}">Official record</a>' if source else ""
+        )
+        parts.append(
+            '<article class="card">'
+            f'<h2><a href="{_esc(href)}">{_esc(title.get("text") or item.get("citation"))}</a></h2>'
+            f'<p class="meta">{_esc(item.get("citation"))} · {_esc(item.get("jurisdiction"))}'
+            f"{source_html}</p></article>"
+        )
+    return "".join(parts) or '<p class="empty">No records in this feed.</p>'
+
+
 def prerender_from_repo(root: Path) -> None:
     index = root / "docs" / "index.html"
     html_text = index.read_text(encoding="utf-8")
@@ -223,6 +414,27 @@ def prerender_from_repo(root: Path) -> None:
         "<!-- prerender:awards:start -->",
         _award_rows(root),
         "<!-- prerender:awards:end -->",
+        html_text,
+    )
+    html_text = _fill(
+        ALERTS,
+        "<!-- prerender:alerts:start -->",
+        _alerts_html(root),
+        "<!-- prerender:alerts:end -->",
+        html_text,
+    )
+    html_text = _fill(
+        RANKS,
+        "<!-- prerender:countyranks:start -->",
+        _ranks_html(root),
+        "<!-- prerender:countyranks:end -->",
+        html_text,
+    )
+    html_text = _fill(
+        DEADLINES,
+        "<!-- prerender:deadlines:start -->",
+        _deadlines_html(root),
+        "<!-- prerender:deadlines:end -->",
         html_text,
     )
     index.write_text(html_text, encoding="utf-8")
@@ -249,3 +461,39 @@ def prerender_from_repo(root: Path) -> None:
         awards_html,
     )
     awards.write_text(awards_html, encoding="utf-8")
+
+    coverage = root / "docs" / "coverage.html"
+    coverage_html = coverage.read_text(encoding="utf-8")
+    if "<!-- prerender:coverage:start -->" in coverage_html:
+        coverage_html = _fill(
+            COVERAGE,
+            "<!-- prerender:coverage:start -->",
+            _coverage_html(root),
+            "<!-- prerender:coverage:end -->",
+            coverage_html,
+        )
+        coverage.write_text(coverage_html, encoding="utf-8")
+
+    status = root / "docs" / "status.html"
+    status_html = status.read_text(encoding="utf-8")
+    if "<!-- prerender:status:start -->" in status_html:
+        status_html = _fill(
+            STATUS,
+            "<!-- prerender:status:start -->",
+            _status_html(root),
+            "<!-- prerender:status:end -->",
+            status_html,
+        )
+        status.write_text(status_html, encoding="utf-8")
+
+    bills = root / "docs" / "bills" / "index.html"
+    bills_html = bills.read_text(encoding="utf-8")
+    if "<!-- prerender:bills:start -->" in bills_html:
+        bills_html = _fill(
+            BILLS,
+            "<!-- prerender:bills:start -->",
+            _bills_html(root),
+            "<!-- prerender:bills:end -->",
+            bills_html,
+        )
+        bills.write_text(bills_html, encoding="utf-8")

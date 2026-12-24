@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from scripts.site_build.chrome import stamp_html
+
 PAGES = (
     ("docs/briefs/index.html", "Briefs", "brief-archive"),
     ("docs/briefs/brief.html", "Brief", "brief"),
@@ -17,12 +19,13 @@ PAGES = (
 )
 
 _NAV = """
-      <a href="../index.html">Home</a>
-      <a href="../federal.html">Federal</a>
-      <a href="../money/index.html">Money</a>
-      <a href="../place/index.html">Place</a>
-      <a href="../status.html">Status</a>
-      <a href="../about.html">About</a>
+      <a href="../index.html">Briefing</a>
+      <a href="../money/awards.html">Contracts &amp; Awards</a>
+      <a href="../federal.html">Rulemaking</a>
+      <a href="../bills/index.html">Legislation</a>
+      <a href="../place/index.html">Florida Counties</a>
+      <a href="../coverage.html">Coverage</a>
+      <a href="../search.html">Search</a>
 """
 
 
@@ -35,7 +38,7 @@ def page_html(title: str, page: str) -> str:
         "Official public records only. Not affiliated with the U.S. government. "
         "Not legal or financial advice."
     )
-    return f"""<!DOCTYPE html>
+    html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -65,6 +68,20 @@ def page_html(title: str, page: str) -> str:
 </body>
 </html>
 """
+    rel = {
+        "Briefs": "briefs/index.html",
+        "Brief": "briefs/brief.html",
+        "What changed": "briefs/digest.html",
+        "Context": "briefs/context.html",
+        "Forecast ledger": "forecasts/index.html",
+        "How a forecast is scored": "forecasts/methodology.html",
+        "Named bills": "forecasts/bill.html",
+        "Trade orders": "watch/trade.html",
+        "Topics": "watch/topics.html",
+        "Executive orders": "eo/index.html",
+        "Monthly reports": "reports/index.html",
+    }[title]
+    return stamp_html(html, rel)
 
 
 def write_pages(root) -> None:

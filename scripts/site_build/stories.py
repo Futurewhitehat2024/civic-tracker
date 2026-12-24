@@ -3,9 +3,8 @@
 import html
 import json
 from collections import Counter
-from pathlib import Path
-
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from scripts.site_build.policy import absolute_url, brand_name_from_config, load_policy
@@ -75,7 +74,11 @@ def _votes(records: list[Record], policy: dict, as_of: str) -> str:
     body = "\n".join(
         (
             _as_of(as_of),
-            f"<section class=\"card\"><p>{_count_sentence(counts, 'roll-call vote')} in this snapshot.</p></section>",
+            (
+                '<section class="card"><p>'
+                f"{_count_sentence(counts, 'roll-call vote')} in this snapshot."
+                "</p></section>"
+            ),
             f"<p>Sources: {html.escape(', '.join(sources) or 'none')}.</p>",
             "<h2>Newest roll calls</h2>",
             _record_list(newest),
@@ -92,7 +95,11 @@ def _bills(records: list[Record], policy: dict, as_of: str) -> str:
     body = "\n".join(
         (
             _as_of(as_of),
-            f"<section class=\"card\"><p>{_count_sentence(counts, 'bill')} in this snapshot.</p></section>",
+            (
+                '<section class="card"><p>'
+                f"{_count_sentence(counts, 'bill')} in this snapshot."
+                "</p></section>"
+            ),
             "<p>Source: Congress.gov.</p>",
             "<h2>Newest bills</h2>",
             _record_list(newest),
@@ -183,6 +190,7 @@ def _page(policy: dict, title: str, heading: str, body: str, filename: str) -> s
     return _document(
         policy,
         depth=2,
+        rel=f"r/stories/{filename}",
         page_title=title,
         heading=html.escape(heading),
         description=title,

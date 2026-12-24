@@ -2,6 +2,7 @@
 
 ## Done
 
+- Wave 3 unifies navigation, footer, breadcrumbs, county pages, exports, and pre-rendered public lists on top of Wave 1 and Wave 2.
 - Wave 1 shipped the Concept B civic briefing design, unified navigation, live award and county counts, CSP-safe pages, and Cloudflare Pages config. Pull request: https://github.com/Futurewhitehat2024/civic-tracker/pull/72
 - Public snapshot: 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 97 Florida county meetings across 9 live counties, and 58 counties with statewide and federal coverage only.
 - Wave 2 adds free accounts, watchlists, saved searches, and alert preferences. Hosted Supabase auth runs when Pages env vars are set. Otherwise the same screens store the account in the browser.

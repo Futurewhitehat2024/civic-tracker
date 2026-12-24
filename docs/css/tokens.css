@@ -1,22 +1,23 @@
 /* Concept B executive briefing tokens. Light is the default canvas. */
 
 :root {
-  --paper: #f8f7f4;
-  --paper2: #f1efea;
-  --bg: #f8f7f4;
+  --paper: #f8fafc;
+  --paper2: #f1f5f9;
+  --bg: #f8fafc;
   --card: #ffffff;
-  --ink: #0b132b;
-  --ink2: #1e293b;
-  --body: #3b4557;
-  --muted: #667085;
-  --faint: #98a2b3;
+  --ink: #0b192c;
+  --ink2: #0f172a;
+  --body: #334155;
+  --muted: #475569;
+  --faint: #64748b;
   --rule: #e2e8f0;
   --line: #e2e8f0;
-  --line2: #edeae4;
-  --navy: #0b132b;
+  --line2: #e2e8f0;
+  --navy: #0b192c;
   --accent: #1d4ed8;
   --cobalt: #1d4ed8;
-  --cobalt-soft: #eef3ff;
+  --cobalt-2: #2563eb;
+  --cobalt-soft: #eff6ff;
   --emerald: #047857;
   --emerald-soft: #e7f5ef;
   --amber: #b45309;
@@ -40,22 +41,23 @@
 }
 
 [data-theme="dark"] {
-  --paper: #060a11;
-  --paper2: #0a0f1a;
-  --bg: #060a11;
-  --card: #0c121e;
-  --ink: #f1f5f9;
+  --paper: #0b192c;
+  --paper2: #0f172a;
+  --bg: #0b192c;
+  --card: #122033;
+  --ink: #f8fafc;
   --ink2: #e2e8f0;
-  --body: #b6c2d3;
-  --muted: #8a98ac;
+  --body: #cbd5e1;
+  --muted: #94a3b8;
   --faint: #64748b;
-  --rule: rgba(148, 163, 184, 0.16);
-  --line: rgba(148, 163, 184, 0.16);
-  --line2: rgba(148, 163, 184, 0.1);
-  --navy: #111927;
-  --accent: #38bdf8;
-  --cobalt: #38bdf8;
-  --cobalt-soft: rgba(56, 189, 248, 0.12);
+  --rule: rgba(148, 163, 184, 0.18);
+  --line: rgba(148, 163, 184, 0.18);
+  --line2: rgba(148, 163, 184, 0.12);
+  --navy: #0f172a;
+  --accent: #60a5fa;
+  --cobalt: #60a5fa;
+  --cobalt-2: #2563eb;
+  --cobalt-soft: rgba(37, 99, 235, 0.18);
   --emerald: #10b981;
   --emerald-soft: rgba(16, 185, 129, 0.12);
   --amber: #f59e0b;

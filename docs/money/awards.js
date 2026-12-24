@@ -13,6 +13,7 @@
   var updatedEl = document.querySelector("#updated");
   var search = document.querySelector("#q");
   var kind = document.querySelector("#kind");
+  var place = document.querySelector("#place");
   var feed = { updated: null, items: [] };
   var labels = { award: "Contract", grant: "Grant", agency: "Agency", naics: "NAICS sector" };
   var sortKey = "amount";
@@ -39,6 +40,18 @@
   function matches(item) {
     if (kind.value && item.kind !== kind.value) {
       return false;
+    }
+    if (place && place.value === "FL") {
+      var loc = String(item.place || "").toLowerCase();
+      if (loc !== "fl" && loc !== "florida") {
+        return false;
+      }
+    }
+    if (place && place.value === "US") {
+      var national = String(item.place || "").toLowerCase();
+      if (national === "fl" || national === "florida") {
+        return false;
+      }
     }
     var query = search.value.trim().toLowerCase();
     if (!query) {
@@ -155,8 +168,22 @@
         samLink.href = samHref;
         samLink.target = "_blank";
         samLink.rel = "noopener noreferrer";
-        samLink.textContent = item.samExclusion || "SAM.gov entity";
+        samLink.textContent = "SAM.gov entity";
         sam.appendChild(samLink);
+        sam.appendChild(document.createTextNode(" · "));
+        var excl = document.createElement("a");
+        excl.href = "https://sam.gov/search/?index=ex";
+        excl.target = "_blank";
+        excl.rel = "noopener noreferrer";
+        excl.textContent = "Exclusions";
+        sam.appendChild(excl);
+        sam.appendChild(document.createTextNode(" · "));
+        var opp = document.createElement("a");
+        opp.href = "https://sam.gov/search/?index=opp";
+        opp.target = "_blank";
+        opp.rel = "noopener noreferrer";
+        opp.textContent = "Opportunities";
+        sam.appendChild(opp);
       } else {
         sam.textContent = "No UEI on this USAspending row";
       }
@@ -169,6 +196,9 @@
 
   search.addEventListener("input", render);
   kind.addEventListener("change", render);
+  if (place) {
+    place.addEventListener("change", render);
+  }
   Civic.loadFeed(document.body.getAttribute("data-feed"))
     .then(function (payload) {
       feed = payload || feed;

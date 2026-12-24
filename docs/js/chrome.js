@@ -85,6 +85,13 @@
   }
 
   function themeButton() {
+    var existing = document.getElementById("theme-toggle");
+    if (existing) {
+      existing.addEventListener("click", function () {
+        setTheme(currentTheme() === "dark" ? "light" : "dark");
+      });
+      return existing;
+    }
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "icon-btn";
@@ -136,11 +143,10 @@
       var current =
         path.endsWith("/" + target) ||
         (target === "index.html" && (path.endsWith("/index.html") || path.endsWith("/"))) ||
-        (target === "money/index.html" && path.indexOf("/money/") !== -1) ||
-        (target === "federal.html" && path.indexOf("/federal") !== -1) ||
-        (target === "bills/index.html" && path.indexOf("/bills/") !== -1) ||
+        (target === "federal.html" && (path.indexOf("/federal") !== -1 || path.indexOf("/r/federal_register/") !== -1)) ||
+        (target === "bills/index.html" && (path.indexOf("/bills/") !== -1 || path.indexOf("/r/bill/") !== -1 || path.indexOf("/r/vote/") !== -1)) ||
         (target === "place/index.html" && path.indexOf("/place/") !== -1) ||
-        (target === "coverage.html" && path.indexOf("coverage") !== -1) ||
+        (target === "coverage.html" && (path.indexOf("coverage") !== -1 || path.indexOf("status") !== -1)) ||
         (target === "search.html" && path.indexOf("search") !== -1) ||
         (target === "money/awards.html" && path.indexOf("awards") !== -1);
       if (current) {
@@ -176,40 +182,55 @@
     if (brand) {
       splitBrand(brand);
     }
-    var actions = document.createElement("div");
-    actions.className = "mast-actions";
-    var search = document.createElement("a");
-    search.className = "btn btn-ghost";
-    search.href = rel("search.html");
-    search.textContent = "Search";
-    var alerts = document.createElement("a");
-    alerts.className = "btn btn-ghost";
-    alerts.href = rel("alerts.html");
-    alerts.textContent = "Get alerts";
-    var account = document.createElement("a");
-    account.className = "btn btn-ghost";
-    account.href = rel("account.html");
-    account.textContent = "Account";
-    var start = document.createElement("a");
-    start.className = "btn btn-primary";
-    start.href = rel("watch.html");
-    start.textContent = "Start monitoring";
-    var menu = document.createElement("button");
-    menu.type = "button";
-    menu.className = "icon-btn menu-btn";
-    menu.setAttribute("aria-label", "Menu");
-    menu.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+    var actions = header.querySelector(".mast-actions");
+    if (!actions) {
+      actions = document.createElement("div");
+      actions.className = "mast-actions";
+      header.appendChild(actions);
+    }
+    if (!actions.querySelector(".header-search")) {
+      var search = document.createElement("a");
+      search.className = "icon-btn header-search";
+      search.href = rel("search.html");
+      search.setAttribute("aria-label", "Search public records");
+      search.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+      actions.insertBefore(search, actions.firstChild);
+    }
+    if (!actions.querySelector(".mast-account")) {
+      var account = document.createElement("a");
+      account.className = "btn btn-ghost mast-account";
+      account.href = rel("account.html");
+      account.textContent = "Account";
+      actions.appendChild(account);
+    }
+    if (!document.getElementById("theme-toggle")) {
+      actions.appendChild(themeButton());
+    } else {
+      themeButton();
+    }
+    if (!actions.querySelector(".btn-primary")) {
+      var start = document.createElement("a");
+      start.className = "btn btn-primary";
+      start.href = rel("watch.html");
+      start.textContent = "Start monitoring";
+      actions.appendChild(start);
+    }
+    var menu = actions.querySelector(".menu-btn");
+    if (!menu) {
+      menu = document.createElement("button");
+      menu.type = "button";
+      menu.className = "icon-btn menu-btn";
+      menu.setAttribute("aria-label", "Menu");
+      menu.setAttribute("aria-expanded", "false");
+      menu.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+      actions.appendChild(menu);
+    }
     menu.addEventListener("click", function () {
-      header.classList.toggle("nav-open");
+      var open = header.classList.toggle("nav-open");
+      menu.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    actions.appendChild(search);
-    actions.appendChild(alerts);
-    actions.appendChild(account);
-    actions.appendChild(themeButton());
-    actions.appendChild(start);
-    actions.appendChild(menu);
-    header.appendChild(actions);
     setTheme(currentTheme());
   }
 
@@ -220,7 +241,7 @@
     var bar = document.createElement("div");
     bar.className = "utility";
     bar.innerHTML =
-      '<div class="utility-inner"><div class="l"><span class="mono" data-utility-date></span><span class="sep"></span><span class="utility-health"><span class="dot"></span><span data-utility-health>Checking collectors</span></span></div><div class="r"><span class="hide-m">Jurisdiction</span><div class="seg" id="jur"><button type="button" data-j="all">Federal + Florida</button><button type="button" data-j="federal">Federal</button><button type="button" data-j="florida">Florida</button></div></div></div>';
+      '<div class="utility-inner"><div class="l"><span class="mono" data-utility-date></span><span class="sep"></span><span class="utility-health"><span class="dot"></span><span data-utility-health>Collector status from the latest run</span></span></div><div class="r"><span class="hide-m">Jurisdiction</span><div class="seg" id="jur"><button type="button" data-j="all">Federal + Florida</button><button type="button" data-j="federal">Federal</button><button type="button" data-j="florida">Florida</button></div></div></div>';
     var header = document.querySelector("header.site-header, header.masthead");
     if (header && header.parentNode) {
       header.parentNode.insertBefore(bar, header);
@@ -265,13 +286,10 @@
         var stamp = feed.updated ? new Date(feed.updated) : null;
         var when =
           stamp && !Number.isNaN(stamp.getTime())
-            ? stamp.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })
+            ? stamp.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })
             : "";
-        var wide = window.matchMedia("(min-width: 761px)").matches;
         if (bad.length) {
           health.textContent = bad.length + " collector" + (bad.length === 1 ? "" : "s") + " need attention";
-        } else if (!wide) {
-          health.textContent = when ? "Live · " + when : "Live";
         } else {
           health.textContent = "All collectors healthy" + (when ? " · updated " + when : "");
         }
@@ -282,6 +300,13 @@
           health.textContent = "Collector status unavailable";
         }
       });
+  }
+
+  function tickerKey(item) {
+    if (window.CivicDedupe) {
+      return CivicDedupe.key(item);
+    }
+    return String(item.identifier || item.id || item.url || item.title || "");
   }
 
   function ticker() {
@@ -308,6 +333,16 @@
         var items = Array.isArray(feed.items) ? feed.items.slice() : [];
         if (window.CivicDedupe) {
           items = CivicDedupe.unique(items);
+        } else {
+          var seen = {};
+          items = items.filter(function (item) {
+            var key = tickerKey(item);
+            if (!key || seen[key]) {
+              return false;
+            }
+            seen[key] = true;
+            return true;
+          });
         }
         items.sort(function (a, b) {
           return String(b.date || "").localeCompare(String(a.date || ""));
@@ -316,29 +351,29 @@
         if (!row) {
           return;
         }
-        var html = items.slice(0, 12).map(function (item) {
+        row.replaceChildren();
+        items.slice(0, 12).forEach(function (item) {
           var srcClass = item.kind === "federal_register" ? "fr" : item.jurisdiction && item.jurisdiction.level === "state" ? "fl" : "";
-          var href = rel("r/" + item.kind + "/" + item.id + ".html");
-          return (
-            '<a class="tick" href="' +
-            href +
-            '"><time>' +
-            (item.date || "") +
-            '</time><span class="src ' +
-            srcClass +
-            '">' +
-            (item.source || "Record") +
-            "</span><b>" +
-            String(item.title || "Record").replace(/</g, "") +
-            "</b></a>"
-          );
-        }).join("");
-        row.innerHTML = html + html;
+          var link = document.createElement("a");
+          link.className = "tick";
+          link.href = rel("r/" + item.kind + "/" + item.id + ".html");
+          var time = document.createElement("time");
+          time.textContent = item.date || "";
+          var src = document.createElement("span");
+          src.className = "src " + srcClass;
+          src.textContent = item.source || "Record";
+          var title = document.createElement("b");
+          title.textContent = item.title || "Record";
+          link.appendChild(time);
+          link.appendChild(src);
+          link.appendChild(title);
+          row.appendChild(link);
+        });
       })
       .catch(function () {
         var row = host.querySelector("#tickrow");
         if (row) {
-          row.textContent = "Live actions will appear when the federal feed loads.";
+          row.textContent = "Live actions appear when the federal feed is published.";
         }
       });
   }

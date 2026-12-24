@@ -1,5 +1,6 @@
 """RSS, JSON Feed, and calendar files for the public federal records."""
 
+import csv
 import json
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -36,11 +37,64 @@ def build_feeds_from_repo(root: Path) -> int:
         (root / "docs" / "data" / "federal-notices.json").read_text(encoding="utf-8")
     )
     records = collect_records(federal, notices, policy)
+    name = str(policy.get("site_name") or "Site")
     out_dir = root / "docs" / "widgets" / "feeds"
     out_dir.mkdir(parents=True, exist_ok=True)
     for filename, body in build_feeds(records, policy).items():
         (out_dir / filename).write_text(body, encoding="utf-8")
+    (out_dir / "meetings.ics").write_text(_meetings_ics(root, name), encoding="utf-8")
+    _write_awards_csv(root)
     return len(records)
+
+
+def _meetings_ics(root: Path, name: str) -> str:
+    path = root / "docs" / "data" / "counties.json"
+    payload = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"items": []}
+    lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        f"PRODID:-//{_ics_text(name)}//county-meetings//EN",
+        "CALSCALE:GREGORIAN",
+    ]
+    for item in payload.get("items") or []:
+        if not isinstance(item, dict):
+            continue
+        day = str(item.get("date") or "")
+        try:
+            parsed = datetime.strptime(day, "%Y-%m-%d")
+        except ValueError:
+            continue
+        title = str(item.get("title") or "County meeting")
+        url = str(item.get("url") or "")
+        source = str(item.get("source") or "County portal")
+        lines.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:{_ics_text(str(item.get('id') or title))}@counties",
+                f"DTSTAMP:{parsed.strftime('%Y%m%dT000000Z')}",
+                f"DTSTART;VALUE=DATE:{parsed.strftime('%Y%m%d')}",
+                f"SUMMARY:{_ics_text(title)}",
+                f"URL:{_ics_text(url)}" if url else "URL:",
+                f"DESCRIPTION:{_ics_text(source)}",
+                "END:VEVENT",
+            ]
+        )
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(_fold(line) for line in lines) + "\r\n"
+
+
+def _write_awards_csv(root: Path) -> None:
+    src = root / "docs" / "data" / "awards.json"
+    dest = root / "docs" / "data" / "v1" / "awards.csv"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    payload = json.loads(src.read_text(encoding="utf-8")) if src.exists() else {"items": []}
+    fields = ["id", "kind", "title", "agency", "place", "amount", "date", "url", "samUrl"]
+    with dest.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        for item in payload.get("items") or []:
+            if isinstance(item, dict):
+                writer.writerow({field: item.get(field) or "" for field in fields})
 
 
 def _rss(records: list[Record], policy: dict, name: str) -> str:

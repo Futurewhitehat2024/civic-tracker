@@ -36,7 +36,7 @@
       var lastRun = document.createElement("td");
       lastRun.textContent = item.lastRun ? Civic.formatWhen(item.lastRun) : "Never";
       var records = document.createElement("td");
-      records.textContent = typeof item.records === "number" ? String(item.records) : "—";
+      records.textContent = typeof item.records === "number" ? String(item.records) : "Not published";
       var freshness = document.createElement("td");
       if (item.enabled === false) {
         freshness.textContent = "Turned off.";

@@ -5,7 +5,6 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from scripts.site_build.deadlines import parse_comment_deadline
 from scripts.site_build.policy import load_policy
 from scripts.site_build.records import Record, collect_records
 
