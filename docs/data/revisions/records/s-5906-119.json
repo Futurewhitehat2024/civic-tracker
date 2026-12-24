@@ -175,6 +175,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-24T03:42:53-05:00",
+      "action": "changed",
+      "hash": "f1d501abf2c52211ff39257ae5dceb336d934e11682e3184caeaabc2a52a18ca",
+      "previousHash": "aa2d3b5d06b5fb2b9492df782b069ec161a44091017a8ff7342ec38133cf82d1",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to restore, reaffirm, and reconcile environmental justice and civil rights, and for other purposes.",
+          "to": "Grijalva-McEachin Environmental Justice For All Act"
+        }
+      }
     }
   ]
 }

@@ -158,6 +158,33 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 5,
+      "at": "2026-12-24T03:42:53-05:00",
+      "action": "changed",
+      "hash": "1bd4b12e21378b61f61e8167f1eb7745e7d7953224cf9d4730e68d1dc61f1b33",
+      "previousHash": "64adf6bacfd5df9b5a4e73056b705ff7f79b29caf07e9011712d0a0548f3d1ee",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ieepa"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }
