@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/1318"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T14:38:44-05:00",
+      "action": "changed",
+      "hash": "5df36c872cdf3eda73be393b305102386982e553fadf8590a62fbc6c3ec34efe",
+      "previousHash": "944ca33654dd00ffd5f197c249c667c19f5ef6b32d44f307a438f0337b245fa7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
