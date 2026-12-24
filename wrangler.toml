@@ -1,6 +1,8 @@
 # Cloudflare Pages project for GovWatcher. Free plan only.
+# Account 93973caaf62dd4d6fd210685e30d668c. Custom domain DNS is not changed here.
 # Static files are published from docs/ at the site root on *.pages.dev.
-# Custom domain DNS is intentionally untouched; this file is ready for a later cutover.
+# Pages Functions read SUPABASE_URL and SUPABASE_ANON_KEY from the project env.
+# Optional free-tier email hook: EMAIL_WEBHOOK_URL. SMS stays off.
 name = "govwatcher"
 pages_build_output_dir = "docs"
 compatibility_date = "2026-12-19"

@@ -179,6 +179,43 @@ body.wide {
   gap: 10px;
 }
 
+@media (min-width: 761px) {
+  .site-header.wrap {
+    max-width: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .site-header {
+    flex-wrap: nowrap;
+    gap: 0.35rem 0.75rem;
+  }
+
+  .site-header nav,
+  .site-nav {
+    flex-wrap: nowrap;
+    gap: 0.1rem 0.7rem;
+    min-width: 0;
+  }
+
+  .site-header nav a,
+  .site-nav a {
+    white-space: nowrap;
+    font-size: 13.5px;
+  }
+
+  .mast-actions {
+    flex: none;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .mast-actions .btn,
+  .mast-actions a.btn {
+    padding: 0 12px;
+  }
+}
+
 .icon-btn {
   width: 38px;
   height: 38px;

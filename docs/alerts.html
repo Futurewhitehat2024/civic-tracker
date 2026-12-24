@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo:start -->
-  <meta name="description" content="Choose which public feeds appear in alerts on this device.">
+  <meta name="description" content="Choose email and SMS alert preferences for rulemaking, awards, bills, and comment deadlines.">
   <link rel="canonical" href="https://govwatcher.pages.dev/alerts.html">
   <meta property="og:title" content="Get alerts">
-  <meta property="og:description" content="Choose which public feeds appear in alerts on this device.">
+  <meta property="og:description" content="Choose email and SMS alert preferences for rulemaking, awards, bills, and comment deadlines.">
   <meta property="og:url" content="https://govwatcher.pages.dev/alerts.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
   <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Get alerts">
-  <meta name="twitter:description" content="Choose which public feeds appear in alerts on this device.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Choose which public feeds appear in alerts on this device."},{"@type":"GovernmentService","name":"Get alerts","url":"https://govwatcher.pages.dev/alerts.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
+  <meta name="twitter:description" content="Choose email and SMS alert preferences for rulemaking, awards, bills, and comment deadlines.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Choose email and SMS alert preferences for rulemaking, awards, bills, and comment deadlines."},{"@type":"GovernmentService","name":"Get alerts","url":"https://govwatcher.pages.dev/alerts.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Get alerts</title>
   <link rel="stylesheet" href="css/site.css">
@@ -40,15 +40,30 @@
   <main id="content" class="wrap">
     <p class="page-kicker">Alerts</p>
     <h1>Get alerts</h1>
-    <p class="lead">Choose the public feeds that should appear in this device’s alert list. Each item links to the official source. Preferences stay in this browser.</p>
+    <p class="lead">Choose the public feeds that should appear in this alert list. Email alerts use free-tier delivery. SMS alerts require an approved SMS provider. Each item links to the official source.</p>
     <form id="alert-form" class="filters">
-      <label><input id="alert-rules" type="checkbox" checked> Federal Register rules</label>
-      <label><input id="alert-bills" type="checkbox" checked> Bills and votes</label>
-      <label><input id="alert-awards" type="checkbox" checked> Contracts and awards</label>
-      <label><input id="alert-counties" type="checkbox" checked> Florida county meetings</label>
+      <label class="check"><input id="alert-rules" type="checkbox" checked> Federal Register rulemaking</label>
+      <label class="check"><input id="alert-bills" type="checkbox" checked> Bills and votes</label>
+      <label class="check"><input id="alert-awards" type="checkbox" checked> Contracts and awards</label>
+      <label class="check"><input id="alert-deadlines" type="checkbox" checked> Comment deadlines</label>
+      <label class="check"><input id="alert-counties" type="checkbox" checked> Florida county meetings</label>
+      <label class="check"><input id="alert-email" type="checkbox"> Email alerts</label>
+      <label class="check"><input id="alert-sms" type="checkbox"> SMS alerts</label>
+      <label for="alert-phone">SMS phone number
+        <input id="alert-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1">
+      </label>
+      <label for="alert-cadence">Cadence
+        <select id="alert-cadence" name="cadence">
+          <option value="daily">Daily</option>
+          <option value="weekly">Weekly</option>
+          <option value="instant">As records publish</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+      <p class="note">Email alerts use free-tier delivery. SMS alerts require an approved SMS provider. Saving a phone number stores the preference only.</p>
       <button class="btn btn-primary" type="submit">Save alert preferences</button>
     </form>
-    <p id="alert-status" class="note" role="status">Alert preferences are stored on this device.</p>
+    <p id="alert-status" class="note" role="status">Alert preferences can be stored on this device or on a signed-in account.</p>
     <div id="alert-feed" aria-live="polite"></div>
   </main>
   <footer class="site-footer wrap">
@@ -69,9 +84,12 @@
     </nav>
   </footer>
   <script src="js/config.js"></script>
+  <script src="js/flags.js"></script>
   <script src="js/common.js"></script>
   <script src="js/dedupe.js"></script>
   <script src="js/chrome.js"></script>
+  <script src="js/tiers.js"></script>
+  <script src="js/session.js"></script>
   <script src="js/monitor.js"></script>
 </body>
 </html>

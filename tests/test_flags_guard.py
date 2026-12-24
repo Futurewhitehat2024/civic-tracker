@@ -62,8 +62,11 @@ class _Links(HTMLParser):
 
 def test_client_flags_match_production() -> None:
     flags = _flags()
-    assert flags["accounts"] is False
+    assert flags["accounts"] is True
+    assert flags["watchlists"] is True
+    assert flags["savedSearches"] is True
     assert flags["billing"] is False
+    assert flags["alerts.sms"] is False
     assert flags["intelProducts"] is False
     assert flags["alerts.ledger"] is False
     assert flags["alerts.forecasts"] is False

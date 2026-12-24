@@ -3,12 +3,12 @@ export const PRODUCTION_FLAGS = {
   "money.spending": true,
   "money.awards": true,
   "money.rates": true,
-  "alerts.email": false,
+  "alerts.email": true,
   "alerts.sms": false,
   "alerts.push": false,
   "alerts.forecasts": false,
   "alerts.ledger": false,
-  "alerts.preference_center": false,
+  "alerts.preference_center": true,
 };
 
 export function flagEnabled(name) {
@@ -22,4 +22,8 @@ export function alertsEnabled() {
     flagEnabled("alerts.push") ||
     flagEnabled("alerts.preference_center")
   );
+}
+
+export function smsDeliveryEnabled() {
+  return flagEnabled("alerts.sms");
 }

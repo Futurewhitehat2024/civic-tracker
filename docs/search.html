@@ -23,7 +23,7 @@
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <script src="js/theme.js"></script>
 </head>
-<body data-page-title="Search">
+<body data-page-title="Search" data-monitor="search">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="index.html" data-site-name></a>
@@ -46,7 +46,9 @@
       <label for="q">Bill number, title, award, or county
         <input id="q" type="search" name="q" autocomplete="off">
       </label>
+      <button class="btn btn-primary" type="button" id="save-search">Save this search</button>
     </form>
+    <div id="saved-searches" aria-live="polite"></div>
     <div id="results" class="card" aria-live="polite"></div>
     <noscript>
       <p class="empty">Search needs a browser with scripts enabled. The <a href="r/index.html">record index</a> lists the newest records without it.</p>
@@ -71,9 +73,13 @@
     <p><a data-repository href="https://github.com/Futurewhitehat2024/civic-tracker">Source code</a></p>
   </footer>
   <script src="js/config.js"></script>
+  <script src="js/flags.js"></script>
   <script src="js/common.js"></script>
   <script src="js/chrome.js"></script>
   <script src="js/pwa.js"></script>
+  <script src="js/tiers.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/monitor.js"></script>
   <script src="search/query.js"></script>
   <script src="search/search.js"></script>
 </body>

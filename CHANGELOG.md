@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-24
+
+- Wave 2 adds free accounts, watchlists, saved searches, and alert preferences for rulemaking, awards, bills, and comment deadlines. Hosted sign-in uses Supabase when Pages env vars are set. Otherwise the same screens keep the account in the browser.
+- Free, Pro, and Business plans follow datasets, jurisdictions, and history. The Plans page does not collect payment.
+- Email alerts use free-tier delivery. SMS preferences can be saved. SMS alerts require an approved SMS provider.
+- Wave 1 published 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 97 Florida county meetings across 9 live counties, and 58 counties with statewide and federal coverage only.
+- The Wave 2 SQL migration is idempotent and stays unapplied until a reviewer runs it on the hosted project.
+- Pretty paths such as `/search` no longer 301 back to `.html`, so Cloudflare Pages does not loop. The awards header stays on one row at 1440px.
+
 ## 2026-12-19
 
 - Record pages already opened can be read offline, and the site can be installed from the browser.

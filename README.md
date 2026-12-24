@@ -1,37 +1,88 @@
 # GovWatcher
 
-Nonpartisan static site for federal government actions, drawn from official sources. The name above is the placeholder set in `docs/js/config.js` (`name`). Change that one value to rename the site in the header and page titles.
+Nonpartisan civic briefing for federal rules, contracts, bills, and Florida county coverage, drawn from official sources. The public site is [https://govwatcher.pages.dev](https://govwatcher.pages.dev).
 
-The site is plain HTML, CSS, and vanilla JavaScript. There is no framework and no build step. GitHub Pages should serve the **`/docs`** folder on the `main` branch. The repository root is not the site root.
+The site is plain HTML, CSS, and vanilla JavaScript in `docs/`. Cloudflare Pages publishes that folder at the site root. GitHub Pages, if used, should serve `/docs`.
+
+## Live status
+
+Wave 1 and Wave 2 are on the public site.
+
+Published counts from the current snapshot:
+
+- 79 USAspending awards, including 29 Florida place-of-performance rows and 69 SAM.gov entity links
+- 97 Florida county meetings across 9 live counties: Broward, Collier, Hillsborough, Lee, Miami-Dade, Orange, Palm Beach, Pinellas, and Sarasota
+- 58 Florida counties listed with statewide and federal coverage only
+
+Congressional stock-trade pages are absent. `/trades`, `/trades.html`, and `/trades/*` redirect to `/`.
 
 ## Pages
 
 | File | Page |
 | --- | --- |
-| `docs/index.html` | Home: short intro and links to the feeds |
-| `docs/federal.html` | Federal actions (bills, votes, executive orders, Federal Register), with search and type filters |
-| `docs/status.html` | Per-scraper last run, records collected, and errors |
-| `docs/about.html` | Nonpartisan statement, official-sources note, methodology, AI and data disclaimer |
+| `docs/index.html` | Daily briefing |
+| `docs/money/awards.html` | Contracts and awards |
+| `docs/federal.html` | Rulemaking |
+| `docs/bills/index.html` | Legislation |
+| `docs/place/index.html` | Florida counties |
+| `docs/coverage.html` | Source coverage and freshness |
+| `docs/search.html` | Cross-feed search and saved searches |
+| `docs/account.html` | Free account, hosted when configured, otherwise stored in the browser |
+| `docs/watch.html` | Watchlists |
+| `docs/alerts.html` | Alert preferences for rulemaking, awards, bills, and comment deadlines |
+| `docs/plans.html` | Free, Pro, and Business plans based on datasets, jurisdictions, and history |
 
-Shared files: `docs/css/site.css`, `docs/js/config.js` (display name), `docs/js/common.js` (branding, fetch, empty state). Each feed has its own script: `federal.js`, `status.js`.
+Primary calls to action: Start monitoring, Get alerts, Create free account.
+
+## Accounts, watchlists, and alerts
+
+Hosted accounts use the Supabase free tier when Pages Functions have `SUPABASE_URL` and `SUPABASE_ANON_KEY`. If those values are missing, the same screens keep a free account, watchlist, saved searches, and alert preferences in the browser.
+
+Email alerts use free-tier delivery. Set `EMAIL_WEBHOOK_URL` to send through an approved free hook. SMS preferences and the provider-agnostic `/api/dispatch` hook are in place. SMS alerts require an approved SMS provider. Live SMS delivery stays off.
+
+This site does not collect payment. Every new account starts on Free.
+
+| Plan | Data, jurisdictions, and history |
+| --- | --- |
+| Free | Federal feeds plus one state or local feed, 30-day archive, browser watchlists, 3 saved searches |
+| Pro | Multiple states and every live Florida county feed, 1-year history, synced watchlists, email alerts |
+| Business | Full historical dataset, bulk CSV and JSON export, webhook alerts, multi-seat workspaces |
+
+### Supabase SQL migration checklist
+
+Do not apply migrations from the app. Review, then run these files in order on project `wtxnczjtsmxriwystrtg`:
+
+1. `supabase/migrations/20261205170000_ws5_alerts.sql`
+2. `supabase/migrations/20261219050000_ws5_accounts_tiers.sql`
+3. `supabase/migrations/20261219120000_account_profiles.sql`
+4. `supabase/migrations/20261224053000_wave2_profiles_watchlists.sql`
+
+The Wave 2 file is idempotent. It creates `profiles`, `watchlists`, `saved_searches`, `alert_preferences`, `plan_limits`, workspaces, and row-level security so each signed-in account can read and write only its own rows.
+
+Required Pages environment variables for live hosted auth:
+
+- `SUPABASE_URL`
+- `SUPABASE_ANON_KEY`
+
+Optional:
+
+- `EMAIL_WEBHOOK_URL` and `EMAIL_WEBHOOK_SECRET` for free-tier email dispatch
+- `ALERT_WEBHOOK_URL` for Business webhook alerts
+
+Do not set an SMS provider until one is approved.
+
+## Cloudflare Pages
+
+`wrangler.toml` publishes `docs/` as project `govwatcher` on the free plan, account `93973caaf62dd4d6fd210685e30d668c`. Custom domain DNS is not changed.
+
+- `docs/_headers` sets a strict Content-Security-Policy with `style-src 'self'` and `script-src 'self'`
+- `docs/_redirects` keeps `/trades* / 301`
+- `functions/api/health.js` reports hosting, flags, and whether the account store is configured
+- Account routes: `/api/auth`, `/api/accounts`, `/api/watchlists`, `/api/searches`, `/api/alerts`, `/api/dispatch`, `/api/export`, `/api/tiers`
 
 ## Data
 
-The pages do not embed records. They fetch:
-
-- `docs/data/federal.json`
-- `docs/data/status.json`
-
-Those files are committed empty and valid:
-
-```json
-{
-  "updated": null,
-  "items": []
-}
-```
-
-When `items` is empty, the feed shows: "No records in this feed." Field names are in [`docs/data/SCHEMA.md`](docs/data/SCHEMA.md). API keys are not stored in the repository.
+Pages fetch relative JSON under `docs/data/`. Field names are in [`docs/data/SCHEMA.md`](docs/data/SCHEMA.md). API keys are not stored in the repository.
 
 ## Scrapers
 
@@ -43,52 +94,26 @@ python3 -m venv .venv
 .venv/bin/python -m scrapers --sources all
 ```
 
-`--sources` accepts `all`, `federal`, `trades`, or a comma-separated list such as `house-ptr,senate-efd`. `--from YYYY-MM-DD` and `--to YYYY-MM-DD` request a backfill. With no dates, each source continues from `state/<source>.json`, or the last 14 days when that file has no cursor.
-
-Congress.gov bills run only when `DATA_GOV_API_KEY` is set in the environment. The value is not printed and is not written into the JSON. If it is missing, `docs/data/status.json` says the source was skipped.
-
-House periodic transaction reports and Senate eFD link rows are still collected by the scrapers. Their output is written to `state/trades.json`, which is not committed and is not published under `docs/`. See [`SENATE-EFD.md`](SENATE-EFD.md).
-
-Requests identify themselves as `CivicTracker-bot/1.0` and pause between calls to the same host. The client refuses `efdsearch.senate.gov`.
-
-## Scheduled run
-
-`.github/workflows/scrape.yml` runs eight times a day, about every 2.5 hours, at minute 7 and 37 UTC (`7 2,11,16,21 * * *` and `37 4,13,18,23 * * *`). In EST that is 6:07 AM, 8:37 AM, 11:07 AM, 1:37 PM, 4:07 PM, 6:37 PM, 9:07 PM, and 11:37 PM, one hour later during EDT. GitHub cron does not follow daylight saving time. Each run uses each source's saved cursor. GitHub only runs the schedule from the default branch, so it starts after this workflow is on `main`.
-
-Actions → Scrape → Run workflow accepts:
-
-- `sources`: `all`, `federal`, `trades`, or a comma-separated list
-- `from_date` and `to_date`: `YYYY-MM-DD` backfill. Leave both empty for the normal cursor run.
-
-Add the repository secret `DATA_GOV_API_KEY` for Congress.gov bills. The workflow passes it as an environment variable and the scraper does not print it. Without the secret, that source is skipped and `status.json` says so.
-
-The workflow commits updated JSON and `state/` as `github-actions[bot]`. It does not turn on GitHub Pages.
-
-Fetch URLs are relative (`data/federal.json`), so they work on a project site such as `https://<user>.github.io/civic-tracker/` and on a local server.
-
-## Enable GitHub Pages
-
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Branch: **main**. Folder: **/docs**.
-4. Save.
-
-After the first deploy, the site is at:
-
-`https://futurewhitehat2024.github.io/civic-tracker/`
-
-`docs/.nojekyll` is present so GitHub Pages will not run the files through Jekyll.
+Congress.gov bills run only when `DATA_GOV_API_KEY` is set. House and Senate trade collectors, if run, write outside `docs/` and are not published.
 
 ## Local preview
-
-`fetch` does not work from `file://`. From the repository root:
 
 ```bash
 python3 -m http.server 8000 --directory docs
 ```
 
-Then open `http://127.0.0.1:8000/`.
+Then open `http://127.0.0.1:8000/`. Hosted `/api/*` routes need Wrangler Pages or the deployed site.
+
+## Tests
+
+```bash
+python3 -m ruff check scrapers tests platform scripts/intel_import
+python3 -m pytest -q
+node --test docs/search/query.test.js
+node --test extension/test/highlight.test.js
+node --test tests/js/tiers.test.js
+```
 
 ## Progress
 
-See [`PROGRESS.md`](PROGRESS.md) for what is done, the next step, decisions, and open questions.
+See [`PROGRESS.md`](PROGRESS.md) and [`CHANGELOG.md`](CHANGELOG.md).

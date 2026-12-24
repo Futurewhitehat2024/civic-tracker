@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo:start -->
-  <meta name="description" content="Create a free account stored on this device for watchlists and alerts.">
+  <meta name="description" content="Create a free account for watchlists, saved searches, and alert preferences.">
   <link rel="canonical" href="https://govwatcher.pages.dev/account.html">
   <meta property="og:title" content="Create free account">
-  <meta property="og:description" content="Create a free account stored on this device for watchlists and alerts.">
+  <meta property="og:description" content="Create a free account for watchlists, saved searches, and alert preferences.">
   <meta property="og:url" content="https://govwatcher.pages.dev/account.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
   <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Create free account">
-  <meta name="twitter:description" content="Create a free account stored on this device for watchlists and alerts.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Create a free account stored on this device for watchlists and alerts."},{"@type":"GovernmentService","name":"Create free account","url":"https://govwatcher.pages.dev/account.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
+  <meta name="twitter:description" content="Create a free account for watchlists, saved searches, and alert preferences.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Create a free account for watchlists, saved searches, and alert preferences."},{"@type":"GovernmentService","name":"Create free account","url":"https://govwatcher.pages.dev/account.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Create free account</title>
   <link rel="stylesheet" href="css/site.css">
@@ -38,19 +38,41 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <p class="page-kicker">Monitoring</p>
+    <p class="page-kicker">Account</p>
     <h1>Create free account</h1>
-    <p class="lead">Save a free account on this device. It stores a display name, watchlist, and alert preferences in this browser. No password is collected, and nothing is sent to a server.</p>
-    <form id="account-form" class="filters">
-      <label for="display-name">Display name
-        <input id="display-name" name="name" type="text" autocomplete="nickname" required>
-      </label>
-      <button class="btn btn-primary" type="submit">Create free account</button>
-    </form>
-    <p id="account-status" class="note" role="status">Use this account to start monitoring and get alerts on this device.</p>
+    <p class="lead">A free account stores watchlists, saved searches, and alert preferences. Hosted sign-in runs when the account store is configured. Otherwise the same screens keep the account in this browser.</p>
+    <section id="hosted-account" hidden>
+      <h2>Hosted account</h2>
+      <form id="hosted-form" class="filters" data-mode="signup">
+        <label for="hosted-name">Display name
+          <input id="hosted-name" name="name" type="text" autocomplete="nickname">
+        </label>
+        <label for="hosted-email">Email
+          <input id="hosted-email" name="email" type="email" autocomplete="email" required>
+        </label>
+        <label for="hosted-password">Password
+          <input id="hosted-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+        </label>
+        <label class="check"><input id="hosted-age" type="checkbox"> I confirm that I am 18 or older</label>
+        <button class="btn btn-primary" type="submit">Create free account</button>
+        <button class="btn btn-ghost" type="button" id="use-signin">Have an account? Sign in</button>
+      </form>
+    </section>
+    <section id="local-account">
+      <h2>Account on this device</h2>
+      <form id="account-form" class="filters">
+        <label for="display-name">Display name
+          <input id="display-name" name="name" type="text" autocomplete="nickname" required>
+        </label>
+        <label class="check"><input id="age-confirm" type="checkbox" required> I confirm that I am 18 or older</label>
+        <button class="btn btn-primary" type="submit">Create free account</button>
+      </form>
+    </section>
+    <p id="account-status" class="note" role="status">Use this account to start monitoring and get alerts.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="watch.html">Start monitoring</a>
       <a class="btn btn-ghost" href="alerts.html">Get alerts</a>
+      <a class="btn btn-ghost" href="plans.html">Plans</a>
     </div>
   </main>
   <footer class="site-footer wrap">
@@ -71,8 +93,11 @@
     </nav>
   </footer>
   <script src="js/config.js"></script>
+  <script src="js/flags.js"></script>
   <script src="js/common.js"></script>
   <script src="js/chrome.js"></script>
+  <script src="js/tiers.js"></script>
+  <script src="js/session.js"></script>
   <script src="js/monitor.js"></script>
 </body>
 </html>

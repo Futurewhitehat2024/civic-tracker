@@ -186,6 +186,10 @@
     alerts.className = "btn btn-ghost";
     alerts.href = rel("alerts.html");
     alerts.textContent = "Get alerts";
+    var account = document.createElement("a");
+    account.className = "btn btn-ghost";
+    account.href = rel("account.html");
+    account.textContent = "Account";
     var start = document.createElement("a");
     start.className = "btn btn-primary";
     start.href = rel("watch.html");
@@ -201,6 +205,7 @@
     });
     actions.appendChild(search);
     actions.appendChild(alerts);
+    actions.appendChild(account);
     actions.appendChild(themeButton());
     actions.appendChild(start);
     actions.appendChild(menu);

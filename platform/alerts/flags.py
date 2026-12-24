@@ -35,7 +35,9 @@ def _enabled(name: str) -> bool:
 
 def production_flags() -> Flags:
     return Flags(
-        email_send=_enabled("alerts.email"),
+        # Public preference screens may be on while mailbox sends stay held.
+        # Pages Functions own the free-tier email hook.
+        email_send=False,
         sms_send=_enabled("alerts.sms"),
         push_send=_enabled("alerts.push"),
         preference_center_ui=_enabled("alerts.preference_center"),

@@ -134,6 +134,7 @@ def test_no_congressional_trade_features() -> None:
     redirects = (DOCS / "_redirects").read_text(encoding="utf-8")
     assert "/trades / 301" in redirects
     assert "/trades.html / 301" in redirects
+    assert "/search /search.html" not in redirects
     hits = []
     for path in sorted(DOCS.rglob("*.html")):
         if _quoted_record(path):

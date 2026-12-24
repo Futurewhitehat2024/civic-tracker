@@ -1,4 +1,4 @@
-"""Production flags. Every account feature stays off until a host is approved."""
+"""Production flags. Billing and live SMS stay off. Account screens are on."""
 
 from __future__ import annotations
 
