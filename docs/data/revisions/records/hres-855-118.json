@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-resolution/855"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "bb1b793a31818ae57c5953d46b3ae82f59fb4dab0db6466d8a39def889ef88c5",
+      "previousHash": "265192d0ff836da8de87cc16fea9168ccbd785b481e7819252a0186b9589ff22",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

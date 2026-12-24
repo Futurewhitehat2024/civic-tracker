@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/1646"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "5af31f65536feef2549cca209601d9787e43fe24b3d4bb62c33f7014becca151",
+      "previousHash": "86024409edf960d68f039f262b3d0d408580811d60e322057b41298bc183213f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

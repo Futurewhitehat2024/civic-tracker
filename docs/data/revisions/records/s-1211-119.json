@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/1211"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "858b519267ab126d564ecfb14abe23d63d071e3bd885a3a3c915c26d723eca14",
+      "previousHash": "5b8dd5e6a054ee15564417508308b5f2aa4d234dcbb244b55d3f863c189de343",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

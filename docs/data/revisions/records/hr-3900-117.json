@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/3900"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "f7d4f67f4cd074afd41db4b9b985af99b68075fb32b1995225d1a31515055059",
+      "previousHash": "5d18bce2a390451bf65e0320d306f9c826e730f0a3a9e3c2a254a2fa5abdcbb2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

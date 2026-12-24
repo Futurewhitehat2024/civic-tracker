@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-resolution/1271"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "6bb2b86a91e12c299ab5d25a072915b0b77cab16e4b418970a740f29bb91b29e",
+      "previousHash": "8103d02fb4949e60689265d809d507efec8bd022831db16bf279e05d6e7ef6c2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

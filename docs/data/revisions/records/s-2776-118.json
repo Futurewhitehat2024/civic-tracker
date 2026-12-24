@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/2776"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "7d8651136c37998de181effbce2d8910cf697585088652a8c38000cb955964b6",
+      "previousHash": "5f8542cb202a4411bd7f8f5394f69c74bc3b61d49c1e28c1c0c67e1e8b53985e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

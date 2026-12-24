@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-resolution/325"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "65dd2c4cbdad402d655489022ed59306f3accc8387d410645caaadaf602c9bc5",
+      "previousHash": "9fe5c8a97744f05b0e9e91468dcd8af62e8b013935d9ad98b28b965036345b4b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

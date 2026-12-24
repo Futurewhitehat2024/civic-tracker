@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/457"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "a8d19c2fbee1639ebae413cb760efc1375f4b8edb66a75b43d11c990cdfff108",
+      "previousHash": "fdce71fdf3bfc65f08f71b425a586a910cad5616055e41ed6ae6e1e71e28ddd6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

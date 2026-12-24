@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/6358"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "2fa53d357c155f82f67bdec51c5a405f5d2181989513dcbfec44d52ed45d1344",
+      "previousHash": "d79a68bf50238c150d2eb88b679c8020fa0394bbc2561bbffcc512cf30fb038a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

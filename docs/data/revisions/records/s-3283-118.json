@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/3283"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "8086c1f99d5b589a868d12704ab6806ac220d23b87810c02dca2ca5a40008088",
+      "previousHash": "d9ffb486e327f096c1447456820f0e6fa0289447e7499544ce4cbeb427e3ca5d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

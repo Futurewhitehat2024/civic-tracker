@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-resolution/259"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "c3c03ab1cec08bbf64b81edd743f4321b1f102809a3771b5957235a6c593b938",
+      "previousHash": "d6b956a44eec147dfd4e36d79a1e1cc099d80dcf3540ee4ccbe765699be81c87",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

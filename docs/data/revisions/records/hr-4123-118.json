@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/4123"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "736be7d1e7a16a203415939571a5b4ab7a19f7009fc02120feaf58f67d335138",
+      "previousHash": "f51df83d3cc21e5793ca9ce517115b6767a3d667e572a165b2bba49d8b8a8015",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/2490"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "94491da6014d5e3452c074ed11f672fbc06a7c1d89ee98349a567dabc001c420",
+      "previousHash": "0c1b66df2e7d44d34d9f812d5aca3be1faaef2f42c8a142d33ead87b350b50d3",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

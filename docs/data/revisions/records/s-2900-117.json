@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/2900"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "bf44c329acb3615ed0a628a46cca115eba5c1348d155db36fbab0a22a56dd94c",
+      "previousHash": "bd2c0149fc8d9a5f39652fdc6db8a3a76b58eedaa0bec53eecc41dec1f3fe744",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

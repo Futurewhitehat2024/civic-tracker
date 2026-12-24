@@ -105,6 +105,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "a8c204400f022ce2a5fe5dc22dff3f907f1e7678f9da7ca583f491b3befb9cfe",
+      "previousHash": "e8fcc9c2d30e134df046eadb57d18800ae5b8a1b948d3593903b59ecd2608bd3",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": "https://www.regulations.gov/commenton/EPA_FRDOC_0001-33364",
+          "to": "https://www.regulations.gov/commenton/EPA-HQ-OW-2021-0791-0368"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

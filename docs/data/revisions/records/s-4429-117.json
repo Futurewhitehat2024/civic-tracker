@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/4429"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "b55316c2c213c3793923d1b3bb1049c4e182df0db1af8ae8211b83bbe28edc8d",
+      "previousHash": "9d16cc8b9298a6b4602e9a89810cadb11a6e86247fdf0dd12aef004cbdbc7eda",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

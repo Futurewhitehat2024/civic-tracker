@@ -107,6 +107,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "809ce9c3367173d3093f90aa07c9413184a88d4aa01d022238755a9dae2bb7bd",
+      "previousHash": "193053e3fdbfb2773819b4064f69267afdfe0ed91d06ac472219810b4a0bc19a",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": "https://www.regulations.gov/commenton/IRS_FRDOC_0001-2442",
+          "to": "https://www.regulations.gov/commenton/IRS-2026-1420-0059"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

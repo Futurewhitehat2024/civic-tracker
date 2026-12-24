@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/2708"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "8df134ea3d830499478158b086e95cf95e9e01a418a4c63e794835480b12f750",
+      "previousHash": "7fc22c09560b1f8aa24b68e2ffe89120c7a6e6bee0553198b8f0d39d045b4c0d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

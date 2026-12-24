@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-resolution/1461"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "8f3ee41f59aa845f1b653ffc3951768f482cf20afdd4accce92d397df13cf5af",
+      "previousHash": "4c3f830074e562017acb23670dce1ca1c077c7b6ab5f8480263d8eee9e6e404d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

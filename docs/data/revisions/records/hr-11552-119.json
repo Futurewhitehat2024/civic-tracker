@@ -30,6 +30,31 @@
           "to": "Tribal Family Fairness Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "b017a8909c430091853a9baf4b1bb96969f78ff6a4c53c5a9537b0b5b5676fa5",
+      "previousHash": "3eb79ebc8661ea61c6f5185db33128ab3396cab2c29d503aa6fce4d3c01712d4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

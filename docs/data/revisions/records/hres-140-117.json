@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-resolution/140"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-23T20:22:32-05:00",
+      "action": "changed",
+      "hash": "2f08dce648bfa523f5d0f2f9053af753e59d39e6ce26e85bc022738ed5154ca7",
+      "previousHash": "7f79379732616095e10153fea79556992ee8e8472463ac9ed7eba615329a8710",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
