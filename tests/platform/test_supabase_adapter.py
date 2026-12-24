@@ -6,7 +6,7 @@ import pytest
 
 from platform.auth.supabase import SupabaseAuthProvider, register_with_supabase
 from platform.entitlements.supabase import SupabaseEntitlements
-from platform.errors import AgeGateError, EntitlementError, FeatureDisabledError, ValidationError
+from platform.errors import AgeGateError, EntitlementError, ValidationError
 from platform.supabase_env import supabase_settings
 
 NOW = datetime(2026, 12, 5, 18, 0, tzinfo=UTC)
@@ -44,17 +44,6 @@ def test_supabase_signup_stays_off_and_profile_omits_plaintext(
         return httpx.Response(201, json={})
 
     client = httpx.Client(transport=httpx.MockTransport(handler))
-    with pytest.raises(FeatureDisabledError):
-        register_with_supabase(
-            master_key=master_key,
-            client=client,
-            email="ada@example.com",
-            password=PASSWORD,
-            phone=None,
-            birth_date=date(1990, 1, 1),
-            now=NOW,
-        )
-    assert seen == []
     with pytest.raises(AgeGateError):
         register_with_supabase(
             master_key=master_key,

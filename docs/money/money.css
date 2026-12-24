@@ -2,6 +2,11 @@ body.wide .wrap {
   max-width: 72rem;
 }
 
+body.wide .site-header.wrap,
+body.wide .site-footer.wrap {
+  max-width: none;
+}
+
 .money-table th.num,
 .money-table td.num {
   text-align: right;

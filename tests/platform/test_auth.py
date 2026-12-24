@@ -12,7 +12,6 @@ from platform.errors import (
     AccountExistsError,
     AgeGateError,
     AuthenticationError,
-    FeatureDisabledError,
     GatedDataError,
     ValidationError,
 )
@@ -226,7 +225,7 @@ def test_rejects_weak_contact_and_naive_clock(tmp_path: Path, master_key: bytes)
         _register(auth, now=naive)
 
 
-def test_production_gate_is_off_and_writes_nothing(tmp_path: Path, master_key: bytes) -> None:
+def test_production_gate_registers_an_adult_account(tmp_path: Path, master_key: bytes) -> None:
     root = tmp_path / "accounts"
     kwargs = {
         "root": root,
@@ -237,11 +236,9 @@ def test_production_gate_is_off_and_writes_nothing(tmp_path: Path, master_key: b
         "birth_date": date(2000, 1, 15),
         "now": NOW,
     }
-    with pytest.raises(FeatureDisabledError):
-        register_account(**kwargs)
-    assert not root.exists()
-    registered = register_account(**kwargs, surface="test")
+    registered = register_account(**kwargs)
     assert registered.account.age_band == "adult"
+    assert root.exists()
     assert auth_store_has_no_plaintext(root)
 
 

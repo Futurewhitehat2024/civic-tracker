@@ -27,6 +27,10 @@ async function read(response) {
   return { status: response.status, body: await response.json(), headers: response.headers };
 }
 
+function methodStatus(href) {
+  return href.includes("select=") ? 200 : 201;
+}
+
 const results = [];
 
 function check(name, condition, detail) {
@@ -39,7 +43,12 @@ const tiers = await load("functions/api/tiers.js");
 const accounts = await load("functions/api/accounts.js");
 const follows = await load("functions/api/follows.js");
 const alerts = await load("functions/api/alerts.js");
+const watchlists = await load("functions/api/watchlists.js");
+const searches = await load("functions/api/searches.js");
+const dispatch = await load("functions/api/dispatch.js");
+const authApi = await load("functions/api/auth.js");
 const followLib = await load("functions/_lib/follows.js");
+const tierLib = await load("functions/_lib/tiers.js");
 
 const healthRes = await read(await health.onRequestGet(context("health")));
 check("health ok", healthRes.status === 200 && healthRes.body.ok === true);
@@ -48,13 +57,19 @@ check("health hides missing supabase", healthRes.body.supabase.configured === fa
 check("health security header", healthRes.headers.get("X-Content-Type-Options") === "nosniff");
 
 const flagsRes = await read(await flags.onRequestGet());
-check("flags match production", flagsRes.body.flags["alerts.email"] === false);
+check("flags match production", flagsRes.body.flags["alerts.email"] === true);
+check("sms delivery stays off", flagsRes.body.flags["alerts.sms"] === false);
 check("money flags on", flagsRes.body.flags["money.spending"] === true);
 
 const tiersRes = await read(await tiers.onRequestGet());
-check("public tier only", tiersRes.body.tier.id === "public");
+check("free tier id", tiersRes.body.tier.id === "free");
 check("tier is data based", Array.isArray(tiersRes.body.tier.datasets));
 check("no paid keys on free tier", tiersRes.body.tier.api_keys === 0);
+check("catalog has three plans", Boolean(tiersRes.body.plans.pro && tiersRes.body.plans.business));
+check("free history is 30 days", tiersRes.body.plans.free.history_days === 30);
+check("pro syncs watchlists", tierLib.allowsFeature("pro", "watchlist_sync") === true);
+check("free cannot export", tierLib.allowsFeature("free", "bulk_export") === false);
+check("sms stays gated", tierLib.allowsFeature("business", "sms_alerts") === false);
 
 const unsigned = await read(
   await accounts.onRequestPost(
@@ -75,12 +90,15 @@ try {
 }
 check("trade follows rejected", tradeRejected);
 
-const alertsOff = await read(
+const alertsUnsigned = await read(
   await alerts.onRequestGet(
     context("alerts", { url: "https://govwatcher.pages.dev/api/alerts?subscriber_id=abc" }),
   ),
 );
-check("alerts stay off", alertsOff.status === 404 && alertsOff.body.error === "alerts are off");
+check("alerts require sign in", alertsUnsigned.status === 401);
+
+const authStatus = await read(await authApi.onRequestGet(context("auth")));
+check("auth reports missing store", authStatus.body.configured === false);
 
 const originalFetch = globalThis.fetch;
 globalThis.fetch = async (url) => {
@@ -97,6 +115,28 @@ globalThis.fetch = async (url) => {
     return new Response(JSON.stringify([{ id: "11111111-1111-4111-8111-111111111111" }]), {
       status: 201,
     });
+  }
+  if (href.includes("/rest/v1/profiles")) {
+    return new Response(
+      JSON.stringify([{ id: "11111111-1111-4111-8111-111111111111", plan: "pro", display_name: "Ada" }]),
+      { status: href.includes("select=") ? 200 : 201 },
+    );
+  }
+  if (href.includes("/rest/v1/watchlists")) {
+    return new Response(JSON.stringify([{ id: "w1", target_id: "federal", label: "Federal" }]), {
+      status: methodStatus(href),
+    });
+  }
+  if (href.includes("/rest/v1/saved_searches")) {
+    return new Response(JSON.stringify([]), { status: 200 });
+  }
+  if (href.includes("/rest/v1/alert_preferences")) {
+    return new Response(JSON.stringify([{ user_id: "11111111-1111-4111-8111-111111111111", email_enabled: true }]), {
+      status: 200,
+    });
+  }
+  if (href.includes("/rest/v1/alert_dispatch_queue")) {
+    return new Response(JSON.stringify([{ id: "q1" }]), { status: 201 });
   }
   if (href.includes("/rest/v1/follows") && href.includes("select=id")) {
     return new Response(JSON.stringify([]), { status: 200 });
@@ -173,6 +213,41 @@ const follow = await read(
   ),
 );
 check("follow create uses store", follow.status === 201);
+
+const watch = await read(
+  await watchlists.onRequestGet(
+    context("watchlists", {
+      url: "https://govwatcher.pages.dev/api/watchlists",
+      env,
+      headers: auth,
+    }),
+  ),
+);
+check("pro watchlist syncs", watch.status === 200 && watch.body.sync === true);
+
+const saved = await read(
+  await searches.onRequestGet(
+    context("searches", {
+      url: "https://govwatcher.pages.dev/api/searches",
+      env,
+      headers: auth,
+    }),
+  ),
+);
+check("saved searches list", saved.status === 200 && Array.isArray(saved.body.items));
+
+const smsHold = await read(
+  await dispatch.onRequestPost(
+    context("dispatch", {
+      method: "POST",
+      url: "https://govwatcher.pages.dev/api/dispatch",
+      env,
+      headers: auth,
+      body: { channel: "sms" },
+    }),
+  ),
+);
+check("sms dispatch stays held", smsHold.status === 200 && smsHold.body.status === "held");
 
 globalThis.fetch = originalFetch;
 

@@ -1,8 +1,8 @@
 import { json, methodNotAllowed } from "../_lib/http.js";
-import { publicTier } from "../_lib/tiers.js";
+import { catalog, publicTier } from "../_lib/tiers.js";
 
 export function onRequestGet() {
-  return json({ tier: publicTier() });
+  return json({ tier: publicTier(), plans: catalog() });
 }
 
 export function onRequest(context) {

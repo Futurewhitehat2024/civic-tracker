@@ -8,58 +8,50 @@ from platform.flags import PRODUCTION, Flag
 REPO = Path(__file__).resolve().parents[2]
 
 SERVER_FLAGS = {
-    "accounts": False,
-    "archive_search": False,
-    "saved_searches": False,
-    "watchlists": False,
+    "accounts": True,
+    "archive_search": True,
+    "saved_searches": True,
+    "watchlists": True,
     "api_keys": False,
-    "bulk_export": False,
+    "bulk_export": True,
     "billing": False,
     "privacy_self_serve": False,
 }
 
 CLIENT_FLAGS = {
-    "accounts": False,
-    "archiveSearch": False,
-    "savedSearches": False,
-    "watchlists": False,
+    "accounts": True,
+    "archiveSearch": True,
+    "savedSearches": True,
+    "watchlists": True,
     "apiKeys": False,
-    "bulkExport": False,
+    "bulkExport": True,
     "billing": False,
     "privacySelfServe": False,
 }
 
-BANNED_PAGE_PHRASES = (
-    "create account",
-    "sign in",
-    "sign up",
-    "coming soon",
-    "beta soon",
-    "launching",
-    "api key",
-)
 
-
-def test_production_flags_are_frozen_off() -> None:
+def test_production_flags_match_wave_two() -> None:
     assert {flag.value: PRODUCTION[flag] for flag in Flag} == SERVER_FLAGS
     with pytest.raises(TypeError):
-        PRODUCTION[Flag.ACCOUNTS] = True  # type: ignore[index]
+        PRODUCTION[Flag.ACCOUNTS] = False  # type: ignore[index]
 
 
-def test_client_flags_match_and_stay_off() -> None:
+def test_client_flags_match_production() -> None:
     text = (REPO / "docs" / "js" / "flags.js").read_text(encoding="utf-8")
     production = (REPO / "platform" / "flags" / "production.json").read_text(encoding="utf-8")
     for name, enabled in CLIENT_FLAGS.items():
-        assert enabled is False
-        assert f'"{name}": false' in text
-        assert f'"{name}": false' in production
+        token = "true" if enabled else "false"
+        assert f'"{name}": {token}' in text
+        assert f'"{name}": {token}' in production
+    assert '"billing": false' in text
+    assert '"alerts.sms": false' in text
 
 
 def test_public_pages_do_not_offer_closed_features() -> None:
     pages = sorted((REPO / "docs").rglob("*.html"))
     assert pages
     offer = re.compile(
-        r"<(?:a|button)\b[^>]*>[^<]*(?:sign up|sign in|create account|api key)",
+        r"<(?:a|button)\b[^>]*>[^<]*(?:api key)",
         re.IGNORECASE,
     )
     for path in pages:

@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- seo:start -->
-  <meta name="description" content="Follow federal feeds, awards, and Florida counties on this device.">
+  <meta name="description" content="Follow rulemaking, awards, bills, comment deadlines, and Florida counties.">
   <link rel="canonical" href="https://govwatcher.pages.dev/watch.html">
   <meta property="og:title" content="Start monitoring">
-  <meta property="og:description" content="Follow federal feeds, awards, and Florida counties on this device.">
+  <meta property="og:description" content="Follow rulemaking, awards, bills, comment deadlines, and Florida counties.">
   <meta property="og:url" content="https://govwatcher.pages.dev/watch.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
   <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Start monitoring">
-  <meta name="twitter:description" content="Follow federal feeds, awards, and Florida counties on this device.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Follow federal feeds, awards, and Florida counties on this device."},{"@type":"GovernmentService","name":"Start monitoring","url":"https://govwatcher.pages.dev/watch.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
+  <meta name="twitter:description" content="Follow rulemaking, awards, bills, comment deadlines, and Florida counties.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Follow rulemaking, awards, bills, comment deadlines, and Florida counties."},{"@type":"GovernmentService","name":"Start monitoring","url":"https://govwatcher.pages.dev/watch.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Start monitoring</title>
   <link rel="stylesheet" href="css/site.css">
@@ -40,12 +40,14 @@
   <main id="content" class="wrap">
     <p class="page-kicker">Watchlist</p>
     <h1>Start monitoring</h1>
-    <p class="lead">Add the feeds you want to follow. The watchlist stays on this device and opens the matching public pages.</p>
+    <p class="lead">Add the feeds you want to follow. Free watchlists stay in this browser. Pro and Business sync the watchlist to the signed-in account. Each item opens the matching public page.</p>
     <form id="watch-form" class="filters">
       <label for="watch-source">Source or jurisdiction
         <select id="watch-source" name="source">
           <option value="federal">Federal rulemaking and legislation</option>
           <option value="awards">USAspending contracts and awards</option>
+          <option value="bills">Bills</option>
+          <option value="deadlines">Comment deadlines</option>
           <option value="florida">Florida Legislature</option>
           <option value="counties">Florida county meetings</option>
         </select>
@@ -56,6 +58,7 @@
     <div class="cta-row">
       <a class="btn btn-ghost" href="alerts.html">Get alerts</a>
       <a class="btn btn-ghost" href="account.html">Create free account</a>
+      <a class="btn btn-ghost" href="search.html">Saved searches</a>
     </div>
   </main>
   <footer class="site-footer wrap">
@@ -76,8 +79,11 @@
     </nav>
   </footer>
   <script src="js/config.js"></script>
+  <script src="js/flags.js"></script>
   <script src="js/common.js"></script>
   <script src="js/chrome.js"></script>
+  <script src="js/tiers.js"></script>
+  <script src="js/session.js"></script>
   <script src="js/monitor.js"></script>
 </body>
 </html>

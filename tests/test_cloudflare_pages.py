@@ -68,13 +68,43 @@ def test_headers_cover_security_and_cache_split() -> None:
 def test_trades_paths_are_absent_from_public_hosting() -> None:
     text = _read(DOCS / "_redirects")
     assert "/trades / 301" in text
+    assert "/trades.html / 301" in text
+    assert "/trades/* / 301" in text
     assert not (DOCS / "trades.html").exists()
+
+
+def test_pretty_paths_are_not_redirected_back_to_html() -> None:
+    text = _read(DOCS / "_redirects")
+    assert "/search /search.html" not in text
+    assert "/search/ /search.html" not in text
+    for line in text.splitlines():
+        parts = line.split()
+        if len(parts) != 3 or parts[2] not in {"301", "302", "308"}:
+            continue
+        source, dest, _code = parts
+        pretty = source.rstrip("/")
+        if dest.endswith(".html") and pretty == dest[: -len(".html")]:
+            raise AssertionError(f"pretty path loops through {line}")
+        if dest.endswith("/index.html") and pretty == dest[: -len("/index.html")]:
+            raise AssertionError(f"pretty directory loops through {line}")
 
 
 def test_function_routes_stay_on_api() -> None:
     routes = json.loads(_read(DOCS / "_routes.json"))
     assert routes["include"] == ["/api/*"]
-    for name in ("health.js", "accounts.js", "follows.js", "tiers.js", "alerts.js", "flags.js"):
+    for name in (
+        "health.js",
+        "accounts.js",
+        "follows.js",
+        "tiers.js",
+        "alerts.js",
+        "flags.js",
+        "auth.js",
+        "watchlists.js",
+        "searches.js",
+        "dispatch.js",
+        "export.js",
+    ):
         assert (FUNCTIONS / "api" / name).is_file()
 
 

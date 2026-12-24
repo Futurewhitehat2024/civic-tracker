@@ -12,6 +12,46 @@ export function supabaseConfig(env) {
   };
 }
 
+export async function supabaseAuth(env, path, { method = "POST", body, token } = {}) {
+  const config = supabaseConfig(env);
+  if (!config.configured) {
+    const error = new Error("account store is not configured");
+    error.status = 503;
+    throw error;
+  }
+  const headers = {
+    apikey: config.anonKey,
+    Authorization: `Bearer ${token || config.anonKey}`,
+    Accept: "application/json",
+    "Content-Type": "application/json",
+  };
+  const response = await fetch(`${config.url}${path}`, {
+    method,
+    headers,
+    body: body === undefined ? undefined : JSON.stringify(body),
+  });
+  const text = await response.text();
+  let payload = null;
+  if (text) {
+    try {
+      payload = JSON.parse(text);
+    } catch {
+      payload = { message: text };
+    }
+  }
+  if (!response.ok) {
+    const error = new Error(
+      payload && (payload.error_description || payload.msg || payload.message)
+        ? String(payload.error_description || payload.msg || payload.message)
+        : "account store request failed",
+    );
+    error.status = response.status === 400 || response.status === 422 ? 400 : 401;
+    error.details = payload;
+    throw error;
+  }
+  return payload;
+}
+
 export async function supabaseRest(env, path, { method = "GET", body, token, schema } = {}) {
   const config = supabaseConfig(env);
   if (!config.configured) {

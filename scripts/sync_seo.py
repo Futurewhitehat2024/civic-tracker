@@ -37,9 +37,10 @@ DESCRIPTIONS = {
     "search.html": (
         "Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings."
     ),
-    "account.html": "Create a free account stored on this device for watchlists and alerts.",
-    "watch.html": "Follow federal feeds, awards, and Florida counties on this device.",
-    "alerts.html": "Choose which public feeds appear in alerts on this device.",
+    "account.html": "Create a free account for watchlists, saved searches, and alert preferences.",
+    "watch.html": "Follow rulemaking, awards, bills, comment deadlines, and Florida counties.",
+    "alerts.html": "Choose email and SMS alert preferences for rulemaking, awards, bills, and comment deadlines.",
+    "plans.html": "Free, Pro, and Business plans based on datasets, jurisdictions, and history.",
     "widgets/feeds/index.html": "RSS, JSON Feed, and a calendar of stated comment deadlines.",
     "widgets/embed.html": "Votes, rules, and comment-deadline widgets that credit this site.",
     "widgets/votes.html": "Latest House and Senate votes, each linked to its record page.",
