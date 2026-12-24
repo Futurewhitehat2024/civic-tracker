@@ -114,7 +114,9 @@
     /* Query bootstrap is optional. */
   }
 
-  var indexUrl = /\/search(\/|$)/.test(location.pathname) ? "index.json" : "search/index.json";
+  var indexUrl = /\/search\/(?:index\.html)?$/.test(location.pathname)
+    ? "index.json"
+    : "search/index.json";
   fetch(indexUrl, { cache: "no-cache" })
     .then(function (res) {
       if (!res.ok) {

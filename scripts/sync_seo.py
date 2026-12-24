@@ -30,7 +30,9 @@ DESCRIPTIONS = {
     "money/spending.html": "Treasury receipts, outlays, deficit, and debt.",
     "money/awards.html": "Award totals by organization, agency, or sector.",
     "money/rates.html": "Published federal interest rates and the official source.",
-    "place/index.html": "Collier and Lee address lookup for county and districts.",
+    "place/index.html": (
+        "Florida county coverage: live meeting feeds and statewide plus federal coverage."
+    ),
     "search/index.html": (
         "Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings."
     ),
@@ -177,7 +179,12 @@ def sync() -> None:
             sitemap_urls.append(_canonical(origin, rel))
             continue
         if rel not in DESCRIPTIONS:
-            raise SystemExit(f"missing SEO description for {rel}")
+            if rel.startswith("place/") and rel.endswith(".html"):
+                DESCRIPTIONS[rel] = (
+                    "Florida county coverage, meeting records, and official sources."
+                )
+            else:
+                raise SystemExit(f"missing SEO description for {rel}")
         html = path.read_text(encoding="utf-8")
         title_match = re.search(r"<title>(.*?)</title>", html, re.DOTALL)
         if not title_match:

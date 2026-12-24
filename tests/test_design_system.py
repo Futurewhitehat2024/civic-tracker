@@ -7,11 +7,11 @@ ROOT = Path(__file__).resolve().parents[1]
 CSS = ROOT / "docs" / "css"
 
 TOKENS = {
-    "--paper": "#f8f7f4",
-    "--ink": "#0b132b",
-    "--muted": "#667085",
+    "--paper": "#f8fafc",
+    "--ink": "#0b192c",
+    "--muted": "#475569",
     "--rule": "#e2e8f0",
-    "--navy": "#0b132b",
+    "--navy": "#0b192c",
     "--accent": "#1d4ed8",
     "--amber": "#b45309",
 }
@@ -74,7 +74,7 @@ def test_fonts_are_self_hosted_under_the_ofl() -> None:
 
 def test_mark_is_a_civic_building() -> None:
     mark = (ROOT / "docs" / "assets" / "brand" / "mark.svg").read_text(encoding="utf-8")
-    assert "#0b132b" in mark
+    assert "#0b192c" in mark
     assert "#9d2936" not in mark.lower()
     favicon = (ROOT / "docs" / "favicon.svg").read_text(encoding="utf-8")
     assert "#9d2936" not in favicon.lower()

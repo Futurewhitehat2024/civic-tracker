@@ -3,6 +3,8 @@
 from pathlib import Path
 
 from scripts.site_build.bootstrap import build_bootstrap_from_repo
+from scripts.site_build.chrome import stamp_from_repo
+from scripts.site_build.counties import build_counties_from_repo
 from scripts.site_build.feeds import build_feeds_from_repo
 from scripts.site_build.guard import guard_record_pages
 from scripts.site_build.prerender import prerender_from_repo
@@ -24,7 +26,12 @@ def main() -> None:
     build_pwa_from_repo(root)
     build_bootstrap_from_repo(root)
     prerender_from_repo(root)
-    print(f"Wrote {count} record pages and indexed {indexed} records")
+    stamped = stamp_from_repo(root)
+    counties = build_counties_from_repo(root)
+    print(
+        f"Wrote {count} record pages and indexed {indexed} records; "
+        f"stamped {stamped} pages and {counties} county pages"
+    )
 
 
 if __name__ == "__main__":

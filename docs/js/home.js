@@ -451,7 +451,10 @@
           row.className = "rank";
           row.innerHTML = '<div class="n"><i></i><span></span></div><div class="bar"><b></b></div><div class="c"></div>';
           row.querySelector("i").textContent = String(index + 1);
-          row.querySelector("span").textContent = county.name;
+          var countyLink = document.createElement("a");
+          countyLink.href = "place/" + String(county.name || "").toLowerCase().replace(/\./g, "").replace(/\s+/g, "-") + ".html";
+          countyLink.textContent = county.name;
+          row.querySelector("span").replaceChildren(countyLink);
           row.querySelector("b").className = county.status === "live" ? "live" : "listed";
           row.querySelector(".c").textContent = county.status === "live" ? "Live" : "Listed";
           ranks.appendChild(row);

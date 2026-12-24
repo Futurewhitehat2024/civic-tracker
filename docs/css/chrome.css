@@ -94,11 +94,11 @@ body.wide {
 
 .site-header {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.35rem 1.25rem;
-  min-height: 72px;
+  gap: 0.35rem 0.75rem;
+  min-height: 68px;
 }
 
 .site-name,
@@ -123,7 +123,7 @@ body.wide {
   height: 34px;
   flex: none;
   border-radius: 8px;
-  background: var(--ink) url("../assets/brand/mark.svg") center / 20px 20px no-repeat;
+  background: var(--navy) url("../assets/brand/mark.svg") center / 20px 20px no-repeat;
 }
 
 [data-theme="dark"] .site-name::before,
@@ -307,7 +307,8 @@ a.btn-ghost {
 
 .ticker .track {
   flex: 1;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
   position: relative;
   mask-image: linear-gradient(90deg, transparent, #000 3%, #000 94%, transparent);
 }
@@ -316,7 +317,6 @@ a.btn-ghost {
   display: flex;
   gap: 34px;
   white-space: nowrap;
-  animation: gw-scroll 70s linear infinite;
   width: max-content;
   padding-left: 28px;
 }
@@ -328,12 +328,6 @@ a.btn-ghost {
 .tick b {
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-@keyframes gw-scroll {
-  to {
-    transform: translateX(-50%);
-  }
 }
 
 .tick {
@@ -427,7 +421,35 @@ body.home-briefing main.wrap {
 
 .footer-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 1.25rem 2rem;
+}
+
+.footer-grid nav {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+}
+
+.crumbs {
+  display: flex;
+  align-items: center;
   gap: 0.45rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.15rem;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.crumbs a {
+  color: var(--cobalt);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-search svg {
+  width: 17px;
+  height: 17px;
 }
 
 .show-m {
@@ -438,7 +460,22 @@ body.home-briefing main.wrap {
   display: inline;
 }
 
+@media (max-width: 1100px) {
+  .site-header nav a,
+  .site-nav a {
+    font-size: 12.5px;
+  }
+
+  .mast-account {
+    display: none;
+  }
+}
+
 @media (max-width: 760px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
   .utility .hide-m,
   .utility .sep,
   .utility .r,
@@ -489,8 +526,24 @@ body.home-briefing main.wrap {
     display: grid;
   }
 
-  .mast-actions .btn-primary {
+  .mast-actions .mast-account {
     display: none;
+  }
+
+  .mast-actions .btn-primary {
+    display: inline-flex;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .site-header.nav-open .mast-actions .mast-account {
+    display: inline-flex;
+  }
+
+  .site-header.nav-open .mast-actions {
+    width: 100%;
+    flex-wrap: wrap;
+    padding-bottom: 0.75rem;
   }
 
   .site-name {

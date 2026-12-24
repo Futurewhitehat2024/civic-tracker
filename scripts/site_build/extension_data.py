@@ -127,6 +127,7 @@ def render_official_page(official: dict, policy: dict) -> str:
     return _document(
         policy,
         depth=2,
+        rel=f"r/official/{official['id']}.html",
         page_title=official["name"],
         heading=html.escape(official["name"]),
         description=f"{official['name']}, {official.get('chamber') or 'official'}",

@@ -92,6 +92,75 @@ label.check {
   }
 }
 
+.county-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 1rem 0 1.5rem;
+}
+
+.county-card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.badge-live,
+.badge-listed {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.badge-live {
+  color: var(--emerald);
+  background: var(--emerald-soft);
+}
+
+.badge-listed {
+  color: var(--muted);
+  background: var(--paper2);
+  border: 1px solid var(--line);
+}
+
+.flmap path {
+  cursor: pointer;
+}
+
+.meeting-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.meeting-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow);
+}
+
+.export-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 900px) {
+  .county-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .page-kicker {
   margin: 0 0 0.55rem;
   color: var(--cobalt);

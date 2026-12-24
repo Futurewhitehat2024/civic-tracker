@@ -12,6 +12,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
+from scripts.site_build.chrome import breadcrumb_html, footer_html, header_html
 from scripts.site_build.policy import (
     absolute_url,
     brand_name_from_config,
@@ -220,6 +221,7 @@ def render_record_page(record: Record, revisions: dict, policy: dict) -> str:
     return _document(
         policy,
         depth=2,
+        rel=f"r/{record.kind}/{record.id}.html",
         page_title=record.title,
         heading=title,
         description=description,
@@ -239,6 +241,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
         return _document(
             policy,
             depth=1,
+            rel="r/index.html",
             page_title="Records",
             heading="Records",
             description=description,
@@ -275,8 +278,8 @@ def render_index_page(records: list[Record], policy: dict) -> str:
         "and the official document."
     )
     list_note = (
-        "Without JavaScript, the newest 20 are listed. "
-        "With JavaScript, the type menu lists every record of that type."
+        "The newest 20 records are listed here. "
+        "The type menu lists every record of that type."
     )
     body = "\n".join(
         (
@@ -308,6 +311,7 @@ def render_index_page(records: list[Record], policy: dict) -> str:
     return _document(
         policy,
         depth=1,
+        rel="r/index.html",
         page_title="Records",
         heading="Records",
         description=(
@@ -528,6 +532,7 @@ def _document(
     policy: dict,
     *,
     depth: int,
+    rel: str,
     page_title: str,
     heading: str,
     description: str,
@@ -546,8 +551,10 @@ def _document(
     )
     script_tags = "\n  ".join(f'<script src="{_esc(src)}"></script>' for src in script_srcs)
     head_extra = f"\n  {extra_head}" if extra_head else ""
-    nav = _nav(prefix, depth)
     script_block = f"\n  {script_tags}" if script_tags else ""
+    header = header_html(prefix, rel)
+    crumb = breadcrumb_html(prefix, rel, f'data-page-title="{page_title}"')
+    footer = footer_html(prefix)
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -565,55 +572,16 @@ def _document(
 </head>
 <body data-page-title="{_esc(page_title)}">
   <a class="skip-link" href="#content">Skip to main content</a>
-  <header class="site-header wrap">
-    <a class="site-name" href="{prefix}index.html" data-site-name></a>
-    {nav}
-  </header>
+  {header}
+  {crumb}
   <main id="content" class="wrap">
     <h1>{heading}</h1>
     {body}
   </main>
-  <footer class="site-footer wrap">
-    <p data-disclosure="d5"><span data-site-name></span> is a private service. It is not affiliated with, operated by or endorsed by any government agency.</p>
-    <p data-disclosure="d4"><span data-site-name></span> is nonpartisan and independent. It does not endorse or oppose any candidate, party, measure, or official.</p>
-    <p data-disclosure="d1">Information only. Not legal, financial, tax, insurance or investment advice. Data may be delayed or wrong; verify at the official source.</p>
-    <nav aria-label="Legal" data-legal-nav>
-      <a href="{prefix}legal/terms.html">Terms</a>
-      <a href="{prefix}legal/privacy.html">Privacy</a>
-      <a href="{prefix}legal/acceptable-use.html">Acceptable use</a>
-      <a href="{prefix}legal/disclaimer.html">Disclaimer</a>
-      <a href="{prefix}legal/dmca.html">DMCA</a>
-      <a href="{prefix}legal/fcra.html">FCRA</a>
-      <a href="{prefix}legal/accessibility.html">Accessibility</a>
-      <a href="{prefix}legal/contact.html">Contact</a>
-      <a href="{prefix}corrections.html">Corrections</a>
-      <a href="{prefix}methodology.html">Our data</a>
-    </nav>
-    <p><a data-repository href="https://github.com/Futurewhitehat2024/civic-tracker">Source code</a></p>
-  </footer>{script_block}
+  {footer}{script_block}
 </body>
 </html>
 """
-
-
-def _nav(prefix: str, depth: int) -> str:
-    records_href = "index.html" if depth == 1 else "../index.html"
-    links = (
-        ("Home", f"{prefix}index.html", False),
-        ("Federal", f"{prefix}federal.html", False),
-        ("Money", f"{prefix}money/index.html", False),
-        ("Bills", f"{prefix}bills/index.html", False),
-        ("Place", f"{prefix}place/index.html", False),
-        ("Records", records_href, depth == 1),
-        ("Search", f"{prefix}search/index.html", False),
-        ("Status", f"{prefix}status.html", False),
-        ("About", f"{prefix}about.html", False),
-    )
-    anchors = []
-    for label, href, current in links:
-        current_attr = ' aria-current="page"' if current else ""
-        anchors.append(f'<a href="{href}"{current_attr}>{label}</a>')
-    return '<nav aria-label="Primary">\n      ' + "\n      ".join(anchors) + "\n    </nav>"
 
 
 def _esc(value: object) -> str:

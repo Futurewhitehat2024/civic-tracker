@@ -6,7 +6,7 @@ The site is plain HTML, CSS, and vanilla JavaScript in `docs/`. Cloudflare Pages
 
 ## Live status
 
-Wave 1 and Wave 2 are on the public site.
+Wave 1, Wave 2, and Wave 3 are on the public site.
 
 Published counts from the current snapshot:
 
@@ -24,7 +24,7 @@ Congressional stock-trade pages are absent. `/trades`, `/trades.html`, and `/tra
 | `docs/money/awards.html` | Contracts and awards |
 | `docs/federal.html` | Rulemaking |
 | `docs/bills/index.html` | Legislation |
-| `docs/place/index.html` | Florida counties |
+| `docs/place/index.html` | Florida counties, with a page for each of the 67 counties |
 | `docs/coverage.html` | Source coverage and freshness |
 | `docs/search.html` | Cross-feed search and saved searches |
 | `docs/account.html` | Free account, hosted when configured, otherwise stored in the browser |

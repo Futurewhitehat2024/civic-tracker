@@ -2,6 +2,10 @@
 
 ## 2026-12-24
 
+- Wave 3 unifies the public shell: Briefing, Contracts & Awards, Rulemaking, Legislation, Florida Counties, Coverage, and Search on every page, with Start monitoring, a theme toggle, breadcrumbs, and a universal footer.
+- The homepage is a daily briefing with KPI cards, an activity chart, priority actions, a clickable Florida county map, and export links. LIVE ACTIONS lists each record once.
+- Florida county pages cover all 67 counties. Nine live counties show meeting records and official portals. The other 58 show statewide and federal coverage. County lookup accepts a name, city, or ZIP.
+- Awards, coverage, status, bills, and widget pages pre-render published rows. Script-fallback notices are gone. CSV, JSON, RSS, and ICS links sit on the briefing, awards, counties, and feeds pages.
 - Wave 2 adds free accounts, watchlists, saved searches, and alert preferences for rulemaking, awards, bills, and comment deadlines. Hosted sign-in uses Supabase when Pages env vars are set. Otherwise the same screens keep the account in the browser.
 - Free, Pro, and Business plans follow datasets, jurisdictions, and history. The Plans page does not collect payment.
 - Email alerts use free-tier delivery. SMS preferences can be saved. SMS alerts require an approved SMS provider.
