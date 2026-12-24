@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-1763",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:40:10-05:00",
+      "action": "added",
+      "hash": "cbc1d1ac9092cd56a7381d88cbf3ea7361055d0a435c3d2c01f6742811340bb6",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-03-19"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-1763"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1763"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Special Magistrate"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Special Magistrate Animal Control Hearing"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/1763"
+        }
+      }
+    }
+  ]
+}

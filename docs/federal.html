@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,10 +11,16 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/federal.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Federal">
+  <meta name="twitter:description" content="Federal records, each linked to the official source.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Federal records, each linked to the official source."},{"@type":"GovernmentService","name":"Federal","url":"https://govwatcher.pages.dev/federal.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}},{"@type":"Dataset","name":"Federal","description":"Federal records, each linked to the official source.","url":"https://govwatcher.pages.dev/federal.html","creator":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Federal</title>
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="manifest" href="manifest.webmanifest">
   <script src="js/theme.js"></script>
 </head>
@@ -34,11 +40,14 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load this feed.</p></noscript>
+    <noscript><p class="empty">The newest federal records are listed below. Filters need a browser with scripts enabled.</p></noscript>
+    <p class="page-kicker">Rulemaking and legislation</p>
     <h1>Federal government actions</h1>
     <p data-disclosure="d1-micro">Information only. May be delayed or inaccurate. Verify at the source. Not advice.</p>
     <p class="lead">Bills, votes, executive orders, and Federal Register items from official sources.</p>
-    <p id="updated" class="note">Loading…</p>
+    <p id="updated" class="note">Federal records updated with the latest collector run.</p>
+    <div id="feed-skeleton" class="skeleton" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div id="prerender-feed" class="prerender-feed"><!-- prerender:federal:start --><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date">Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions</a></h2><p class="meta">federal_register · 2026-26112 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals">Extension of Tolerances for Emergency Exemptions; Multiple Chemicals</a></h2><p class="meta">federal_register · 2026-26133 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26134/officials-purchasing-of-property-and-services">Officials; Purchasing of Property and Services</a></h2><p class="meta">federal_register · 2026-26134 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets">Passenger Equipment Safety Standards; Standards for High-Speed Trainsets</a></h2><p class="meta">federal_register · 2026-26135 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations">Risk Management and Financial Assurance for OCS Lease and Grant Obligations</a></h2><p class="meta">federal_register · 2026-26136 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26168/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh">Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Policies; Correction</a></h2><p class="meta">federal_register · 2026-26168 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26176/premium-tax-credit-correction">Premium Tax Credit; Correction</a></h2><p class="meta">federal_register · 2026-26176 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><article class="card"><h2><a data-official="1" href="https://www.federalregister.gov/documents/2026/12/23/2026-26178/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines-correction">Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission Pipelines; Correction</a></h2><p class="meta">federal_register · 2026-26178 · 2026-12-23 · Federal Register</p><p class="meta">Source: Federal Register. Date 2026-12-23.</p></article><!-- prerender:federal:end --></div>
     <form id="filters" class="filters cols-2">
       <label>
         Search
@@ -78,6 +87,7 @@
   </footer>
   <script src="js/config.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/dedupe.js"></script>
   <script src="js/chrome.js"></script>
   <script src="js/pwa.js"></script>
   <script src="js/federal.js"></script>

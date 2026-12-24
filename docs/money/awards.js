@@ -15,10 +15,15 @@
   var kind = document.querySelector("#kind");
   var feed = { updated: null, items: [] };
   var labels = { award: "Contract", grant: "Grant", agency: "Agency", naics: "NAICS sector" };
+  var sortKey = "amount";
+  var sortDir = -1;
 
   function dollars(value) {
     if (value == null || value === "") {
-      return "—";
+      return "Amount not published";
+    }
+    if (value === "—") {
+      return "Amount not published";
     }
     var text = String(value);
     var negative = text.charAt(0) === "-";
@@ -47,9 +52,24 @@
 
   function render() {
     var items = (feed.items || []).filter(matches);
+    if (window.CivicDedupe) {
+      items = CivicDedupe.unique(items);
+    }
+    items = items.slice().sort(function (a, b) {
+      var key = sortKey;
+      var av = key === "amount" ? Number(a.amount || 0) : String(a[key] || "");
+      var bv = key === "amount" ? Number(b.amount || 0) : String(b[key] || "");
+      if (av < bv) {
+        return -1 * sortDir;
+      }
+      if (av > bv) {
+        return sortDir;
+      }
+      return 0;
+    });
     list.replaceChildren();
     if (items.length === 0) {
-      Civic.showMessage(list, "No records in this feed.");
+      Civic.showMessage(list, "No award rows match these filters. Clear the search or choose All rows.");
       return;
     }
     var table = document.createElement("table");
@@ -59,13 +79,38 @@
     table.appendChild(caption);
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Record", "Type", "Agency or NAICS sector", "Amount", "As of"].forEach(function (label, index) {
+    [
+      ["Record", "title"],
+      ["Type", "kind"],
+      ["Agency or NAICS sector", "agency"],
+      ["Place", "place"],
+      ["Amount", "amount"],
+      ["Date", "date"],
+      ["SAM.gov", ""],
+    ].forEach(function (pair, index) {
       var cell = document.createElement("th");
       cell.scope = "col";
-      if (index === 3) {
+      if (index === 4) {
         cell.className = "num";
       }
-      cell.textContent = label;
+      if (pair[1]) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "sort";
+        button.textContent = pair[0];
+        button.addEventListener("click", function () {
+          if (sortKey === pair[1]) {
+            sortDir = sortDir * -1;
+          } else {
+            sortKey = pair[1];
+            sortDir = pair[1] === "amount" ? -1 : 1;
+          }
+          render();
+        });
+        cell.appendChild(button);
+      } else {
+        cell.textContent = pair[0];
+      }
       headRow.appendChild(cell);
     });
     head.appendChild(headRow);
@@ -91,15 +136,31 @@
       type.textContent = labels[item.kind] || item.kind;
       row.appendChild(type);
       var who = document.createElement("td");
-      who.textContent = item.agency || (item.naics ? "NAICS " + item.naics : "—");
+      who.textContent = item.agency || (item.naics ? "NAICS " + item.naics : "Listed on the official record");
       row.appendChild(who);
+      var place = document.createElement("td");
+      place.textContent = item.place || "United States";
+      row.appendChild(place);
       var amount = document.createElement("td");
       amount.className = "num";
       amount.textContent = dollars(item.amount);
       row.appendChild(amount);
       var asOf = document.createElement("td");
-      asOf.textContent = item.asOf || item.date || "—";
+      asOf.textContent = item.date || item.asOf || "Date listed on the official record";
       row.appendChild(asOf);
+      var sam = document.createElement("td");
+      var samHref = Civic.safeUrl(item.samUrl);
+      if (samHref) {
+        var samLink = document.createElement("a");
+        samLink.href = samHref;
+        samLink.target = "_blank";
+        samLink.rel = "noopener noreferrer";
+        samLink.textContent = item.samExclusion || "SAM.gov entity";
+        sam.appendChild(samLink);
+      } else {
+        sam.textContent = "No UEI on this USAspending row";
+      }
+      row.appendChild(sam);
       body.appendChild(row);
     });
     table.appendChild(body);

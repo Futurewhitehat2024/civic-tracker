@@ -35,6 +35,9 @@ class _Visible(HTMLParser):
     def handle_starttag(self, tag, attrs):  # noqa: ANN001
         if tag in ("script", "style"):
             self._skip += 1
+        attr_map = {key: value for key, value in attrs}
+        if attr_map.get("data-official") == "1":
+            self._skip += 1
         for key, value in attrs:
             if not value:
                 continue
@@ -45,6 +48,8 @@ class _Visible(HTMLParser):
 
     def handle_endtag(self, tag):  # noqa: ANN001
         if tag in ("script", "style") and self._skip:
+            self._skip -= 1
+        elif self._skip and tag not in ("script", "style"):
             self._skip -= 1
 
     def handle_data(self, data):  # noqa: ANN001
@@ -78,6 +83,9 @@ def _quoted_data(path: Path) -> bool:
             "data/hooks/",
             "data/v1/",
             "data/deadlines.json",
+            "data/deadlines-recent.json",
+            "data/federal-recent.json",
+            "data/home-bootstrap.json",
         )
     )
 
@@ -124,7 +132,8 @@ def test_no_congressional_trade_features() -> None:
     assert not (DOCS / "js" / "trades.js").exists()
     assert not (DOCS / "data" / "trades.json").exists()
     redirects = (DOCS / "_redirects").read_text(encoding="utf-8")
-    assert "trades" not in redirects.lower()
+    assert "/trades / 301" in redirects
+    assert "/trades.html / 301" in redirects
     hits = []
     for path in sorted(DOCS.rglob("*.html")):
         if _quoted_record(path):

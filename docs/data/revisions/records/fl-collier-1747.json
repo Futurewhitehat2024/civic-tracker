@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-1747",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:40:10-05:00",
+      "action": "added",
+      "hash": "d9b0c44ff9915a4a8bdd9fdb2ed0d46e590d9e7b8f6e5d41eeda9af33181d78a",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-24"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-1747"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1747"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Code Enforcement Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Code Enforcement Board Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/1747"
+        }
+      }
+    }
+  ]
+}

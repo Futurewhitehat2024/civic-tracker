@@ -30,6 +30,36 @@
       return;
     }
     var hits = window.CivicSearch.search(index, query, 50);
+    var source = "";
+    try {
+      source = new URLSearchParams(location.search).get("source") || "";
+    } catch (err) {
+      source = "";
+    }
+    if (source) {
+      hits = hits.filter(function (item) {
+        var blob = [item.source, item.kind, item.place].join(" ").toLowerCase();
+        if (source === "awards") {
+          return blob.indexOf("usaspending") !== -1 || item.kind === "award" || item.kind === "grant";
+        }
+        if (source === "federal-register") {
+          return item.kind === "federal_register";
+        }
+        if (source === "congress") {
+          return blob.indexOf("congress") !== -1 || item.kind === "bill" || item.kind === "vote";
+        }
+        if (source === "florida") {
+          return blob.indexOf("florida") !== -1 || item.kind === "meeting" || item.kind === "fl-bill";
+        }
+        return true;
+      });
+    }
+    hits = hits.slice().sort(function (a, b) {
+      var aq = query.toLowerCase();
+      var as = String(a.identifier || "").toLowerCase() === aq || String(a.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
+      var bs = String(b.identifier || "").toLowerCase() === aq || String(b.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
+      return as - bs || String(b.date || "").localeCompare(String(a.date || ""));
+    });
     if (!hits.length) {
       showStatus("No records match.");
       return;
@@ -40,12 +70,28 @@
     hits.forEach(function (item) {
       var row = document.createElement("li");
       var link = document.createElement("a");
-      link.href = item.href;
+      var href = item.href || "#";
+      if (href.indexOf("../") === 0 && !/\/search(\/|$)/.test(location.pathname)) {
+        href = href.replace(/^\.\.\//, "");
+      }
+      link.href = href;
+      link.setAttribute("data-official", "1");
       link.textContent = item.title || "Untitled";
       row.appendChild(link);
-      var detail = [item.identifier, item.date, item.source].filter(Boolean).join(" — ");
+      var detail = [item.identifier, item.date, item.source].filter(Boolean).join(" · ");
+      if (item.official) {
+        detail += (detail ? " · " : "") + "Official source";
+      }
       if (detail) {
-        row.appendChild(document.createTextNode(" — " + detail));
+        row.appendChild(document.createTextNode(" · " + detail));
+      }
+      if (item.official) {
+        var official = document.createElement("a");
+        official.href = item.official;
+        official.target = "_blank";
+        official.rel = "noopener noreferrer";
+        official.textContent = " Official record";
+        row.appendChild(official);
       }
       list.appendChild(row);
     });
@@ -68,7 +114,8 @@
     /* Query bootstrap is optional. */
   }
 
-  fetch("index.json", { cache: "no-cache" })
+  var indexUrl = /\/search(\/|$)/.test(location.pathname) ? "index.json" : "search/index.json";
+  fetch(indexUrl, { cache: "no-cache" })
     .then(function (res) {
       if (!res.ok) {
         throw new Error("HTTP " + res.status);

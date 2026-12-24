@@ -44,6 +44,7 @@ def page_html(title: str, page: str) -> str:
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="../css/intel.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
 <body data-page-title="{title}">

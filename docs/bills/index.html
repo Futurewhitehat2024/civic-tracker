@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,11 +11,17 @@
   <meta property="og:url" content="https://govwatcher.pages.dev/bills/index.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GovWatcher">
+  <meta property="og:image" content="https://govwatcher.pages.dev/r/og-card.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bills">
+  <meta name="twitter:description" content="Federal and Florida bills, with status and official links.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GovWatcher","url":"https://govwatcher.pages.dev/","description":"Federal and Florida bills, with status and official links."},{"@type":"GovernmentService","name":"Bills","url":"https://govwatcher.pages.dev/bills/index.html","serviceType":"Public civic briefing","provider":{"@type":"Organization","name":"GovWatcher"}}]}</script>
   <!-- seo:end -->
   <title>Bills</title>
   <link rel="stylesheet" href="../css/site.css">
   <link rel="stylesheet" href="bills.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
 <body data-page-title="Bills" data-bills-page="list">
@@ -35,10 +41,10 @@
     </nav>
   </header>
   <main id="content" class="wrap">
-    <noscript><p class="empty">JavaScript is required to load this bill file.</p></noscript>
+    <noscript><p class="empty">Bill records are published in the bills file. Interactive filters need scripts.</p></noscript>
     <h1>Bills</h1>
     <p class="lead">Federal and Florida bills with the status, sponsors, and votes stored in this file. Each card links to the bill page and to the official record. A topic tag marks a topic named in the official title or in the Congress.gov policy area. A tag is not a rating or a recommendation.</p>
-    <p id="updated" class="note">Loading.</p>
+    <p id="updated" class="note">Bill records are published with the latest file.</p>
     <form id="bill-filters" class="filters">
       <label for="bill-search">Search titles and summaries
         <input id="bill-search" name="q" type="search" autocomplete="off">

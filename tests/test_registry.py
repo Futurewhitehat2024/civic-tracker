@@ -48,10 +48,17 @@ def test_registry_has_one_auditable_entry_per_source() -> None:
         "senate-efd",
         "collier-meetings",
         "lee-meetings",
+        "miami-dade-meetings",
+        "broward-meetings",
+        "palm-beach-meetings",
+        "orange-meetings",
+        "hillsborough-meetings",
+        "pinellas-meetings",
+        "sarasota-meetings",
     ]
     assert len(ids) == len(set(ids))
     for source in registry["sources"]:
-        if source["id"] in {"collier-meetings", "lee-meetings"}:
+        if source["id"].endswith("-meetings"):
             assert source["license"].startswith("Public record")
         else:
             assert source["license"].startswith("Public domain")

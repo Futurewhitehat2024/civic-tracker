@@ -67,6 +67,9 @@ jobs:
           if [ -d docs/data/v1 ]; then git add docs/data/v1; fi
           if [ -f docs/data/counties.json ]; then git add docs/data/counties.json; fi
           if [ -f docs/data/county-coverage.json ]; then git add docs/data/county-coverage.json; fi
+          if [ -f docs/data/home-bootstrap.json ]; then git add docs/data/home-bootstrap.json; fi
+          if [ -f docs/data/federal-recent.json ]; then git add docs/data/federal-recent.json; fi
+          if [ -f docs/data/deadlines-recent.json ]; then git add docs/data/deadlines-recent.json; fi
           if [ -f docs/data/federal-notices.json ]; then
             git add docs/data/federal-notices.json
           fi
@@ -93,6 +96,7 @@ jobs:
       - name: Publish record pages
         run: |
           python -m scripts.site_build
+          git add docs/data/home-bootstrap.json docs/data/federal-recent.json docs/data/deadlines-recent.json
           curl -fsSL -o /tmp/legislators-current.json \
             https://unitedstates.github.io/congress-legislators/legislators-current.json
           python - <<'PY'

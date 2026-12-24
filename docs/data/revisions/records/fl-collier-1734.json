@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-1734",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:40:10-05:00",
+      "action": "added",
+      "hash": "c3d38f2083b9307b6d401299d679c26801e2f9a18acf5d53c9ca4f79d5ecbf73",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-20"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-1734"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1734"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Contractors Licensing Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Contractors Licensing Board Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/1734"
+        }
+      }
+    }
+  ]
+}

@@ -22,6 +22,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=86400
 
+/favicon.ico
+  ! Cache-Control
+  Cache-Control: public, max-age=86400
+
 /data/*
   ! Cache-Control
   Cache-Control: public, max-age=60, must-revalidate

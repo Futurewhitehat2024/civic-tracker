@@ -7,6 +7,7 @@ sitemap and carry noindex while intelProducts is false.
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -16,7 +17,7 @@ CONFIG = DOCS / "js" / "config.js"
 FLAGS = DOCS / "js" / "flags.js"
 
 DESCRIPTIONS = {
-    "index.html": "Federal bills, votes, orders, and Federal Register items.",
+    "index.html": "Daily briefing of federal rules, contracts, bills, and Florida county coverage.",
     "federal.html": "Federal records, each linked to the official source.",
     "about.html": "Sources this site uses, and what it does not do.",
     "status.html": "Last run, record counts, and errors for each source.",
@@ -30,7 +31,15 @@ DESCRIPTIONS = {
     "money/awards.html": "Award totals by organization, agency, or sector.",
     "money/rates.html": "Published federal interest rates and the official source.",
     "place/index.html": "Collier and Lee address lookup for county and districts.",
-    "search/index.html": "Search public bills, votes, and Federal Register documents.",
+    "search/index.html": (
+        "Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings."
+    ),
+    "search.html": (
+        "Search Congress bills, Federal Register rules, awards, Florida bills, and county meetings."
+    ),
+    "account.html": "Create a free account stored on this device for watchlists and alerts.",
+    "watch.html": "Follow federal feeds, awards, and Florida counties on this device.",
+    "alerts.html": "Choose which public feeds appear in alerts on this device.",
     "widgets/feeds/index.html": "RSS, JSON Feed, and a calendar of stated comment deadlines.",
     "widgets/embed.html": "Votes, rules, and comment-deadline widgets that credit this site.",
     "widgets/votes.html": "Latest House and Senate votes, each linked to its record page.",
@@ -104,8 +113,44 @@ def _block(origin: str, brand: str, rel: str, title: str, noindex: bool) -> str:
         f'  <meta property="og:url" content="{url}">\n'
         '  <meta property="og:type" content="website">\n'
         f'  <meta property="og:site_name" content="{brand}">\n'
+        f'  <meta property="og:image" content="{origin.rstrip("/")}/r/og-card.png">\n'
+        '  <meta name="twitter:card" content="summary">\n'
+        f'  <meta name="twitter:title" content="{title}">\n'
+        f'  <meta name="twitter:description" content="{description}">\n'
+        "  <script type=\"application/ld+json\">"
+        f"{_jsonld(origin, brand, rel, title, description)}</script>\n"
         "  <!-- seo:end -->\n"
     )
+
+
+def _jsonld(origin: str, brand: str, rel: str, title: str, description: str) -> str:
+    url = _canonical(origin, rel)
+    graph = [
+        {
+            "@type": "WebSite",
+            "name": brand,
+            "url": origin.rstrip("/") + "/",
+            "description": description,
+        },
+        {
+            "@type": "GovernmentService",
+            "name": title,
+            "url": url,
+            "serviceType": "Public civic briefing",
+            "provider": {"@type": "Organization", "name": brand},
+        },
+    ]
+    if rel in {"index.html", "federal.html", "money/awards.html", "coverage.html", "search.html"}:
+        graph.append(
+            {
+                "@type": "Dataset",
+                "name": title,
+                "description": description,
+                "url": url,
+                "creator": {"@type": "Organization", "name": brand},
+            }
+        )
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, separators=(",", ":"))
 
 
 OLD_RECORD_PREFIX = "https://futurewhitehat2024.github.io/civic-tracker/"

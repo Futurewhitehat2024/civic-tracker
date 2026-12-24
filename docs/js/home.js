@@ -296,21 +296,30 @@
     text($("#trust-bills"), fmt(bills));
     text($("#trust-fr"), fmt(fr));
     text($("#trust-votes"), fmt(votes));
-    text($("#trust-counties"), "67");
+    var liveCount = 0;
+    if (feeds.coverage && feeds.coverage.summary && feeds.coverage.summary.liveCount != null) {
+      liveCount = feeds.coverage.summary.liveCount;
+    }
+    text($("#trust-counties"), String(liveCount || 0));
     text($("#kpi-bills"), fmt(bills));
     text($("#kpi-fr"), fmt(fr));
     text($("#kpi-votes"), fmt(votes));
-    text($("#kpi-geo"), "68");
+    text($("#kpi-geo"), String(liveCount || 0));
     var dates = daysAgo(12);
     var federalItems = (feeds.federal && feeds.federal.items) || [];
     spark($("#spark-bills"), countByDate(federalItems, dates, function (i) { return i.kind === "bill"; }), cssVar("--cobalt"));
     spark($("#spark-fr"), countByDate(federalItems, dates, function (i) { return i.kind === "federal_register"; }), cssVar("--amber"));
     spark($("#spark-votes"), countByDate(federalItems, dates, function (i) { return i.kind === "vote"; }), cssVar("--emerald"));
-    spark($("#spark-geo"), [4, 5, 5, 6, 7, 7, 8, 9, 9, 10, 11, 12], cssVar("--cobalt"));
+    spark(
+      $("#spark-geo"),
+      countByDate((feeds.counties && feeds.counties.items) || [], dates),
+      cssVar("--cobalt")
+    );
   }
 
   function latest(items, n) {
-    return (items || [])
+    var rows = window.CivicDedupe ? CivicDedupe.unique(items || []) : items || [];
+    return rows
       .slice()
       .sort(function (a, b) {
         return String(b.date || "").localeCompare(String(a.date || ""));
@@ -361,7 +370,7 @@
         href: "bills/bill.html?id=" + encodeURIComponent(item.id),
       };
     });
-    pool = flBills.concat(pool);
+    pool = window.CivicDedupe ? CivicDedupe.unique(flBills.concat(pool)) : flBills.concat(pool);
     host.replaceChildren();
     pool
       .filter(function (item) {
@@ -380,9 +389,12 @@
         article.querySelector(".src").className = "src " + sourceClass(item);
         var link = article.querySelector("h4 a");
         link.href = href;
+        link.setAttribute("data-official", "1");
         link.textContent = item.title || "Record";
         article.querySelector("p").textContent = (item.summary || "Official record. Verify at the source.").slice(0, 220);
-        article.querySelector(".meta").textContent = [item.source, item.date, item.identifier].filter(Boolean).join(" · ");
+        article.querySelector(".meta").textContent = [item.source, item.date, item.identifier, item.asOf ? "as of " + item.asOf : ""]
+          .filter(Boolean)
+          .join(" · ");
         article.querySelector(".val").textContent = item.identifier || item.date || "";
         article.querySelector(".pill").href = href;
         host.appendChild(article);
@@ -413,7 +425,7 @@
       var name = path.getAttribute("data-c");
       var county = byName[name];
       var level = 1;
-      if (county && county.status === "in_test") {
+      if (county && county.status === "live") {
         level = 5;
         path.classList.add("hot");
       } else if (county && county.pack && county.pack.length > 6) {
@@ -429,31 +441,32 @@
       counties
         .slice()
         .sort(function (a, b) {
-          var as = a.status === "in_test" ? 2 : 1;
-          var bs = b.status === "in_test" ? 2 : 1;
+          var as = a.status === "live" ? 2 : 1;
+          var bs = b.status === "live" ? 2 : 1;
           return bs - as || String(a.name).localeCompare(String(b.name));
         })
-        .slice(0, 7)
+        .slice(0, 9)
         .forEach(function (county, index) {
           var row = document.createElement("div");
           row.className = "rank";
           row.innerHTML = '<div class="n"><i></i><span></span></div><div class="bar"><b></b></div><div class="c"></div>';
           row.querySelector("i").textContent = String(index + 1);
           row.querySelector("span").textContent = county.name;
-          row.querySelector("b").style.width = county.status === "in_test" ? "100%" : "62%";
-          row.querySelector(".c").textContent = county.status === "in_test" ? "Test" : "Listed";
+          row.querySelector("b").className = county.status === "live" ? "live" : "listed";
+          row.querySelector(".c").textContent = county.status === "live" ? "Live" : "Listed";
           ranks.appendChild(row);
         });
     }
     var meetings = ((feeds.counties && feeds.counties.items) || []).length;
     var note = $("#county-fallback");
     if (note) {
+      var live = counties.filter(function (c) { return c.status === "live"; }).length;
       note.textContent = meetings
-        ? meetings + " county meeting records are in the public feed."
-        : "County meeting feed is empty. The map lists all 67 Florida counties from the coverage file.";
+        ? meetings + " county meeting records from " + live + " live county feeds. The other " + (67 - live) + " Florida counties are listed with statewide and federal coverage."
+        : "No county meeting records are in the public feed yet. The map lists all 67 Florida counties.";
     }
     text($("#cov-counties"), "67");
-    text($("#cov-packs"), String(counties.filter(function (c) { return c.status === "in_test"; }).length));
+    text($("#cov-packs"), String(counties.filter(function (c) { return c.status === "live"; }).length));
     text($("#cov-federal"), "1");
   }
 
@@ -497,7 +510,7 @@
   function money(amount) {
     var n = Number(amount);
     if (!Number.isFinite(n)) {
-      return "—";
+      return "Amount not published";
     }
     if (n >= 1e9) {
       return (n / 1e9).toFixed(1) + " billion USD";
@@ -508,44 +521,79 @@
     return n.toLocaleString("en-US") + " USD";
   }
 
-  function fillTable() {
-    var body = $("#awards-body");
-    if (!body) {
-      return;
-    }
-    body.replaceChildren();
+  var tableSort = { key: "date", dir: -1 };
+
+  function tableRows() {
     var awards = latest(
       ((feeds.awards && feeds.awards.items) || []).filter(function (item) {
         return item.kind === "award" || item.kind === "grant" || item.kind === "agency";
       }),
-      5
+      12
     );
     var notices = latest(
       ((feeds.federal && feeds.federal.items) || []).filter(function (item) {
         return item.kind === "federal_register";
       }),
-      3
+      6
     );
-    awards.concat(notices).forEach(function (item) {
+    return window.CivicDedupe ? CivicDedupe.unique(awards.concat(notices)) : awards.concat(notices);
+  }
+
+  function fillTable() {
+    var body = $("#awards-body");
+    if (!body) {
+      return;
+    }
+    var query = (($("#award-q") && $("#award-q").value) || "").trim().toLowerCase();
+    var place = ($("#award-place") && $("#award-place").value) || "";
+    var rows = tableRows().filter(function (item) {
+      var hay = [item.title, item.agency, item.place, item.source, item.identifier].join(" ").toLowerCase();
+      if (query && hay.indexOf(query) === -1) {
+        return false;
+      }
+      if (place === "FL") {
+        return String(item.place || "").toUpperCase().indexOf("FL") !== -1;
+      }
+      if (place === "US") {
+        return String(item.place || "United States").toUpperCase().indexOf("FL") === -1;
+      }
+      return true;
+    });
+    rows.sort(function (a, b) {
+      var key = tableSort.key;
+      var av = key === "amount" ? Number(a.amount || 0) : String(a[key] || a.title || "");
+      var bv = key === "amount" ? Number(b.amount || 0) : String(b[key] || b.title || "");
+      if (av < bv) {
+        return -1 * tableSort.dir;
+      }
+      if (av > bv) {
+        return 1 * tableSort.dir;
+      }
+      return 0;
+    });
+    body.replaceChildren();
+    rows.slice(0, 8).forEach(function (item) {
       var tr = document.createElement("tr");
-      var href = item.kind === "federal_register" ? recordHref(item) : "money/awards.html";
+      var href = item.url || (item.kind === "federal_register" ? recordHref(item) : "money/awards.html");
       tr.innerHTML =
-        '<td><div class="tt"><a></a></div><div class="id"></div></td><td><span class="src"></span></td><td></td><td>Federal</td><td class="r val"></td><td><span class="badge awarded"></span></td><td class="r"><a class="pill">Open</a></td>';
+        '<td><div class="tt"><a></a></div><div class="id"></div></td><td><span class="src"></span></td><td></td><td></td><td class="r val"></td><td><span class="badge awarded"></span></td><td class="r"><a class="pill">Open</a></td>';
       tr.querySelector(".tt a").href = href;
+      tr.querySelector(".tt a").setAttribute("data-official", "1");
       tr.querySelector(".tt a").textContent = item.title || "Record";
-      tr.querySelector(".id").textContent = (item.identifier || item.id || "") + " · " + (item.date || "");
+      tr.querySelector(".id").textContent = (item.identifier || item.id || "") + " · " + (item.date || "") + (item.asOf ? " · as of " + item.asOf : "");
       tr.querySelector(".src").textContent = item.source || "";
       tr.querySelector(".src").className = "src " + sourceClass(item);
-      tr.children[2].textContent = item.agency || (item.agencies && item.agencies[0]) || "—";
+      tr.children[2].textContent = item.agency || (item.agencies && item.agencies[0]) || "Agency listed on the official record";
+      tr.children[3].textContent = item.place || "United States";
       tr.querySelector(".val").textContent = item.amount ? money(item.amount) : item.commentsCloseOn || item.documentType || "Notice";
       tr.querySelector(".badge").textContent = item.kind === "federal_register" ? "Published" : "Awarded";
       tr.querySelector(".pill").href = href;
       body.appendChild(tr);
     });
     if (!body.children.length) {
-      var tr = document.createElement("tr");
-      tr.innerHTML = '<td colspan="7">No records in this feed.</td>';
-      body.appendChild(tr);
+      var empty = document.createElement("tr");
+      empty.innerHTML = '<td colspan="7">No records match these filters.</td>';
+      body.appendChild(empty);
     }
   }
 
@@ -589,6 +637,24 @@
         drawChart();
       });
     });
+    if ($("#award-q")) {
+      $("#award-q").addEventListener("input", fillTable);
+    }
+    if ($("#award-place")) {
+      $("#award-place").addEventListener("change", fillTable);
+    }
+    $all("#awards-table .sort").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var key = button.getAttribute("data-sort") || "title";
+        if (tableSort.key === key) {
+          tableSort.dir = tableSort.dir * -1;
+        } else {
+          tableSort.key = key;
+          tableSort.dir = 1;
+        }
+        fillTable();
+      });
+    });
     $all("#feedTabs button").forEach(function (button) {
       button.addEventListener("click", function () {
         $all("#feedTabs button").forEach(function (other) {
@@ -604,22 +670,48 @@
   }
 
   bindUi();
-  Promise.all([
-    load("data/status.json"),
-    load("data/federal.json"),
-    load("data/awards.json"),
-    load("data/deadlines.json"),
-    load("data/v1/counties.json"),
-    load("bills/bills.json"),
-    load("data/county-coverage.json"),
-  ]).then(function (rows) {
-    feeds.status = rows[0];
-    feeds.federal = rows[1] || { items: [] };
-    feeds.awards = rows[2] || { items: [] };
-    feeds.deadlines = rows[3] || { items: [] };
-    feeds.counties = rows[4] || { items: [] };
-    feeds.bills = rows[5] || { items: [] };
-    feeds.coverage = rows[6];
+  function applyBootstrap(boot) {
+    if (!boot) {
+      return;
+    }
+    feeds.status = boot.status || feeds.status;
+    feeds.federal = { items: boot.federalItems || [] };
+    feeds.awards = { items: boot.awards || [], updated: boot.updated };
+    feeds.deadlines = { items: boot.deadlines || [] };
+    feeds.counties = { items: boot.meetings || [] };
+    feeds.bills = { items: boot.bills || [] };
+    feeds.coverage = boot.coverage || feeds.coverage;
+    fillCounts();
+    drawChart();
+    fillAlerts();
+    fillDesk("all");
+    fillCounties();
+    fillDeadlines();
+    fillTable();
+  }
+
+  load("data/home-bootstrap.json").then(function (boot) {
+    applyBootstrap(boot);
+    return Promise.all([
+      load("data/status.json"),
+      load("data/federal-recent.json"),
+      load("data/awards.json"),
+      load("data/deadlines-recent.json"),
+      load("data/counties.json"),
+      load("bills/bills.json"),
+      load("data/county-coverage.json"),
+    ]);
+  }).then(function (rows) {
+    if (!rows) {
+      return;
+    }
+    feeds.status = rows[0] || feeds.status;
+    feeds.federal = rows[1] || feeds.federal || { items: [] };
+    feeds.awards = rows[2] || feeds.awards || { items: [] };
+    feeds.deadlines = rows[3] || feeds.deadlines || { items: [] };
+    feeds.counties = rows[4] || feeds.counties || { items: [] };
+    feeds.bills = rows[5] || feeds.bills || { items: [] };
+    feeds.coverage = rows[6] || feeds.coverage;
     fillCounts();
     drawChart();
     fillAlerts();

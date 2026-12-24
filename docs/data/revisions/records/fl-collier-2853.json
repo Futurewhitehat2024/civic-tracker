@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-2853",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:40:10-05:00",
+      "action": "added",
+      "hash": "0a5f510350fb6a664896fd438ad39479538c49bb90e5cee964e36637c9400e06",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-05"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-2853"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2853"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Special Magistrate"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Special Magistrate Hearing"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/2853"
+        }
+      }
+    }
+  ]
+}

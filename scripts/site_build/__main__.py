@@ -2,12 +2,14 @@
 
 from pathlib import Path
 
+from scripts.site_build.bootstrap import build_bootstrap_from_repo
 from scripts.site_build.feeds import build_feeds_from_repo
 from scripts.site_build.guard import guard_record_pages
+from scripts.site_build.prerender import prerender_from_repo
+from scripts.site_build.pwa import build_pwa_from_repo
 from scripts.site_build.records import build_from_repo
 from scripts.site_build.search_index import build_search_from_repo
 from scripts.site_build.stories import build_stories_from_repo
-from scripts.site_build.pwa import build_pwa_from_repo
 from scripts.site_build.widgets import build_widgets_from_repo
 
 
@@ -20,6 +22,8 @@ def main() -> None:
     build_feeds_from_repo(root)
     build_stories_from_repo(root)
     build_pwa_from_repo(root)
+    build_bootstrap_from_repo(root)
+    prerender_from_repo(root)
     print(f"Wrote {count} record pages and indexed {indexed} records")
 
 

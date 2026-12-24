@@ -9,7 +9,27 @@ from scrapers.registry import disabled_ids, load_registry, purge_disabled
 from scrapers.sources.congress_bills import SOURCE_ID as BILLS_ID
 from scrapers.sources.congress_bills import SOURCE_NAME as BILLS_NAME
 from scrapers.sources.congress_bills import run_congress_bills
-from scrapers.sources.county_meetings import COLLIER, LEE, run_collier_meetings, run_lee_meetings
+from scrapers.sources.county_meetings import (
+    BROWARD,
+    COLLIER,
+    COUNTIES,
+    HILLSBOROUGH,
+    LEE,
+    MIAMI_DADE,
+    ORANGE,
+    PALM_BEACH,
+    PINELLAS,
+    SARASOTA,
+    run_broward_meetings,
+    run_collier_meetings,
+    run_hillsborough_meetings,
+    run_lee_meetings,
+    run_miami_dade_meetings,
+    run_orange_meetings,
+    run_palm_beach_meetings,
+    run_pinellas_meetings,
+    run_sarasota_meetings,
+)
 from scrapers.sources.federal_register import SOURCE_ID as REGISTER_ID
 from scrapers.sources.federal_register import SOURCE_NAME as REGISTER_NAME
 from scrapers.sources.federal_register import run_federal_register
@@ -50,24 +70,26 @@ SOURCES: list[tuple[str, str, object]] = [
     (RATES_ID, RATES_NAME, run_rates),
     (COLLIER["id"], COLLIER["name"], run_collier_meetings),
     (LEE["id"], LEE["name"], run_lee_meetings),
+    (MIAMI_DADE["id"], MIAMI_DADE["name"], run_miami_dade_meetings),
+    (BROWARD["id"], BROWARD["name"], run_broward_meetings),
+    (PALM_BEACH["id"], PALM_BEACH["name"], run_palm_beach_meetings),
+    (ORANGE["id"], ORANGE["name"], run_orange_meetings),
+    (HILLSBOROUGH["id"], HILLSBOROUGH["name"], run_hillsborough_meetings),
+    (PINELLAS["id"], PINELLAS["name"], run_pinellas_meetings),
+    (SARASOTA["id"], SARASOTA["name"], run_sarasota_meetings),
 ]
 
 FEDERAL_IDS = [REGISTER_ID, HOUSE_ID, SENATE_ID, BILLS_ID]
 TRADE_IDS = [PTR_ID, EFD_ID]
 MONEY_IDS = [TREASURY_ID, USA_ID, RATES_ID]
-COUNTY_IDS = [COLLIER["id"], LEE["id"]]
+COUNTY_IDS = [county["id"] for county in COUNTIES]
 
 
 def parse_sources(raw: str | None) -> list[str]:
     text = (raw or "all").strip().lower()
     known = {source_id for source_id, _name, _fn in SOURCES}
     if text in {"", "all"}:
-        # County collectors stay opt-in until a county is marked live.
-        return [
-            source_id
-            for source_id, _name, _fn in SOURCES
-            if source_id not in COUNTY_IDS
-        ]
+        return [source_id for source_id, _name, _fn in SOURCES]
     if text == "federal":
         return list(FEDERAL_IDS)
     if text == "trades":

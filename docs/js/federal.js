@@ -70,6 +70,9 @@
   function render() {
     var source = currentFeed();
     var items = Array.isArray(source.items) ? source.items : [];
+    if (window.CivicDedupe) {
+      items = CivicDedupe.unique(items);
+    }
     if (kind.value === "notice") {
       items = items.filter(function (item) {
         return item.documentType === "Notice";
@@ -83,6 +86,14 @@
     if (shown.length === 0) {
       Civic.showMessage(list, "No items match these filters.");
       return;
+    }
+    var skeleton = document.querySelector("#feed-skeleton");
+    if (skeleton) {
+      skeleton.remove();
+    }
+    var prerender = document.querySelector("#prerender-feed");
+    if (prerender) {
+      prerender.hidden = true;
     }
     list.replaceChildren();
     shown.forEach(function (item) {
@@ -121,7 +132,14 @@
       cite.className = "meta";
       cite.setAttribute("data-disclosure", "d2");
       var retrieved = source.updated ? Civic.formatWhen(source.updated) : "[DATE TIME]";
-      cite.textContent = "Source: " + (item.source || "[AGENCY]") + ". Retrieved " + retrieved + ".";
+      cite.textContent =
+        "Source: " +
+        (item.source || "[AGENCY]") +
+        ". Date " +
+        (item.date || "listed on the official record") +
+        ". Retrieved " +
+        retrieved +
+        ".";
       article.appendChild(cite);
       var report = document.createElement("p");
       var reportLink = document.createElement("a");
@@ -195,16 +213,26 @@
     render();
   });
 
-  Civic.loadFeed("data/federal.json")
+  function applyFeed(json, partial) {
+    data = json && typeof json === "object" ? json : { items: [] };
+    meta.textContent = data.updated
+      ? "Updated " + Civic.formatWhen(data.updated) + (partial ? ". Showing the newest records first." : ".")
+      : "Not yet updated.";
+    render();
+  }
+
+  Civic.loadFeed("data/federal-recent.json")
     .then(function (json) {
-      data = json && typeof json === "object" ? json : { items: [] };
-      meta.textContent = data.updated
-        ? "Updated " + Civic.formatWhen(data.updated)
-        : "Not yet updated.";
-      render();
+      applyFeed(json, true);
+      return Civic.loadFeed("data/federal.json");
+    })
+    .then(function (json) {
+      applyFeed(json, false);
     })
     .catch(function () {
-      meta.textContent = "";
-      Civic.showMessage(list, "Could not load federal data.");
+      if (!data.items.length) {
+        meta.textContent = "";
+        Civic.showMessage(list, "Could not load federal data.");
+      }
     });
 })();

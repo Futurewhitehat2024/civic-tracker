@@ -39,7 +39,12 @@ def write_package_exports(ctx) -> None:
     deadlines = _items(deadlines_path) if deadlines_path.exists() else []
     counties_path = ctx.federal_path.with_name("counties.json")
     counties = _items(counties_path) if counties_path.exists() else []
-    coverage = coverage_payload(ctx.now)
+    live_fips = {
+        str((item.get("jurisdiction") or {}).get("countyFips"))
+        for item in counties
+        if isinstance(item.get("jurisdiction"), dict) and item["jurisdiction"].get("countyFips")
+    }
+    coverage = coverage_payload(ctx.now, live_fips=live_fips)
     save_json(data_dir / "county-coverage.json", coverage)
     write_exports(
         data_dir / "v1",

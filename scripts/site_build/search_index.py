@@ -62,6 +62,100 @@ def build_search_index(records: list[Record]) -> dict:
     return {"asOf": as_of, "docs": docs, "terms": terms}
 
 
+def _append_doc(payload: dict, doc: dict, blob: str) -> None:
+    index = len(payload["docs"])
+    payload["docs"].append(doc)
+    for token in dict.fromkeys(tokenize(blob)):
+        payload["terms"].setdefault(token, []).append(index)
+
+
+def _load_items(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    items = payload.get("items") if isinstance(payload, dict) else None
+    return [item for item in items or [] if isinstance(item, dict)]
+
+
+def add_public_feeds(payload: dict, root: Path) -> dict:
+    """Add awards, Florida bills, and county meetings to the public search index."""
+    for item in _load_items(root / "docs" / "data" / "awards.json"):
+        title = str(item.get("title") or "Award")
+        _append_doc(
+            payload,
+            {
+                "kind": item.get("kind") or "award",
+                "id": item.get("id"),
+                "title": title,
+                "identifier": item.get("id"),
+                "date": item.get("date") or item.get("asOf"),
+                "source": item.get("source") or "USAspending",
+                "href": "../money/awards.html",
+                "official": item.get("url"),
+                "place": item.get("place"),
+            },
+            " ".join(
+                str(part)
+                for part in (
+                    title,
+                    item.get("agency"),
+                    item.get("place"),
+                    item.get("source"),
+                    "usaspending award",
+                )
+                if part
+            ),
+        )
+    bills = json.loads((root / "docs" / "bills" / "bills.json").read_text(encoding="utf-8"))
+    for item in bills.get("items") or []:
+        if not isinstance(item, dict) or item.get("jurisdiction") != "fl":
+            continue
+        title_obj = item.get("title") if isinstance(item.get("title"), dict) else {}
+        title = str(title_obj.get("text") or item.get("citation") or "Florida bill")
+        official = title_obj.get("source_url")
+        citation = str(item.get("citation") or item.get("id") or "")
+        date = ""
+        timeline = item.get("status_timeline") or []
+        if timeline and isinstance(timeline[0], dict):
+            date = str(timeline[0].get("date") or "")
+        _append_doc(
+            payload,
+            {
+                "kind": "fl-bill",
+                "id": item.get("id"),
+                "title": title,
+                "identifier": citation,
+                "date": date,
+                "source": "Florida Legislature",
+                "href": "../bills/bill.html?id=" + str(item.get("id") or ""),
+                "official": official,
+            },
+            " ".join(part for part in (title, citation, "florida legislature bill") if part),
+        )
+    for item in _load_items(root / "docs" / "data" / "counties.json"):
+        title = str(item.get("title") or "County meeting")
+        source = str(item.get("source") or "Florida county")
+        _append_doc(
+            payload,
+            {
+                "kind": "meeting",
+                "id": item.get("id"),
+                "title": title,
+                "identifier": item.get("identifier") or item.get("id"),
+                "date": item.get("date"),
+                "source": source,
+                "href": item.get("url") or "../place/index.html",
+                "official": item.get("url"),
+            },
+            " ".join(
+                part
+                for part in (title, source, item.get("summary"), "florida county meeting")
+                if part
+            ),
+        )
+    return payload
+
+
 def build_search_from_repo(root: Path) -> int:
     policy = load_policy(_POLICY_PATH)
     federal = json.loads((root / "docs" / "data" / "federal.json").read_text(encoding="utf-8"))
@@ -69,8 +163,8 @@ def build_search_from_repo(root: Path) -> int:
         (root / "docs" / "data" / "federal-notices.json").read_text(encoding="utf-8")
     )
     records = collect_records(federal, notices, policy)
-    payload = build_search_index(records)
+    payload = add_public_feeds(build_search_index(records), root)
     out = root / "docs" / "search" / "index.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    return len(records)
+    return len(payload["docs"])

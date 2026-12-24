@@ -133,7 +133,7 @@
       "termsUrl": "https://www.colliercountyfl.gov/",
       "sourceUrl": "https://colliercofl.portal.civicclerk.com/",
       "enabled": true,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -153,13 +153,153 @@
       "termsUrl": "https://www.leegov.com/",
       "sourceUrl": "https://leecofl.portal.civicclerk.com/",
       "enabled": true,
-      "lastUpdated": null,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
       ],
       "idPrefixes": [
         "fl-lee-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "miami-dade-meetings",
+      "name": "Miami-Dade County meetings",
+      "license": "Public record. Miami-Dade County, Florida.",
+      "attribution": "Miami-Dade County Board of County Commissioners",
+      "termsUrl": "https://www.miamidade.gov/",
+      "sourceUrl": "https://miamidade.granicus.com/ViewPublisher.php?view_id=3",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-miami-dade-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "broward-meetings",
+      "name": "Broward County meetings",
+      "license": "Public record. Broward County, Florida.",
+      "attribution": "Broward County Board of County Commissioners",
+      "termsUrl": "https://www.broward.org/",
+      "sourceUrl": "https://broward.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-broward-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "palm-beach-meetings",
+      "name": "Palm Beach County meetings",
+      "license": "Public record. Palm Beach County, Florida.",
+      "attribution": "Palm Beach County Board of County Commissioners",
+      "termsUrl": "https://discover.pbc.gov/",
+      "sourceUrl": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-palm-beach-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "orange-meetings",
+      "name": "Orange County meetings",
+      "license": "Public record. Orange County, Florida.",
+      "attribution": "Orange County Board of County Commissioners",
+      "termsUrl": "https://www.ocfl.net/",
+      "sourceUrl": "https://netapps.ocfl.net/Mod/meetings/1",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-orange-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "hillsborough-meetings",
+      "name": "Hillsborough County meetings",
+      "license": "Public record. Hillsborough County, Florida.",
+      "attribution": "Hillsborough County Board of County Commissioners",
+      "termsUrl": "https://www.hillsboroughcounty.org/",
+      "sourceUrl": "https://hillsboroughcounty.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-hillsborough-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "pinellas-meetings",
+      "name": "Pinellas County meetings",
+      "license": "Public record. Pinellas County, Florida.",
+      "attribution": "Pinellas County Board of County Commissioners",
+      "termsUrl": "https://pinellas.gov/",
+      "sourceUrl": "https://pinellas.granicus.com/ViewPublisher.php?view_id=1",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-pinellas-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "sarasota-meetings",
+      "name": "Sarasota County meetings",
+      "license": "Public record. Sarasota County, Florida.",
+      "attribution": "Sarasota County Board of County Commissioners",
+      "termsUrl": "https://www.scgov.net/",
+      "sourceUrl": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52",
+      "enabled": true,
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-sarasota-"
       ],
       "feeds": [
         "counties"

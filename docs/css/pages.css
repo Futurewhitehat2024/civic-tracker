@@ -1,0 +1,219 @@
+/* Shared page shell for every public view. */
+
+body.page-shell main.wrap,
+body.page-shell main#content {
+  padding-top: 2.15rem;
+  padding-bottom: 2.75rem;
+}
+
+body.page-shell:not(.home-briefing) main h1 {
+  max-width: 18ch;
+}
+
+body.page-shell:not(.home-briefing) .lead {
+  font-size: 1.12rem;
+  line-height: 1.55;
+  color: var(--body);
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1rem 0 0.2rem;
+}
+
+.sort {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tbl-wrap {
+  overflow-x: auto;
+}
+
+@media (max-width: 760px) {
+  #awards-table,
+  #awards-table thead,
+  #awards-table tbody,
+  #awards-table th,
+  #awards-table td,
+  #awards-table tr {
+    display: block;
+  }
+
+  #awards-table thead {
+    position: absolute;
+    left: -9999px;
+  }
+
+  #awards-table tr {
+    border-bottom: 1px solid var(--line);
+    padding: 0.75rem 0;
+  }
+}
+
+.page-kicker {
+  margin: 0 0 0.55rem;
+  color: var(--cobalt);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.utility-health {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.page-hero {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0 0 1.4rem;
+}
+
+.panel-card,
+.money-grid a,
+.legal-sheet {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.money-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 1.2rem 0 1.4rem;
+}
+
+.money-grid a {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.15rem 1.2rem 1.2rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.money-grid a:hover {
+  border-color: var(--cobalt);
+}
+
+.money-grid strong {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+}
+
+.money-grid span {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.skeleton {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.skeleton span {
+  display: block;
+  height: 0.85rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--paper2), var(--line2), var(--paper2));
+  background-size: 200% 100%;
+  animation: gw-shimmer 1.2s ease-in-out infinite;
+}
+
+.skeleton span:nth-child(2) {
+  width: 82%;
+}
+
+.skeleton span:nth-child(3) {
+  width: 64%;
+}
+
+@keyframes gw-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.brief-stats .k i.swatch-cobalt {
+  background: var(--cobalt);
+}
+
+.brief-stats .k i.swatch-emerald {
+  background: var(--emerald);
+}
+
+.brief-stats .k i.swatch-amber {
+  background: var(--amber);
+}
+
+.legend i.swatch-1 { background: var(--map-1); }
+.legend i.swatch-2 { background: var(--map-2); }
+.legend i.swatch-3 { background: var(--map-3); }
+.legend i.swatch-4 { background: var(--map-4); }
+.legend i.swatch-5 { background: var(--map-5); }
+
+.panel-head.compact {
+  padding: 0 0 8px;
+  border: 0;
+}
+
+.rank .bar b.live {
+  width: 100%;
+}
+
+.rank .bar b.listed {
+  width: 62%;
+}
+
+.kpi .k {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.feed-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.feed-meta a {
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .money-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  body.page-shell:not(.home-briefing) main h1 {
+    max-width: none;
+  }
+
+  .kpi .k {
+    font-size: 11.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton span {
+    animation: none;
+  }
+}

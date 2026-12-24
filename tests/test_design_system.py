@@ -44,6 +44,7 @@ def test_public_stylesheet_imports_the_layers() -> None:
         "components.css",
         "visuals.css",
         "home.css",
+        "pages.css",
     )
     for layer in layers:
         assert layer in text

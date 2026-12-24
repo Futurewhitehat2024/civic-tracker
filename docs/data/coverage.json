@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:39:34-05:00",
+  "updated": "2026-12-23T23:41:39-05:00",
   "sources": [
     {
       "id": "federal-register",
@@ -76,6 +76,177 @@
       "alarm": null,
       "kinds": [
         "bill"
+      ]
+    },
+    {
+      "id": "collier-meetings",
+      "name": "Collier County meetings",
+      "license": "Public record. Collier County, Florida.",
+      "attribution": "Collier County Board of County Commissioners",
+      "termsUrl": "https://www.colliercountyfl.gov/",
+      "sourceUrl": "https://colliercofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2027-03-23",
+      "recordCount": 57,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "lee-meetings",
+      "name": "Lee County meetings",
+      "license": "Public record. Lee County, Florida.",
+      "attribution": "Lee County Board of County Commissioners",
+      "termsUrl": "https://www.leegov.com/",
+      "sourceUrl": "https://leecofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-15",
+      "recordCount": 5,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "miami-dade-meetings",
+      "name": "Miami-Dade County meetings",
+      "license": "Public record. Miami-Dade County, Florida.",
+      "attribution": "Miami-Dade County Board of County Commissioners",
+      "termsUrl": "https://www.miamidade.gov/",
+      "sourceUrl": "https://miamidade.granicus.com/ViewPublisher.php?view_id=3",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-08",
+      "recordCount": 5,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "broward-meetings",
+      "name": "Broward County meetings",
+      "license": "Public record. Broward County, Florida.",
+      "attribution": "Broward County Board of County Commissioners",
+      "termsUrl": "https://www.broward.org/",
+      "sourceUrl": "https://broward.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-08",
+      "recordCount": 3,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "palm-beach-meetings",
+      "name": "Palm Beach County meetings",
+      "license": "Public record. Palm Beach County, Florida.",
+      "attribution": "Palm Beach County Board of County Commissioners",
+      "termsUrl": "https://discover.pbc.gov/",
+      "sourceUrl": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-08",
+      "recordCount": 3,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "orange-meetings",
+      "name": "Orange County meetings",
+      "license": "Public record. Orange County, Florida.",
+      "attribution": "Orange County Board of County Commissioners",
+      "termsUrl": "https://www.ocfl.net/",
+      "sourceUrl": "https://netapps.ocfl.net/Mod/meetings/1",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-15",
+      "recordCount": 3,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "hillsborough-meetings",
+      "name": "Hillsborough County meetings",
+      "license": "Public record. Hillsborough County, Florida.",
+      "attribution": "Hillsborough County Board of County Commissioners",
+      "termsUrl": "https://www.hillsboroughcounty.org/",
+      "sourceUrl": "https://hillsboroughcounty.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-14",
+      "recordCount": 5,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "pinellas-meetings",
+      "name": "Pinellas County meetings",
+      "license": "Public record. Pinellas County, Florida.",
+      "attribution": "Pinellas County Board of County Commissioners",
+      "termsUrl": "https://pinellas.gov/",
+      "sourceUrl": "https://pinellas.granicus.com/ViewPublisher.php?view_id=1",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-16",
+      "recordCount": 11,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
+      ]
+    },
+    {
+      "id": "sarasota-meetings",
+      "name": "Sarasota County meetings",
+      "license": "Public record. Sarasota County, Florida.",
+      "attribution": "Sarasota County Board of County Commissioners",
+      "termsUrl": "https://www.scgov.net/",
+      "sourceUrl": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52",
+      "enabled": true,
+      "lastRun": "2026-12-23T23:41:39-05:00",
+      "lastUpdated": "2026-12-23T23:41:39-05:00",
+      "latestRecordDate": "2026-12-16",
+      "recordCount": 5,
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "kinds": [
+        "meeting"
       ]
     }
   ]

@@ -17,6 +17,23 @@
     meta.textContent = data && data.updated
       ? "As of " + Civic.formatWhen(data.updated) + "."
       : "Not yet updated.";
+    Civic.loadFeed("data/county-coverage.json")
+      .then(function (coverage) {
+        var note = document.querySelector("#county-coverage-note");
+        if (!note || !coverage || !coverage.summary) {
+          return;
+        }
+        var live = coverage.summary.liveCount || (coverage.summary.live || []).length;
+        var listed = coverage.summary.listedCount || (coverage.summary.listed || []).length;
+        note.textContent =
+          live +
+          " Florida counties have live meeting or agenda feeds. " +
+          listed +
+          " counties are listed with statewide Florida Legislature and federal coverage, without a live county meeting feed.";
+      })
+      .catch(function () {
+        return null;
+      });
     if (sources.length === 0) {
       Civic.showMessage(list, "No sources are listed.");
       return;
@@ -70,13 +87,13 @@
         link.textContent = "Terms for " + (source.name || "this source");
         terms.appendChild(link);
       } else {
-        terms.textContent = "—";
+        terms.textContent = "Terms not published";
       }
       row.append(
         name,
         cell(source.lastRun ? Civic.formatWhen(source.lastRun) : "Never"),
-        cell(source.latestRecordDate || "—"),
-        cell(typeof source.recordCount === "number" ? String(source.recordCount) : "—"),
+        cell(source.latestRecordDate || "No dated record"),
+        cell(typeof source.recordCount === "number" ? String(source.recordCount) : "Not counted"),
         status,
         terms
       );

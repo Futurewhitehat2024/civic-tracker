@@ -1,17 +1,18 @@
-"""Collier and Lee County meeting collectors (CivicClerk public API, in test).
+"""Florida county meeting collectors from public CivicClerk, Legistar, Granicus, and agenda pages.
 
-These sources are not in the default `all` group. Run them with
-`--sources counties` or a single source id. A county stays off the public
-freshness map until county-coverage.json marks it live.
+A county is marked live in county-coverage.json only after its collector publishes
+meeting records. Listed counties stay on the map without a live meeting feed.
 """
 
 from __future__ import annotations
 
 import logging
+import re
+import xml.etree.ElementTree as ET
 from datetime import date, timedelta
+from email.utils import parsedate_to_datetime
 from urllib.parse import urlencode, urlsplit
 
-from scrapers.config import DEFAULT_LOOKBACK_DAYS
 from scrapers.context import Outcome, RunContext
 from scrapers.geo import county_jurisdiction
 from scrapers.http_client import HttpError
@@ -22,11 +23,20 @@ log = logging.getLogger(__name__)
 
 PAGE_SIZE = 100
 AHEAD_DAYS = 90
+BROWSER_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, application/rss+xml, text/xml, text/html;q=0.9, */*;q=0.8",
+}
+COUNTY_LOOKBACK_DAYS = 45
 
 COLLIER = {
     "id": "collier-meetings",
     "name": "Collier County meetings",
     "slug": "collier",
+    "kind": "civicclerk",
     "tenant": "colliercofl",
     "fips": "12021",
     "state": "FL",
@@ -39,6 +49,7 @@ LEE = {
     "id": "lee-meetings",
     "name": "Lee County meetings",
     "slug": "lee",
+    "kind": "civicclerk",
     "tenant": "leecofl",
     "fips": "12071",
     "state": "FL",
@@ -47,7 +58,133 @@ LEE = {
     "portal": "https://leecofl.portal.civicclerk.com",
 }
 
-COUNTIES = (COLLIER, LEE)
+MIAMI_DADE = {
+    "id": "miami-dade-meetings",
+    "name": "Miami-Dade County meetings",
+    "slug": "miami-dade",
+    "kind": "granicus",
+    "fips": "12086",
+    "state": "FL",
+    "label": "Miami-Dade County Granicus",
+    "api": "https://miamidade.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+    "portal": "https://miamidade.granicus.com/ViewPublisher.php?view_id=3",
+}
+
+BROWARD = {
+    "id": "broward-meetings",
+    "name": "Broward County meetings",
+    "slug": "broward",
+    "kind": "legistar",
+    "fips": "12011",
+    "state": "FL",
+    "label": "Broward County Legistar",
+    "api": "https://webapi.legistar.com/v1/broward/events",
+    "portal": "https://broward.legistar.com/Calendar.aspx",
+}
+
+PALM_BEACH = {
+    "id": "palm-beach-meetings",
+    "name": "Palm Beach County meetings",
+    "slug": "palm-beach",
+    "kind": "pbc-agenda",
+    "fips": "12099",
+    "state": "FL",
+    "label": "Palm Beach County Commission",
+    "api": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
+    "portal": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
+}
+
+ORANGE = {
+    "id": "orange-meetings",
+    "name": "Orange County meetings",
+    "slug": "orange",
+    "kind": "orange-meetings",
+    "fips": "12095",
+    "state": "FL",
+    "label": "Orange County Commission",
+    "api": "https://netapps.ocfl.net/Mod/meetings/1",
+    "portal": "https://netapps.ocfl.net/Mod/meetings/1",
+}
+
+HILLSBOROUGH = {
+    "id": "hillsborough-meetings",
+    "name": "Hillsborough County meetings",
+    "slug": "hillsborough",
+    "kind": "legistar",
+    "fips": "12057",
+    "state": "FL",
+    "label": "Hillsborough County Legistar",
+    "api": "https://webapi.legistar.com/v1/hillsboroughcounty/events",
+    "portal": "https://hillsboroughcounty.legistar.com/Calendar.aspx",
+    "fallback": {
+        "kind": "granicus",
+        "api": "https://hillsboroughcounty.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+        "portal": "https://hillsboroughcounty.granicus.com/ViewPublisher.php?view_id=1",
+        "label": "Hillsborough County Granicus",
+    },
+}
+
+PINELLAS = {
+    "id": "pinellas-meetings",
+    "name": "Pinellas County meetings",
+    "slug": "pinellas",
+    "kind": "granicus",
+    "fips": "12103",
+    "state": "FL",
+    "label": "Pinellas County Granicus",
+    "api": "https://pinellas.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+    "portal": "https://pinellas.granicus.com/ViewPublisher.php?view_id=1",
+}
+
+SARASOTA = {
+    "id": "sarasota-meetings",
+    "name": "Sarasota County meetings",
+    "slug": "sarasota",
+    "kind": "granicus",
+    "fips": "12115",
+    "state": "FL",
+    "label": "Sarasota County Granicus",
+    "api": "https://sarasotacounty.granicus.com/ViewPublisherRSS.php?view_id=52&mode=agendas",
+    "portal": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52",
+}
+
+COUNTIES = (
+    COLLIER,
+    LEE,
+    MIAMI_DADE,
+    BROWARD,
+    PALM_BEACH,
+    ORANGE,
+    HILLSBOROUGH,
+    PINELLAS,
+    SARASOTA,
+)
+
+_MONTHS = {
+    "january": 1,
+    "february": 2,
+    "march": 3,
+    "april": 4,
+    "may": 5,
+    "june": 6,
+    "july": 7,
+    "august": 8,
+    "september": 9,
+    "october": 10,
+    "november": 11,
+    "december": 12,
+    "jan": 1,
+    "feb": 2,
+    "mar": 3,
+    "apr": 4,
+    "jun": 6,
+    "jul": 7,
+    "aug": 8,
+    "sep": 9,
+    "oct": 10,
+    "nov": 11,
+    "dec": 12,
+}
 
 
 def run_collier_meetings(ctx: RunContext) -> Outcome:
@@ -58,17 +195,55 @@ def run_lee_meetings(ctx: RunContext) -> Outcome:
     return run_county_meetings(ctx, LEE)
 
 
+def run_miami_dade_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MIAMI_DADE)
+
+
+def run_broward_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, BROWARD)
+
+
+def run_palm_beach_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, PALM_BEACH)
+
+
+def run_orange_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, ORANGE)
+
+
+def run_hillsborough_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HILLSBOROUGH)
+
+
+def run_pinellas_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, PINELLAS)
+
+
+def run_sarasota_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, SARASOTA)
+
+
 def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
     state_path = ctx.state_dir / f"{county['id']}.json"
     state = load_state(state_path)
     start, end = _window(ctx, state)
     outcome = Outcome(checked=False)
     try:
-        raw_events = _fetch_events(ctx, county["api"], start, end)
+        raw_events = _fetch_events(ctx, county, start, end)
     except HttpError as exc:
-        outcome.errors.append(str(exc))
-        save_state(state_path, {**state, "window": [start.isoformat(), end.isoformat()]})
-        return outcome
+        fallback = county.get("fallback")
+        if not fallback:
+            outcome.errors.append(str(exc))
+            save_state(state_path, {**state, "window": [start.isoformat(), end.isoformat()]})
+            return outcome
+        try:
+            raw_events = _fetch_events(ctx, {**county, **fallback}, start, end)
+            county = {**county, "label": fallback.get("label") or county["label"]}
+        except HttpError as fallback_exc:
+            outcome.errors.append(str(exc))
+            outcome.errors.append(str(fallback_exc))
+            save_state(state_path, {**state, "window": [start.isoformat(), end.isoformat()]})
+            return outcome
     items: list[dict] = []
     rejected = 0
     for raw in raw_events:
@@ -106,6 +281,13 @@ def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
 
 
 def map_event(raw: dict, county: dict) -> dict | None:
+    kind = county.get("kind") or "civicclerk"
+    if kind == "civicclerk":
+        return _map_civicclerk(raw, county)
+    return _map_generic(raw, county)
+
+
+def _map_civicclerk(raw: dict, county: dict) -> dict | None:
     if raw.get("isDeleted") is True:
         return None
     if str(raw.get("isPublished") or "").strip() != "Published":
@@ -124,6 +306,45 @@ def map_event(raw: dict, county: dict) -> dict | None:
     url = f"{portal}/event/{event_id}"
     category = raw.get("eventCategoryName") or raw.get("categoryName")
     summary = _plain(raw.get("eventDescription")) or _plain(category)
+    return _meeting_item(
+        county,
+        event_id=str(event_id),
+        title=title,
+        day=day,
+        url=url,
+        summary=summary,
+        document_type=_plain(raw.get("meetingTypeName")) or "Meeting",
+    )
+
+
+def _map_generic(raw: dict, county: dict) -> dict | None:
+    event_id = raw.get("id")
+    title = _plain(raw.get("title"))
+    day = _event_date(raw.get("date"))
+    url = _plain(raw.get("url"))
+    if event_id is None or event_id == "" or not title or not day or not url:
+        raise ValueError(f"{county['id']} event is missing id, title, date, or url")
+    return _meeting_item(
+        county,
+        event_id=str(event_id),
+        title=title,
+        day=day,
+        url=url,
+        summary=_plain(raw.get("summary")),
+        document_type=_plain(raw.get("documentType")) or "Meeting",
+    )
+
+
+def _meeting_item(
+    county: dict,
+    *,
+    event_id: str,
+    title: str,
+    day: str,
+    url: str,
+    summary: str | None,
+    document_type: str,
+) -> dict:
     return {
         "id": f"fl-{county['slug']}-{event_id}",
         "kind": "meeting",
@@ -132,9 +353,9 @@ def map_event(raw: dict, county: dict) -> dict | None:
         "url": url,
         "source": county["label"],
         "summary": summary,
-        "identifier": str(event_id),
+        "identifier": event_id,
         "chamber": None,
-        "documentType": _plain(raw.get("meetingTypeName")) or "Meeting",
+        "documentType": document_type,
         "commentsCloseOn": None,
         "effectiveOn": None,
         "agencies": None,
@@ -164,11 +385,34 @@ def _event_date(value: object) -> str | None:
         return None
     day = value.strip()[:10]
     if len(day) != 10 or day[4] != "-" or day[7] != "-":
-        return None
+        parsed = _parse_human_date(value)
+        return parsed
     year, month, date_day = day.split("-")
     if not (year.isdigit() and month.isdigit() and date_day.isdigit()):
         return None
     return day
+
+
+def _parse_human_date(value: str) -> str | None:
+    text = " ".join(value.replace(",", " ").split())
+    match = re.search(
+        r"\b([A-Za-z]+)\s+(\d{1,2})\s+(\d{4})\b",
+        text,
+    )
+    if match:
+        month = _MONTHS.get(match.group(1).lower())
+        if month:
+            return f"{int(match.group(3)):04d}-{month:02d}-{int(match.group(2)):02d}"
+    match = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", text)
+    if match:
+        return f"{int(match.group(3)):04d}-{int(match.group(1)):02d}-{int(match.group(2)):02d}"
+    try:
+        parsed = parsedate_to_datetime(value)
+    except (TypeError, ValueError, IndexError):
+        parsed = None
+    if parsed:
+        return parsed.date().isoformat()
+    return None
 
 
 def _window(ctx: RunContext, state: dict) -> tuple[date, date]:
@@ -179,7 +423,7 @@ def _window(ctx: RunContext, state: dict) -> tuple[date, date]:
         if isinstance(cursor, str) and len(cursor) >= 10:
             start = date.fromisoformat(cursor[:10]) - timedelta(days=1)
         else:
-            start = ctx.today - timedelta(days=DEFAULT_LOOKBACK_DAYS)
+            start = ctx.today - timedelta(days=COUNTY_LOOKBACK_DAYS)
     if end is None:
         end = ctx.today + timedelta(days=AHEAD_DAYS)
     if end < start:
@@ -187,7 +431,22 @@ def _window(ctx: RunContext, state: dict) -> tuple[date, date]:
     return start, end
 
 
-def _fetch_events(ctx: RunContext, api: str, start: date, end: date) -> list[dict]:
+def _fetch_events(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    kind = county.get("kind") or "civicclerk"
+    if kind == "civicclerk":
+        return _fetch_civicclerk(ctx, county["api"], start, end)
+    if kind == "legistar":
+        return _fetch_legistar(ctx, county, start, end)
+    if kind == "granicus":
+        return _fetch_granicus(ctx, county, start, end)
+    if kind == "pbc-agenda":
+        return _fetch_pbc(ctx, county, start, end)
+    if kind == "orange-meetings":
+        return _fetch_orange(ctx, county, start, end)
+    raise HttpError(f"{county['id']} has no collector")
+
+
+def _fetch_civicclerk(ctx: RunContext, api: str, start: date, end: date) -> list[dict]:
     events: list[dict] = []
     seen: set[object] = set()
     skip = 0
@@ -219,10 +478,154 @@ def _fetch_events(ctx: RunContext, api: str, start: date, end: date) -> list[dic
                 url = _same_host_link(api, next_link.strip())
                 continue
             break
-        # CivicClerk ends a next-link chain at 100 events even when more remain.
         if chunk_added < PAGE_SIZE:
             break
         skip = len(events)
+    return events
+
+
+def _fetch_legistar(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    params = {
+        "$filter": (
+            f"EventDate ge datetime'{start.isoformat()}' and "
+            f"EventDate le datetime'{end.isoformat()}'"
+        ),
+        "$orderby": "EventDate desc",
+        "$top": "200",
+    }
+    url = f"{county['api']}?{urlencode(params)}"
+    payload = ctx.client.get_json_value(url, headers=BROWSER_HEADERS)
+    if not isinstance(payload, list):
+        raise HttpError(f"{county['api']} did not return a Legistar event array")
+    events: list[dict] = []
+    for row in payload:
+        if not isinstance(row, dict):
+            continue
+        event_id = row.get("EventId")
+        title = _plain(row.get("EventBodyName")) or _plain(row.get("EventComment"))
+        day = _event_date(row.get("EventDate"))
+        link = _plain(row.get("EventInSiteURL")) or county["portal"]
+        if event_id is None or not title or not day:
+            continue
+        agenda = _plain(row.get("EventAgendaFile"))
+        events.append(
+            {
+                "id": str(event_id),
+                "title": title,
+                "date": day,
+                "url": agenda or link,
+                "summary": _plain(row.get("EventComment")),
+                "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _fetch_granicus(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    xml_text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError as exc:
+        raise HttpError(f"{county['api']} did not return RSS") from exc
+    events: list[dict] = []
+    for item in root.findall("./channel/item"):
+        title = _plain(item.findtext("title"))
+        link = _plain(item.findtext("link"))
+        guid = _plain(item.findtext("guid")) or link
+        day = _parse_human_date(title or "") or _event_date(item.findtext("pubDate") or "")
+        if not title or not link or not day or not guid:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        events.append(
+            {
+                "id": re.sub(r"[^A-Za-z0-9_-]+", "-", guid)[:80],
+                "title": title,
+                "date": day,
+                "url": link,
+                "summary": _plain(item.findtext("description")),
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_pbc(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    pattern = re.compile(
+        r'href="(https?://[^"]*Agenda(?:_Master)?/?(20\d{6})[^"]*\.pdf)"[^>]*>([^<]+)',
+        re.IGNORECASE,
+    )
+    for match in pattern.finditer(html):
+        href, stamp, label = match.group(1), match.group(2), match.group(3)
+        day = f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        if stamp in seen:
+            continue
+        seen.add(stamp)
+        url = href.replace("http://", "https://")
+        title = _plain(label) or f"Palm Beach County agenda {day}"
+        events.append(
+            {
+                "id": stamp,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official Palm Beach County Commission agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    master = re.compile(
+        r'href="(https://discover\.pbc\.gov/countycommissioners/Agenda_Master/(20\d{6})\.pdf)"',
+        re.IGNORECASE,
+    )
+    for match in master.finditer(html):
+        href, stamp = match.group(1), match.group(2)
+        if stamp in seen:
+            continue
+        day = f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        seen.add(stamp)
+        events.append(
+            {
+                "id": stamp,
+                "title": f"Palm Beach County Commission agenda {day}",
+                "date": day,
+                "url": href,
+                "summary": "Official Palm Beach County Commission agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_orange(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    pattern = re.compile(
+        r'href="(/Mod/meetings/1/\d+)"[^>]*>([^<]+)</a>',
+        re.IGNORECASE,
+    )
+    for match in pattern.finditer(html):
+        path, label = match.group(1), match.group(2)
+        day = _parse_human_date(label)
+        if not day or day < start.isoformat() or day > end.isoformat():
+            continue
+        meeting_id = path.rsplit("/", 1)[-1]
+        events.append(
+            {
+                "id": meeting_id,
+                "title": f"Orange County Commission meeting {label.strip()}",
+                "date": day,
+                "url": f"https://netapps.ocfl.net{path}",
+                "summary": "Official Orange County Board of County Commissioners meeting.",
+                "documentType": "Meeting",
+            }
+        )
     return events
 
 

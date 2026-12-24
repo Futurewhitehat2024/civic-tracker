@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-1488",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-23T23:41:39-05:00",
+      "action": "added",
+      "hash": "980d5bc0dddd9faf1afa6044b42b9fb50f9aeb3e6c9ae55300fb8773f8558ae7",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-03"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-1488"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1488"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Planning Commission"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Planning Commission Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/1488"
+        }
+      }
+    }
+  ]
+}
