@@ -4,14 +4,15 @@
 .card,
 .empty {
   background: var(--card);
-  border: 1px solid var(--rule);
+  border: 1px solid var(--line);
+  border-radius: 16px;
   margin: 0.75rem 0;
   padding: 0.9rem 1rem 1rem;
+  box-shadow: var(--shadow);
 }
 
 .card {
   border-left: 3px solid var(--navy);
-  box-shadow: 0 1px 0 rgba(28, 27, 25, 0.04);
 }
 
 .card:hover {
@@ -43,7 +44,7 @@ button {
   padding: 0.45rem 0.9rem;
   border: 1px solid var(--navy);
   background: var(--navy);
-  color: var(--on-navy);
+  color: #fff;
   font-weight: 700;
   cursor: pointer;
 }
@@ -51,6 +52,15 @@ button {
 button:hover {
   background: var(--accent);
   border-color: var(--accent);
+}
+
+.icon-btn,
+.seg button,
+.chip,
+.tabs button,
+.tf button,
+.menu-btn {
+  min-height: 0;
 }
 
 .filters {
@@ -108,8 +118,8 @@ select {
   width: 100%;
   min-height: 44px;
   padding: 0.45rem 0.6rem;
-  border: 1px solid var(--muted);
-  border-radius: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
   background: var(--card);
 }
 
@@ -156,8 +166,8 @@ td {
 }
 
 thead th {
-  background: var(--navy);
-  color: var(--on-navy);
+  background: var(--paper2);
+  color: var(--muted);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -166,7 +176,7 @@ thead th {
 
 thead th a,
 thead th a:hover {
-  color: var(--on-navy);
+  color: var(--ink);
 }
 
 tbody th {
@@ -182,7 +192,7 @@ tbody th a:hover {
 
 tbody tr:hover td,
 tbody tr:hover th {
-  background: #efece6;
+  background: color-mix(in srgb, var(--paper2) 70%, transparent);
 }
 
 .party,

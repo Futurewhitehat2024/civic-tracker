@@ -24,7 +24,9 @@ def test_chart_script_is_loaded_where_the_feeds_are() -> None:
 
 def test_home_lists_feed_cards_and_a_latest_actions_slot() -> None:
     text = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
-    assert 'class="feed-grid"' in text
-    assert 'id="latest-list"' in text
+    assert 'class="home-briefing"' in text
+    assert 'id="chart"' in text
+    assert 'id="priority-list"' in text
     assert 'href="money/index.html"' in text
     assert 'href="r/index.html"' in text
+    assert "js/home.js" in text

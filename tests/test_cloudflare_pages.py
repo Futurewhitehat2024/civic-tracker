@@ -65,16 +65,10 @@ def test_headers_cover_security_and_cache_split() -> None:
     assert "max-age=86400" in text
 
 
-def test_trades_paths_redirect_home() -> None:
-    lines = [
-        line.strip()
-        for line in _read(DOCS / "_redirects").splitlines()
-        if line.strip() and not line.strip().startswith("#")
-    ]
-    assert any(line.startswith("/trades*") and " / 301" in f" {line}" for line in lines)
-    joined = "\n".join(lines)
-    assert "/trades*" in joined
-    assert " 301" in joined
+def test_trades_paths_are_absent_from_public_hosting() -> None:
+    text = _read(DOCS / "_redirects")
+    assert "trades" not in text.lower()
+    assert not (DOCS / "trades.html").exists()
 
 
 def test_function_routes_stay_on_api() -> None:
