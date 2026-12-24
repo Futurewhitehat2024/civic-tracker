@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-24T06:53:46-05:00",
+  "updated": "2026-12-24T12:39:46-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-24T06:53:46-05:00"
+    "asOf": "2026-12-24T12:39:46-05:00"
   },
   "items": [
     {
@@ -3655,6 +3655,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Transportation and Maritime Security.",
       "identifier": "H.R. 10368",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10378-119",
+      "kind": "bill",
+      "title": "Problem Solvers TRUST Act",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10378",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 10378",
       "chamber": "house",
       "documentType": null,
       "tags": [],
