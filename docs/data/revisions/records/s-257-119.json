@@ -200,6 +200,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "d3ca180956b0650f2305b8a3cbc50979f840fe454041bc0f711db50f4c941d75",
+      "previousHash": "3ffb09d44bb9629e02542cda60a9978fd711ece261114325fc12c39aeab28b3d",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-09",
+          "to": "2026-12-22"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Motion to reconsider laid on the table Agreed to without objection.",
+          "to": "Presented to President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

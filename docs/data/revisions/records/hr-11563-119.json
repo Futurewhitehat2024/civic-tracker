@@ -30,6 +30,31 @@
           "to": "Funding for AI Evaluations Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "98ba4804b12761a921df1b4ae0be772690c585125903489de53851bf029bfc8a",
+      "previousHash": "ff13cfe8071209b119885bf71df13f6f5d235d0a5221d46c2f6cc294f99f5c78",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

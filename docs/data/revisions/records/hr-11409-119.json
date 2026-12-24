@@ -30,6 +30,31 @@
           "to": "China Wrongful Detention Accountability Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "6d53b19f747bcbcaa8167457a639ab69ab6f14766b1b19cfaa3fe1e246f342b7",
+      "previousHash": "fdc0551cff9592b016652e23041fa11059addeaf6fdb1f8267ebb23752733b82",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

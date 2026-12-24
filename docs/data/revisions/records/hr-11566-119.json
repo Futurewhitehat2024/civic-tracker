@@ -30,6 +30,31 @@
           "to": "Fair Access to Legal Counsel Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "cdfb0b2e0e46abeee051acb7dd6d0bbb173836b747de3b1a453eca33c3db4ec4",
+      "previousHash": "24a19456991cd04d4573db3162e5dac3f2b6d0cf9e19fabf2bbb87990ea576a7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

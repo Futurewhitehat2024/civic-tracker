@@ -30,6 +30,31 @@
           "to": "Federal Public Defense Commission Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "9bb3e8c03b78c029de43de3acbc0e9dc8d9b3d1b3a5d0c1caa77642bee34b0fe",
+      "previousHash": "0e4345102b67d90848c296de1830ba61900dd24c66fafda1154278d643cddf4b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

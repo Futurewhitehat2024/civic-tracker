@@ -30,6 +30,31 @@
           "to": "Next-Gen Tools for Wildfire Resilience Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "2653109a7f32afb50f644fee5d0e38231ffac47dd45d06c922a2b4968cb132fa",
+      "previousHash": "95325726fcd88d6aafa482733222a9bb0d1d1157d7cc411ffb49bfaa3293d199",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

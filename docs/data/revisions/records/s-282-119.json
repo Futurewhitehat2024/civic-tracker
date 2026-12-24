@@ -395,6 +395,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 16,
+      "at": "2026-12-24T06:53:46-05:00",
+      "action": "changed",
+      "hash": "d0a20efc87718a4ff4219da51936cf71806b968ffc1880578ea06d26391cbb24",
+      "previousHash": "7a7463c7ce8b37f8dc2cf7fd852abf1a65f616a63b67682e27a840dad447f803",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+          "to": "Presented to President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
