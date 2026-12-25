@@ -145,6 +145,130 @@
     ];
   }
 
+  function navGroups() {
+    return [
+      { label: "Briefing", href: "index.html" },
+      {
+        label: "Federal",
+        items: [
+          ["Rulemaking", "federal.html"],
+          ["Legislation", "bills/index.html"],
+          ["Contracts & Awards", "money/awards.html"],
+          ["Federal Spending", "money/spending.html"],
+        ],
+      },
+      {
+        label: "Florida",
+        items: [
+          ["Florida Counties", "place/index.html"],
+          ["Collier County", "place/collier.html"],
+          ["Live Meeting Feeds", "place/index.html#live-counties"],
+        ],
+      },
+      {
+        label: "Coverage & Data",
+        items: [
+          ["Coverage", "coverage.html"],
+          ["Exports & API", "widgets/feeds/index.html"],
+          ["Plans", "plans.html"],
+        ],
+      },
+      { label: "Search", href: "search.html" },
+    ];
+  }
+
+  function linkIsCurrent(target, path) {
+    var clean = String(target || "").split("#")[0];
+    return (
+      (clean === "index.html" && isBriefing(path)) ||
+      (clean === "federal.html" && (path.endsWith("/federal") || path.endsWith("/federal.html") || path.endsWith("/rules") || path.indexOf("/r/federal_register/") !== -1)) ||
+      (clean === "bills/index.html" && (inSection(path, "bills") || path.endsWith("/legislation") || path.indexOf("/r/bill/") !== -1 || path.indexOf("/r/vote/") !== -1)) ||
+      (clean === "place/index.html" && inSection(path, "place") && path.indexOf("/place/collier") === -1) ||
+      (clean === "place/collier.html" && (path.endsWith("/place/collier") || path.endsWith("/place/collier.html"))) ||
+      (clean === "coverage.html" && (path.endsWith("/coverage") || path.endsWith("/coverage.html") || path.endsWith("/status") || path.endsWith("/status.html"))) ||
+      (clean === "search.html" && (inSection(path, "search") || path.endsWith("/search.html"))) ||
+      (clean === "money/awards.html" && (path.endsWith("/money/awards") || path.endsWith("/money/awards.html") || path.endsWith("/awards.html") || path.endsWith("/contracts") || path.endsWith("/contracts/"))) ||
+      (clean === "money/spending.html" && (path.indexOf("/money/spending") !== -1 || path.endsWith("/money") || path.endsWith("/money/"))) ||
+      (clean === "plans.html" && (path.endsWith("/plans") || path.endsWith("/plans.html"))) ||
+      (clean === "widgets/feeds/index.html" && path.indexOf("/widgets/feeds") !== -1)
+    );
+  }
+
+  function closeDrops(except) {
+    document.querySelectorAll(".nav-drop").forEach(function (drop) {
+      if (drop === except) {
+        return;
+      }
+      drop.classList.remove("open");
+      var btn = drop.querySelector(".nav-drop-btn");
+      if (btn) {
+        btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  function bindDropdowns(nav) {
+    nav.querySelectorAll(".nav-drop").forEach(function (drop) {
+      var btn = drop.querySelector(".nav-drop-btn");
+      if (!btn || btn.getAttribute("data-bound") === "1") {
+        return;
+      }
+      btn.setAttribute("data-bound", "1");
+      function setOpen(open) {
+        drop.classList.toggle("open", open);
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        if (open && window.matchMedia("(min-width: 768px)").matches) {
+          closeDrops(drop);
+        }
+      }
+      btn.addEventListener("click", function (event) {
+        event.preventDefault();
+        if (window.matchMedia("(min-width: 768px)").matches) {
+          setOpen(true);
+          return;
+        }
+        setOpen(!drop.classList.contains("open"));
+      });
+      btn.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          setOpen(false);
+          btn.focus();
+        }
+      });
+      drop.addEventListener("mouseenter", function () {
+        if (window.matchMedia("(min-width: 768px)").matches) {
+          setOpen(true);
+        }
+      });
+      drop.addEventListener("mouseleave", function () {
+        if (window.matchMedia("(min-width: 768px)").matches) {
+          setOpen(false);
+        }
+      });
+    });
+    if (!nav.getAttribute("data-drop-keys")) {
+      nav.setAttribute("data-drop-keys", "1");
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeDrops();
+          document.querySelectorAll("details.export-menu[open]").forEach(function (menu) {
+            menu.removeAttribute("open");
+          });
+        }
+      });
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest(".nav-drop") && !event.target.closest(".menu-btn")) {
+          closeDrops();
+        }
+        if (!event.target.closest("details.export-menu")) {
+          document.querySelectorAll("details.export-menu[open]").forEach(function (menu) {
+            menu.removeAttribute("open");
+          });
+        }
+      });
+    }
+  }
+
   function unifyNav(header) {
     var nav = header.querySelector('nav[aria-label="Primary"]');
     if (!nav) {
@@ -154,24 +278,46 @@
     }
     var path = currentPath();
     nav.replaceChildren();
-    navItems().forEach(function (pair) {
-      var link = document.createElement("a");
-      link.href = rel(pair[1]);
-      link.textContent = pair[0];
-      var target = pair[1];
-      var current =
-        (target === "index.html" && isBriefing(path)) ||
-        (target === "federal.html" && (path.endsWith("/federal") || path.endsWith("/federal.html") || path.indexOf("/r/federal_register/") !== -1)) ||
-        (target === "bills/index.html" && (inSection(path, "bills") || path.indexOf("/r/bill/") !== -1 || path.indexOf("/r/vote/") !== -1)) ||
-        (target === "place/index.html" && inSection(path, "place")) ||
-        (target === "coverage.html" && (path.endsWith("/coverage") || path.endsWith("/coverage.html") || path.endsWith("/status") || path.endsWith("/status.html"))) ||
-        (target === "search.html" && (inSection(path, "search") || path.endsWith("/search.html"))) ||
-        (target === "money/awards.html" && (path.endsWith("/money/awards") || path.endsWith("/money/awards.html") || path.endsWith("/awards.html")));
-      if (current) {
-        link.setAttribute("aria-current", "page");
+    navGroups().forEach(function (group) {
+      if (!group.items) {
+        var link = document.createElement("a");
+        link.href = rel(group.href);
+        link.textContent = group.label;
+        if (linkIsCurrent(group.href, path)) {
+          link.setAttribute("aria-current", "page");
+        }
+        nav.appendChild(link);
+        return;
       }
-      nav.appendChild(link);
+      var drop = document.createElement("div");
+      drop.className = "nav-drop";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "nav-drop-btn";
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-haspopup", "true");
+      btn.textContent = group.label;
+      var menu = document.createElement("div");
+      menu.className = "nav-drop-menu";
+      var groupCurrent = false;
+      group.items.forEach(function (pair) {
+        var item = document.createElement("a");
+        item.href = rel(pair[1]);
+        item.textContent = pair[0];
+        if (pair[0] !== "Live Meeting Feeds" && linkIsCurrent(pair[1], path)) {
+          item.setAttribute("aria-current", "page");
+          groupCurrent = true;
+        }
+        menu.appendChild(item);
+      });
+      if (groupCurrent) {
+        btn.setAttribute("aria-current", "true");
+      }
+      drop.appendChild(btn);
+      drop.appendChild(menu);
+      nav.appendChild(drop);
     });
+    bindDropdowns(nav);
   }
 
   function upgradeHeader() {
@@ -264,6 +410,13 @@
     menu.addEventListener("click", function () {
       var open = header.classList.toggle("nav-open");
       menu.setAttribute("aria-expanded", open ? "true" : "false");
+      header.querySelectorAll(".nav-drop").forEach(function (drop) {
+        drop.classList.toggle("open", open);
+        var btn = drop.querySelector(".nav-drop-btn");
+        if (btn) {
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        }
+      });
     });
     setTheme(currentTheme());
   }

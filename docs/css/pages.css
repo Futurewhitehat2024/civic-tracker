@@ -2,13 +2,15 @@
 
 body.page-shell main.wrap,
 body.page-shell main#content {
-  padding-top: 1.35rem;
-  padding-bottom: 2.75rem;
+  padding-top: 0.95rem;
+  padding-bottom: 2.1rem;
 }
 
 body.page-shell:not(.home-briefing) main h1 {
-  max-width: 22ch;
+  max-width: 28ch;
   letter-spacing: -0.03em;
+  font-family: var(--serif);
+  font-weight: 500;
 }
 
 body.page-shell:not(.home-briefing) .lead {
@@ -239,9 +241,9 @@ label.check {
   margin: 1.1rem 0;
   padding: 0.85rem 0.95rem;
   background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: none;
 }
 
 .search-toolbar .search-field {
@@ -724,8 +726,8 @@ body.page-place .lookup-row {
 
 .page-hero {
   display: grid;
-  gap: 0.7rem;
-  margin: 0 0 1.4rem;
+  gap: 0.55rem;
+  margin: 0 0 1.05rem;
 }
 
 .panel-card,
@@ -875,10 +877,10 @@ body.page-place .lookup-row {
 
 .kpi-strip > div {
   background: var(--card);
-  border: 1px solid var(--hairline);
+  border: 1px solid var(--line);
   border-radius: 12px;
-  padding: 0.5rem 0.65rem;
-  box-shadow: var(--shadow);
+  padding: 0.52rem 0.68rem 0.58rem;
+  box-shadow: none;
 }
 
 .kpi-strip span {
@@ -894,9 +896,10 @@ body.page-place .lookup-row {
   display: block;
   margin-top: 0.3rem;
   color: var(--ink);
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  font-weight: 560;
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
 
@@ -909,11 +912,7 @@ body.page-place .lookup-row {
 }
 
 .cross-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  margin: 0.45rem 0 0.65rem;
-  padding: 0.15rem 0 0.2rem;
+  display: none;
 }
 
 .cross-links a {
@@ -982,6 +981,10 @@ body.page-place .lookup-row {
 
 .county-actions .export-strip {
   margin: 0;
+}
+
+.county-actions .export-menu summary {
+  min-height: 40px;
 }
 
 .county-actions > p {
@@ -1294,7 +1297,68 @@ body.page-place .lookup-row {
 
 .bill-featured,
 .bill-index {
-  margin-top: 1.4rem;
+  margin-top: 0.9rem;
+}
+
+.export-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.export-menu summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+
+.export-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.export-menu .export-strip {
+  position: absolute;
+  left: 0;
+  right: auto;
+  top: calc(100% + 4px);
+  z-index: 40;
+  display: grid;
+  gap: 4px;
+  min-width: 12rem;
+  margin: 0;
+  padding: 0.45rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.export-menu .export-strip a {
+  display: block;
+  padding: 0.35rem 0.55rem;
+  border-radius: 7px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.export-menu:not([open]) .export-strip {
+  display: none;
+}
+
+.toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.55rem 0.75rem;
+  margin: 0.45rem 0 0.7rem;
 }
 
 .bill-index-filters {

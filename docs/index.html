@@ -32,11 +32,31 @@
     <a class="site-name" href="index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="index.html" aria-current="page">Briefing</a>
-      <a href="money/awards.html">Contracts & Awards</a>
-      <a href="federal.html">Rulemaking</a>
-      <a href="bills/index.html">Legislation</a>
-      <a href="place/index.html">Florida Counties</a>
-      <a href="coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="federal.html">Rulemaking</a>
+          <a href="bills/index.html">Legislation</a>
+          <a href="money/awards.html">Contracts & Awards</a>
+          <a href="money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="place/index.html">Florida Counties</a>
+          <a href="place/collier.html">Collier County</a>
+          <a href="place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="coverage.html">Coverage</a>
+          <a href="widgets/feeds/index.html">Exports & API</a>
+          <a href="plans.html">Plans</a>
+        </div>
+      </div>
       <a href="search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -70,13 +90,6 @@
             </select>
             <button class="btn btn-primary" type="submit">Search</button>
           </form>
-          <div class="chips">
-            <button class="chip on" type="button" data-source="">All Sources</button>
-            <button class="chip" type="button" data-source="awards">USAspending Awards</button>
-            <button class="chip" type="button" data-source="federal-register">Federal Register</button>
-            <button class="chip" type="button" data-source="florida">Florida Counties</button>
-            <button class="chip" type="button" data-source="congress">Congress.gov</button>
-          </div>
           <p class="hero-secondary"><a href="account.html">Create a free account</a> to keep watchlists and saved searches.</p>
         </div>
         <aside class="brief" aria-label="Executive briefing card">
@@ -93,24 +106,21 @@
             <div><div class="k"><i class="swatch-emerald"></i>Congress.gov bills</div><div class="v"><span id="sFl">0</span></div></div>
             <div><div class="k"><i class="swatch-amber"></i>County agendas</div><div class="v"><span id="sSam">0</span></div></div>
           </div>
-          <div class="chart" id="chart"></div>
-          <p class="chart-caption" id="chart-caption">Daily published federal rules, bills, and county agendas by official record date</p>
-          <div class="chart-legend" aria-hidden="true">
-            <span><i class="swatch-cobalt"></i>Federal rules</span>
-            <span><i class="swatch-emerald"></i>Congress.gov bills</span>
-            <span><i class="swatch-amber"></i>County agendas</span>
+          <div class="brief-chart">
+            <div class="chart" id="chart"></div>
+            <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+            <p class="chart-caption" id="chart-caption">Daily published federal rules, bills, and county agendas by official record date</p>
+            <div class="chart-legend">
+              <span><i class="swatch-cobalt"></i>Federal rules</span>
+              <span><i class="swatch-emerald"></i>Congress.gov bills</span>
+              <span><i class="swatch-amber"></i>County agendas</span>
+            </div>
           </div>
           <div class="alerts" hidden>
             <div class="ah"><span>Top priority alerts</span><a href="federal.html">View all</a></div>
             <div id="alert-list"><!-- prerender:alerts:start --><a class="alert-row" href="r/bill/hr-10334-119.html"><span>EFIN Verification Act of 2026</span><time>2026-12-24</time></a><a class="alert-row" href="r/bill/hr-11612-119.html"><span>To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.</span><time>2026-12-24</time></a><a class="alert-row" href="r/bill/hr-11613-119.html"><span>To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.</span><time>2026-12-24</time></a><a class="alert-row" href="r/bill/hr-11614-119.html"><span>To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.</span><time>2026-12-24</time></a><!-- prerender:alerts:end --></div>
           </div>
         </aside>
-        <div class="trust">
-          <div><b id="trust-bills">8,037</b> Congress.gov bills</div>
-          <div><b id="trust-fr">3,028</b> Federal Register records</div>
-          <div><b id="trust-votes">150</b> House &amp; Senate roll calls</div>
-          <div><b id="trust-counties">21</b> counties with live meetings</div>
-        </div>
       </div>
     </section>
 

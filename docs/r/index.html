@@ -25,11 +25,31 @@
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../place/index.html">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -50,7 +70,7 @@
   <main id="content" class="wrap">
     <h1>Records</h1>
     <p class="lead">One page for each bill, vote, executive order, and Federal Register document in the public feed. Each page names the source, the time it was recorded, and the official document.</p>
-<p class="note">As of <time datetime="2026-12-25T12:39:01-05:00">2026-12-25T12:39:01-05:00</time>. 8,037 bills, 150 votes, 9 executive orders, 3,019 Federal Register documents.</p>
+<p class="note">As of <time datetime="2026-12-25T14:26:43-05:00">2026-12-25T14:26:43-05:00</time>. 8,037 bills, 150 votes, 9 executive orders, 3,019 Federal Register documents.</p>
 <form id="record-filters" class="filters">
 <label>Type
 <select id="record-kind" name="kind">

@@ -183,6 +183,7 @@ def county_page(
       <h1>{_esc(name)} County</h1>
       <p class="lead">{_esc(status)}</p>
     </header>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <section class="county-brief card" aria-label="County summary">
       <div class="kpi-strip">
         <div><span>Coverage</span><strong>{badge}</strong></div>
@@ -192,11 +193,14 @@ def county_page(
       </div>
       <div class="county-actions">
         {portal_html}
-        <p class="export-strip">
-          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-        </p>
+        <details class="export-menu">
+          <summary>Export</summary>
+          <p class="export-strip">
+            <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+            <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+            <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+          </p>
+        </details>
       </div>
     </section>
     <div class="county-layout">
@@ -228,13 +232,6 @@ def county_page(
       Each item links to the bill page and the official Senate record.</p>
       {bills_html}
     </section>
-    <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../money/awards.html">Contracts &amp; Awards</a>
-      <a href="../money/spending.html">Federal spending</a>
-      <a href="index.html">Florida Counties</a>
-    </nav>
   </main>
   <footer class="site-footer wrap"></footer>
   <script src="../js/config.js"></script>

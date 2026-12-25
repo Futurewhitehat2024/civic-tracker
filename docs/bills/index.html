@@ -30,11 +30,31 @@
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html" aria-current="page">Legislation</a>
-      <a href="../place/index.html">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true" aria-current="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html" aria-current="page">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -56,54 +76,15 @@
     <header class="page-hero exec-header">
     <p class="page-kicker">Legislation</p>
     <h1>Legislation</h1>
-    <p class="lead">Featured federal and Florida bill dossiers with status, sponsors, and official links, plus the full Congress.gov collector index.</p>
+    <p class="lead">Featured federal and Florida bill dossiers sit below the full Congress.gov collector index, with status, sponsors, and official links.</p>
     <div class="kpi-strip">
       <div><span>Congress.gov bills</span><strong id="kpi-congress-bills">8,037</strong></div>
       <div><span>Florida bills</span><strong>2</strong></div>
       <div><span>Jurisdictions</span><strong>Federal + Florida</strong></div>
       <div><span>Official sources</span><strong>Congress.gov · FL Senate</strong></div>
     </div>
-    <nav class="cross-links" aria-label="Related briefings">
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../money/awards.html">Contracts &amp; Awards</a>
-      <a href="../place/index.html">Florida Counties</a>
-      <a href="../money/spending.html">Federal spending</a>
-    </nav>
     </header>
-    <section class="bill-featured" aria-labelledby="featured-heading">
-      <div class="sec-head">
-        <div>
-          <p class="page-kicker">Curated dossiers</p>
-          <h2 id="featured-heading">Featured bill dossiers</h2>
-        </div>
-        <p class="note">Four curated dossiers with full summaries. The index below lists every tracked bill.</p>
-      </div>
-    <form id="bill-filters" class="filters">
-      <label for="bill-search">Search featured titles and summaries
-        <input id="bill-search" name="q" type="search" autocomplete="off">
-      </label>
-      <label for="bill-jurisdiction">Jurisdiction
-        <select id="bill-jurisdiction" name="jurisdiction">
-          <option value="">All</option>
-          <option value="us">Federal</option>
-          <option value="fl">Florida</option>
-        </select>
-      </label>
-      <label for="bill-topic">Topic named in the title
-        <select id="bill-topic" name="topic">
-          <option value="">All</option>
-          <option value="taxes">Taxes</option>
-          <option value="insurance">Insurance</option>
-          <option value="real_estate">Real estate</option>
-          <option value="lending">Lending</option>
-          <option value="small_business">Small business</option>
-          <option value="rights">Rights</option>
-        </select>
-      </label>
-    </form>
-    <p id="updated" class="result-count">Showing 4 featured bills</p>
-    <div id="results" aria-live="polite"><!-- prerender:bills:start --><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">FL SENATE</span><span class="briefing-id">SB 100</span><time class="briefing-date" datetime="2026-03-31">2026-03-31</time></div><h2><a href="bill.html?id=fl-2026-sb100">Florida Statutes</a></h2><p class="meta">Chapter No. 2026-12. The Senate page lists the effective date as 5/12/2026.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">FL SENATE</span><span class="briefing-id">CS/SB 52</span><time class="briefing-date" datetime="2026-04-24">2026-04-24</time></div><h2><a href="bill.html?id=fl-2026-sb52">Security Services at Places of Worship</a></h2><p class="meta">Chapter No. 2026-46. The Senate page lists the effective date as 7/1/2026.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">CONGRESS</span><span class="briefing-id">H.R. 8552</span><time class="briefing-date" datetime="2026-11-23">2026-11-23</time></div><h2><a href="bill.html?id=us-119-hr8552">Veterans&#x27; Compensation Cost-of-Living Adjustment Act of 2026</a></h2><p class="meta">Became Public Law No. 119-149.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.congress.gov/bill/119th-congress/house-bill/8552">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">CONGRESS</span><span class="briefing-id">H.R. 997</span><time class="briefing-date" datetime="2026-11-10">2026-11-10</time></div><h2><a href="bill.html?id=us-119-hr997">National Taxpayer Advocate Enhancement Act of 2025</a></h2><p class="meta">Became Public Law No. 119-139.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.congress.gov/bill/119th-congress/house-bill/997">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><!-- prerender:bills:end --></div>
-    </section>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <section class="bill-index" aria-labelledby="index-heading">
       <div class="sec-head">
         <div>
@@ -147,6 +128,40 @@
         <button type="button" class="btn btn-ghost" id="bill-prev">Previous</button>
         <button type="button" class="btn btn-ghost" id="bill-next">Next</button>
       </nav>
+    </section>
+    <section class="bill-featured" aria-labelledby="featured-heading">
+      <div class="sec-head">
+        <div>
+          <p class="page-kicker">Curated dossiers</p>
+          <h2 id="featured-heading">Curated bill dossiers</h2>
+        </div>
+        <p class="note">Four curated dossiers with full summaries, sponsors, and official links.</p>
+      </div>
+    <form id="bill-filters" class="filters">
+      <label for="bill-search">Search featured titles and summaries
+        <input id="bill-search" name="q" type="search" autocomplete="off">
+      </label>
+      <label for="bill-jurisdiction">Jurisdiction
+        <select id="bill-jurisdiction" name="jurisdiction">
+          <option value="">All</option>
+          <option value="us">Federal</option>
+          <option value="fl">Florida</option>
+        </select>
+      </label>
+      <label for="bill-topic">Topic named in the title
+        <select id="bill-topic" name="topic">
+          <option value="">All</option>
+          <option value="taxes">Taxes</option>
+          <option value="insurance">Insurance</option>
+          <option value="real_estate">Real estate</option>
+          <option value="lending">Lending</option>
+          <option value="small_business">Small business</option>
+          <option value="rights">Rights</option>
+        </select>
+      </label>
+    </form>
+    <p id="updated" class="result-count">Showing 4 featured bills</p>
+    <div id="results" aria-live="polite"><!-- prerender:bills:start --><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">FL SENATE</span><span class="briefing-id">SB 100</span><time class="briefing-date" datetime="2026-03-31">2026-03-31</time></div><h2><a href="bill.html?id=fl-2026-sb100">Florida Statutes</a></h2><p class="meta">Chapter No. 2026-12. The Senate page lists the effective date as 5/12/2026.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">FL SENATE</span><span class="briefing-id">CS/SB 52</span><time class="briefing-date" datetime="2026-04-24">2026-04-24</time></div><h2><a href="bill.html?id=fl-2026-sb52">Security Services at Places of Worship</a></h2><p class="meta">Chapter No. 2026-46. The Senate page lists the effective date as 7/1/2026.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">CONGRESS</span><span class="briefing-id">H.R. 8552</span><time class="briefing-date" datetime="2026-11-23">2026-11-23</time></div><h2><a href="bill.html?id=us-119-hr8552">Veterans&#x27; Compensation Cost-of-Living Adjustment Act of 2026</a></h2><p class="meta">Became Public Law No. 119-149.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.congress.gov/bill/119th-congress/house-bill/8552">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><article class="card briefing-card"><div class="briefing-pills"><span class="briefing-badge">CONGRESS</span><span class="briefing-id">H.R. 997</span><time class="briefing-date" datetime="2026-11-10">2026-11-10</time></div><h2><a href="bill.html?id=us-119-hr997">National Taxpayer Advocate Enhancement Act of 2025</a></h2><p class="meta">Became Public Law No. 119-139.</p><div class="briefing-foot"><p class="briefing-source"><a data-official="1" href="https://www.congress.gov/bill/119th-congress/house-bill/997">Official record</a> · Retrieved Dec 19, 2026</p><a class="briefing-report" href="../corrections.html">Report an error</a></div></article><!-- prerender:bills:end --></div>
     </section>
   </main>
   <footer class="site-footer wrap">

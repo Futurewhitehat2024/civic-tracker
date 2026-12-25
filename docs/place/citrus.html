@@ -31,11 +31,31 @@
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../place/index.html" aria-current="page">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true" aria-current="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html" aria-current="page">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -59,6 +79,7 @@
       <h1>Citrus County</h1>
       <p class="lead">Statewide Florida Legislature and federal coverage. No live county meeting feed.</p>
     </header>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <section class="county-brief card" aria-label="County summary">
       <div class="kpi-strip">
         <div><span>Coverage</span><strong><span class="badge-listed">STATEWIDE COVERAGE</span></strong></div>
@@ -68,11 +89,14 @@
       </div>
       <div class="county-actions">
         <p>No live county meeting portal is published for this county.</p>
-        <p class="export-strip">
-          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-        </p>
+        <details class="export-menu">
+          <summary>Export</summary>
+          <p class="export-strip">
+            <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+            <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+            <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+          </p>
+        </details>
       </div>
     </section>
     <div class="county-layout">
@@ -104,13 +128,6 @@
       Each item links to the bill page and the official Senate record.</p>
       <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
     </section>
-    <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../money/awards.html">Contracts &amp; Awards</a>
-      <a href="../money/spending.html">Federal spending</a>
-      <a href="index.html">Florida Counties</a>
-    </nav>
   </main>
   <footer class="site-footer wrap">
     <div class="footer-grid">

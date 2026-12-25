@@ -20,7 +20,7 @@ ISO = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}")
 
 def test_health_reports_wave_seven() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:[789]|1[01])\b", text)
+    assert re.search(r"wave:\s*(?:[789]|1[0-2])\b", text)
     assert "wave: 6" not in text
 
 
@@ -91,7 +91,7 @@ def test_category_pages_have_headers_kpis_and_cross_links() -> None:
     ):
         html = (DOCS / rel).read_text(encoding="utf-8")
         assert "kpi-strip" in html, rel
-        assert "cross-links" in html, rel
+        assert "cross-links" not in html, rel
         assert "exec-header" in html, rel
         assert 'aria-current="page"' in html, rel
 
