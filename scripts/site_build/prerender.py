@@ -177,21 +177,56 @@ def _award_rows(root: Path) -> str:
     return "".join(rows)
 
 
+def _retrieved_label(value: object) -> str:
+    raw = str(value or "").strip()
+    if not raw:
+        return "the latest collector run"
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+        return format_et(raw + "T12:00:00-05:00").rsplit(",", 1)[0]
+    return format_et(raw)
+
+
+def _rule_badge(item: dict) -> str:
+    doc = str(item.get("documentType") or "").strip()
+    if doc:
+        return doc.upper()
+    kind = str(item.get("kind") or "")
+    labels = {
+        "federal_register": "RULE",
+        "bill": "BILL",
+        "vote": "VOTE",
+        "executive_order": "EXECUTIVE ORDER",
+    }
+    return labels.get(kind, kind.replace("_", " ").upper() or "RECORD")
+
+
 def _federal_html(root: Path) -> str:
-    items = (_load(root / "docs" / "data" / "federal-recent.json").get("items") or [])[:8]
+    feed = _load(root / "docs" / "data" / "federal-recent.json")
+    items = (feed.get("items") or [])[:8]
+    retrieved = _retrieved_label(feed.get("updated"))
     parts = []
     for item in items:
         if not isinstance(item, dict):
             continue
         href = item.get("url") or f"r/{item.get('kind')}/{item.get('id')}.html"
+        pills = [f'<span class="briefing-badge">{_esc(_rule_badge(item))}</span>']
+        identifier = str(item.get("identifier") or "").strip()
+        if identifier:
+            pills.append(f'<span class="briefing-id">{_esc(identifier)}</span>')
+        date = str(item.get("date") or "").strip()
+        if date:
+            pills.append(
+                f'<time class="briefing-date" datetime="{_esc(date)}">{_esc(date)}</time>'
+            )
+        source = item.get("source") or "Official source"
         parts.append(
-            '<article class="card">'
+            '<article class="card briefing-card">'
+            f'<div class="briefing-pills">{"".join(pills)}</div>'
             f'<h2><a data-official="1" href="{_esc(href)}">{_esc(item.get("title"))}</a></h2>'
-            f'<p class="meta">{_esc(item.get("kind"))} · {_esc(item.get("identifier"))} · '
-            f'{_esc(item.get("date"))} · {_esc(item.get("source"))}</p>'
-            f'<p class="meta">Source: {_esc(item.get("source"))}. '
-            f'Date {_esc(item.get("date"))}.</p>'
-            "</article>"
+            '<div class="briefing-foot">'
+            f'<p class="briefing-source">{_esc(source)} · Retrieved {_esc(retrieved)}</p>'
+            '<a class="briefing-report" href="corrections.html">Report an error</a>'
+            "</div></article>"
         )
     return "".join(parts)
 
@@ -424,8 +459,24 @@ def _status_html(root: Path) -> str:
     )
 
 
+def _bill_latest(item: dict) -> tuple[str, str]:
+    timeline = item.get("status_timeline") or []
+    best_date = ""
+    best_event = ""
+    for row in timeline:
+        if not isinstance(row, dict):
+            continue
+        date = str(row.get("date") or "")
+        if date >= best_date:
+            best_date = date
+            best_event = str(row.get("event") or "")
+    return best_date, best_event
+
+
 def _bills_html(root: Path) -> str:
-    items = (_load(root / "docs" / "bills" / "bills.json").get("items") or [])[:24]
+    feed = _load(root / "docs" / "bills" / "bills.json")
+    items = (feed.get("items") or [])[:24]
+    retrieved = _retrieved_label(feed.get("updated"))
     parts = []
     for item in items:
         if not isinstance(item, dict):
@@ -433,14 +484,32 @@ def _bills_html(root: Path) -> str:
         title = item.get("title") if isinstance(item.get("title"), dict) else {}
         href = "bill.html?id=" + str(item.get("id") or "")
         source = title.get("source_url") or ""
+        badge = "FL SENATE" if item.get("jurisdiction") == "fl" else "CONGRESS"
+        latest_date, latest_event = _bill_latest(item)
+        pills = [f'<span class="briefing-badge">{badge}</span>']
+        citation = str(item.get("citation") or "").strip()
+        if citation:
+            pills.append(f'<span class="briefing-id">{_esc(citation)}</span>')
+        if latest_date:
+            pills.append(
+                f'<time class="briefing-date" datetime="{_esc(latest_date)}">'
+                f"{_esc(latest_date)}</time>"
+            )
         source_html = (
-            f' · <a data-official="1" href="{_esc(source)}">Official record</a>' if source else ""
+            f'<a data-official="1" href="{_esc(source)}">Official record</a>'
+            if source
+            else "Official record"
         )
+        status_html = f'<p class="meta">{_esc(latest_event)}</p>' if latest_event else ""
         parts.append(
-            '<article class="card">'
+            '<article class="card briefing-card">'
+            f'<div class="briefing-pills">{"".join(pills)}</div>'
             f'<h2><a href="{_esc(href)}">{_esc(title.get("text") or item.get("citation"))}</a></h2>'
-            f'<p class="meta">{_esc(item.get("citation"))} · {_esc(item.get("jurisdiction"))}'
-            f"{source_html}</p></article>"
+            f"{status_html}"
+            '<div class="briefing-foot">'
+            f'<p class="briefing-source">{source_html} · Retrieved {_esc(retrieved)}</p>'
+            '<a class="briefing-report" href="../corrections.html">Report an error</a>'
+            "</div></article>"
         )
     return "".join(parts) or '<p class="empty">No records in this feed.</p>'
 
@@ -541,5 +610,15 @@ def prerender_from_repo(root: Path) -> None:
             _bills_html(root),
             "<!-- prerender:bills:end -->",
             bills_html,
+        )
+        featured = len((_load(root / "docs" / "bills" / "bills.json").get("items") or []))
+        count_label = (
+            "Showing 1 featured bill" if featured == 1 else f"Showing {featured} featured bills"
+        )
+        bills_html = re.sub(
+            r'(<p id="updated" class="result-count">).*?(</p>)',
+            rf"\1{count_label}\2",
+            bills_html,
+            count=1,
         )
         bills.write_text(bills_html, encoding="utf-8")

@@ -6,7 +6,7 @@ The site is plain HTML, CSS, and vanilla JavaScript in `docs/`. Cloudflare Pages
 
 ## Live status
 
-Wave 1, Wave 2, Wave 3, Wave 4, Wave 5, Wave 6, Wave 7, and Wave 8 are on the public site.
+Wave 1, Wave 2, Wave 3, Wave 4, Wave 5, Wave 6, Wave 7, Wave 8, and Wave 9 are on the public site.
 
 Published counts from the current snapshot:
 
