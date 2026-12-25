@@ -412,6 +412,13 @@ def _stamp_site_counts(root: Path, coverage: dict, meetings: list[dict]) -> None
             text,
             count=1,
         )
+        text = re.sub(
+            r"(<p class=\"meta\">)\d+"
+            r"( live meeting counties and statewide coverage for all 67 Florida counties\.</p>)",
+            rf"\g<1>{live_count}\g<2>",
+            text,
+            count=1,
+        )
         home.write_text(text, encoding="utf-8")
     coverage_page = root / "docs" / "coverage.html"
     if coverage_page.exists():

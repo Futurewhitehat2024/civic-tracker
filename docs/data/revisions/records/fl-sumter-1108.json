@@ -1,0 +1,75 @@
+{
+  "id": "fl-sumter-1108",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "6c9bcfc33db1736a972e8c9c656afa9a99c8d2d4161f9d88398bc788baef27ad",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-11-17"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-sumter-1108"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1108"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12119"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Sumter County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Code Enforcement Special Master Hearing"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Code Enforcement Special Master Hearing"
+        },
+        "url": {
+          "from": null,
+          "to": "https://sumterclerkfl.portal.civicclerk.com/event/1108"
+        }
+      }
+    }
+  ]
+}

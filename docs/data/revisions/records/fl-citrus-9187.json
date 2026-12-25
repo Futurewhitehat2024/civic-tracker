@@ -1,0 +1,75 @@
+{
+  "id": "fl-citrus-9187",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "5a8992ee88ad5a0ddc40dcf7a79c467704ee3a5dc186ed72da9a1d9acf62e972",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-01"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-citrus-9187"
+        },
+        "identifier": {
+          "from": null,
+          "to": "9187"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12017"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Citrus County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Affordable Housing Advisory Committee"
+        },
+        "url": {
+          "from": null,
+          "to": "https://citrusclerk.portal.civicclerk.com/event/9187"
+        }
+      }
+    }
+  ]
+}

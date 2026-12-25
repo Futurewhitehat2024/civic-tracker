@@ -1,0 +1,75 @@
+{
+  "id": "fl-citrus-9039",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "04e43fe69ca3df3eb9c84e0d1fb21710032f647d96374a80fbc7e9fbdaf7cd42",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-citrus-9039"
+        },
+        "identifier": {
+          "from": null,
+          "to": "9039"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12017"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Citrus County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of County Commissioners Regular Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://citrusclerk.portal.civicclerk.com/event/9039"
+        }
+      }
+    }
+  ]
+}

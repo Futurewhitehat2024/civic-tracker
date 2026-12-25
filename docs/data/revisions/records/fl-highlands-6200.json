@@ -1,0 +1,75 @@
+{
+  "id": "fl-highlands-6200",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "32a760508ed6b73005b2e87048688c35ba3bf33b827def60d981c8d113ee402d",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-21"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-highlands-6200"
+        },
+        "identifier": {
+          "from": null,
+          "to": "6200"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12055"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Highlands County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners Regular Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Regular Board of County Commissioners Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://highlandscofl.portal.civicclerk.com/event/6200"
+        }
+      }
+    }
+  ]
+}

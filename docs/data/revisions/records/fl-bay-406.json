@@ -1,0 +1,70 @@
+{
+  "id": "fl-bay-406",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "9e2ecfed65381d739509d5ad92dcbef386b700f71bb7c7f410eb57b7120b9885",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-bay-406"
+        },
+        "identifier": {
+          "from": null,
+          "to": "406"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12005"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Bay County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "BOCC Regular Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://baycountyfl.primegov.com/Portal/Meeting?meetingTemplateId=1962"
+        }
+      }
+    }
+  ]
+}

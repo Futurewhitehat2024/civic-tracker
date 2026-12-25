@@ -1,0 +1,75 @@
+{
+  "id": "fl-sumter-1896",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "99d116fa19f39fae84c1edcb18c4c5ef6cb9c575b8998b59acdef125d8cf6a79",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-sumter-1896"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1896"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12119"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Sumter County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of Sumter County Commissioners Workshop"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "BOCC Workshop"
+        },
+        "url": {
+          "from": null,
+          "to": "https://sumterclerkfl.portal.civicclerk.com/event/1896"
+        }
+      }
+    }
+  ]
+}

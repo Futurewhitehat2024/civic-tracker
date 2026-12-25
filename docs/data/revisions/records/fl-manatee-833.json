@@ -1,0 +1,91 @@
+{
+  "id": "fl-manatee-833",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "9e168f6a68565616d42476c38f54b22a7fb9b08d98d9fb9712168cd5a3732b5f",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-03-24"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-manatee-833"
+        },
+        "identifier": {
+          "from": null,
+          "to": "833"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12081"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Manatee County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Code Enforcement Special Magistrate"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "March 24, 2027 - Special Magistrate Hearing"
+        },
+        "url": {
+          "from": null,
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=833&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "9eba48742c06f670d2ce4a464b266c12a3afd6e99c11e3f238f1f784cd7bb222",
+      "previousHash": "9e168f6a68565616d42476c38f54b22a7fb9b08d98d9fb9712168cd5a3732b5f",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=833&doctype=1",
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

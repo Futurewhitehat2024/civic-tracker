@@ -1,0 +1,70 @@
+{
+  "id": "fl-clay-2094",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "ce0705b73839ffd008f991b742f91d6aca6bdce328a184afab0d9023c194a48a",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-09"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-clay-2094"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2094"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12019"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Clay County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "The Springs CAC Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clay.primegov.com/Portal/Meeting?meetingTemplateId=9456"
+        }
+      }
+    }
+  ]
+}

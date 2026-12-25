@@ -1,0 +1,91 @@
+{
+  "id": "fl-manatee-830",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "fa8a39552fc2836307321cffc38b1ede86b03ce036db9b423f2d7e0093174ff3",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-07"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-manatee-830"
+        },
+        "identifier": {
+          "from": null,
+          "to": "830"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12081"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Manatee County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners Land Use"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "January 7, 2027 - Land Use Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=830&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "2b350dd3d871f833c31cf593dafffa1352d66f597757bc1cc1392e1d2929922d",
+      "previousHash": "fa8a39552fc2836307321cffc38b1ede86b03ce036db9b423f2d7e0093174ff3",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=830&doctype=1",
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

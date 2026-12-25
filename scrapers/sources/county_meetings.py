@@ -6,6 +6,8 @@ meeting records. Listed counties stay on the map without a live meeting feed.
 
 from __future__ import annotations
 
+import html
+import json
 import logging
 import re
 import xml.etree.ElementTree as ET
@@ -296,6 +298,183 @@ CHARLOTTE = {
     "portal": "https://charlottecountyfl.legistar.com/Calendar.aspx",
 }
 
+ST_JOHNS = {
+    "id": "st-johns-meetings",
+    "name": "St. Johns County meetings",
+    "slug": "st-johns",
+    "kind": "stjohns-agenda",
+    "fips": "12109",
+    "state": "FL",
+    "label": "St. Johns County Clerk agendas",
+    "api": "https://stjohnsclerk.com/board-records/agendas/",
+    "portal": "https://stjohnsclerk.com/board-records/agendas/",
+}
+
+MANATEE = {
+    "id": "manatee-meetings",
+    "name": "Manatee County meetings",
+    "slug": "manatee",
+    "kind": "onbase",
+    "dropid": "11",
+    "fips": "12081",
+    "state": "FL",
+    "label": "Manatee County OnBase Agenda Online",
+    "api": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/Search",
+    "portal": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/",
+}
+
+OSCEOLA = {
+    "id": "osceola-meetings",
+    "name": "Osceola County meetings",
+    "slug": "osceola",
+    "kind": "onbase",
+    "dropid": "4",
+    "fips": "12097",
+    "state": "FL",
+    "label": "Osceola County OnBase Agenda Online",
+    "api": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/Search",
+    "portal": "https://docs.osceola.org/OnBaseAgendaOnline/",
+}
+
+LEON = {
+    "id": "leon-meetings",
+    "name": "Leon County meetings",
+    "slug": "leon",
+    "kind": "leon-agenda",
+    "fips": "12073",
+    "state": "FL",
+    "label": "Leon County Commission agendas",
+    "api": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp",
+    "portal": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp",
+}
+
+CLAY = {
+    "id": "clay-meetings",
+    "name": "Clay County meetings",
+    "slug": "clay",
+    "kind": "primegov",
+    "fips": "12019",
+    "state": "FL",
+    "label": "Clay County PrimeGov",
+    "api": "https://clay.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+    "portal": "https://clay.primegov.com/public/portal",
+    "upcoming": "https://clay.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings",
+}
+
+HERNANDO = {
+    "id": "hernando-meetings",
+    "name": "Hernando County meetings",
+    "slug": "hernando",
+    "kind": "legistar",
+    "fips": "12053",
+    "state": "FL",
+    "label": "Hernando County Legistar",
+    "api": "https://webapi.legistar.com/v1/hernandocountyfl/events",
+    "portal": "https://hernandocountyfl.legistar.com/Calendar.aspx",
+}
+
+OKALOOSA = {
+    "id": "okaloosa-meetings",
+    "name": "Okaloosa County meetings",
+    "slug": "okaloosa",
+    "kind": "iqm2",
+    "fips": "12091",
+    "state": "FL",
+    "label": "Okaloosa County IQM2",
+    "api": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx",
+    "portal": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx",
+}
+
+BAY = {
+    "id": "bay-meetings",
+    "name": "Bay County meetings",
+    "slug": "bay",
+    "kind": "primegov",
+    "fips": "12005",
+    "state": "FL",
+    "label": "Bay County PrimeGov",
+    "api": "https://baycountyfl.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+    "portal": "https://baycountyfl.primegov.com/public/portal",
+    "upcoming": "https://baycountyfl.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings",
+}
+
+SANTA_ROSA = {
+    "id": "santa-rosa-meetings",
+    "name": "Santa Rosa County meetings",
+    "slug": "santa-rosa",
+    "kind": "civicclerk",
+    "tenant": "santarosacofl",
+    "fips": "12113",
+    "state": "FL",
+    "label": "Santa Rosa County CivicClerk",
+    "api": "https://santarosacofl.api.civicclerk.com/v1/Events",
+    "portal": "https://santarosacofl.portal.civicclerk.com",
+}
+
+MARTIN = {
+    "id": "martin-meetings",
+    "name": "Martin County meetings",
+    "slug": "martin",
+    "kind": "legistar",
+    "fips": "12085",
+    "state": "FL",
+    "label": "Martin County Legistar",
+    "api": "https://webapi.legistar.com/v1/martin/events",
+    "portal": "https://martin.legistar.com/Calendar.aspx",
+}
+
+INDIAN_RIVER = {
+    "id": "indian-river-meetings",
+    "name": "Indian River County meetings",
+    "slug": "indian-river",
+    "kind": "civicclerk",
+    "tenant": "indianrivercofl",
+    "fips": "12061",
+    "state": "FL",
+    "label": "Indian River County CivicClerk",
+    "api": "https://indianrivercofl.api.civicclerk.com/v1/Events",
+    "portal": "https://indianrivercofl.portal.civicclerk.com",
+}
+
+CITRUS = {
+    "id": "citrus-meetings",
+    "name": "Citrus County meetings",
+    "slug": "citrus",
+    "kind": "civicclerk",
+    "tenant": "citrusclerk",
+    "fips": "12017",
+    "state": "FL",
+    "label": "Citrus County CivicClerk",
+    "api": "https://citrusclerk.api.civicclerk.com/v1/Events",
+    "portal": "https://citrusclerk.portal.civicclerk.com",
+}
+
+SUMTER = {
+    "id": "sumter-meetings",
+    "name": "Sumter County meetings",
+    "slug": "sumter",
+    "kind": "civicclerk",
+    "tenant": "sumterclerkfl",
+    "fips": "12119",
+    "state": "FL",
+    "label": "Sumter County CivicClerk",
+    "api": "https://sumterclerkfl.api.civicclerk.com/v1/Events",
+    "portal": "https://sumterclerkfl.portal.civicclerk.com",
+}
+
+HIGHLANDS = {
+    "id": "highlands-meetings",
+    "name": "Highlands County meetings",
+    "slug": "highlands",
+    "kind": "civicclerk",
+    "tenant": "highlandscofl",
+    "fips": "12055",
+    "state": "FL",
+    "label": "Highlands County CivicClerk",
+    "api": "https://highlandscofl.api.civicclerk.com/v1/Events",
+    "portal": "https://highlandscofl.portal.civicclerk.com",
+}
+
 COUNTIES = (
     COLLIER,
     LEE,
@@ -318,6 +497,20 @@ COUNTIES = (
     ESCAMBIA,
     ALACHUA,
     CHARLOTTE,
+    ST_JOHNS,
+    MANATEE,
+    OSCEOLA,
+    LEON,
+    CLAY,
+    HERNANDO,
+    OKALOOSA,
+    BAY,
+    SANTA_ROSA,
+    MARTIN,
+    INDIAN_RIVER,
+    CITRUS,
+    SUMTER,
+    HIGHLANDS,
 )
 
 _MONTHS = {
@@ -431,6 +624,62 @@ def run_charlotte_meetings(ctx: RunContext) -> Outcome:
     return run_county_meetings(ctx, CHARLOTTE)
 
 
+def run_st_johns_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, ST_JOHNS)
+
+
+def run_manatee_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MANATEE)
+
+
+def run_osceola_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, OSCEOLA)
+
+
+def run_leon_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, LEON)
+
+
+def run_clay_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, CLAY)
+
+
+def run_hernando_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HERNANDO)
+
+
+def run_okaloosa_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, OKALOOSA)
+
+
+def run_bay_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, BAY)
+
+
+def run_santa_rosa_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, SANTA_ROSA)
+
+
+def run_martin_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MARTIN)
+
+
+def run_indian_river_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, INDIAN_RIVER)
+
+
+def run_citrus_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, CITRUS)
+
+
+def run_sumter_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, SUMTER)
+
+
+def run_highlands_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HIGHLANDS)
+
+
 def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
     state_path = ctx.state_dir / f"{county['id']}.json"
     state = load_state(state_path)
@@ -506,6 +755,8 @@ def _map_civicclerk(raw: dict, county: dict) -> dict | None:
     title = _title(raw)
     if not title:
         raise ValueError(f"CivicClerk event {event_id} is missing a name")
+    if title.lower().startswith("it test"):
+        return None
     start = raw.get("startDateTime") or raw.get("eventDate")
     day = _event_date(start)
     if not day:
@@ -653,6 +904,16 @@ def _fetch_events(ctx: RunContext, county: dict, start: date, end: date) -> list
         return _fetch_orange(ctx, county, start, end)
     if kind == "volusia-agenda":
         return _fetch_volusia(ctx, county, start, end)
+    if kind == "stjohns-agenda":
+        return _fetch_stjohns(ctx, county, start, end)
+    if kind == "onbase":
+        return _fetch_onbase(ctx, county, start, end)
+    if kind == "leon-agenda":
+        return _fetch_leon(ctx, county, start, end)
+    if kind == "primegov":
+        return _fetch_primegov(ctx, county, start, end)
+    if kind == "iqm2":
+        return _fetch_iqm2(ctx, county, start, end)
     raise HttpError(f"{county['id']} has no collector")
 
 
@@ -866,6 +1127,238 @@ def _fetch_volusia(ctx: RunContext, county: dict, start: date, end: date) -> lis
             }
         )
     return events
+
+
+def _fetch_stjohns(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    page = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    for row in re.findall(r"<tr[\s\S]*?</tr>", page, re.IGNORECASE):
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", row)).split())
+        day = _parse_human_date(text)
+        if not day or day < start.isoformat() or day > end.isoformat():
+            continue
+        agenda = re.search(
+            r'href="(https://stjohnsclerk.com/wp-content/uploads/[^"]+\.pdf)"[^>]*>\s*Agenda',
+            row,
+            re.IGNORECASE,
+        )
+        if not agenda:
+            continue
+        url = agenda.group(1)
+        event_id = url.rsplit("/", 1)[-1].removesuffix(".pdf")
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        special = "(Special)" in text
+        title = (
+            f"St. Johns County Board of County Commissioners special meeting {day}"
+            if special
+            else f"St. Johns County Board of County Commissioners agenda {day}"
+        )
+        events.append(
+            {
+                "id": event_id,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official St. Johns County Clerk Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_onbase(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    params = {
+        "dropid": str(county.get("dropid") or "4"),
+        "dropsv": f"{start.month:02d}/{start.day:02d}/{start.year} 00:00:00",
+        "dropev": f"{end.month:02d}/{end.day:02d}/{end.year} 00:00:00",
+    }
+    html = ctx.client.get_text(f"{county['api']}?{urlencode(params)}", headers=BROWSER_HEADERS)
+    meetings = _onbase_meetings(html)
+    portal = county["portal"].rstrip("/")
+    events: list[dict] = []
+    for row in meetings:
+        if not isinstance(row, dict):
+            continue
+        event_id = row.get("ID")
+        title = _plain(row.get("Name"))
+        day = _event_date(row.get("Time") or row.get("TimeString") or "")
+        if event_id is None or not title or not day:
+            continue
+        if "test meeting" in title.lower():
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        if row.get("IsAgendaAvailable"):
+            url = f"{portal}/Meetings/ViewMeeting?id={event_id}&doctype=1"
+        else:
+            url = f"{portal}/"
+        events.append(
+            {
+                "id": str(event_id),
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": _plain(row.get("MeetingTypeName")),
+                "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _onbase_meetings(html: str) -> list[dict]:
+    marker = '"Meetings":'
+    idx = html.find(marker)
+    if idx < 0:
+        raise HttpError("OnBase Agenda Online search did not include a Meetings array")
+    try:
+        payload, _end = json.JSONDecoder().raw_decode(html[idx + len(marker) :])
+    except ValueError as exc:
+        raise HttpError("OnBase Agenda Online Meetings array was not valid JSON") from exc
+    if not isinstance(payload, list):
+        raise HttpError("OnBase Agenda Online Meetings value was not an array")
+    return [row for row in payload if isinstance(row, dict)]
+
+
+def _fetch_leon(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    page = ctx.client.get_text(county["api"])
+    events: list[dict] = []
+    seen: set[str] = set()
+    for row in re.findall(r"<tr[\s\S]*?</tr>", page, re.IGNORECASE):
+        view = re.search(r"view\('(\d+)'\)", row)
+        if not view:
+            continue
+        cells = [
+            " ".join(html.unescape(re.sub(r"<[^>]+>", " ", cell)).split())
+            for cell in re.findall(r"<td[\s\S]*?</td>", row, re.IGNORECASE)
+        ]
+        if len(cells) < 5:
+            continue
+        day = _parse_human_date(cells[1])
+        item_no = cells[2]
+        title = cells[3]
+        kind = cells[4]
+        if item_no != "0" or kind != "Agenda" or not day or not title:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        event_id = view.group(1)
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        events.append(
+            {
+                "id": event_id,
+                "title": f"Leon County Commission {title}",
+                "date": day,
+                "url": f"https://www2.leoncountyfl.gov/coadmin/agenda/view.asp?id={event_id}",
+                "summary": "Official Leon County Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_primegov(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    rows: list[dict] = []
+    seen: set[object] = set()
+    for year in range(start.year, end.year + 1):
+        url = f"{county['api']}?year={year}"
+        payload = ctx.client.get_json_value(url, headers=BROWSER_HEADERS)
+        if not isinstance(payload, list):
+            raise HttpError(f"{county['api']} did not return a PrimeGov meeting array")
+        for row in payload:
+            if isinstance(row, dict) and row.get("id") not in seen:
+                seen.add(row.get("id"))
+                rows.append(row)
+    upcoming = county.get("upcoming")
+    if upcoming:
+        payload = ctx.client.get_json_value(upcoming, headers=BROWSER_HEADERS)
+        if isinstance(payload, list):
+            for row in payload:
+                if isinstance(row, dict) and row.get("id") not in seen:
+                    seen.add(row.get("id"))
+                    rows.append(row)
+    events: list[dict] = []
+    host = urlsplit(county["portal"]).netloc
+    for row in rows:
+        event_id = row.get("id")
+        title = _plain(row.get("title"))
+        day = _event_date(row.get("dateTime") or row.get("date") or "")
+        if event_id is None or not title or not day:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        template_id = None
+        for document in row.get("documentList") or []:
+            if isinstance(document, dict) and document.get("templateId") is not None:
+                template_id = document.get("templateId")
+                break
+        if template_id is not None:
+            url = f"https://{host}/Portal/Meeting?meetingTemplateId={template_id}"
+        else:
+            url = county["portal"]
+        events.append(
+            {
+                "id": str(event_id),
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": _plain(row.get("location")),
+                "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _fetch_iqm2(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    events: list[dict] = []
+    seen: set[str] = set()
+    host = urlsplit(county["portal"]).scheme + "://" + urlsplit(county["portal"]).netloc
+    for year in range(start.year, end.year + 1):
+        url = f"{county['api']}?From=1/1/{year}&To=12/31/{year}"
+        html = ctx.client.get_text(url, headers=BROWSER_HEADERS)
+        pattern = re.compile(
+            r'href="(/Citizens/Detail_Meeting\.aspx\?ID=(\d+))"[^>]*title="([^"]*)"[^>]*>'
+            r"([^<]+)</a>",
+            re.IGNORECASE,
+        )
+        for match in pattern.finditer(html):
+            path, event_id, info, label = match.groups()
+            day = _parse_human_date(label)
+            if not day or day < start.isoformat() or day > end.isoformat():
+                continue
+            if event_id in seen:
+                continue
+            seen.add(event_id)
+            board = _iqm2_field(info, "Board")
+            meeting_type = _iqm2_field(info, "Type")
+            title = " - ".join(part for part in (board, meeting_type) if part) or _plain(label)
+            if not title:
+                continue
+            events.append(
+                {
+                    "id": event_id,
+                    "title": title,
+                    "date": day,
+                    "url": f"{host}{path}",
+                    "summary": _plain(label),
+                    "documentType": "Meeting",
+                }
+            )
+    return events
+
+
+def _iqm2_field(info: str, label: str) -> str | None:
+    text = html.unescape(info).replace("\xa0", " ")
+    match = re.search(
+        rf"{label}:\s*(.+?)(?=\s+(?:Board|Type|Status):|\s*$)",
+        text,
+        re.IGNORECASE | re.DOTALL,
+    )
+    return _plain(match.group(1)) if match else None
 
 
 def _events_url(api: str, start: date, end: date, skip: int) -> str:

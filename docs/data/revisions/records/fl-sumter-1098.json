@@ -1,0 +1,75 @@
+{
+  "id": "fl-sumter-1098",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "80e201bf54cd05af49913d9cbf3c68f88900ccc319bbe495af89585522e3d977",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-08"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-sumter-1098"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1098"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12119"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Sumter County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of Sumter County Commissioners"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "BOCC Regular Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://sumterclerkfl.portal.civicclerk.com/event/1098"
+        }
+      }
+    }
+  ]
+}

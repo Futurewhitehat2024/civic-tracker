@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-25T15:18:40-05:00",
+  "updated": "2026-12-25T15:50:57-05:00",
   "status": {
-    "updated": "2026-12-25T15:18:40-05:00",
+    "updated": "2026-12-25T15:50:57-05:00",
     "items": [
       {
         "id": "alachua-meetings",
         "name": "Alachua County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 9,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -16,10 +16,22 @@
         "recordCount": 9
       },
       {
+        "id": "bay-meetings",
+        "name": "Bay County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-15",
+        "recordCount": 3
+      },
+      {
         "id": "brevard-meetings",
         "name": "Brevard County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 10,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 1,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -30,7 +42,7 @@
       {
         "id": "broward-meetings",
         "name": "Broward County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -42,8 +54,8 @@
       {
         "id": "charlotte-meetings",
         "name": "Charlotte County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 5,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 1,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -52,9 +64,33 @@
         "recordCount": 5
       },
       {
+        "id": "citrus-meetings",
+        "name": "Citrus County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 33,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-23",
+        "recordCount": 65
+      },
+      {
+        "id": "clay-meetings",
+        "name": "Clay County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-15",
+        "recordCount": 6
+      },
+      {
         "id": "collier-meetings",
         "name": "Collier County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 39,
         "errors": [],
         "stale": false,
@@ -78,8 +114,8 @@
       {
         "id": "duval-meetings",
         "name": "Duval County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 27,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 5,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -90,8 +126,8 @@
       {
         "id": "escambia-meetings",
         "name": "Escambia County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 77,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 53,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -112,9 +148,33 @@
         "recordCount": 3028
       },
       {
+        "id": "hernando-meetings",
+        "name": "Hernando County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 3,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-12",
+        "recordCount": 24
+      },
+      {
+        "id": "highlands-meetings",
+        "name": "Highlands County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 19,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-16",
+        "recordCount": 30
+      },
+      {
         "id": "hillsborough-meetings",
         "name": "Hillsborough County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -136,10 +196,22 @@
         "recordCount": 66
       },
       {
+        "id": "indian-river-meetings",
+        "name": "Indian River County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 17,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-23",
+        "recordCount": 38
+      },
+      {
         "id": "lake-meetings",
         "name": "Lake County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 32,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 22,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -150,7 +222,7 @@
       {
         "id": "lee-meetings",
         "name": "Lee County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -160,10 +232,34 @@
         "recordCount": 5
       },
       {
+        "id": "leon-meetings",
+        "name": "Leon County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-08",
+        "recordCount": 3
+      },
+      {
+        "id": "manatee-meetings",
+        "name": "Manatee County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 9,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-24",
+        "recordCount": 18
+      },
+      {
         "id": "marion-meetings",
         "name": "Marion County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 28,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 4,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -172,9 +268,21 @@
         "recordCount": 28
       },
       {
+        "id": "martin-meetings",
+        "name": "Martin County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 4,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-17",
+        "recordCount": 23
+      },
+      {
         "id": "miami-dade-meetings",
         "name": "Miami-Dade County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -184,9 +292,21 @@
         "recordCount": 5
       },
       {
+        "id": "okaloosa-meetings",
+        "name": "Okaloosa County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 6,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-23",
+        "recordCount": 9
+      },
+      {
         "id": "orange-meetings",
         "name": "Orange County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -196,9 +316,21 @@
         "recordCount": 3
       },
       {
+        "id": "osceola-meetings",
+        "name": "Osceola County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 1,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-04",
+        "recordCount": 7
+      },
+      {
         "id": "palm-beach-meetings",
         "name": "Palm Beach County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -210,8 +342,8 @@
       {
         "id": "pasco-meetings",
         "name": "Pasco County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 32,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 19,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -222,7 +354,7 @@
       {
         "id": "pinellas-meetings",
         "name": "Pinellas County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -234,8 +366,8 @@
       {
         "id": "polk-meetings",
         "name": "Polk County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 11,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 1,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -251,9 +383,21 @@
         "errors": []
       },
       {
+        "id": "santa-rosa-meetings",
+        "name": "Santa Rosa County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 8,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-18",
+        "recordCount": 19
+      },
+      {
         "id": "sarasota-meetings",
         "name": "Sarasota County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
+        "lastRun": "2026-12-25T15:50:57-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -265,8 +409,8 @@
       {
         "id": "seminole-meetings",
         "name": "Seminole County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 11,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -287,16 +431,40 @@
         "recordCount": 84
       },
       {
+        "id": "st-johns-meetings",
+        "name": "St. Johns County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-15",
+        "recordCount": 4
+      },
+      {
         "id": "st-lucie-meetings",
         "name": "St. Lucie County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 56,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 33,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
         "alarm": null,
         "latestRecordDate": "2027-03-24",
         "recordCount": 56
+      },
+      {
+        "id": "sumter-meetings",
+        "name": "Sumter County meetings",
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 24,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-23",
+        "recordCount": 35
       },
       {
         "id": "treasury",
@@ -315,8 +483,8 @@
       {
         "id": "volusia-meetings",
         "name": "Volusia County meetings",
-        "lastRun": "2026-12-25T15:18:40-05:00",
-        "records": 3,
+        "lastRun": "2026-12-25T15:50:57-05:00",
+        "records": 0,
         "errors": [],
         "stale": false,
         "staleAfterHours": 72,
@@ -1317,6 +1485,27 @@
       }
     },
     {
+      "id": "fl-manatee-833",
+      "kind": "meeting",
+      "title": "March 24, 2027 - Special Magistrate Hearing",
+      "date": "2027-03-24",
+      "url": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/",
+      "source": "Manatee County OnBase Agenda Online",
+      "summary": "Code Enforcement Special Magistrate",
+      "identifier": "833",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12081"
+      }
+    },
+    {
       "id": "fl-st-lucie-3507",
       "kind": "meeting",
       "title": "Board of Adjustments Meeting",
@@ -1335,6 +1524,27 @@
         "level": "county",
         "state": "FL",
         "countyFips": "12111"
+      }
+    },
+    {
+      "id": "fl-citrus-9256",
+      "kind": "meeting",
+      "title": "Board of County Commissioners Regular Meeting",
+      "date": "2027-03-23",
+      "url": "https://citrusclerk.portal.civicclerk.com/event/9256",
+      "source": "Citrus County CivicClerk",
+      "summary": "Board of County Commissioners",
+      "identifier": "9256",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12017"
       }
     },
     {
@@ -1359,6 +1569,27 @@
       }
     },
     {
+      "id": "fl-indian-river-2857",
+      "kind": "meeting",
+      "title": "Board of County Commissioners Meeting",
+      "date": "2027-03-23",
+      "url": "https://indianrivercofl.portal.civicclerk.com/event/2857",
+      "source": "Indian River County CivicClerk",
+      "summary": "Board of County Commissioners",
+      "identifier": "2857",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12061"
+      }
+    },
+    {
       "id": "fl-lake-4060",
       "kind": "meeting",
       "title": "BCC - Regular Board Meeting",
@@ -1380,14 +1611,14 @@
       }
     },
     {
-      "id": "fl-st-lucie-3537",
+      "id": "fl-okaloosa-2017",
       "kind": "meeting",
-      "title": "Board of County Commissioners Regular Meeting",
+      "title": "Board of County Commissioners - Regular Meeting (South)",
       "date": "2027-03-23",
-      "url": "https://stluciecofl.portal.civicclerk.com/event/3537",
-      "source": "St. Lucie County CivicClerk",
-      "summary": "Every 3rd Tuesday of the Month at 6:00 PM",
-      "identifier": "3537",
+      "url": "https://okaloosacountyfl.iqm2.com/Citizens/Detail_Meeting.aspx?ID=2017",
+      "source": "Okaloosa County IQM2",
+      "summary": "Mar 23, 2027 8:30 AM",
+      "identifier": "2017",
       "chamber": null,
       "documentType": "Meeting",
       "commentsCloseOn": null,
@@ -1397,70 +1628,7 @@
       "jurisdiction": {
         "level": "county",
         "state": "FL",
-        "countyFips": "12111"
-      }
-    },
-    {
-      "id": "fl-st-lucie-3651",
-      "kind": "meeting",
-      "title": "Mosquito Control District",
-      "date": "2027-03-23",
-      "url": "https://stluciecofl.portal.civicclerk.com/event/3651",
-      "source": "St. Lucie County CivicClerk",
-      "summary": "Every 3rd Tuesday of the Month at 6:01 PM",
-      "identifier": "3651",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12111"
-      }
-    },
-    {
-      "id": "fl-st-lucie-3668",
-      "kind": "meeting",
-      "title": "Erosion District",
-      "date": "2027-03-23",
-      "url": "https://stluciecofl.portal.civicclerk.com/event/3668",
-      "source": "St. Lucie County CivicClerk",
-      "summary": "Every 3rd Tuesday of the Month at 6:01 PM",
-      "identifier": "3668",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12111"
-      }
-    },
-    {
-      "id": "fl-collier-1763",
-      "kind": "meeting",
-      "title": "Special Magistrate Animal Control Hearing",
-      "date": "2027-03-19",
-      "url": "https://colliercofl.portal.civicclerk.com/event/1763",
-      "source": "Collier County CivicClerk",
-      "summary": "Special Magistrate",
-      "identifier": "1763",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
+        "countyFips": "12091"
       }
     }
   ],
@@ -1811,7 +1979,7 @@
     }
   ],
   "coverage": {
-    "updated": "2026-12-25T15:18:40-05:00",
+    "updated": "2026-12-25T15:50:57-05:00",
     "schemaVersion": "1.1.0",
     "states": [
       {
@@ -1882,7 +2050,7 @@
             "name": "Bay",
             "fullName": "Bay County, FL",
             "fips": "12005",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12013",
               "12045",
@@ -1898,7 +2066,13 @@
               "12131",
               "12133"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "primegov",
+                "api": "https://baycountyfl.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+                "portal": "https://baycountyfl.primegov.com/public/portal"
+              }
+            ]
           },
           {
             "name": "Bradford",
@@ -2032,7 +2206,7 @@
             "name": "Citrus",
             "fullName": "Citrus County, FL",
             "fips": "12017",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12053",
               "12075",
@@ -2046,13 +2220,19 @@
               "12083",
               "12119"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://citrusclerk.api.civicclerk.com/v1/Events",
+                "portal": "https://citrusclerk.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Clay",
             "fullName": "Clay County, FL",
             "fips": "12019",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12003",
               "12007",
@@ -2068,7 +2248,13 @@
               "12107",
               "12109"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "primegov",
+                "api": "https://clay.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+                "portal": "https://clay.primegov.com/public/portal"
+              }
+            ]
           },
           {
             "name": "Collier",
@@ -2422,7 +2608,7 @@
             "name": "Hernando",
             "fullName": "Hernando County, FL",
             "fips": "12053",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12017",
               "12101",
@@ -2434,13 +2620,19 @@
               "12101",
               "12119"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/hernandocountyfl/events",
+                "portal": "https://hernandocountyfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Highlands",
             "fullName": "Highlands County, FL",
             "fips": "12055",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12015",
               "12027",
@@ -2460,7 +2652,13 @@
               "12097",
               "12105"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://highlandscofl.api.civicclerk.com/v1/Events",
+                "portal": "https://highlandscofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Hillsborough",
@@ -2513,7 +2711,7 @@
             "name": "Indian River",
             "fullName": "Indian River County, FL",
             "fips": "12061",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12009",
               "12093",
@@ -2527,7 +2725,13 @@
               "12097",
               "12111"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://indianrivercofl.api.civicclerk.com/v1/Events",
+                "portal": "https://indianrivercofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Jackson",
@@ -2662,7 +2866,7 @@
             "name": "Leon",
             "fullName": "Leon County, FL",
             "fips": "12073",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12039",
               "12065",
@@ -2678,7 +2882,13 @@
               "12077",
               "12129"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "leon-agenda",
+                "api": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp",
+                "portal": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp"
+              }
+            ]
           },
           {
             "name": "Levy",
@@ -2756,7 +2966,7 @@
             "name": "Manatee",
             "fullName": "Manatee County, FL",
             "fips": "12081",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12027",
               "12049",
@@ -2772,7 +2982,13 @@
               "12105",
               "12115"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "onbase",
+                "api": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/Search",
+                "portal": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/"
+              }
+            ]
           },
           {
             "name": "Marion",
@@ -2810,7 +3026,7 @@
             "name": "Martin",
             "fullName": "Martin County, FL",
             "fips": "12085",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12043",
               "12051",
@@ -2826,7 +3042,13 @@
               "12099",
               "12111"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/martin/events",
+                "portal": "https://martin.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Miami-Dade",
@@ -2890,7 +3112,7 @@
             "name": "Okaloosa",
             "fullName": "Okaloosa County, FL",
             "fips": "12091",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "01039",
               "01053",
@@ -2902,7 +3124,13 @@
               "12113",
               "12131"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "iqm2",
+                "api": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx",
+                "portal": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Okeechobee",
@@ -2968,7 +3196,7 @@
             "name": "Osceola",
             "fullName": "Osceola County, FL",
             "fips": "12097",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12009",
               "12055",
@@ -2988,7 +3216,13 @@
               "12095",
               "12105"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "onbase",
+                "api": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/Search",
+                "portal": "https://docs.osceola.org/OnBaseAgendaOnline/"
+              }
+            ]
           },
           {
             "name": "Palm Beach",
@@ -3136,7 +3370,7 @@
             "name": "St. Johns",
             "fullName": "St. Johns County, FL",
             "fips": "12109",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12019",
               "12031",
@@ -3150,7 +3384,13 @@
               "12035",
               "12107"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "stjohns-agenda",
+                "api": "https://stjohnsclerk.com/board-records/agendas/",
+                "portal": "https://stjohnsclerk.com/board-records/agendas/"
+              }
+            ]
           },
           {
             "name": "St. Lucie",
@@ -3180,7 +3420,7 @@
             "name": "Santa Rosa",
             "fullName": "Santa Rosa County, FL",
             "fips": "12113",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "01053",
               "12033",
@@ -3191,7 +3431,13 @@
               "12033",
               "12091"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://santarosacofl.api.civicclerk.com/v1/Events",
+                "portal": "https://santarosacofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Sarasota",
@@ -3247,7 +3493,7 @@
             "name": "Sumter",
             "fullName": "Sumter County, FL",
             "fips": "12119",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12017",
               "12053",
@@ -3265,7 +3511,13 @@
               "12101",
               "12105"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://sumterclerkfl.api.civicclerk.com/v1/Events",
+                "portal": "https://sumterclerkfl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Suwannee",
@@ -3429,34 +3681,45 @@
     "summary": {
       "live": [
         "12001",
+        "12005",
         "12009",
         "12011",
         "12015",
+        "12017",
+        "12019",
         "12021",
         "12031",
         "12033",
+        "12053",
+        "12055",
         "12057",
+        "12061",
         "12069",
         "12071",
+        "12073",
+        "12081",
         "12083",
+        "12085",
         "12086",
+        "12091",
         "12095",
+        "12097",
         "12099",
         "12101",
         "12103",
         "12105",
+        "12109",
         "12111",
+        "12113",
         "12115",
         "12117",
+        "12119",
         "12127"
       ],
       "listed": [
         "12003",
-        "12005",
         "12007",
         "12013",
-        "12017",
-        "12019",
         "12023",
         "12027",
         "12029",
@@ -3469,28 +3732,17 @@
         "12047",
         "12049",
         "12051",
-        "12053",
-        "12055",
         "12059",
-        "12061",
         "12063",
         "12065",
         "12067",
-        "12073",
         "12075",
         "12077",
         "12079",
-        "12081",
-        "12085",
         "12087",
         "12089",
-        "12091",
         "12093",
-        "12097",
         "12107",
-        "12109",
-        "12113",
-        "12119",
         "12121",
         "12123",
         "12125",
@@ -3498,13 +3750,13 @@
         "12131",
         "12133"
       ],
-      "liveCount": 21,
-      "listedCount": 46
+      "liveCount": 35,
+      "listedCount": 32
     },
     "items": []
   },
   "activity": {
-    "updated": "2026-12-25T15:18:40-05:00",
+    "updated": "2026-12-25T15:50:57-05:00",
     "caption": "Daily published federal rules, bills, and county agendas by official record date",
     "days": [
       {
@@ -3775,7 +4027,7 @@
         "date": "2026-11-10",
         "rules": 20,
         "bills": 58,
-        "meetings": 19
+        "meetings": 30
       },
       {
         "date": "2026-11-11",
@@ -3787,13 +4039,13 @@
         "date": "2026-11-12",
         "rules": 27,
         "bills": 62,
-        "meetings": 11
+        "meetings": 19
       },
       {
         "date": "2026-11-13",
         "rules": 20,
         "bills": 4,
-        "meetings": 2
+        "meetings": 4
       },
       {
         "date": "2026-11-14",
@@ -3811,31 +4063,31 @@
         "date": "2026-11-16",
         "rules": 19,
         "bills": 9,
-        "meetings": 9
+        "meetings": 16
       },
       {
         "date": "2026-11-17",
         "rules": 17,
         "bills": 42,
-        "meetings": 29
+        "meetings": 46
       },
       {
         "date": "2026-11-18",
         "rules": 18,
         "bills": 72,
-        "meetings": 14
+        "meetings": 21
       },
       {
         "date": "2026-11-19",
         "rules": 20,
         "bills": 113,
-        "meetings": 8
+        "meetings": 17
       },
       {
         "date": "2026-11-20",
         "rules": 24,
         "bills": 51,
-        "meetings": 1
+        "meetings": 3
       },
       {
         "date": "2026-11-21",
@@ -3853,13 +4105,13 @@
         "date": "2026-11-23",
         "rules": 12,
         "bills": 3,
-        "meetings": 2
+        "meetings": 4
       },
       {
         "date": "2026-11-24",
         "rules": 19,
         "bills": 28,
-        "meetings": 2
+        "meetings": 4
       },
       {
         "date": "2026-11-25",
@@ -3895,31 +4147,31 @@
         "date": "2026-11-30",
         "rules": 22,
         "bills": 22,
-        "meetings": 4
+        "meetings": 5
       },
       {
         "date": "2026-12-01",
         "rules": 3,
         "bills": 31,
-        "meetings": 17
+        "meetings": 27
       },
       {
         "date": "2026-12-02",
         "rules": 18,
         "bills": 41,
-        "meetings": 10
+        "meetings": 13
       },
       {
         "date": "2026-12-03",
         "rules": 13,
         "bills": 82,
-        "meetings": 4
+        "meetings": 11
       },
       {
         "date": "2026-12-04",
         "rules": 31,
         "bills": 7,
-        "meetings": 1
+        "meetings": 3
       },
       {
         "date": "2026-12-05",
@@ -3937,31 +4189,31 @@
         "date": "2026-12-07",
         "rules": 15,
         "bills": 12,
-        "meetings": 6
+        "meetings": 11
       },
       {
         "date": "2026-12-08",
         "rules": 18,
         "bills": 51,
-        "meetings": 20
+        "meetings": 29
       },
       {
         "date": "2026-12-09",
         "rules": 25,
         "bills": 131,
-        "meetings": 4
+        "meetings": 11
       },
       {
         "date": "2026-12-10",
         "rules": 28,
         "bills": 121,
-        "meetings": 8
+        "meetings": 17
       },
       {
         "date": "2026-12-11",
         "rules": 21,
         "bills": 53,
-        "meetings": 3
+        "meetings": 5
       },
       {
         "date": "2026-12-12",
@@ -3979,31 +4231,31 @@
         "date": "2026-12-14",
         "rules": 19,
         "bills": 39,
-        "meetings": 8
+        "meetings": 11
       },
       {
         "date": "2026-12-15",
         "rules": 21,
         "bills": 80,
-        "meetings": 19
+        "meetings": 39
       },
       {
         "date": "2026-12-16",
         "rules": 15,
         "bills": 144,
-        "meetings": 11
+        "meetings": 17
       },
       {
         "date": "2026-12-17",
         "rules": 17,
         "bills": 94,
-        "meetings": 3
+        "meetings": 6
       },
       {
         "date": "2026-12-18",
         "rules": 21,
         "bills": 132,
-        "meetings": 1
+        "meetings": 2
       },
       {
         "date": "2026-12-19",
@@ -4021,13 +4273,13 @@
         "date": "2026-12-21",
         "rules": 24,
         "bills": 70,
-        "meetings": 1
+        "meetings": 4
       },
       {
         "date": "2026-12-22",
         "rules": 35,
         "bills": 84,
-        "meetings": 1
+        "meetings": 3
       },
       {
         "date": "2026-12-23",

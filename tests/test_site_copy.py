@@ -73,7 +73,7 @@ def _quoted_record(path: Path) -> bool:
 
 
 def _quoted_data(path: Path) -> bool:
-    """Shard, feed, and deadline files quote official records."""
+    """Shard, feed, deadline, and county meeting files quote official records."""
     rel = path.relative_to(DOCS).as_posix()
     return rel.startswith(
         (
@@ -89,6 +89,7 @@ def _quoted_data(path: Path) -> bool:
             "data/bills-index.json",
             "data/bills-recent.json",
             "data/activity-velocity.json",
+            "data/counties.json",
         )
     )
 

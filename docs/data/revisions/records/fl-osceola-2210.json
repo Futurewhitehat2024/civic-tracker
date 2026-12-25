@@ -1,0 +1,91 @@
+{
+  "id": "fl-osceola-2210",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "62cda433c92f051c978501433817841459d8b78dd15148ac15c8e855993f0cb0",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2210"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2210"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Bid and Proposal Openings"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Bid Opening"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2210&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "4df9a5f557e5bda5f074f7faeccfffd99750707d96ae24baf30088b621d05ec6",
+      "previousHash": "62cda433c92f051c978501433817841459d8b78dd15148ac15c8e855993f0cb0",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2210&doctype=1",
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}
