@@ -172,9 +172,12 @@
     if (open) {
       open.hidden = false;
       open.href = slug(name) + ".html";
+      open.textContent = "Open county briefing →";
     }
     document.querySelectorAll(".place-map .flmap path[data-c]").forEach(function (path) {
-      path.classList.toggle("is-selected", path.getAttribute("data-c") === name);
+      var match = path.getAttribute("data-c") === name;
+      path.classList.toggle("is-selected", match);
+      path.classList.toggle("is-hover", match);
     });
   }
 
@@ -183,10 +186,22 @@
       path.setAttribute("tabindex", "0");
       path.setAttribute("role", "button");
       path.addEventListener("mouseenter", function () {
+        path.classList.add("is-hover");
         showCountySummary(path.getAttribute("data-c"));
       });
+      path.addEventListener("mouseleave", function () {
+        if (!path.classList.contains("is-selected")) {
+          path.classList.remove("is-hover");
+        }
+      });
       path.addEventListener("focus", function () {
+        path.classList.add("is-hover");
         showCountySummary(path.getAttribute("data-c"));
+      });
+      path.addEventListener("blur", function () {
+        if (!path.classList.contains("is-selected")) {
+          path.classList.remove("is-hover");
+        }
       });
       path.addEventListener("click", function () {
         var name = path.getAttribute("data-c");

@@ -2,6 +2,7 @@
 
 ## Done
 
+- Wave 7 polishes the civic briefing layout, category headers, awards mobile rows, Florida county briefings, map preview, and Eastern Time freshness. `/api/health` reports wave 7.
 - Wave 6 frames the Florida map above the 900px desktop fold, polishes the awards table and search summary, shortens the 390px LIVE ACTIONS labels, adds Activity Velocity date ticks, and rewrites `/account` copy. `/api/health` reports wave 6.
 - Wave 5 upgrades the awards table, Florida 67-county lookup and SVG coverage map, 390px LIVE ACTIONS headline, single-icon theme toggle, Eastern Time freshness, homepage proof metrics, and the `/account` two-column layout. `/api/health` reports wave 5.
 - Wave 4 tightens the 390px header, single-section nav underlines, executive search cards, account and county forms, the briefings RSS feed, and `/api/health` wave metadata.

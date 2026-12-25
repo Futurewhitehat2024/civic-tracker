@@ -5,9 +5,13 @@ from __future__ import annotations
 import html
 import json
 import re
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from scripts.site_build.chrome import stamp_html
+
+EASTERN = ZoneInfo("America/New_York")
 
 
 def _load(path: Path) -> dict:
@@ -28,6 +32,21 @@ def _slug(name: str) -> str:
         .replace("'", "")
         .replace(" ", "-")
     )
+
+
+def format_et(value: str) -> str:
+    raw = str(value or "").strip()
+    if not raw:
+        return "Update time not listed"
+    try:
+        stamp = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except ValueError:
+        return raw
+    if stamp.tzinfo is None:
+        stamp = stamp.replace(tzinfo=EASTERN)
+    local = stamp.astimezone(EASTERN)
+    hour = local.strftime("%I").lstrip("0") or "12"
+    return f"{local.strftime('%b')} {local.day}, {local.year}, {hour}:{local.strftime('%M %p')} ET"
 
 
 def _county_rows(coverage: dict) -> list[dict]:
@@ -85,10 +104,12 @@ def _meeting_list(meetings: list[dict]) -> str:
     parts = ['<ol class="meeting-list">']
     for item in meetings:
         href = item.get("url") or "#"
+        date = str(item.get("date") or "")
         parts.append(
-            "<li>"
-            f'<a data-official="1" href="{_esc(href)}">{_esc(item.get("title"))}</a>'
-            f'<p class="meta">{_esc(item.get("date"))} · {_esc(item.get("source"))} · '
+            '<li class="meeting-card">'
+            f'<p class="meeting-date"><time datetime="{_esc(date)}">{_esc(date)}</time></p>'
+            f'<h3><a data-official="1" href="{_esc(href)}">{_esc(item.get("title"))}</a></h3>'
+            f'<p class="meta">{_esc(item.get("source"))} · '
             f'<a href="{_esc(href)}">Official county portal</a></p>'
             "</li>"
         )
@@ -96,11 +117,32 @@ def _meeting_list(meetings: list[dict]) -> str:
     return "".join(parts)
 
 
+def _nearby_html(county: dict, by_fips: dict[str, dict]) -> str:
+    borders = county.get("borders") if isinstance(county.get("borders"), list) else []
+    links = []
+    for fips in borders:
+        neighbor = by_fips.get(str(fips))
+        if not neighbor:
+            continue
+        name = str(neighbor.get("name") or "")
+        if not name:
+            continue
+        links.append(f'<a href="{_slug(name)}.html">{_esc(name)} County</a>')
+    if not links:
+        return "<p class=\"note\">Nearby county links are listed on the Florida Counties map.</p>"
+    return '<p class="nearby-counties">' + " · ".join(links) + "</p>"
+
+
 def county_page(
-    county: dict, meetings: list[dict], updated: str, bills_html: str
+    county: dict,
+    meetings: list[dict],
+    updated: str,
+    bills_html: str,
+    by_fips: dict[str, dict],
 ) -> str:
     name = str(county.get("name") or "County")
     live = county.get("status") == "live"
+    shown = meetings if live else []
     status = (
         "Live meeting and agenda records from the county portal."
         if live
@@ -113,10 +155,12 @@ def county_page(
     )
     portal = _portal(county)
     portal_html = (
-        f'<p><a data-official="1" href="{_esc(portal)}">Official county portal</a></p>'
+        f'<p><a class="btn btn-primary" data-official="1" href="{_esc(portal)}">'
+        "Official county portal</a></p>"
         if portal
         else "<p>No live county meeting portal is published for this county.</p>"
     )
+    stamp = format_et(updated)
     body = f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -130,28 +174,50 @@ def county_page(
   <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
-<body data-page-title="{_esc(name)} County">
+<body class="page-shell page-county" data-page-title="{_esc(name)} County">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap"></header>
   <main id="content" class="wrap">
-    <p class="page-kicker">Florida Counties</p>
-    <h1>{_esc(name)} County</h1>
-    <p>{badge}</p>
-    <p class="lead">{_esc(status)}</p>
-    <p class="note">As of {_esc(updated)}. FIPS {_esc(county.get("fips"))}.
-    Each meeting links to the official county portal.</p>
-    {portal_html}
-    <h2>Meetings and agendas</h2>
-    {_meeting_list(meetings if live else [])}
-    <h2>Florida Legislature bills</h2>
-    <p class="lead">Statewide Florida bills apply in every county.
-    Each item links to the bill page and the official Senate record.</p>
-    {bills_html}
-    <p><a href="../federal.html">Federal rulemaking</a> ·
-    <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a></p>
-    <p><a href="index.html">All Florida counties</a> ·
-    <a href="../coverage.html">Coverage and freshness</a> ·
-    <a href="../widgets/feeds/meetings.ics">County meetings calendar</a></p>
+    <header class="page-hero exec-header">
+      <p class="page-kicker">Florida Counties</p>
+      <h1>{_esc(name)} County</h1>
+      <p class="lead">{_esc(status)}</p>
+    </header>
+    <section class="county-brief card" aria-label="County summary">
+      <div class="kpi-strip">
+        <div><span>Coverage</span><strong>{badge}</strong></div>
+        <div><span>FIPS</span><strong>{_esc(county.get("fips"))}</strong></div>
+        <div><span>Meetings</span><strong>{len(shown)}</strong></div>
+        <div><span>Updated</span><strong>{_esc(stamp)}</strong></div>
+      </div>
+      {portal_html}
+      <p class="export-strip">
+        <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+        <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+        <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+      </p>
+    </section>
+    <section>
+      <h2>Meetings and agendas</h2>
+      {_meeting_list(shown)}
+    </section>
+    <section>
+      <h2>Nearby Florida counties</h2>
+      {_nearby_html(county, by_fips)}
+    </section>
+    <section>
+      <h2>Florida Legislature bills</h2>
+      <p class="lead">Statewide Florida bills apply in every county.
+      Each item links to the bill page and the official Senate record.</p>
+      {bills_html}
+    </section>
+    <nav class="cross-links" aria-label="Related coverage">
+      <a href="../federal.html">Federal rulemaking</a>
+      <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a>
+      <a href="index.html">All Florida counties</a>
+      <a href="../coverage.html">Coverage and freshness</a>
+      <a href="../money/awards.html">Contracts and awards</a>
+    </nav>
   </main>
   <footer class="site-footer wrap"></footer>
   <script src="../js/config.js"></script>
@@ -186,7 +252,7 @@ def index_lists(coverage: dict, meetings: list[dict]) -> tuple[str, str]:
             f'<h2><a href="{_slug(name)}.html">{_esc(name)} County</a></h2>'
             '<p><span class="badge-live">LIVE MEETING FEED</span></p>'
             f'<p class="meta">{counts.get(fips, 0)} published meeting records</p>'
-            f'<p><a class="btn btn-ghost" href="{_slug(name)}.html">Open county page</a></p>'
+            f'<p><a class="btn btn-ghost" href="{_slug(name)}.html">Open county briefing</a></p>'
             "</article>"
         )
     for row in listed:
@@ -208,10 +274,12 @@ def build_counties_from_repo(root: Path) -> int:
     meetings = [item for item in (feed.get("items") or []) if isinstance(item, dict)]
     updated = str(feed.get("updated") or coverage.get("updated") or "")
     bills_html = _bills_html(root)
+    rows = _county_rows(coverage)
+    by_fips = {str(row.get("fips") or ""): row for row in rows if row.get("fips")}
     out = docs / "place"
     out.mkdir(parents=True, exist_ok=True)
     written = 0
-    for county in _county_rows(coverage):
+    for county in rows:
         name = str(county.get("name") or "")
         if not name:
             continue
@@ -222,6 +290,7 @@ def build_counties_from_repo(root: Path) -> int:
                 _meetings_for(meetings, str(county.get("fips") or "")),
                 updated,
                 bills_html,
+                by_fips,
             ),
             encoding="utf-8",
         )
@@ -234,7 +303,7 @@ def build_counties_from_repo(root: Path) -> int:
         text = _fill(text, "listed-counties", listed_html)
         live_names = {
             str(row.get("name") or "")
-            for row in _county_rows(coverage)
+            for row in rows
             if row.get("status") == "live"
         }
         text = _paint_place_map(text, live_names)

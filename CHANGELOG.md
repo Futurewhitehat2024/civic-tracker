@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- Wave 7 raises the public briefing to a tighter civic layout: homepage lead signals, category KPI headers, stacked 390px award rows, Verified SAM.gov badges, richer Florida county briefings with Eastern Time stamps, and `/api/health` wave 7.
 - Wave 6 frames the Florida county map above the desktop fold with a selected-county summary, adds awards quick-filter tabs and single-line as-of dates, shortens the 390px LIVE ACTIONS labels, draws Activity Velocity date ticks, and replaces account implementation copy. Search shows a result-count summary. `/api/health` reports wave 6.
 - Wave 5 upgrades the awards table with a 3-column filter row, sortable columns, SAM.gov pills, and Eastern Time freshness. Florida county lookup covers all 67 counties, cities, and ZIP prefixes, with an inline SVG coverage map. LIVE ACTIONS stays unique and shows the headline on a 390px screen. Theme toggle uses one icon, the homepage proof metrics stay on one desktop row, and `/account` uses a two-column layout. `/api/health` reports wave 5.
 
