@@ -1,0 +1,70 @@
+{
+  "id": "fl-nassau-547",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "7e165839c1147f34b5980ea541846eedd4e592c7bfc75595b5c8d437aaf69f25",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-nassau-547"
+        },
+        "identifier": {
+          "from": null,
+          "to": "547"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12089"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Nassau County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Development Review Committee"
+        },
+        "url": {
+          "from": null,
+          "to": "https://nassaucountyfl.primegov.com/Portal/Meeting?meetingTemplateId=2298"
+        }
+      }
+    }
+  ]
+}

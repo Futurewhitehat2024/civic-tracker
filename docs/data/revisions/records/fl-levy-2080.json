@@ -1,0 +1,75 @@
+{
+  "id": "fl-levy-2080",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "275fab3a8b1545c8f4325b29176fd317b2e43a795d9efe437f6b6dd2c7c8260b",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-05"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-levy-2080"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2080"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12075"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Levy County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "General"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Joint Workshop - Town of Bronson"
+        },
+        "url": {
+          "from": null,
+          "to": "https://levycofl.portal.civicclerk.com/event/2080"
+        }
+      }
+    }
+  ]
+}

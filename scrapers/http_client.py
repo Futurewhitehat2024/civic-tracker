@@ -171,6 +171,37 @@ class PoliteClient:
             f"{self._host(url)} failed after {self.max_attempts} attempts: {last_error}"
         )
 
+    def post_form(
+        self,
+        url: str,
+        *,
+        body: dict[str, str],
+        headers: dict[str, str] | None = None,
+    ) -> str:
+        """POST an application/x-www-form-urlencoded body and return response text."""
+        self._reject_blocked(url)
+        last_error = "request failed"
+        for attempt in range(1, self.max_attempts + 1):
+            self._pause(url)
+            try:
+                response = self._client.post(url, data=body, headers=headers)
+            except (httpx.TimeoutException, httpx.TransportError) as exc:
+                last_error = redact(f"{type(exc).__name__}", self.secrets)
+                if attempt == self.max_attempts:
+                    break
+                self._backoff(attempt, None)
+                continue
+            if response.status_code in RETRYABLE_STATUS and attempt < self.max_attempts:
+                last_error = f"HTTP {response.status_code}"
+                self._backoff(attempt, response)
+                continue
+            if response.status_code >= 400:
+                raise HttpError(self._status_error(url, response))
+            return response.text
+        raise HttpError(
+            f"{self._host(url)} failed after {self.max_attempts} attempts: {last_error}"
+        )
+
     def get_text(
         self,
         url: str,

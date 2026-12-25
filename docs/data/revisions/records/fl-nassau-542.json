@@ -1,0 +1,70 @@
+{
+  "id": "fl-nassau-542",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "eaabe58044afbbbf5a16f446bcb1f1e5c3df68d0ab193055133c12e1664dfebb",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-08"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-nassau-542"
+        },
+        "identifier": {
+          "from": null,
+          "to": "542"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12089"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Nassau County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Code Enforcement Special Magistrate Hearing"
+        },
+        "url": {
+          "from": null,
+          "to": "https://nassaucountyfl.primegov.com/Portal/Meeting?meetingTemplateId=2278"
+        }
+      }
+    }
+  ]
+}

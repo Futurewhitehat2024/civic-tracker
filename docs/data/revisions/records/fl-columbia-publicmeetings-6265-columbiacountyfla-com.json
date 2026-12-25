@@ -1,0 +1,70 @@
+{
+  "id": "fl-columbia-publicmeetings-6265-columbiacountyfla-com",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "c731e5fec66d551c7aee7f613079b39bd8cfa54c38d9564ba7d82e0022f138f9",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-18"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-columbia-publicmeetings-6265-columbiacountyfla-com"
+        },
+        "identifier": {
+          "from": null,
+          "to": "publicmeetings-6265-columbiacountyfla-com"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12023"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Columbia County meeting calendar"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Holiday - COUNTY OFFICES CLOSED -"
+        },
+        "url": {
+          "from": null,
+          "to": "https://www.columbiacountyfla.com/MeetingCalendar.aspx"
+        }
+      }
+    }
+  ]
+}

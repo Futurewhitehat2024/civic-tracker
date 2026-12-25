@@ -1,0 +1,70 @@
+{
+  "id": "fl-nassau-543",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "ae5e814a28220d26a88165d4a3f5f198abcf8ce88b5b3f54134bbd449bdd9d99",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-14"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-nassau-543"
+        },
+        "identifier": {
+          "from": null,
+          "to": "543"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12089"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Nassau County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of County Commissioners Special Meeting re: Budget"
+        },
+        "url": {
+          "from": null,
+          "to": "https://nassaucountyfl.primegov.com/Portal/Meeting?meetingTemplateId=2282"
+        }
+      }
+    }
+  ]
+}

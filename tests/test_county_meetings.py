@@ -7,6 +7,7 @@ from scrapers.sources.county_meetings import (
     BAY,
     CLAY,
     COLLIER,
+    COLUMBIA,
     COUNTIES,
     DUVAL,
     HIGHLANDS,
@@ -14,8 +15,11 @@ from scrapers.sources.county_meetings import (
     MANATEE,
     OKALOOSA,
     OSCEOLA,
+    PUTNAM,
     ST_JOHNS,
     VOLUSIA,
+    WAKULLA,
+    WALTON,
     map_event,
     run_county_meetings,
 )
@@ -44,7 +48,10 @@ def test_parse_sources_includes_live_county_collectors() -> None:
     assert "manatee-meetings" in parse_sources("counties")
     assert "leon-meetings" in parse_sources("counties")
     assert "highlands-meetings" in parse_sources("counties")
-    assert len(parse_sources("counties")) == 35
+    assert "nassau-meetings" in parse_sources("counties")
+    assert "flagler-meetings" in parse_sources("counties")
+    assert "taylor-meetings" in parse_sources("counties")
+    assert len(parse_sources("counties")) == 51
 
 
 def test_florida_registry_lists_every_county() -> None:
@@ -62,6 +69,9 @@ def test_florida_registry_lists_every_county() -> None:
     assert counties["12109"]["status"] == "live"
     assert counties["12081"]["status"] == "live"
     assert counties["12073"]["status"] == "live"
+    assert counties["12089"]["status"] == "live"
+    assert counties["12035"]["status"] == "live"
+    assert counties["12123"]["status"] == "live"
     assert counties["12003"]["status"] == "listed"
     assert {row["fips"] for row in live} == {county["fips"] for county in COUNTIES}
     pack = county_pack("12021")
@@ -532,3 +542,147 @@ def test_highlands_collector_skips_published_it_test_events(tmp_path) -> None:
     item = load_feed(tmp_path / "counties.json")["items"][0]
     assert item["id"] == "fl-highlands-1200"
     assert item["jurisdiction"]["countyFips"] == "12055"
+
+
+class CivicWebClient:
+    def __init__(self, payload: list[dict]) -> None:
+        self.payload = payload
+        self.urls: list[str] = []
+
+    def get_json_value(self, url: str, *, params=None, headers=None):
+        self.urls.append(url)
+        return self.payload
+
+
+def test_civicweb_collector_reads_walton_meetings(tmp_path) -> None:
+    client = CivicWebClient(
+        [
+            {
+                "Id": 7402,
+                "Name": "Tourist Development Council - Jan 07 2027",
+                "MeetingDate": "2027-01-07",
+                "MeetingLocation": "South Walton Annex Board Room",
+                "Published": True,
+            }
+        ]
+    )
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2027, 3, 25),
+    )
+    outcome = run_county_meetings(ctx, WALTON)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-walton-7402"
+    assert item["date"] == "2027-01-07"
+    assert item["url"] == (
+        "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&id=7402"
+    )
+    assert item["jurisdiction"]["countyFips"] == "12131"
+
+
+def test_ical_collector_reads_columbia_meeting_feed(tmp_path) -> None:
+    ical = """BEGIN:VCALENDAR
+BEGIN:VEVENT
+UID:publicmeetings-3604@columbiacountyfla.com
+DTSTART;TZID=America/New_York:20261203T093000
+SUMMARY:Board of County Commissioners - Regular Meeting
+DESCRIPTION:Board: Board of County Commissioners\\nURL: https://www.columbiacountyfla.com/MeetingDetails.asp?Id=3604
+LOCATION:School Board Administrative Complex
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:publicmeetings-3605@columbiacountyfla.com
+DTSTART;TZID=America/New_York:20261217T173000
+SUMMARY:Board of County Commissioners - Regular Meeting
+DESCRIPTION:URL: https://www.columbiacountyfla.com/MeetingDetails.asp?Id=3605
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:publicmeetings-9001@columbiacountyfla.com
+DTSTART;TZID=America/New_York:20261225T000000
+SUMMARY:Holiday - COUNTY OFFICES CLOSED -
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
+"""
+    client = TextClient(ical)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, COLUMBIA)
+    assert outcome.records == 1
+    feed = load_feed(tmp_path / "counties.json")
+    assert len(feed["items"]) == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-columbia-publicmeetings-3604-columbiacountyfla-com"
+    assert item["date"] == "2026-12-03"
+    assert item["url"] == "https://www.columbiacountyfla.com/MeetingDetails.asp?Id=3604"
+    assert item["jurisdiction"]["countyFips"] == "12023"
+
+
+class PutnamClient:
+    def __init__(self) -> None:
+        self.urls: list[str] = []
+
+    def get_text(self, url: str, *, params=None, headers=None) -> str:
+        self.urls.append(url)
+        return """
+        <table>
+        <tr>
+        <td class="hidden" id="id">6401</td>
+        <td class="docLabel">12/8/2026 BoCC Regular and Port Authority Meeting Agenda</td>
+        </tr>
+        </table>
+        """
+
+    def post_form(self, url: str, *, body: dict, headers=None) -> str:
+        self.urls.append(url)
+        assert body["uploadID"] == "6401"
+        return "613291.pdf"
+
+
+def test_putnam_collector_reads_document_viewer_rows(tmp_path) -> None:
+    client = PutnamClient()
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, PUTNAM)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-putnam-6401"
+    assert item["date"] == "2026-12-08"
+    assert item["url"] == "https://apps.putnam-fl.com/imagetmp/613291.pdf"
+    assert item["jurisdiction"]["countyFips"] == "12107"
+
+
+def test_wakulla_collector_prefers_final_agenda_pdf(tmp_path) -> None:
+    html = """
+    <a href="December 14 2026 BOCC Draft Agenda Outline.remediated.pdf">Draft</a>
+    <a href="December 14 2026 BOCC Final Agenda Outline.remediated.pdf">
+      December 14, 2026 BOCC Final Agenda Outline
+    </a>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, WAKULLA)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["date"] == "2026-12-14"
+    assert item["url"] == (
+        "https://www.mywakulla.com/December%2014%202026%20BOCC%20Final%20Agenda%20Outline.remediated.pdf"
+    )
+    assert item["jurisdiction"]["countyFips"] == "12129"
