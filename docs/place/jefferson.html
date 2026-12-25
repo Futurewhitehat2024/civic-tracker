@@ -61,26 +61,43 @@
     </header>
     <section class="county-brief card" aria-label="County summary">
       <div class="kpi-strip">
-        <div><span>Coverage</span><strong><span class="badge-listed">Statewide only</span></strong></div>
+        <div><span>Coverage</span><strong><span class="badge-listed">STATEWIDE COVERAGE</span></strong></div>
         <div><span>FIPS</span><strong>12065</strong></div>
         <div><span>Meetings</span><strong>0</strong></div>
         <div><span>Updated</span><strong>Dec 24, 2026, 8:14 PM ET</strong></div>
       </div>
-      <p>No live county meeting portal is published for this county.</p>
-      <p class="export-strip">
-        <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-        <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-        <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-      </p>
+      <div class="county-actions">
+        <p>No live county meeting portal is published for this county.</p>
+        <p class="export-strip">
+          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+        </p>
+      </div>
     </section>
-    <section>
-      <h2>Meetings and agendas</h2>
-      <p class="empty">This county currently has statewide Florida Legislature and federal coverage. A live county meeting feed is not published for this county.</p>
-    </section>
-    <section>
-      <h2>Nearby Florida counties</h2>
-      <p class="nearby-counties"><a href="leon.html">Leon County</a> · <a href="madison.html">Madison County</a> · <a href="taylor.html">Taylor County</a> · <a href="wakulla.html">Wakulla County</a></p>
-    </section>
+    <div class="county-layout">
+      <section class="county-meetings">
+        <h2>Meetings and agendas</h2>
+        <p class="empty">This county currently has statewide Florida Legislature and federal coverage. A live county meeting feed is not published for this county.</p>
+      </section>
+      <aside class="county-side" aria-label="County navigation">
+        <section class="county-side-card">
+          <h2>Nearby Florida counties</h2>
+          <div class="nearby-counties"><a href="leon.html">Leon County</a><a href="madison.html">Madison County</a><a href="taylor.html">Taylor County</a><a href="wakulla.html">Wakulla County</a></div>
+        </section>
+        <section class="county-side-card">
+          <h2>Statewide Florida &amp; Federal</h2>
+          <nav class="county-side-links" aria-label="Statewide Florida and Federal">
+            <a href="../bills/index.html?jurisdiction=fl">Florida legislation</a>
+            <a href="../federal.html">Federal rulemaking</a>
+            <a href="../money/awards.html">Contracts &amp; Awards</a>
+            <a href="../money/spending.html">Federal spending</a>
+            <a href="index.html">All Florida counties</a>
+            <a href="../coverage.html">Coverage and freshness</a>
+          </nav>
+        </section>
+      </aside>
+    </div>
     <section>
       <h2>Florida Legislature bills</h2>
       <p class="lead">Statewide Florida bills apply in every county.
@@ -88,11 +105,11 @@
       <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
     </section>
     <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Federal rulemaking</a>
-      <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a>
-      <a href="index.html">All Florida counties</a>
-      <a href="../coverage.html">Coverage and freshness</a>
-      <a href="../money/awards.html">Contracts and awards</a>
+      <a href="../federal.html">Rulemaking</a>
+      <a href="../bills/index.html">Legislation</a>
+      <a href="../money/awards.html">Contracts &amp; Awards</a>
+      <a href="../money/spending.html">Federal spending</a>
+      <a href="index.html">Florida Counties</a>
     </nav>
   </main>
   <footer class="site-footer wrap">

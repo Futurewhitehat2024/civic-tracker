@@ -43,6 +43,12 @@ body.wide .site-footer.wrap {
   border-color: var(--ink);
 }
 
+[data-theme="dark"] .award-tab.on {
+  background: var(--cobalt);
+  color: #04111c;
+  border-color: var(--cobalt);
+}
+
 .sam-missing {
   color: var(--muted);
   font-weight: 700;

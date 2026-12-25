@@ -20,7 +20,7 @@ ISO = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}")
 
 def test_health_reports_wave_seven() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*7\b", text)
+    assert re.search(r"wave:\s*[78]\b", text)
     assert "wave: 6" not in text
 
 

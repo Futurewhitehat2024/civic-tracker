@@ -9,7 +9,7 @@ export async function onRequestGet(context) {
     ok: true,
     service: "govwatcher",
     hosting: "cloudflare-pages",
-    wave: 7,
+    wave: 8,
     supabase: store,
     flags: PRODUCTION_FLAGS,
     plans: Object.keys(catalog()),

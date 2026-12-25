@@ -130,7 +130,7 @@ def _nearby_html(county: dict, by_fips: dict[str, dict]) -> str:
         links.append(f'<a href="{_slug(name)}.html">{_esc(name)} County</a>')
     if not links:
         return "<p class=\"note\">Nearby county links are listed on the Florida Counties map.</p>"
-    return '<p class="nearby-counties">' + " · ".join(links) + "</p>"
+    return '<div class="nearby-counties">' + "".join(links) + "</div>"
 
 
 def county_page(
@@ -151,12 +151,12 @@ def county_page(
     badge = (
         '<span class="badge-live">LIVE MEETING FEED</span>'
         if live
-        else '<span class="badge-listed">Statewide only</span>'
+        else '<span class="badge-listed">STATEWIDE COVERAGE</span>'
     )
     portal = _portal(county)
     portal_html = (
-        f'<p><a class="btn btn-primary" data-official="1" href="{_esc(portal)}">'
-        "Official county portal</a></p>"
+        f'<a class="btn btn-primary" data-official="1" href="{_esc(portal)}">'
+        "Official county portal</a>"
         if portal
         else "<p>No live county meeting portal is published for this county.</p>"
     )
@@ -190,21 +190,38 @@ def county_page(
         <div><span>Meetings</span><strong>{len(shown)}</strong></div>
         <div><span>Updated</span><strong>{_esc(stamp)}</strong></div>
       </div>
-      {portal_html}
-      <p class="export-strip">
-        <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-        <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-        <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-      </p>
+      <div class="county-actions">
+        {portal_html}
+        <p class="export-strip">
+          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+        </p>
+      </div>
     </section>
-    <section>
-      <h2>Meetings and agendas</h2>
-      {_meeting_list(shown)}
-    </section>
-    <section>
-      <h2>Nearby Florida counties</h2>
-      {_nearby_html(county, by_fips)}
-    </section>
+    <div class="county-layout">
+      <section class="county-meetings">
+        <h2>Meetings and agendas</h2>
+        {_meeting_list(shown)}
+      </section>
+      <aside class="county-side" aria-label="County navigation">
+        <section class="county-side-card">
+          <h2>Nearby Florida counties</h2>
+          {_nearby_html(county, by_fips)}
+        </section>
+        <section class="county-side-card">
+          <h2>Statewide Florida &amp; Federal</h2>
+          <nav class="county-side-links" aria-label="Statewide Florida and Federal">
+            <a href="../bills/index.html?jurisdiction=fl">Florida legislation</a>
+            <a href="../federal.html">Federal rulemaking</a>
+            <a href="../money/awards.html">Contracts &amp; Awards</a>
+            <a href="../money/spending.html">Federal spending</a>
+            <a href="index.html">All Florida counties</a>
+            <a href="../coverage.html">Coverage and freshness</a>
+          </nav>
+        </section>
+      </aside>
+    </div>
     <section>
       <h2>Florida Legislature bills</h2>
       <p class="lead">Statewide Florida bills apply in every county.
@@ -212,11 +229,11 @@ def county_page(
       {bills_html}
     </section>
     <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Federal rulemaking</a>
-      <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a>
-      <a href="index.html">All Florida counties</a>
-      <a href="../coverage.html">Coverage and freshness</a>
-      <a href="../money/awards.html">Contracts and awards</a>
+      <a href="../federal.html">Rulemaking</a>
+      <a href="../bills/index.html">Legislation</a>
+      <a href="../money/awards.html">Contracts &amp; Awards</a>
+      <a href="../money/spending.html">Federal spending</a>
+      <a href="index.html">Florida Counties</a>
     </nav>
   </main>
   <footer class="site-footer wrap"></footer>
