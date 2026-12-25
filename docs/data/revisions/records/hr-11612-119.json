@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/11612"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T12:39:01-05:00",
+      "action": "changed",
+      "hash": "49ac249b0780a4effb71f7e10a4561656fefd563470d2824706d6dd824998a22",
+      "previousHash": "51c831b08e96a186228c48c7d5b78629c5ee3d9fff0453a57e26a94648d63eaf",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

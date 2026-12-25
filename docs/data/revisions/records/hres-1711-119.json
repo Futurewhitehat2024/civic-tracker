@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/1711"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T12:39:01-05:00",
+      "action": "changed",
+      "hash": "abe438adfebd5de8f6719e35526c4554bdd241c5aaf1a8938c19e09b40afb97b",
+      "previousHash": "470d14d895fc85c9fc2b5b10b513c6c39fdea2a6c730f1b113d5fdbacc1147d6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
