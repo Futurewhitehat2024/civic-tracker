@@ -1,0 +1,75 @@
+{
+  "id": "fl-jackson-811",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "1e29a6d8a26253b158a402dce5c6c44127465e76ad699369d05c9d9c2b3fb040",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-03-09"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-jackson-811"
+        },
+        "identifier": {
+          "from": null,
+          "to": "811"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12063"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Jackson County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Regular Commission Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Commissioners - 2nd Tuesday"
+        },
+        "url": {
+          "from": null,
+          "to": "https://jacksoncofl.portal.civicclerk.com/event/811"
+        }
+      }
+    }
+  ]
+}

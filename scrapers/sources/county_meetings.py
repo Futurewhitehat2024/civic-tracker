@@ -1,4 +1,4 @@
-"""Florida county meeting collectors from public CivicClerk, Legistar, Granicus, and agenda pages.
+"""Florida county meeting collectors from official public portals.
 
 A county is marked live in county-coverage.json only after its collector publishes
 meeting records. Listed counties stay on the map without a live meeting feed.
@@ -13,7 +13,7 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import quote, urlencode, urljoin, urlsplit
 
 from scrapers.context import Outcome, RunContext
 from scrapers.geo import county_jurisdiction
@@ -475,6 +475,208 @@ HIGHLANDS = {
     "portal": "https://highlandscofl.portal.civicclerk.com",
 }
 
+NASSAU = {
+    "id": "nassau-meetings",
+    "name": "Nassau County meetings",
+    "slug": "nassau",
+    "kind": "primegov",
+    "fips": "12089",
+    "state": "FL",
+    "label": "Nassau County PrimeGov",
+    "api": "https://nassaucountyfl.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+    "portal": "https://nassaucountyfl.primegov.com/public/portal",
+    "upcoming": "https://nassaucountyfl.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings",
+}
+
+MONROE = {
+    "id": "monroe-meetings",
+    "name": "Monroe County meetings",
+    "slug": "monroe",
+    "kind": "granicus",
+    "fips": "12087",
+    "state": "FL",
+    "label": "Monroe County Granicus",
+    "api": "https://monroecounty-fl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+    "portal": "https://monroecounty-fl.granicus.com/ViewPublisher.php?view_id=1",
+}
+
+PUTNAM = {
+    "id": "putnam-meetings",
+    "name": "Putnam County meetings",
+    "slug": "putnam",
+    "kind": "putnam-agenda",
+    "fips": "12107",
+    "state": "FL",
+    "label": "Putnam County document viewer",
+    "api": "https://apps.putnam-fl.com/bocc/putFileUploadViewer/main.php",
+    "portal": "https://apps.putnam-fl.com/bocc/putFileUploadViewer/",
+}
+
+COLUMBIA = {
+    "id": "columbia-meetings",
+    "name": "Columbia County meetings",
+    "slug": "columbia",
+    "kind": "ical",
+    "fips": "12023",
+    "state": "FL",
+    "label": "Columbia County meeting calendar",
+    "api": "https://www.columbiacountyfla.com/MeetingCalendarFeed.ashx",
+    "portal": "https://www.columbiacountyfla.com/MeetingCalendar.aspx",
+}
+
+WALTON = {
+    "id": "walton-meetings",
+    "name": "Walton County meetings",
+    "slug": "walton",
+    "kind": "civicweb",
+    "fips": "12131",
+    "state": "FL",
+    "label": "Walton County CivicWeb",
+    "api": "https://walton.civicweb.net/Services/MeetingsService.svc/meetings",
+    "portal": "https://walton.civicweb.net/Portal/MeetingInformation.aspx",
+}
+
+FLAGLER = {
+    "id": "flagler-meetings",
+    "name": "Flagler County meetings",
+    "slug": "flagler",
+    "kind": "civicclerk",
+    "tenant": "flaglercofl",
+    "fips": "12035",
+    "state": "FL",
+    "label": "Flagler County CivicClerk",
+    "api": "https://flaglercofl.api.civicclerk.com/v1/Events",
+    "portal": "https://flaglercofl.portal.civicclerk.com",
+}
+
+SUWANNEE = {
+    "id": "suwannee-meetings",
+    "name": "Suwannee County meetings",
+    "slug": "suwannee",
+    "kind": "civicclerk",
+    "tenant": "suwanneecofl",
+    "fips": "12121",
+    "state": "FL",
+    "label": "Suwannee County CivicClerk",
+    "api": "https://suwanneecofl.api.civicclerk.com/v1/Events",
+    "portal": "https://suwanneecofl.portal.civicclerk.com",
+}
+
+HENDRY = {
+    "id": "hendry-meetings",
+    "name": "Hendry County meetings",
+    "slug": "hendry",
+    "kind": "civicweb",
+    "fips": "12051",
+    "state": "FL",
+    "label": "Hendry County CivicWeb",
+    "api": "https://hendryfla.civicweb.net/Services/MeetingsService.svc/meetings",
+    "portal": "https://hendryfla.civicweb.net/Portal/MeetingInformation.aspx",
+}
+
+LEVY = {
+    "id": "levy-meetings",
+    "name": "Levy County meetings",
+    "slug": "levy",
+    "kind": "civicclerk",
+    "tenant": "levycofl",
+    "fips": "12075",
+    "state": "FL",
+    "label": "Levy County CivicClerk",
+    "api": "https://levycofl.api.civicclerk.com/v1/Events",
+    "portal": "https://levycofl.portal.civicclerk.com",
+}
+
+OKEECHOBEE = {
+    "id": "okeechobee-meetings",
+    "name": "Okeechobee County meetings",
+    "slug": "okeechobee",
+    "kind": "granicus",
+    "fips": "12093",
+    "state": "FL",
+    "label": "Okeechobee County Granicus",
+    "api": "https://okeechobee.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+    "portal": "https://okeechobee.granicus.com/ViewPublisher.php?view_id=1",
+}
+
+WAKULLA = {
+    "id": "wakulla-meetings",
+    "name": "Wakulla County meetings",
+    "slug": "wakulla",
+    "kind": "wakulla-agenda",
+    "fips": "12129",
+    "state": "FL",
+    "label": "Wakulla County board meetings",
+    "api": "https://www.mywakulla.com/board_meetings/2026_board_meetings.php",
+    "portal": "https://www.mywakulla.com/board_meetings/",
+    "pages": (
+        "https://www.mywakulla.com/board_meetings/2026_board_meetings.php",
+        "https://www.mywakulla.com/board_meetings/2027_board_meetings.php",
+    ),
+}
+
+DESOTO = {
+    "id": "desoto-meetings",
+    "name": "DeSoto County meetings",
+    "slug": "desoto",
+    "kind": "legistar",
+    "fips": "12027",
+    "state": "FL",
+    "label": "DeSoto County Legistar",
+    "api": "https://webapi.legistar.com/v1/desotobocc/events",
+    "portal": "https://desotobocc.legistar.com/Calendar.aspx",
+}
+
+HARDEE = {
+    "id": "hardee-meetings",
+    "name": "Hardee County meetings",
+    "slug": "hardee",
+    "kind": "granicus",
+    "fips": "12049",
+    "state": "FL",
+    "label": "Hardee County Granicus",
+    "api": "https://hardeecountyfl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+    "portal": "https://hardeecountyfl.granicus.com/ViewPublisher.php?view_id=1",
+}
+
+JACKSON = {
+    "id": "jackson-meetings",
+    "name": "Jackson County meetings",
+    "slug": "jackson",
+    "kind": "civicclerk",
+    "tenant": "jacksoncofl",
+    "fips": "12063",
+    "state": "FL",
+    "label": "Jackson County CivicClerk",
+    "api": "https://jacksoncofl.api.civicclerk.com/v1/Events",
+    "portal": "https://jacksoncofl.portal.civicclerk.com",
+}
+
+WASHINGTON = {
+    "id": "washington-meetings",
+    "name": "Washington County meetings",
+    "slug": "washington",
+    "kind": "civicweb",
+    "fips": "12133",
+    "state": "FL",
+    "label": "Washington County CivicWeb",
+    "api": "https://washingtonfl.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings",
+    "portal": "https://washingtonfl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx",
+}
+
+TAYLOR = {
+    "id": "taylor-meetings",
+    "name": "Taylor County meetings",
+    "slug": "taylor",
+    "kind": "civicclerk",
+    "tenant": "taylorcofl",
+    "fips": "12123",
+    "state": "FL",
+    "label": "Taylor County CivicClerk",
+    "api": "https://taylorcofl.api.civicclerk.com/v1/Events",
+    "portal": "https://taylorcofl.portal.civicclerk.com",
+}
+
 COUNTIES = (
     COLLIER,
     LEE,
@@ -511,6 +713,22 @@ COUNTIES = (
     CITRUS,
     SUMTER,
     HIGHLANDS,
+    NASSAU,
+    MONROE,
+    PUTNAM,
+    COLUMBIA,
+    WALTON,
+    FLAGLER,
+    SUWANNEE,
+    HENDRY,
+    LEVY,
+    OKEECHOBEE,
+    WAKULLA,
+    DESOTO,
+    HARDEE,
+    JACKSON,
+    WASHINGTON,
+    TAYLOR,
 )
 
 _MONTHS = {
@@ -678,6 +896,70 @@ def run_sumter_meetings(ctx: RunContext) -> Outcome:
 
 def run_highlands_meetings(ctx: RunContext) -> Outcome:
     return run_county_meetings(ctx, HIGHLANDS)
+
+
+def run_nassau_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, NASSAU)
+
+
+def run_monroe_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MONROE)
+
+
+def run_putnam_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, PUTNAM)
+
+
+def run_columbia_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, COLUMBIA)
+
+
+def run_walton_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, WALTON)
+
+
+def run_flagler_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, FLAGLER)
+
+
+def run_suwannee_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, SUWANNEE)
+
+
+def run_hendry_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HENDRY)
+
+
+def run_levy_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, LEVY)
+
+
+def run_okeechobee_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, OKEECHOBEE)
+
+
+def run_wakulla_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, WAKULLA)
+
+
+def run_desoto_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, DESOTO)
+
+
+def run_hardee_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HARDEE)
+
+
+def run_jackson_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, JACKSON)
+
+
+def run_washington_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, WASHINGTON)
+
+
+def run_taylor_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, TAYLOR)
 
 
 def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
@@ -914,6 +1196,14 @@ def _fetch_events(ctx: RunContext, county: dict, start: date, end: date) -> list
         return _fetch_primegov(ctx, county, start, end)
     if kind == "iqm2":
         return _fetch_iqm2(ctx, county, start, end)
+    if kind == "civicweb":
+        return _fetch_civicweb(ctx, county, start, end)
+    if kind == "ical":
+        return _fetch_ical(ctx, county, start, end)
+    if kind == "putnam-agenda":
+        return _fetch_putnam(ctx, county, start, end)
+    if kind == "wakulla-agenda":
+        return _fetch_wakulla(ctx, county, start, end)
     raise HttpError(f"{county['id']} has no collector")
 
 
@@ -1349,6 +1639,264 @@ def _fetch_iqm2(ctx: RunContext, county: dict, start: date, end: date) -> list[d
                 }
             )
     return events
+
+
+def _fetch_civicweb(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    params = {"from": start.isoformat(), "to": end.isoformat()}
+    payload = ctx.client.get_json_value(
+        f"{county['api']}?{urlencode(params)}",
+        headers=BROWSER_HEADERS,
+    )
+    if not isinstance(payload, list):
+        raise HttpError(f"{county['api']} did not return a CivicWeb meeting array")
+    portal = county["portal"]
+    events: list[dict] = []
+    for row in payload:
+        if not isinstance(row, dict):
+            continue
+        event_id = row.get("Id")
+        title = _plain(row.get("Name")) or _plain(row.get("CleanName"))
+        day = _event_date(row.get("MeetingDate") or row.get("MeetingDateTime") or "")
+        if event_id is None or not title or not day:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        events.append(
+            {
+                "id": str(event_id),
+                "title": title,
+                "date": day,
+                "url": f"{portal}?Org=Cal&id={event_id}",
+                "summary": _plain(row.get("MeetingLocation")),
+                "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _fetch_ical(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    unfolded = re.sub(r"\r?\n[ \t]", "", text)
+    events: list[dict] = []
+    seen: set[str] = set()
+    for block in unfolded.split("BEGIN:VEVENT")[1:]:
+        body = block.split("END:VEVENT", 1)[0]
+        fields = _ical_fields(body)
+        title = _plain(fields.get("SUMMARY"))
+        day = _ical_day(fields.get("DTSTART"))
+        url = _ical_url(fields) or county["portal"]
+        uid = _plain(fields.get("UID")) or f"{day}-{title}"
+        status = (fields.get("STATUS") or "").strip().upper()
+        if not title or not day or not uid:
+            continue
+        if status == "CANCELLED":
+            continue
+        if _ical_skip_title(title):
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", uid)[:80]
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        events.append(
+            {
+                "id": event_id,
+                "title": title.replace("\\,", ",").replace("\\n", " "),
+                "date": day,
+                "url": url,
+                "summary": _plain(fields.get("LOCATION")),
+                "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _ical_fields(block: str) -> dict[str, str]:
+    fields: dict[str, str] = {}
+    for line in block.splitlines():
+        if ":" not in line:
+            continue
+        key, value = line.split(":", 1)
+        name = key.split(";", 1)[0].strip().upper()
+        if name and name not in fields:
+            fields[name] = value.strip()
+    return fields
+
+
+def _ical_day(value: str | None) -> str | None:
+    if not value:
+        return None
+    digits = re.sub(r"[^0-9]", "", value)
+    if len(digits) < 8:
+        return None
+    return f"{digits[0:4]}-{digits[4:6]}-{digits[6:8]}"
+
+
+def _ical_url(fields: dict[str, str]) -> str | None:
+    direct = _plain(fields.get("URL"))
+    if direct and direct.startswith("http"):
+        return direct
+    description = fields.get("DESCRIPTION") or ""
+    match = re.search(r"URL:\s*(https://[^\s\\]+)", description)
+    return _plain(match.group(1)) if match else None
+
+
+def _ical_skip_title(title: str) -> bool:
+    lowered = title.lower()
+    return (
+        lowered.startswith("holiday")
+        or "county offices closed" in lowered
+        or lowered.startswith("n/a")
+    )
+
+
+def _fetch_putnam(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    events: list[dict] = []
+    seen: set[str] = set()
+    for year in range(start.year, end.year + 1):
+        page = 1
+        while page <= 20:
+            params = {
+                "request": "SEARCHUPLOADS",
+                "step": "search",
+                "year": str(year),
+                "DocumentType": "1",
+                "MeetingType": "1",
+                "show": "100",
+                "page": str(page),
+            }
+            html_text = ctx.client.get_text(
+                f"{county['api']}?{urlencode(params)}",
+                headers=BROWSER_HEADERS,
+            )
+            rows = _putnam_rows(html_text)
+            if not rows:
+                break
+            for event_id, label in rows:
+                day = _parse_human_date(label)
+                title = _plain(label)
+                if not day or not title or event_id in seen:
+                    continue
+                if day < start.isoformat() or day > end.isoformat():
+                    continue
+                url = _putnam_document_url(ctx, county, event_id)
+                if not url:
+                    continue
+                seen.add(event_id)
+                events.append(
+                    {
+                        "id": event_id,
+                        "title": title,
+                        "date": day,
+                        "url": url,
+                        "summary": "Official Putnam County Board of County Commissioners agenda.",
+                        "documentType": "Agenda",
+                    }
+                )
+            if f"page={page + 1}" not in html_text and f"page={page + 1}&" not in html_text:
+                if len(rows) < 100:
+                    break
+            page += 1
+    return events
+
+
+def _putnam_rows(html_text: str) -> list[tuple[str, str]]:
+    rows: list[tuple[str, str]] = []
+    pattern = re.compile(
+        r'<td class="hidden" id="id">(\d+)</td>\s*'
+        r'<td class="docLabel">([^<]*)</td>',
+        re.IGNORECASE,
+    )
+    for match in pattern.finditer(html_text):
+        event_id, label = match.group(1), html.unescape(match.group(2)).strip()
+        if label:
+            rows.append((event_id, label))
+    return rows
+
+
+def _putnam_document_url(ctx: RunContext, county: dict, event_id: str) -> str | None:
+    post_form = getattr(ctx.client, "post_form", None)
+    if post_form is None:
+        return None
+    raw = post_form(
+        f"{county['api']}?request=AJAXCALLS&type=ViewDocument",
+        body={"uploadID": event_id},
+        headers=BROWSER_HEADERS,
+    )
+    filename = _plain(raw)
+    if not filename or "/" in filename or "\\" in filename:
+        return None
+    return f"https://apps.putnam-fl.com/imagetmp/{quote(filename)}"
+
+
+def _fetch_wakulla(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    pages = county.get("pages") or (county["api"],)
+    chosen: dict[str, dict] = {}
+    for page_url in pages:
+        html_text = ctx.client.get_text(page_url, headers=BROWSER_HEADERS)
+        for href, label in re.findall(
+            r'<a[^>]+href="([^"]+\.pdf[^"]*)"[^>]*>(.*?)</a>',
+            html_text,
+            re.IGNORECASE | re.DOTALL,
+        ):
+            text = _plain(html.unescape(re.sub(r"<[^>]+>", " ", label))) or _plain(
+                html.unescape(href)
+            )
+            if not text or "agenda" not in text.lower():
+                continue
+            day = _parse_wakulla_date(text) or _parse_wakulla_date(href)
+            if not day or day < start.isoformat() or day > end.isoformat():
+                continue
+            filename = href.split("?", 1)[0]
+            url = urljoin("https://www.mywakulla.com/", quote(filename, safe="/:"))
+            current = chosen.get(day + "|" + _wakulla_meeting_key(text))
+            final = "final" in text.lower()
+            if current and current.get("final") and not final:
+                continue
+            event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", filename)[:80]
+            chosen[day + "|" + _wakulla_meeting_key(text)] = {
+                "id": event_id,
+                "title": text,
+                "date": day,
+                "url": url,
+                "summary": "Official Wakulla County Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+                "final": final,
+            }
+    events = []
+    for row in chosen.values():
+        row.pop("final", None)
+        events.append(row)
+    return events
+
+
+def _wakulla_meeting_key(text: str) -> str:
+    lowered = text.lower()
+    if "special" in lowered:
+        return "special"
+    if "swearing" in lowered:
+        return "swearing"
+    return "regular"
+
+
+def _parse_wakulla_date(value: str) -> str | None:
+    text = " ".join(value.replace(".", " ").replace(",", " ").split())
+    parsed = _parse_human_date(text)
+    if parsed:
+        return parsed
+    match = re.search(
+        r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{2,4})\b",
+        text,
+    )
+    if not match:
+        return None
+    month, day, year = (int(match.group(1)), int(match.group(2)), int(match.group(3)))
+    if year < 100:
+        year += 2000
+    if not (1 <= month <= 12 and 1 <= day <= 31):
+        return None
+    return f"{year:04d}-{month:02d}-{day:02d}"
 
 
 def _iqm2_field(info: str, label: str) -> str | None:

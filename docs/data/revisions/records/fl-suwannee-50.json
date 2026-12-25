@@ -1,0 +1,75 @@
+{
+  "id": "fl-suwannee-50",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "0fd9cdbec83a91fdf542f1fe446c9f9cefe464b276f7d5fde4219c1a1c94c9b0",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-02"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-suwannee-50"
+        },
+        "identifier": {
+          "from": null,
+          "to": "50"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12121"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Suwannee County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Suwannee County Board of County Commissioners"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Suwannee County Board of County Commissioners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://suwanneecofl.portal.civicclerk.com/event/50"
+        }
+      }
+    }
+  ]
+}

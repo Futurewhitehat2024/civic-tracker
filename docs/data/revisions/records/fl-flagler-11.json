@@ -1,0 +1,75 @@
+{
+  "id": "fl-flagler-11",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T16:49:26-05:00",
+      "action": "added",
+      "hash": "bb7404fc3f3857da0eb1b1f837338c3fe3e8c0cce816b11dc7aca645c81a3284",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-12"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-flagler-11"
+        },
+        "identifier": {
+          "from": null,
+          "to": "11"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12035"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Flagler County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Planning and Development Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Planning and Development Board Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://flaglercofl.portal.civicclerk.com/event/11"
+        }
+      }
+    }
+  ]
+}

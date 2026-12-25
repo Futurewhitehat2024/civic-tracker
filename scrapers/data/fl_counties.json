@@ -305,7 +305,7 @@
       "name": "Columbia",
       "fullName": "Columbia County, FL",
       "fips": "12023",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12001",
         "12003",
@@ -325,13 +325,19 @@
         "12121",
         "12125"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "ical",
+          "api": "https://www.columbiacountyfla.com/MeetingCalendarFeed.ashx",
+          "portal": "https://www.columbiacountyfla.com/MeetingCalendar.aspx"
+        }
+      ]
     },
     {
       "name": "DeSoto",
       "fullName": "DeSoto County, FL",
       "fips": "12027",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12015",
         "12043",
@@ -349,7 +355,13 @@
         "12081",
         "12115"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "legistar",
+          "api": "https://webapi.legistar.com/v1/desotobocc/events",
+          "portal": "https://desotobocc.legistar.com/Calendar.aspx"
+        }
+      ]
     },
     {
       "name": "Dixie",
@@ -423,7 +435,7 @@
       "name": "Flagler",
       "fullName": "Flagler County, FL",
       "fips": "12035",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12107",
         "12109",
@@ -435,7 +447,13 @@
         "12109",
         "12127"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicclerk",
+          "api": "https://flaglercofl.api.civicclerk.com/v1/Events",
+          "portal": "https://flaglercofl.portal.civicclerk.com"
+        }
+      ]
     },
     {
       "name": "Franklin",
@@ -575,7 +593,7 @@
       "name": "Hardee",
       "fullName": "Hardee County, FL",
       "fips": "12049",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12027",
         "12055",
@@ -591,13 +609,19 @@
         "12081",
         "12105"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "granicus",
+          "api": "https://hardeecountyfl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+          "portal": "https://hardeecountyfl.granicus.com/ViewPublisher.php?view_id=1"
+        }
+      ]
     },
     {
       "name": "Hendry",
       "fullName": "Hendry County, FL",
       "fips": "12051",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12011",
         "12015",
@@ -619,7 +643,13 @@
         "12093",
         "12099"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicweb",
+          "api": "https://hendryfla.civicweb.net/Services/MeetingsService.svc/meetings",
+          "portal": "https://hendryfla.civicweb.net/Portal/MeetingInformation.aspx"
+        }
+      ]
     },
     {
       "name": "Hernando",
@@ -754,7 +784,7 @@
       "name": "Jackson",
       "fullName": "Jackson County, FL",
       "fips": "12063",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "01061",
         "01069",
@@ -775,7 +805,13 @@
         "12077",
         "12133"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicclerk",
+          "api": "https://jacksoncofl.api.civicclerk.com/v1/Events",
+          "portal": "https://jacksoncofl.portal.civicclerk.com"
+        }
+      ]
     },
     {
       "name": "Jefferson",
@@ -911,7 +947,7 @@
       "name": "Levy",
       "fullName": "Levy County, FL",
       "fips": "12075",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12001",
         "12017",
@@ -927,7 +963,13 @@
         "12041",
         "12083"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicclerk",
+          "api": "https://levycofl.api.civicclerk.com/v1/Events",
+          "portal": "https://levycofl.portal.civicclerk.com"
+        }
+      ]
     },
     {
       "name": "Liberty",
@@ -1095,7 +1137,7 @@
       "name": "Monroe",
       "fullName": "Monroe County, FL",
       "fips": "12087",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12021",
         "12086"
@@ -1105,13 +1147,19 @@
         "12021",
         "12086"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "granicus",
+          "api": "https://monroecounty-fl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+          "portal": "https://monroecounty-fl.granicus.com/ViewPublisher.php?view_id=1"
+        }
+      ]
     },
     {
       "name": "Nassau",
       "fullName": "Nassau County, FL",
       "fips": "12089",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12003",
         "12031",
@@ -1123,7 +1171,13 @@
         "12003",
         "12031"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "primegov",
+          "api": "https://nassaucountyfl.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+          "portal": "https://nassaucountyfl.primegov.com/public/portal"
+        }
+      ]
     },
     {
       "name": "Okaloosa",
@@ -1153,7 +1207,7 @@
       "name": "Okeechobee",
       "fullName": "Okeechobee County, FL",
       "fips": "12093",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12043",
         "12051",
@@ -1177,7 +1231,13 @@
         "12105",
         "12111"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "granicus",
+          "api": "https://okeechobee.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+          "portal": "https://okeechobee.granicus.com/ViewPublisher.php?view_id=1"
+        }
+      ]
     },
     {
       "name": "Orange",
@@ -1361,7 +1421,7 @@
       "name": "Putnam",
       "fullName": "Putnam County, FL",
       "fips": "12107",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12001",
         "12007",
@@ -1381,7 +1441,13 @@
         "12109",
         "12127"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "putnam-agenda",
+          "api": "https://apps.putnam-fl.com/bocc/putFileUploadViewer/main.php",
+          "portal": "https://apps.putnam-fl.com/bocc/putFileUploadViewer/"
+        }
+      ]
     },
     {
       "name": "St. Johns",
@@ -1540,7 +1606,7 @@
       "name": "Suwannee",
       "fullName": "Suwannee County, FL",
       "fips": "12121",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12023",
         "12041",
@@ -1556,13 +1622,19 @@
         "12067",
         "12079"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicclerk",
+          "api": "https://suwanneecofl.api.civicclerk.com/v1/Events",
+          "portal": "https://suwanneecofl.portal.civicclerk.com"
+        }
+      ]
     },
     {
       "name": "Taylor",
       "fullName": "Taylor County, FL",
       "fips": "12123",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12029",
         "12065",
@@ -1576,7 +1648,13 @@
         "12067",
         "12079"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicclerk",
+          "api": "https://taylorcofl.api.civicclerk.com/v1/Events",
+          "portal": "https://taylorcofl.portal.civicclerk.com"
+        }
+      ]
     },
     {
       "name": "Union",
@@ -1634,7 +1712,7 @@
       "name": "Wakulla",
       "fullName": "Wakulla County, FL",
       "fips": "12129",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12037",
         "12065",
@@ -1648,13 +1726,19 @@
         "12073",
         "12077"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "wakulla-agenda",
+          "api": "https://www.mywakulla.com/board_meetings/2026_board_meetings.php",
+          "portal": "https://www.mywakulla.com/board_meetings/"
+        }
+      ]
     },
     {
       "name": "Walton",
       "fullName": "Walton County, FL",
       "fips": "12131",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "01039",
         "01061",
@@ -1670,13 +1754,19 @@
         "12091",
         "12133"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicweb",
+          "api": "https://walton.civicweb.net/Services/MeetingsService.svc/meetings",
+          "portal": "https://walton.civicweb.net/Portal/MeetingInformation.aspx"
+        }
+      ]
     },
     {
       "name": "Washington",
       "fullName": "Washington County, FL",
       "fips": "12133",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12005",
         "12059",
@@ -1690,7 +1780,13 @@
         "12063",
         "12131"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicweb",
+          "api": "https://washingtonfl.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings",
+          "portal": "https://washingtonfl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx"
+        }
+      ]
     }
   ]
 }

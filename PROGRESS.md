@@ -2,6 +2,7 @@
 
 ## Done
 
+- Florida county live feeds Batch 3 adds 16 verified meeting collectors. The public map now shows 51 live-meeting counties and 16 statewide-only counties, with 872 published meeting records.
 - Wave 12 elevates the editorial briefing: homepage duplicate stats are gone, Activity Velocity has padded legends and hover tooltips, legislation opens on the full bill index, category pages share headers, KPI strips, and freshness stamps, and primary navigation uses grouped dropdowns instead of a crowded link row. `/api/health` reports wave 12.
 - Wave 11 raises the public briefing with standardized titles, a tighter homepage hero, a paginated Congress.gov bill index, official-date activity bars, unified collector freshness, and a fast `/rules` first paint. `/api/health` reports wave 11.
 - Wave 10 polishes `/account`, `/place`, `/coverage`, and `/money/spending` to the same executive briefing bar, with full-width account fields, a county export toolbar, selected-county CTAs, and 2×2 mobile KPI grids. `/api/health` reports wave 10.
@@ -13,7 +14,7 @@
 - Wave 4 tightens the 390px header, single-section nav underlines, executive search cards, account and county forms, the briefings RSS feed, and `/api/health` wave metadata.
 - Wave 3 unifies navigation, footer, breadcrumbs, county pages, exports, and pre-rendered public lists on top of Wave 1 and Wave 2.
 - Wave 1 shipped the Concept B civic briefing design, unified navigation, live award and county counts, CSP-safe pages, and Cloudflare Pages config. Pull request: https://github.com/Futurewhitehat2024/civic-tracker/pull/72
-- Public snapshot: 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 684 Florida county meetings across 35 live counties, and 32 counties with statewide and federal coverage only.
+- Public snapshot: 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 872 Florida county meetings across 51 live counties, and 16 counties with statewide and federal coverage only.
 - Wave 2 adds free accounts, watchlists, saved searches, and alert preferences. Hosted Supabase auth runs when Pages env vars are set. Otherwise the same screens store the account in the browser.
 - Idempotent Wave 2 SQL is in `supabase/migrations/20261224053000_wave2_profiles_watchlists.sql` with row-level security for `profiles`, `watchlists`, `saved_searches`, `alert_preferences`, and `plan` / `tier`.
 - Free, Pro, and Business plans gate datasets, jurisdictions, history, synced watchlists, email alerts, export, and workspaces. Payment is not collected.
