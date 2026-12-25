@@ -1,0 +1,75 @@
+{
+  "id": "fl-citrus-9142",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "4335bfd5d884adf9f467dad60b90d3b52e9c1ad41d17bf3b58414f5844e7e280",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-10"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-citrus-9142"
+        },
+        "identifier": {
+          "from": null,
+          "to": "9142"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12017"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Citrus County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Beverly Hills Advisory Council"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Beverly Hills Advisory Council"
+        },
+        "url": {
+          "from": null,
+          "to": "https://citrusclerk.portal.civicclerk.com/event/9142"
+        }
+      }
+    }
+  ]
+}

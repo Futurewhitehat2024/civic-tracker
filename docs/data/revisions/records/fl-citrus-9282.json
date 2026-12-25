@@ -1,0 +1,75 @@
+{
+  "id": "fl-citrus-9282",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "bef353ef7d1e82c509853745be1a663961ea3dd32720fdb11ac8c5239409f083",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-03-11"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-citrus-9282"
+        },
+        "identifier": {
+          "from": null,
+          "to": "9282"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12017"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Citrus County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Value Adjustment Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Value Adjustment Board Regular Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://citrusclerk.portal.civicclerk.com/event/9282"
+        }
+      }
+    }
+  ]
+}

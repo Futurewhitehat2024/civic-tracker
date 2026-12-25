@@ -1,0 +1,91 @@
+{
+  "id": "fl-manatee-826",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "7c9d192a25040e55c2a3094515705c004c03da4e224433b5a9218a644eff20ac",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-13"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-manatee-826"
+        },
+        "identifier": {
+          "from": null,
+          "to": "826"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12081"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Manatee County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners Special/Work Session"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "January 13, 2027 - Special Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=826&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "aec52629a5ab3c8274231daadbd46979703241dab43401fbd55e42f7055a8d3a",
+      "previousHash": "7c9d192a25040e55c2a3094515705c004c03da4e224433b5a9218a644eff20ac",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=826&doctype=1",
+          "to": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

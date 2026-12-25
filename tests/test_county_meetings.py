@@ -4,9 +4,17 @@ from datetime import date
 from scrapers.geo import county_pack, coverage_payload, load_florida_counties
 from scrapers.runner import parse_sources
 from scrapers.sources.county_meetings import (
+    BAY,
+    CLAY,
     COLLIER,
     COUNTIES,
     DUVAL,
+    HIGHLANDS,
+    LEON,
+    MANATEE,
+    OKALOOSA,
+    OSCEOLA,
+    ST_JOHNS,
     VOLUSIA,
     map_event,
     run_county_meetings,
@@ -32,6 +40,11 @@ def test_parse_sources_includes_live_county_collectors() -> None:
     assert "duval-meetings" in parse_sources("counties")
     assert "volusia-meetings" in parse_sources("counties")
     assert "charlotte-meetings" in parse_sources("counties")
+    assert "st-johns-meetings" in parse_sources("counties")
+    assert "manatee-meetings" in parse_sources("counties")
+    assert "leon-meetings" in parse_sources("counties")
+    assert "highlands-meetings" in parse_sources("counties")
+    assert len(parse_sources("counties")) == 35
 
 
 def test_florida_registry_lists_every_county() -> None:
@@ -46,6 +59,10 @@ def test_florida_registry_lists_every_county() -> None:
     assert counties["12003"]["status"] == "listed"
     assert counties["12031"]["status"] == "live"
     assert counties["12001"]["status"] == "live"
+    assert counties["12109"]["status"] == "live"
+    assert counties["12081"]["status"] == "live"
+    assert counties["12073"]["status"] == "live"
+    assert counties["12003"]["status"] == "listed"
     assert {row["fips"] for row in live} == {county["fips"] for county in COUNTIES}
     pack = county_pack("12021")
     assert pack[0] == "12021"
@@ -316,3 +333,202 @@ def test_legistar_collector_publishes_duval_meetings(tmp_path) -> None:
     assert item["url"].startswith("https://jaxcityc.legistar.com/")
     assert item["jurisdiction"]["countyFips"] == "12031"
     assert "webapi.legistar.com/v1/jaxcityc/events" in client.urls[0]
+
+
+def test_st_johns_collector_reads_clerk_agenda_table(tmp_path) -> None:
+    html = """
+    <table>
+      <tr><td>DATE</td><td>AGENDA</td></tr>
+      <tr>
+        <td>12/15/2026</td>
+        <td><a href="https://stjohnsclerk.com/wp-content/uploads/2026/12/121526arbcc.pdf">Agenda</a></td>
+      </tr>
+      <tr>
+        <td>11/17/2026 (Special)</td>
+        <td><a href="https://stjohnsclerk.com/wp-content/uploads/2026/11/111726asbcc.pdf">Agenda</a></td>
+      </tr>
+    </table>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, ST_JOHNS)
+    assert outcome.records == 2
+    feed = load_feed(tmp_path / "counties.json")
+    ids = {item["id"] for item in feed["items"]}
+    assert ids == {"fl-st-johns-121526arbcc", "fl-st-johns-111726asbcc"}
+    special = next(item for item in feed["items"] if item["id"] == "fl-st-johns-111726asbcc")
+    assert special["date"] == "2026-11-17"
+    assert "special meeting" in special["title"]
+    assert special["jurisdiction"]["countyFips"] == "12109"
+
+
+def test_onbase_collector_reads_manatee_and_osceola_search_json(tmp_path) -> None:
+    html = """
+    <script>
+    showSearchResults(new SearchResults({"Meetings":[
+      {"ID":815,"Name":"December 16, 2026 - Land Use Meeting",
+       "MeetingTypeName":"Board of County Commissioners Land Use",
+       "IsAgendaAvailable":true,
+       "Time":"2026-12-16T09:00:00-05:00"}
+    ]}));
+    </script>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    manatee = run_county_meetings(ctx, MANATEE)
+    assert manatee.records == 1
+    feed = load_feed(tmp_path / "counties.json")
+    item = feed["items"][0]
+    assert item["id"] == "fl-manatee-815"
+    assert item["url"] == (
+        "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=815&doctype=1"
+    )
+    osceola = run_county_meetings(ctx, OSCEOLA)
+    assert osceola.records == 1
+    feed = load_feed(tmp_path / "counties.json")
+    assert any(row["id"] == "fl-osceola-815" for row in feed["items"])
+
+
+def test_leon_collector_reads_official_agenda_rows(tmp_path) -> None:
+    html = """
+    <table>
+      <tr>
+        <td><input type="button" value="View" onclick="view('16103')"></td>
+        <td>12/8/2026</td>
+        <td>0</td>
+        <td>Regular Public Meeting Agenda</td>
+        <td>Agenda</td>
+      </tr>
+      <tr>
+        <td><input type="button" value="View" onclick="view('16104')"></td>
+        <td>12/8/2026</td>
+        <td>1</td>
+        <td>Minutes item</td>
+        <td>Agenda Item</td>
+      </tr>
+    </table>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, LEON)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-leon-16103"
+    assert item["date"] == "2026-12-08"
+    assert item["url"] == "https://www2.leoncountyfl.gov/coadmin/agenda/view.asp?id=16103"
+    assert item["jurisdiction"]["countyFips"] == "12073"
+
+
+class PrimeGovClient:
+    def __init__(self) -> None:
+        self.urls: list[str] = []
+
+    def get_json_value(self, url: str, *, params=None, headers=None):
+        self.urls.append(url)
+        if "year=2026" in url:
+            return [
+                {
+                    "id": 2067,
+                    "title": "Board of County Commissioners",
+                    "dateTime": "2026-11-10T16:00:00",
+                    "location": "",
+                    "documentList": [{"templateId": 9321, "templateName": "Packet"}],
+                }
+            ]
+        return []
+
+
+def test_primegov_collector_reads_clay_and_bay_meetings(tmp_path) -> None:
+    client = PrimeGovClient()
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    clay = run_county_meetings(ctx, CLAY)
+    assert clay.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-clay-2067"
+    assert item["url"] == "https://clay.primegov.com/Portal/Meeting?meetingTemplateId=9321"
+    bay = run_county_meetings(ctx, BAY)
+    assert bay.records == 1
+    feed = load_feed(tmp_path / "counties.json")
+    assert any(row["id"] == "fl-bay-2067" for row in feed["items"])
+
+
+def test_iqm2_collector_reads_okaloosa_calendar(tmp_path) -> None:
+    html = """
+    <div class="Row MeetingRow">
+      <div class="RowLink">
+        <a href="/Citizens/Detail_Meeting.aspx?ID=1973"
+           title="TUESDAY, JANUARY 6, 2026 Board: Board of County Commissioners
+           Type: Regular Meeting (North)">
+           Jan 6, 2026 8:30 AM
+        </a>
+      </div>
+    </div>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 1, 1),
+        cli_end=date(2026, 1, 31),
+    )
+    outcome = run_county_meetings(ctx, OKALOOSA)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-okaloosa-1973"
+    assert item["date"] == "2026-01-06"
+    assert item["title"] == "Board of County Commissioners - Regular Meeting (North)"
+    assert item["url"] == "https://okaloosacountyfl.iqm2.com/Citizens/Detail_Meeting.aspx?ID=1973"
+
+
+def test_highlands_collector_skips_published_it_test_events(tmp_path) -> None:
+    client = RouteClient(
+        {
+            "value": [
+                {
+                    "id": 6117,
+                    "eventName": "IT Test 11-16-2026",
+                    "startDateTime": "2026-11-16T14:00:00Z",
+                    "isPublished": "Published",
+                    "isDeleted": False,
+                },
+                {
+                    "id": 1200,
+                    "eventName": "Board of County Commissioners Regular Meeting",
+                    "startDateTime": "2026-11-18T09:00:00Z",
+                    "isPublished": "Published",
+                    "isDeleted": False,
+                },
+            ]
+        }
+    )
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, HIGHLANDS)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-highlands-1200"
+    assert item["jurisdiction"]["countyFips"] == "12055"

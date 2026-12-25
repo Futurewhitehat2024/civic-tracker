@@ -67,6 +67,20 @@ def test_registry_has_one_auditable_entry_per_source() -> None:
         "escambia-meetings",
         "alachua-meetings",
         "charlotte-meetings",
+        "st-johns-meetings",
+        "manatee-meetings",
+        "osceola-meetings",
+        "leon-meetings",
+        "clay-meetings",
+        "hernando-meetings",
+        "okaloosa-meetings",
+        "bay-meetings",
+        "santa-rosa-meetings",
+        "martin-meetings",
+        "indian-river-meetings",
+        "citrus-meetings",
+        "sumter-meetings",
+        "highlands-meetings",
     ]
     assert len(ids) == len(set(ids))
     for source in registry["sources"]:

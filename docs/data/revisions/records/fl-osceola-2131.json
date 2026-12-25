@@ -1,0 +1,91 @@
+{
+  "id": "fl-osceola-2131",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "43f3b14c1802cd0b476dcbc0a354737c9b18e6a29be63a2edfe06f4623947c4f",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-15"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2131"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2131"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of Adjustment"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of Adjustment"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2131&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "1785aaa90220463ea06dcf9b2c00cb1fb544b88326bd07b85209585c7c3a1a6a",
+      "previousHash": "43f3b14c1802cd0b476dcbc0a354737c9b18e6a29be63a2edfe06f4623947c4f",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2131&doctype=1",
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

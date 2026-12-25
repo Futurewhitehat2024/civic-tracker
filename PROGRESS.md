@@ -13,7 +13,7 @@
 - Wave 4 tightens the 390px header, single-section nav underlines, executive search cards, account and county forms, the briefings RSS feed, and `/api/health` wave metadata.
 - Wave 3 unifies navigation, footer, breadcrumbs, county pages, exports, and pre-rendered public lists on top of Wave 1 and Wave 2.
 - Wave 1 shipped the Concept B civic briefing design, unified navigation, live award and county counts, CSP-safe pages, and Cloudflare Pages config. Pull request: https://github.com/Futurewhitehat2024/civic-tracker/pull/72
-- Public snapshot: 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 400 Florida county meetings across 21 live counties, and 46 counties with statewide and federal coverage only.
+- Public snapshot: 79 USAspending awards, 29 Florida place-of-performance rows, 69 SAM.gov entity links, 684 Florida county meetings across 35 live counties, and 32 counties with statewide and federal coverage only.
 - Wave 2 adds free accounts, watchlists, saved searches, and alert preferences. Hosted Supabase auth runs when Pages env vars are set. Otherwise the same screens store the account in the browser.
 - Idempotent Wave 2 SQL is in `supabase/migrations/20261224053000_wave2_profiles_watchlists.sql` with row-level security for `profiles`, `watchlists`, `saved_searches`, `alert_preferences`, and `plan` / `tier`.
 - Free, Pro, and Business plans gate datasets, jurisdictions, history, synced watchlists, email alerts, export, and workspaces. Payment is not collected.

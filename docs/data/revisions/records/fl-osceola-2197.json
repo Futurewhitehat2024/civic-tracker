@@ -1,0 +1,91 @@
+{
+  "id": "fl-osceola-2197",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "6e59c4da8fc623c60f147f7f3f8c39156e9a133917eb5172c842ed910f4b2084",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-21"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2197"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2197"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "BCC Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "CANCELED Board of Commissioners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2197&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "3a232f706ba80a6c18495b59183a53d4455a82ca79b1e7df454fde4a80d9cbb5",
+      "previousHash": "6e59c4da8fc623c60f147f7f3f8c39156e9a133917eb5172c842ed910f4b2084",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2197&doctype=1",
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

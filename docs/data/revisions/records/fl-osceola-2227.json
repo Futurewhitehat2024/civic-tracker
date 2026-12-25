@@ -1,0 +1,91 @@
+{
+  "id": "fl-osceola-2227",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:47:11-05:00",
+      "action": "added",
+      "hash": "c4696eac89a956b956aec265a0771982659debe262e5d6b8bac3bc5e6217ab1b",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2227"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2227"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "BCC Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of Commissioners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2227&doctype=1"
+        }
+      }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T15:50:16-05:00",
+      "action": "changed",
+      "hash": "58bdc400a4035bfc74acbb4cba4ff32a276008750db1fea205614d6ceb3d9e8e",
+      "previousHash": "c4696eac89a956b956aec265a0771982659debe262e5d6b8bac3bc5e6217ab1b",
+      "changed": [
+        "url"
+      ],
+      "fields": {
+        "url": {
+          "from": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2227&doctype=1",
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

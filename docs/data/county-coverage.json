@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:18:40-05:00",
+  "updated": "2026-12-25T15:50:57-05:00",
   "schemaVersion": "1.1.0",
   "states": [
     {
@@ -70,7 +70,7 @@
           "name": "Bay",
           "fullName": "Bay County, FL",
           "fips": "12005",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12013",
             "12045",
@@ -86,7 +86,13 @@
             "12131",
             "12133"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "primegov",
+              "api": "https://baycountyfl.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+              "portal": "https://baycountyfl.primegov.com/public/portal"
+            }
+          ]
         },
         {
           "name": "Bradford",
@@ -220,7 +226,7 @@
           "name": "Citrus",
           "fullName": "Citrus County, FL",
           "fips": "12017",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12053",
             "12075",
@@ -234,13 +240,19 @@
             "12083",
             "12119"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://citrusclerk.api.civicclerk.com/v1/Events",
+              "portal": "https://citrusclerk.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Clay",
           "fullName": "Clay County, FL",
           "fips": "12019",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12003",
             "12007",
@@ -256,7 +268,13 @@
             "12107",
             "12109"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "primegov",
+              "api": "https://clay.primegov.com/api/v2/PublicPortal/ListArchivedMeetings",
+              "portal": "https://clay.primegov.com/public/portal"
+            }
+          ]
         },
         {
           "name": "Collier",
@@ -610,7 +628,7 @@
           "name": "Hernando",
           "fullName": "Hernando County, FL",
           "fips": "12053",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12017",
             "12101",
@@ -622,13 +640,19 @@
             "12101",
             "12119"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/hernandocountyfl/events",
+              "portal": "https://hernandocountyfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Highlands",
           "fullName": "Highlands County, FL",
           "fips": "12055",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12015",
             "12027",
@@ -648,7 +672,13 @@
             "12097",
             "12105"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://highlandscofl.api.civicclerk.com/v1/Events",
+              "portal": "https://highlandscofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Hillsborough",
@@ -701,7 +731,7 @@
           "name": "Indian River",
           "fullName": "Indian River County, FL",
           "fips": "12061",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12009",
             "12093",
@@ -715,7 +745,13 @@
             "12097",
             "12111"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://indianrivercofl.api.civicclerk.com/v1/Events",
+              "portal": "https://indianrivercofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Jackson",
@@ -850,7 +886,7 @@
           "name": "Leon",
           "fullName": "Leon County, FL",
           "fips": "12073",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12039",
             "12065",
@@ -866,7 +902,13 @@
             "12077",
             "12129"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "leon-agenda",
+              "api": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp",
+              "portal": "https://www2.leoncountyfl.gov/coadmin/agenda/list.asp"
+            }
+          ]
         },
         {
           "name": "Levy",
@@ -944,7 +986,7 @@
           "name": "Manatee",
           "fullName": "Manatee County, FL",
           "fips": "12081",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12027",
             "12049",
@@ -960,7 +1002,13 @@
             "12105",
             "12115"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "onbase",
+              "api": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Meetings/Search",
+              "portal": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/"
+            }
+          ]
         },
         {
           "name": "Marion",
@@ -998,7 +1046,7 @@
           "name": "Martin",
           "fullName": "Martin County, FL",
           "fips": "12085",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12043",
             "12051",
@@ -1014,7 +1062,13 @@
             "12099",
             "12111"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/martin/events",
+              "portal": "https://martin.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Miami-Dade",
@@ -1078,7 +1132,7 @@
           "name": "Okaloosa",
           "fullName": "Okaloosa County, FL",
           "fips": "12091",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "01039",
             "01053",
@@ -1090,7 +1144,13 @@
             "12113",
             "12131"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "iqm2",
+              "api": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx",
+              "portal": "https://okaloosacountyfl.iqm2.com/Citizens/calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Okeechobee",
@@ -1156,7 +1216,7 @@
           "name": "Osceola",
           "fullName": "Osceola County, FL",
           "fips": "12097",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12009",
             "12055",
@@ -1176,7 +1236,13 @@
             "12095",
             "12105"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "onbase",
+              "api": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/Search",
+              "portal": "https://docs.osceola.org/OnBaseAgendaOnline/"
+            }
+          ]
         },
         {
           "name": "Palm Beach",
@@ -1324,7 +1390,7 @@
           "name": "St. Johns",
           "fullName": "St. Johns County, FL",
           "fips": "12109",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12019",
             "12031",
@@ -1338,7 +1404,13 @@
             "12035",
             "12107"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "stjohns-agenda",
+              "api": "https://stjohnsclerk.com/board-records/agendas/",
+              "portal": "https://stjohnsclerk.com/board-records/agendas/"
+            }
+          ]
         },
         {
           "name": "St. Lucie",
@@ -1368,7 +1440,7 @@
           "name": "Santa Rosa",
           "fullName": "Santa Rosa County, FL",
           "fips": "12113",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "01053",
             "12033",
@@ -1379,7 +1451,13 @@
             "12033",
             "12091"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://santarosacofl.api.civicclerk.com/v1/Events",
+              "portal": "https://santarosacofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Sarasota",
@@ -1435,7 +1513,7 @@
           "name": "Sumter",
           "fullName": "Sumter County, FL",
           "fips": "12119",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12017",
             "12053",
@@ -1453,7 +1531,13 @@
             "12101",
             "12105"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://sumterclerkfl.api.civicclerk.com/v1/Events",
+              "portal": "https://sumterclerkfl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Suwannee",
@@ -1617,34 +1701,45 @@
   "summary": {
     "live": [
       "12001",
+      "12005",
       "12009",
       "12011",
       "12015",
+      "12017",
+      "12019",
       "12021",
       "12031",
       "12033",
+      "12053",
+      "12055",
       "12057",
+      "12061",
       "12069",
       "12071",
+      "12073",
+      "12081",
       "12083",
+      "12085",
       "12086",
+      "12091",
       "12095",
+      "12097",
       "12099",
       "12101",
       "12103",
       "12105",
+      "12109",
       "12111",
+      "12113",
       "12115",
       "12117",
+      "12119",
       "12127"
     ],
     "listed": [
       "12003",
-      "12005",
       "12007",
       "12013",
-      "12017",
-      "12019",
       "12023",
       "12027",
       "12029",
@@ -1657,28 +1752,17 @@
       "12047",
       "12049",
       "12051",
-      "12053",
-      "12055",
       "12059",
-      "12061",
       "12063",
       "12065",
       "12067",
-      "12073",
       "12075",
       "12077",
       "12079",
-      "12081",
-      "12085",
       "12087",
       "12089",
-      "12091",
       "12093",
-      "12097",
       "12107",
-      "12109",
-      "12113",
-      "12119",
       "12121",
       "12123",
       "12125",
@@ -1686,7 +1770,7 @@
       "12131",
       "12133"
     ],
-    "liveCount": 21,
-    "listedCount": 46
+    "liveCount": 35,
+    "listedCount": 32
   }
 }

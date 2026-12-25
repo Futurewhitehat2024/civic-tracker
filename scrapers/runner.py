@@ -9,51 +9,7 @@ from scrapers.registry import disabled_ids, load_registry, purge_disabled
 from scrapers.sources.congress_bills import SOURCE_ID as BILLS_ID
 from scrapers.sources.congress_bills import SOURCE_NAME as BILLS_NAME
 from scrapers.sources.congress_bills import run_congress_bills
-from scrapers.sources.county_meetings import (
-    ALACHUA,
-    BREVARD,
-    BROWARD,
-    CHARLOTTE,
-    COLLIER,
-    COUNTIES,
-    DUVAL,
-    ESCAMBIA,
-    HILLSBOROUGH,
-    LAKE,
-    LEE,
-    MARION,
-    MIAMI_DADE,
-    ORANGE,
-    PALM_BEACH,
-    PASCO,
-    PINELLAS,
-    POLK,
-    SARASOTA,
-    SEMINOLE,
-    ST_LUCIE,
-    VOLUSIA,
-    run_alachua_meetings,
-    run_brevard_meetings,
-    run_broward_meetings,
-    run_charlotte_meetings,
-    run_collier_meetings,
-    run_duval_meetings,
-    run_escambia_meetings,
-    run_hillsborough_meetings,
-    run_lake_meetings,
-    run_lee_meetings,
-    run_marion_meetings,
-    run_miami_dade_meetings,
-    run_orange_meetings,
-    run_palm_beach_meetings,
-    run_pasco_meetings,
-    run_pinellas_meetings,
-    run_polk_meetings,
-    run_sarasota_meetings,
-    run_seminole_meetings,
-    run_st_lucie_meetings,
-    run_volusia_meetings,
-)
+from scrapers.sources.county_meetings import COUNTIES, run_county_meetings
 from scrapers.sources.federal_register import SOURCE_ID as REGISTER_ID
 from scrapers.sources.federal_register import SOURCE_NAME as REGISTER_NAME
 from scrapers.sources.federal_register import run_federal_register
@@ -82,6 +38,14 @@ from scrapers.store import load_feed
 
 log = logging.getLogger(__name__)
 
+
+def _county_runner(county: dict):
+    def run(ctx: RunContext) -> Outcome:
+        return run_county_meetings(ctx, county)
+
+    return run
+
+
 SOURCES: list[tuple[str, str, object]] = [
     (REGISTER_ID, REGISTER_NAME, run_federal_register),
     (HOUSE_ID, HOUSE_NAME, run_house_votes),
@@ -92,28 +56,12 @@ SOURCES: list[tuple[str, str, object]] = [
     (TREASURY_ID, TREASURY_NAME, run_treasury),
     (USA_ID, USA_NAME, run_usaspending),
     (RATES_ID, RATES_NAME, run_rates),
-    (COLLIER["id"], COLLIER["name"], run_collier_meetings),
-    (LEE["id"], LEE["name"], run_lee_meetings),
-    (MIAMI_DADE["id"], MIAMI_DADE["name"], run_miami_dade_meetings),
-    (BROWARD["id"], BROWARD["name"], run_broward_meetings),
-    (PALM_BEACH["id"], PALM_BEACH["name"], run_palm_beach_meetings),
-    (ORANGE["id"], ORANGE["name"], run_orange_meetings),
-    (HILLSBOROUGH["id"], HILLSBOROUGH["name"], run_hillsborough_meetings),
-    (PINELLAS["id"], PINELLAS["name"], run_pinellas_meetings),
-    (SARASOTA["id"], SARASOTA["name"], run_sarasota_meetings),
-    (DUVAL["id"], DUVAL["name"], run_duval_meetings),
-    (POLK["id"], POLK["name"], run_polk_meetings),
-    (BREVARD["id"], BREVARD["name"], run_brevard_meetings),
-    (PASCO["id"], PASCO["name"], run_pasco_meetings),
-    (VOLUSIA["id"], VOLUSIA["name"], run_volusia_meetings),
-    (SEMINOLE["id"], SEMINOLE["name"], run_seminole_meetings),
-    (MARION["id"], MARION["name"], run_marion_meetings),
-    (LAKE["id"], LAKE["name"], run_lake_meetings),
-    (ST_LUCIE["id"], ST_LUCIE["name"], run_st_lucie_meetings),
-    (ESCAMBIA["id"], ESCAMBIA["name"], run_escambia_meetings),
-    (ALACHUA["id"], ALACHUA["name"], run_alachua_meetings),
-    (CHARLOTTE["id"], CHARLOTTE["name"], run_charlotte_meetings),
+    *[
+        (county["id"], county["name"], _county_runner(county))
+        for county in COUNTIES
+    ],
 ]
+
 
 FEDERAL_IDS = [REGISTER_ID, HOUSE_ID, SENATE_ID, BILLS_ID]
 TRADE_IDS = [PTR_ID, EFD_ID]
