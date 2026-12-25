@@ -49,10 +49,15 @@ def test_place_covers_sixty_seven_counties_and_svg_map() -> None:
     counties = [row["name"] for row in coverage["states"][0]["counties"]]
     assert len(counties) == 67
     assert html.count('data-c="') == 67
-    assert html.count('class="live"') == 9
+    live = coverage["summary"]["liveCount"]
+    listed = coverage["summary"]["listedCount"]
+    assert live + listed == 67
+    assert html.count('class="live"') == live
     assert "Florida county coverage map" in html
-    assert html.count("badge-live") >= 9
-    assert html.count("badge-listed") >= 58
+    assert html.count("badge-live") >= live
+    assert html.count("badge-listed") >= listed
+    assert f"{live} live-meeting counties" in html
+    assert f"{listed} statewide-only counties" in html
     assert "LIVE MEETING FEED" in html
     for query in (
         "collier",

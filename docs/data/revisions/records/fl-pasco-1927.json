@@ -1,0 +1,75 @@
+{
+  "id": "fl-pasco-1927",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "6e852c60df0435cedb4ed430a97220c3e79ba4d250fce6fa50e094adb262005d",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-20"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-pasco-1927"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1927"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12101"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Pasco County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Village of Pasadena Hills Planning and Policy"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Villages of Pasadena Hills Planning and Policy Committee"
+        },
+        "url": {
+          "from": null,
+          "to": "https://pascocofl.portal.civicclerk.com/event/1927"
+        }
+      }
+    }
+  ]
+}

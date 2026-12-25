@@ -1,0 +1,70 @@
+{
+  "id": "fl-charlotte-1234",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "808fef6945a02e4db00666f4c65b801428e7c171c1543edaad0b6fbd2625a958",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-12"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-charlotte-1234"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1234"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12015"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Charlotte County Legistar"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of County Commissioners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://charlottecountyfl.legistar.com/MeetingDetail.aspx?LEGID=1234&GID=749&G=3324E2E5-707F-43DB-BE1E-408C176EE070"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "fl-pasco-1923",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "b90b45def0bedaa59b154f8418d424ae67d1dd64fee43a6b967b1232f37591fb",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-10"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-pasco-1923"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1923"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12101"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Pasco County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Planning Commission"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Planning Commission"
+        },
+        "url": {
+          "from": null,
+          "to": "https://pascocofl.portal.civicclerk.com/event/1923"
+        }
+      }
+    }
+  ]
+}

@@ -1,8 +1,16 @@
 import json
+from datetime import date
 
 from scrapers.geo import county_pack, coverage_payload, load_florida_counties
 from scrapers.runner import parse_sources
-from scrapers.sources.county_meetings import COLLIER, map_event, run_county_meetings
+from scrapers.sources.county_meetings import (
+    COLLIER,
+    COUNTIES,
+    DUVAL,
+    VOLUSIA,
+    map_event,
+    run_county_meetings,
+)
 from scrapers.store import load_feed
 from tests.support import make_context
 
@@ -20,17 +28,10 @@ class RouteClient:
 def test_parse_sources_includes_live_county_collectors() -> None:
     selected = parse_sources("all")
     assert "collier-meetings" in selected
-    assert parse_sources("counties") == [
-        "collier-meetings",
-        "lee-meetings",
-        "miami-dade-meetings",
-        "broward-meetings",
-        "palm-beach-meetings",
-        "orange-meetings",
-        "hillsborough-meetings",
-        "pinellas-meetings",
-        "sarasota-meetings",
-    ]
+    assert parse_sources("counties") == [county["id"] for county in COUNTIES]
+    assert "duval-meetings" in parse_sources("counties")
+    assert "volusia-meetings" in parse_sources("counties")
+    assert "charlotte-meetings" in parse_sources("counties")
 
 
 def test_florida_registry_lists_every_county() -> None:
@@ -40,15 +41,21 @@ def test_florida_registry_lists_every_county() -> None:
     assert counties["12021"]["name"] == "Collier"
     assert counties["12021"]["status"] == "live"
     assert counties["12071"]["name"] == "Lee"
-    assert counties["12001"]["status"] == "listed"
+    live = [row for row in registry["counties"] if row["status"] == "live"]
+    listed = [row for row in registry["counties"] if row["status"] == "listed"]
+    assert counties["12003"]["status"] == "listed"
+    assert counties["12031"]["status"] == "live"
+    assert counties["12001"]["status"] == "live"
+    assert {row["fips"] for row in live} == {county["fips"] for county in COUNTIES}
     pack = county_pack("12021")
     assert pack[0] == "12021"
     assert "12071" in pack
     payload = coverage_payload("2026-11-25T21:00:00-05:00")
     assert "12021" in payload["summary"]["live"]
     assert "12071" in payload["summary"]["live"]
-    assert payload["summary"]["liveCount"] == 9
-    assert payload["summary"]["listedCount"] == 58
+    assert payload["summary"]["liveCount"] == len(live)
+    assert payload["summary"]["listedCount"] == len(listed)
+    assert payload["summary"]["liveCount"] + payload["summary"]["listedCount"] == 67
 
 
 def test_map_event_sets_county_jurisdiction() -> None:
@@ -230,3 +237,82 @@ def test_county_collector_continues_after_the_100_event_ceiling(tmp_path) -> Non
     assert any("skip=100" in url for url in client.urls)
     feed = load_feed(tmp_path / "counties.json")
     assert len(feed["items"]) == 101
+
+
+class TextClient:
+    def __init__(self, payload: str) -> None:
+        self.payload = payload
+        self.urls: list[str] = []
+
+    def get_text(self, url: str, *, params=None, headers=None) -> str:
+        self.urls.append(url)
+        return self.payload
+
+
+class LegistarClient:
+    def __init__(self, payload: list[dict]) -> None:
+        self.payload = payload
+        self.urls: list[str] = []
+
+    def get_json_value(self, url: str, *, params=None, headers=None) -> list[dict]:
+        self.urls.append(url)
+        return self.payload
+
+
+def test_volusia_collector_reads_official_agenda_dates(tmp_path) -> None:
+    html = """
+    <select id="CCMA">
+      <option value="-1" selected disabled>Choose a Meeting Date</option>
+      <option value="20261215">12/15/2026</option>
+      <option value="20261201">12/01/2026</option>
+    </select>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, VOLUSIA)
+    assert outcome.records == 2
+    assert outcome.errors == []
+    feed = load_feed(tmp_path / "counties.json")
+    ids = {item["id"] for item in feed["items"]}
+    assert ids == {"fl-volusia-20261215", "fl-volusia-20261201"}
+    first = next(item for item in feed["items"] if item["id"] == "fl-volusia-20261215")
+    assert first["date"] == "2026-12-15"
+    assert first["url"] == "https://vcservices.vcgov.org/agenda/agendas/20261215/agenda.htm"
+    assert first["jurisdiction"]["countyFips"] == "12127"
+
+
+def test_legistar_collector_publishes_duval_meetings(tmp_path) -> None:
+    client = LegistarClient(
+        [
+            {
+                "EventId": 3816,
+                "EventBodyName": "Land Use & Zoning Committee",
+                "EventDate": "2026-12-08T00:00:00",
+                "EventInSiteURL": "https://jaxcityc.legistar.com/MeetingDetail.aspx?LEGID=3816",
+                "EventAgendaFile": "https://jaxcityc.legistar.com/View.ashx?M=A&ID=3816",
+                "EventComment": None,
+            }
+        ]
+    )
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, DUVAL)
+    assert outcome.records == 1
+    assert outcome.errors == []
+    feed = load_feed(tmp_path / "counties.json")
+    item = feed["items"][0]
+    assert item["id"] == "fl-duval-3816"
+    assert item["title"] == "Land Use & Zoning Committee"
+    assert item["date"] == "2026-12-08"
+    assert item["url"].startswith("https://jaxcityc.legistar.com/")
+    assert item["jurisdiction"]["countyFips"] == "12031"
+    assert "webapi.legistar.com/v1/jaxcityc/events" in client.urls[0]

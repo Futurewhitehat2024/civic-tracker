@@ -1,12 +1,36 @@
 {
-  "updated": "2026-12-25T12:39:01-05:00",
+  "updated": "2026-12-25T15:18:40-05:00",
   "status": {
-    "updated": "2026-12-25T12:39:01-05:00",
+    "updated": "2026-12-25T15:18:40-05:00",
     "items": [
+      {
+        "id": "alachua-meetings",
+        "name": "Alachua County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 9,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-16",
+        "recordCount": 9
+      },
+      {
+        "id": "brevard-meetings",
+        "name": "Brevard County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 10,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-30",
+        "recordCount": 10
+      },
       {
         "id": "broward-meetings",
         "name": "Broward County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -16,9 +40,21 @@
         "recordCount": 3
       },
       {
+        "id": "charlotte-meetings",
+        "name": "Charlotte County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 5,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-12",
+        "recordCount": 5
+      },
+      {
         "id": "collier-meetings",
         "name": "Collier County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 39,
         "errors": [],
         "stale": false,
@@ -30,7 +66,7 @@
       {
         "id": "congress-bills",
         "name": "Congress.gov bills",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 382,
         "errors": [],
         "stale": false,
@@ -40,9 +76,33 @@
         "recordCount": 8037
       },
       {
+        "id": "duval-meetings",
+        "name": "Duval County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 27,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-05",
+        "recordCount": 27
+      },
+      {
+        "id": "escambia-meetings",
+        "name": "Escambia County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 77,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-24",
+        "recordCount": 77
+      },
+      {
         "id": "federal-register",
         "name": "Federal Register",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -54,7 +114,7 @@
       {
         "id": "hillsborough-meetings",
         "name": "Hillsborough County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -66,7 +126,7 @@
       {
         "id": "house-votes",
         "name": "House roll-call votes",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -76,9 +136,21 @@
         "recordCount": 66
       },
       {
+        "id": "lake-meetings",
+        "name": "Lake County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 32,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-25",
+        "recordCount": 32
+      },
+      {
         "id": "lee-meetings",
         "name": "Lee County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -88,9 +160,21 @@
         "recordCount": 5
       },
       {
+        "id": "marion-meetings",
+        "name": "Marion County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 28,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-13",
+        "recordCount": 28
+      },
+      {
         "id": "miami-dade-meetings",
         "name": "Miami-Dade County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -102,7 +186,7 @@
       {
         "id": "orange-meetings",
         "name": "Orange County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -114,7 +198,7 @@
       {
         "id": "palm-beach-meetings",
         "name": "Palm Beach County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -124,9 +208,21 @@
         "recordCount": 3
       },
       {
+        "id": "pasco-meetings",
+        "name": "Pasco County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 32,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-18",
+        "recordCount": 32
+      },
+      {
         "id": "pinellas-meetings",
         "name": "Pinellas County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -136,16 +232,28 @@
         "recordCount": 11
       },
       {
+        "id": "polk-meetings",
+        "name": "Polk County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 11,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-01-05",
+        "recordCount": 11
+      },
+      {
         "id": "rates",
         "name": "Interest rates",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 9,
         "errors": []
       },
       {
         "id": "sarasota-meetings",
         "name": "Sarasota County meetings",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T15:18:40-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -155,9 +263,21 @@
         "recordCount": 5
       },
       {
+        "id": "seminole-meetings",
+        "name": "Seminole County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 11,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-16",
+        "recordCount": 11
+      },
+      {
         "id": "senate-votes",
         "name": "Senate roll-call votes",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 0,
         "errors": [],
         "stale": false,
@@ -167,18 +287,42 @@
         "recordCount": 84
       },
       {
+        "id": "st-lucie-meetings",
+        "name": "St. Lucie County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 56,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2027-03-24",
+        "recordCount": 56
+      },
+      {
         "id": "treasury",
         "name": "Treasury Fiscal Data",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 38,
         "errors": []
       },
       {
         "id": "usaspending",
         "name": "USAspending",
-        "lastRun": "2026-12-25T12:39:01-05:00",
+        "lastRun": "2026-12-25T14:26:43-05:00",
         "records": 79,
         "errors": []
+      },
+      {
+        "id": "volusia-meetings",
+        "name": "Volusia County meetings",
+        "lastRun": "2026-12-25T15:18:40-05:00",
+        "records": 3,
+        "errors": [],
+        "stale": false,
+        "staleAfterHours": 72,
+        "alarm": null,
+        "latestRecordDate": "2026-12-15",
+        "recordCount": 3
       }
     ]
   },
@@ -1110,6 +1254,90 @@
       }
     },
     {
+      "id": "fl-lake-4101",
+      "kind": "meeting",
+      "title": "Public Lands and Trails Acquisition Advisory Committee",
+      "date": "2027-03-25",
+      "url": "https://lakecountyfl.portal.civicclerk.com/event/4101",
+      "source": "Lake County CivicClerk",
+      "summary": "Board of County Commissioners",
+      "identifier": "4101",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12069"
+      }
+    },
+    {
+      "id": "fl-escambia-3072",
+      "kind": "meeting",
+      "title": "Development Review Committee",
+      "date": "2027-03-24",
+      "url": "https://escambiacofl.portal.civicclerk.com/event/3072",
+      "source": "Escambia County CivicClerk",
+      "summary": "Development Review Committee",
+      "identifier": "3072",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12033"
+      }
+    },
+    {
+      "id": "fl-lake-4046",
+      "kind": "meeting",
+      "title": "Lake County Water Authority Board of Trustees - Regular Meeting including 1st Budget Workshop",
+      "date": "2027-03-24",
+      "url": "https://lakecountyfl.portal.civicclerk.com/event/4046",
+      "source": "Lake County CivicClerk",
+      "summary": "Lake County Water Authority",
+      "identifier": "4046",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12069"
+      }
+    },
+    {
+      "id": "fl-st-lucie-3507",
+      "kind": "meeting",
+      "title": "Board of Adjustments Meeting",
+      "date": "2027-03-24",
+      "url": "https://stluciecofl.portal.civicclerk.com/event/3507",
+      "source": "St. Lucie County CivicClerk",
+      "summary": "4th Wednesday of every month",
+      "identifier": "3507",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12111"
+      }
+    },
+    {
       "id": "fl-collier-2895",
       "kind": "meeting",
       "title": "Board of County Commissioners Meeting",
@@ -1131,6 +1359,90 @@
       }
     },
     {
+      "id": "fl-lake-4060",
+      "kind": "meeting",
+      "title": "BCC - Regular Board Meeting",
+      "date": "2027-03-23",
+      "url": "https://lakecountyfl.portal.civicclerk.com/event/4060",
+      "source": "Lake County CivicClerk",
+      "summary": "Board of County Commissioners",
+      "identifier": "4060",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12069"
+      }
+    },
+    {
+      "id": "fl-st-lucie-3537",
+      "kind": "meeting",
+      "title": "Board of County Commissioners Regular Meeting",
+      "date": "2027-03-23",
+      "url": "https://stluciecofl.portal.civicclerk.com/event/3537",
+      "source": "St. Lucie County CivicClerk",
+      "summary": "Every 3rd Tuesday of the Month at 6:00 PM",
+      "identifier": "3537",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12111"
+      }
+    },
+    {
+      "id": "fl-st-lucie-3651",
+      "kind": "meeting",
+      "title": "Mosquito Control District",
+      "date": "2027-03-23",
+      "url": "https://stluciecofl.portal.civicclerk.com/event/3651",
+      "source": "St. Lucie County CivicClerk",
+      "summary": "Every 3rd Tuesday of the Month at 6:01 PM",
+      "identifier": "3651",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12111"
+      }
+    },
+    {
+      "id": "fl-st-lucie-3668",
+      "kind": "meeting",
+      "title": "Erosion District",
+      "date": "2027-03-23",
+      "url": "https://stluciecofl.portal.civicclerk.com/event/3668",
+      "source": "St. Lucie County CivicClerk",
+      "summary": "Every 3rd Tuesday of the Month at 6:01 PM",
+      "identifier": "3668",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12111"
+      }
+    },
+    {
       "id": "fl-collier-1763",
       "kind": "meeting",
       "title": "Special Magistrate Animal Control Hearing",
@@ -1139,174 +1451,6 @@
       "source": "Collier County CivicClerk",
       "summary": "Special Magistrate",
       "identifier": "1763",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-2840",
-      "kind": "meeting",
-      "title": "Planning Commission Meeting (3rd Thurs)",
-      "date": "2027-03-18",
-      "url": "https://colliercofl.portal.civicclerk.com/event/2840",
-      "source": "Collier County CivicClerk",
-      "summary": "Planning Commission",
-      "identifier": "2840",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-3085",
-      "kind": "meeting",
-      "title": "Tourist Development Council Meeting",
-      "date": "2027-03-16",
-      "url": "https://colliercofl.portal.civicclerk.com/event/3085",
-      "source": "Collier County CivicClerk",
-      "summary": "Tourist Development Council",
-      "identifier": "3085",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-3027",
-      "kind": "meeting",
-      "title": "Metropolitan Planning Organization Meeting",
-      "date": "2027-03-12",
-      "url": "https://colliercofl.portal.civicclerk.com/event/3027",
-      "source": "Collier County CivicClerk",
-      "summary": "Metropolitan Planning Organization",
-      "identifier": "3027",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-3053",
-      "kind": "meeting",
-      "title": "Infrastructure Surtax Citizens Oversight Committee",
-      "date": "2027-03-11",
-      "url": "https://colliercofl.portal.civicclerk.com/event/3053",
-      "source": "Collier County CivicClerk",
-      "summary": "Infrastructure Surtax Citizen Oversight Committee",
-      "identifier": "3053",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-3059",
-      "kind": "meeting",
-      "title": "March 11, 2027, Hearing Examiner Meeting",
-      "date": "2027-03-11",
-      "url": "https://colliercofl.portal.civicclerk.com/event/3059",
-      "source": "Collier County CivicClerk",
-      "summary": "Hearing Examiner",
-      "identifier": "3059",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-2882",
-      "kind": "meeting",
-      "title": "Board of County Commissioners Meeting",
-      "date": "2027-03-09",
-      "url": "https://colliercofl.portal.civicclerk.com/event/2882",
-      "source": "Collier County CivicClerk",
-      "summary": "Board of County Commissioners",
-      "identifier": "2882",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-2854",
-      "kind": "meeting",
-      "title": "Special Magistrate Hearing",
-      "date": "2027-03-05",
-      "url": "https://colliercofl.portal.civicclerk.com/event/2854",
-      "source": "Collier County CivicClerk",
-      "summary": "Special Magistrate",
-      "identifier": "2854",
-      "chamber": null,
-      "documentType": "Meeting",
-      "commentsCloseOn": null,
-      "effectiveOn": null,
-      "agencies": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "county",
-        "state": "FL",
-        "countyFips": "12021"
-      }
-    },
-    {
-      "id": "fl-collier-3041",
-      "kind": "meeting",
-      "title": "Planning Commission Meeting (1st Thurs)",
-      "date": "2027-03-04",
-      "url": "https://colliercofl.portal.civicclerk.com/event/3041",
-      "source": "Collier County CivicClerk",
-      "summary": "Planning Commission",
-      "identifier": "3041",
       "chamber": null,
       "documentType": "Meeting",
       "commentsCloseOn": null,
@@ -1667,7 +1811,7 @@
     }
   ],
   "coverage": {
-    "updated": "2026-12-25T12:39:01-05:00",
+    "updated": "2026-12-25T15:18:40-05:00",
     "schemaVersion": "1.1.0",
     "states": [
       {
@@ -1679,7 +1823,7 @@
             "name": "Alachua",
             "fullName": "Alachua County, FL",
             "fips": "12001",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12007",
               "12023",
@@ -1699,7 +1843,13 @@
               "12107",
               "12125"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "granicus",
+                "api": "https://alachua.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+                "portal": "https://alachua.granicus.com/ViewPublisher.php?view_id=3"
+              }
+            ]
           },
           {
             "name": "Baker",
@@ -1776,7 +1926,7 @@
             "name": "Brevard",
             "fullName": "Brevard County, FL",
             "fips": "12009",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12061",
               "12095",
@@ -1792,7 +1942,13 @@
               "12117",
               "12127"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/brevardfl/events",
+                "portal": "https://brevardfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Broward",
@@ -1846,7 +2002,7 @@
             "name": "Charlotte",
             "fullName": "Charlotte County, FL",
             "fips": "12015",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12027",
               "12043",
@@ -1864,7 +2020,13 @@
               "12071",
               "12115"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/charlottecountyfl/events",
+                "portal": "https://charlottecountyfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Citrus",
@@ -1931,9 +2093,8 @@
             "sources": [
               {
                 "type": "civicclerk",
-                "tenant": "colliercofl",
                 "api": "https://colliercofl.api.civicclerk.com/v1/Events",
-                "portal": "https://colliercofl.portal.civicclerk.com/"
+                "portal": "https://colliercofl.portal.civicclerk.com"
               }
             ]
           },
@@ -2011,7 +2172,7 @@
             "name": "Duval",
             "fullName": "Duval County, FL",
             "fips": "12031",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12003",
               "12019",
@@ -2025,13 +2186,19 @@
               "12089",
               "12109"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/jaxcityc/events",
+                "portal": "https://jaxcityc.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Escambia",
             "fullName": "Escambia County, FL",
             "fips": "12033",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "01003",
               "01053",
@@ -2041,7 +2208,13 @@
               "12033",
               "12113"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://escambiacofl.api.civicclerk.com/v1/Events",
+                "portal": "https://escambiacofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Flagler",
@@ -2431,7 +2604,7 @@
             "name": "Lake",
             "fullName": "Lake County, FL",
             "fips": "12069",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12083",
               "12095",
@@ -2451,7 +2624,13 @@
               "12119",
               "12127"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://lakecountyfl.api.civicclerk.com/v1/Events",
+                "portal": "https://lakecountyfl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Lee",
@@ -2474,9 +2653,8 @@
             "sources": [
               {
                 "type": "civicclerk",
-                "tenant": "leecofl",
                 "api": "https://leecofl.api.civicclerk.com/v1/Events",
-                "portal": "https://leecofl.portal.civicclerk.com/"
+                "portal": "https://leecofl.portal.civicclerk.com"
               }
             ]
           },
@@ -2600,7 +2778,7 @@
             "name": "Marion",
             "fullName": "Marion County, FL",
             "fips": "12083",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12001",
               "12017",
@@ -2620,7 +2798,13 @@
               "12119",
               "12127"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/marionfl/events",
+                "portal": "https://marionfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Martin",
@@ -2774,7 +2958,7 @@
             ],
             "sources": [
               {
-                "type": "meetings-html",
+                "type": "orange-meetings",
                 "api": "https://netapps.ocfl.net/Mod/meetings/1",
                 "portal": "https://netapps.ocfl.net/Mod/meetings/1"
               }
@@ -2828,7 +3012,7 @@
             ],
             "sources": [
               {
-                "type": "agenda-html",
+                "type": "pbc-agenda",
                 "api": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
                 "portal": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx"
               }
@@ -2838,7 +3022,7 @@
             "name": "Pasco",
             "fullName": "Pasco County, FL",
             "fips": "12101",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12053",
               "12057",
@@ -2854,7 +3038,13 @@
               "12105",
               "12119"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://pascocofl.api.civicclerk.com/v1/Events",
+                "portal": "https://pascocofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Pinellas",
@@ -2882,7 +3072,7 @@
             "name": "Polk",
             "fullName": "Polk County, FL",
             "fips": "12105",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12049",
               "12055",
@@ -2908,7 +3098,13 @@
               "12101",
               "12119"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/polkcountyfl/events",
+                "portal": "https://polkcountyfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Putnam",
@@ -2960,7 +3156,7 @@
             "name": "St. Lucie",
             "fullName": "St. Lucie County, FL",
             "fips": "12111",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12061",
               "12085",
@@ -2972,7 +3168,13 @@
               "12085",
               "12093"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "civicclerk",
+                "api": "https://stluciecofl.api.civicclerk.com/v1/Events",
+                "portal": "https://stluciecofl.portal.civicclerk.com"
+              }
+            ]
           },
           {
             "name": "Santa Rosa",
@@ -3019,7 +3221,7 @@
             "name": "Seminole",
             "fullName": "Seminole County, FL",
             "fips": "12117",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12009",
               "12069",
@@ -3033,7 +3235,13 @@
               "12095",
               "12127"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "legistar",
+                "api": "https://webapi.legistar.com/v1/seminolecountyfl/events",
+                "portal": "https://seminolecountyfl.legistar.com/Calendar.aspx"
+              }
+            ]
           },
           {
             "name": "Sumter",
@@ -3125,7 +3333,7 @@
             "name": "Volusia",
             "fullName": "Volusia County, FL",
             "fips": "12127",
-            "status": "listed",
+            "status": "live",
             "borders": [
               "12009",
               "12035",
@@ -3145,7 +3353,13 @@
               "12107",
               "12117"
             ],
-            "sources": []
+            "sources": [
+              {
+                "type": "volusia-agenda",
+                "api": "https://vcservices.vcgov.org/agenda/agenda-minutes.asp",
+                "portal": "https://www.volusia.org/government/county-council/county-council-meetings/agendas/"
+              }
+            ]
           },
           {
             "name": "Wakulla",
@@ -3214,31 +3428,38 @@
     ],
     "summary": {
       "live": [
+        "12001",
+        "12009",
         "12011",
+        "12015",
         "12021",
+        "12031",
+        "12033",
         "12057",
+        "12069",
         "12071",
+        "12083",
         "12086",
         "12095",
         "12099",
+        "12101",
         "12103",
-        "12115"
+        "12105",
+        "12111",
+        "12115",
+        "12117",
+        "12127"
       ],
       "listed": [
-        "12001",
         "12003",
         "12005",
         "12007",
-        "12009",
         "12013",
-        "12015",
         "12017",
         "12019",
         "12023",
         "12027",
         "12029",
-        "12031",
-        "12033",
         "12035",
         "12037",
         "12039",
@@ -3255,42 +3476,35 @@
         "12063",
         "12065",
         "12067",
-        "12069",
         "12073",
         "12075",
         "12077",
         "12079",
         "12081",
-        "12083",
         "12085",
         "12087",
         "12089",
         "12091",
         "12093",
         "12097",
-        "12101",
-        "12105",
         "12107",
         "12109",
-        "12111",
         "12113",
-        "12117",
         "12119",
         "12121",
         "12123",
         "12125",
-        "12127",
         "12129",
         "12131",
         "12133"
       ],
-      "liveCount": 9,
-      "listedCount": 58
+      "liveCount": 21,
+      "listedCount": 46
     },
     "items": []
   },
   "activity": {
-    "updated": "2026-12-25T12:39:01-05:00",
+    "updated": "2026-12-25T15:18:40-05:00",
     "caption": "Daily published federal rules, bills, and county agendas by official record date",
     "days": [
       {
@@ -3561,7 +3775,7 @@
         "date": "2026-11-10",
         "rules": 20,
         "bills": 58,
-        "meetings": 4
+        "meetings": 19
       },
       {
         "date": "2026-11-11",
@@ -3573,7 +3787,7 @@
         "date": "2026-11-12",
         "rules": 27,
         "bills": 62,
-        "meetings": 2
+        "meetings": 11
       },
       {
         "date": "2026-11-13",
@@ -3597,25 +3811,25 @@
         "date": "2026-11-16",
         "rules": 19,
         "bills": 9,
-        "meetings": 2
+        "meetings": 9
       },
       {
         "date": "2026-11-17",
         "rules": 17,
         "bills": 42,
-        "meetings": 8
+        "meetings": 29
       },
       {
         "date": "2026-11-18",
         "rules": 18,
         "bills": 72,
-        "meetings": 2
+        "meetings": 14
       },
       {
         "date": "2026-11-19",
         "rules": 20,
         "bills": 113,
-        "meetings": 3
+        "meetings": 8
       },
       {
         "date": "2026-11-20",
@@ -3639,19 +3853,19 @@
         "date": "2026-11-23",
         "rules": 12,
         "bills": 3,
-        "meetings": 0
+        "meetings": 2
       },
       {
         "date": "2026-11-24",
         "rules": 19,
         "bills": 28,
-        "meetings": 0
+        "meetings": 2
       },
       {
         "date": "2026-11-25",
         "rules": 23,
         "bills": 0,
-        "meetings": 0
+        "meetings": 1
       },
       {
         "date": "2026-11-26",
@@ -3681,25 +3895,25 @@
         "date": "2026-11-30",
         "rules": 22,
         "bills": 22,
-        "meetings": 1
+        "meetings": 4
       },
       {
         "date": "2026-12-01",
         "rules": 3,
         "bills": 31,
-        "meetings": 3
+        "meetings": 17
       },
       {
         "date": "2026-12-02",
         "rules": 18,
         "bills": 41,
-        "meetings": 1
+        "meetings": 10
       },
       {
         "date": "2026-12-03",
         "rules": 13,
         "bills": 82,
-        "meetings": 1
+        "meetings": 4
       },
       {
         "date": "2026-12-04",
@@ -3723,31 +3937,31 @@
         "date": "2026-12-07",
         "rules": 15,
         "bills": 12,
-        "meetings": 0
+        "meetings": 6
       },
       {
         "date": "2026-12-08",
         "rules": 18,
         "bills": 51,
-        "meetings": 7
+        "meetings": 20
       },
       {
         "date": "2026-12-09",
         "rules": 25,
         "bills": 131,
-        "meetings": 0
+        "meetings": 4
       },
       {
         "date": "2026-12-10",
         "rules": 28,
         "bills": 121,
-        "meetings": 4
+        "meetings": 8
       },
       {
         "date": "2026-12-11",
         "rules": 21,
         "bills": 53,
-        "meetings": 2
+        "meetings": 3
       },
       {
         "date": "2026-12-12",
@@ -3765,25 +3979,25 @@
         "date": "2026-12-14",
         "rules": 19,
         "bills": 39,
-        "meetings": 2
+        "meetings": 8
       },
       {
         "date": "2026-12-15",
         "rules": 21,
         "bills": 80,
-        "meetings": 6
+        "meetings": 19
       },
       {
         "date": "2026-12-16",
         "rules": 15,
         "bills": 144,
-        "meetings": 3
+        "meetings": 11
       },
       {
         "date": "2026-12-17",
         "rules": 17,
         "bills": 94,
-        "meetings": 1
+        "meetings": 3
       },
       {
         "date": "2026-12-18",
@@ -3807,13 +4021,13 @@
         "date": "2026-12-21",
         "rules": 24,
         "bills": 70,
-        "meetings": 0
+        "meetings": 1
       },
       {
         "date": "2026-12-22",
         "rules": 35,
         "bills": 84,
-        "meetings": 0
+        "meetings": 1
       },
       {
         "date": "2026-12-23",
