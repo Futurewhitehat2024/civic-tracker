@@ -2,6 +2,7 @@
 
 ## Done
 
+- Wave 11 raises the public briefing with standardized titles, a tighter homepage hero, a paginated Congress.gov bill index, official-date activity bars, unified collector freshness, and a fast `/rules` first paint. `/api/health` reports wave 11.
 - Wave 10 polishes `/account`, `/place`, `/coverage`, and `/money/spending` to the same executive briefing bar, with full-width account fields, a county export toolbar, selected-county CTAs, and 2×2 mobile KPI grids. `/api/health` reports wave 10.
 - Wave 9 rebuilds rulemaking and legislation briefing cards, rounded filter panels, and a single live legislation count. `/api/health` reports wave 9.
 - Wave 8 keeps category KPI cards in a 2×2 grid at 390px, polishes all 67 Florida county briefings, styles category cross-links as pills, tightens the homepage briefing hierarchy, and raises light/dark contrast. `/api/health` reports wave 8.

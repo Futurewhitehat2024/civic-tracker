@@ -128,6 +128,7 @@ def test_extended_comment_period_uses_the_later_date() -> None:
 def test_discovery_page_links_the_three_feeds() -> None:
     page = (ROOT / "docs" / "widgets" / "feeds" / "index.html").read_text(encoding="utf-8")
     page = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", page, flags=re.DOTALL)
+    page = re.sub(r"<title>.*?</title>", "", page, flags=re.DOTALL)
     lowered = page.lower()
     for phrase in BANNED:
         assert phrase not in lowered

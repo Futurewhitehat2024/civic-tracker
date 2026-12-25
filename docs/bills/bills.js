@@ -129,6 +129,193 @@
     return article;
   }
 
+  function indexCountLabel(start, end, total) {
+    if (!total) {
+      return "Showing 0 bills";
+    }
+    return "Showing " + start + "–" + end + " of " + total.toLocaleString("en-US") + " bills";
+  }
+
+  function indexCard(row) {
+    var article = el("article", "card briefing-card bill-index-card");
+    var pills = el("div", "briefing-pills");
+    pills.appendChild(el("span", "briefing-badge", row.j === "fl" ? "FL SENATE" : "CONGRESS"));
+    if (row.n) {
+      pills.appendChild(el("span", "briefing-id", row.n));
+    }
+    if (row.c) {
+      pills.appendChild(el("span", "briefing-id", row.c === "senate" ? "Senate" : "House"));
+    }
+    if (row.d) {
+      var date = el("time", "briefing-date", row.d);
+      date.setAttribute("datetime", row.d);
+      pills.appendChild(date);
+    }
+    article.appendChild(pills);
+    var heading = el("h2");
+    heading.appendChild(sourceLink(row.u, row.t || row.n || "Bill"));
+    article.appendChild(heading);
+    article.appendChild(
+      el(
+        "p",
+        "meta",
+        (row.j === "fl" ? "Florida Senate" : "Congress.gov") +
+          " · Latest action " +
+          (row.d || "date not listed")
+      )
+    );
+    return article;
+  }
+
+  function fillYears(rows) {
+    var select = document.getElementById("index-year");
+    if (!select) {
+      return;
+    }
+    while (select.options.length > 1) {
+      select.remove(1);
+    }
+    var years = [];
+    var seen = {};
+    rows.forEach(function (row) {
+      if (row.y && !seen[row.y]) {
+        seen[row.y] = true;
+        years.push(row.y);
+      }
+    });
+    years.sort().reverse();
+    years.forEach(function (year) {
+      var option = document.createElement("option");
+      option.value = year;
+      option.textContent = year;
+      select.appendChild(option);
+    });
+  }
+
+  var indexBound = false;
+  var indexState = { rows: [], pageSize: 25, page: 1 };
+
+  function renderIndex(payload) {
+    var host = document.getElementById("bill-index");
+    var countEl = document.getElementById("bill-index-count");
+    var search = document.getElementById("index-search");
+    var jurisdiction = document.getElementById("index-jurisdiction");
+    var chamber = document.getElementById("index-chamber");
+    var year = document.getElementById("index-year");
+    var sort = document.getElementById("index-sort");
+    var prev = document.getElementById("bill-prev");
+    var next = document.getElementById("bill-next");
+    var kpi = document.getElementById("kpi-congress-bills");
+    if (!host) {
+      return;
+    }
+    indexState.rows = payload && Array.isArray(payload.items) ? payload.items.slice() : [];
+    indexState.pageSize = (payload && payload.pageSize) || 25;
+    indexState.page = 1;
+    if (kpi && payload && payload.congressCount) {
+      kpi.textContent = Number(payload.congressCount).toLocaleString("en-US");
+    }
+    fillYears(indexState.rows);
+
+    function filtered() {
+      var query = ((search && search.value) || "").trim().toLowerCase();
+      var place = (jurisdiction && jurisdiction.value) || "";
+      var house = (chamber && chamber.value) || "";
+      var yr = (year && year.value) || "";
+      var key = (sort && sort.value) || "date";
+      var matches = indexState.rows.filter(function (row) {
+        if (place && row.j !== place) {
+          return false;
+        }
+        if (house && row.c !== house) {
+          return false;
+        }
+        if (yr && row.y !== yr) {
+          return false;
+        }
+        if (query) {
+          var hay = [row.t, row.n, row.id].join(" ").toLowerCase();
+          if (hay.indexOf(query) === -1) {
+            return false;
+          }
+        }
+        return true;
+      });
+      matches.sort(function (a, b) {
+        if (key === "number") {
+          return String(a.n || "").localeCompare(String(b.n || ""), undefined, { numeric: true });
+        }
+        return String(b.d || "").localeCompare(String(a.d || ""));
+      });
+      return matches;
+    }
+
+    function draw() {
+      var matches = filtered();
+      var total = matches.length;
+      var pages = Math.max(1, Math.ceil(total / indexState.pageSize));
+      if (indexState.page > pages) {
+        indexState.page = pages;
+      }
+      var start = total ? (indexState.page - 1) * indexState.pageSize + 1 : 0;
+      var end = Math.min(indexState.page * indexState.pageSize, total);
+      if (countEl) {
+        countEl.textContent = indexCountLabel(start, end, total);
+      }
+      host.replaceChildren();
+      matches.slice(start ? start - 1 : 0, end).forEach(function (row) {
+        host.appendChild(indexCard(row));
+      });
+      if (!matches.length) {
+        window.Civic.showMessage(host, "No bills match these filters.", function () {
+          if (search) search.value = "";
+          if (jurisdiction) jurisdiction.value = "";
+          if (chamber) chamber.value = "";
+          if (year) year.value = "";
+          indexState.page = 1;
+          draw();
+        });
+      }
+      if (prev) {
+        prev.disabled = indexState.page <= 1;
+      }
+      if (next) {
+        next.disabled = indexState.page >= pages;
+      }
+    }
+
+    var form = document.getElementById("bill-index-filters");
+    if (!indexBound) {
+      indexBound = true;
+      if (form) {
+        form.addEventListener("input", function () {
+          indexState.page = 1;
+          draw();
+        });
+        form.addEventListener("change", function () {
+          indexState.page = 1;
+          draw();
+        });
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+        });
+      }
+      if (prev) {
+        prev.addEventListener("click", function () {
+          indexState.page = Math.max(1, indexState.page - 1);
+          draw();
+        });
+      }
+      if (next) {
+        next.addEventListener("click", function () {
+          indexState.page += 1;
+          draw();
+        });
+      }
+    }
+    draw();
+  }
+
   function renderList(items, retrieved) {
     var updated = document.getElementById("updated");
     var results = document.getElementById("results");
@@ -321,6 +508,19 @@
             : window.Civic.formatWhen(feed.updated);
         }
         renderList(items, retrieved);
+        window.Civic.loadFeed("../data/bills-recent.json")
+          .then(function (recent) {
+            renderIndex(recent);
+            return window.Civic.loadFeed("../data/bills-index.json");
+          })
+          .then(function (full) {
+            if (full && Array.isArray(full.items) && full.items.length) {
+              renderIndex(full);
+            }
+          })
+          .catch(function () {
+            /* First page stays pre-rendered if the index files are unavailable. */
+          });
       })
       .catch(function () {
         window.Civic.showMessage(host, "The bill records did not load.");

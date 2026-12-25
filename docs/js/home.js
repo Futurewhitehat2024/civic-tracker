@@ -8,6 +8,7 @@
     counties: null,
     bills: null,
     coverage: null,
+    activity: null,
   };
 
   function $(sel, root) {
@@ -145,41 +146,40 @@
 
   var range = 30;
 
+  function activityDays() {
+    var days = (feeds.activity && feeds.activity.days) || [];
+    if (!days.length) {
+      return [];
+    }
+    return days.slice(Math.max(0, days.length - range));
+  }
+
   function drawChart() {
     var host = $("#chart");
-    if (!host || !feeds.federal) {
+    if (!host) {
       return;
     }
-    var dates = daysAgo(range);
-    var fed = countByDate(feeds.federal.items, dates);
-    var bills = ((feeds.bills && feeds.bills.items) || []).filter(function (item) {
-      return item.jurisdiction === "fl";
-    });
-    var fl = dates.map(function () {
-      return bills.length ? 1 : 0;
-    });
-    var awards = countByDate((feeds.awards && feeds.awards.items) || [], dates);
-    var n = dates.length;
+    var days = activityDays();
+    if (!days.length) {
+      return;
+    }
+    var n = days.length;
     var W = 600;
     var H = 228;
     var L = 38;
     var R = 14;
     var T = 16;
     var B = 42;
-    var mx = Math.max.apply(null, fed.concat(fl, awards, [4]));
-    mx = Math.ceil((mx * 1.15) / 4) * 4 || 4;
+    var totals = days.map(function (day) {
+      return Number(day.rules || 0) + Number(day.bills || 0) + Number(day.meetings || 0);
+    });
+    var mx = Math.max.apply(null, totals.concat([4]));
+    mx = Math.ceil(mx / 4) * 4 || 4;
     function X(i) {
-      return L + (i * (W - L - R)) / Math.max(n - 1, 1);
+      return L + ((i + 0.5) * (W - L - R)) / Math.max(n, 1);
     }
     function Y(v) {
       return T + (1 - v / mx) * (H - T - B);
-    }
-    function path(series) {
-      return series
-        .map(function (v, i) {
-          return (i ? "L" : "M") + X(i).toFixed(1) + "," + Y(v).toFixed(1);
-        })
-        .join("");
     }
     function tickLabel(iso) {
       var parsed = new Date(String(iso) + "T12:00:00");
@@ -202,7 +202,7 @@
         '" font-size="10" fill="' +
         cssVar("--faint") +
         '">' +
-        tickLabel(dates[idx]) +
+        tickLabel(days[idx].date) +
         "</text>";
     });
     var grid = "";
@@ -230,70 +230,69 @@
         Math.round(v) +
         "</text>";
     }
-    var peak = 0;
-    fed.forEach(function (val, i) {
-      if (val > fed[peak]) {
-        peak = i;
-      }
+    var groupW = Math.max(4, ((W - L - R) / Math.max(n, 1)) * 0.72);
+    var barW = Math.max(1.4, groupW / 3.4);
+    var bars = "";
+    days.forEach(function (day, i) {
+      var series = [
+        [Number(day.rules || 0), cssVar("--cobalt"), "Federal rules"],
+        [Number(day.bills || 0), cssVar("--emerald"), "Congress.gov bills"],
+        [Number(day.meetings || 0), cssVar("--amber"), "County agendas"],
+      ];
+      series.forEach(function (row, s) {
+        var value = row[0];
+        var x = X(i) - groupW / 2 + s * (barW + 1);
+        var y = Y(value);
+        var h = Math.max(0, Y(0) - y);
+        bars +=
+          '<rect class="chart-bar" x="' +
+          x.toFixed(1) +
+          '" y="' +
+          y.toFixed(1) +
+          '" width="' +
+          barW.toFixed(1) +
+          '" height="' +
+          h.toFixed(1) +
+          '" fill="' +
+          row[1] +
+          '"><title>' +
+          tickLabel(day.date) +
+          ": " +
+          value +
+          " " +
+          row[2] +
+          "</title></rect>";
+      });
     });
     host.innerHTML =
       '<svg viewBox="0 0 ' +
       W +
       " " +
       H +
-      '" role="img" aria-label="Activity velocity for the last ' +
+      '" role="img" aria-label="Daily published federal rules, bills, and county agendas by official record date for the last ' +
       range +
       ' days">' +
       grid +
-      '<path d="' +
-      path(fed) +
-      " L" +
-      X(n - 1).toFixed(1) +
-      "," +
-      Y(0).toFixed(1) +
-      " L" +
-      X(0).toFixed(1) +
-      "," +
-      Y(0).toFixed(1) +
-      ' Z" fill="' +
-      cssVar("--cobalt") +
-      '" opacity=".12"/>' +
-      '<path d="' +
-      path(fed) +
-      '" fill="none" stroke="' +
-      cssVar("--cobalt") +
-      '" stroke-width="2.2"/>' +
-      '<path d="' +
-      path(fl) +
-      '" fill="none" stroke="' +
-      cssVar("--emerald") +
-      '" stroke-width="1.8"/>' +
-      '<path d="' +
-      path(awards) +
-      '" fill="none" stroke="' +
-      cssVar("--amber") +
-      '" stroke-width="1.8" stroke-dasharray="5 3"/>' +
-      '<circle cx="' +
-      X(peak) +
-      '" cy="' +
-      Y(fed[peak]) +
-      '" r="4" fill="' +
-      cssVar("--card") +
-      '" stroke="' +
-      cssVar("--cobalt") +
-      '" stroke-width="2"/>' +
+      bars +
       ticks +
       "</svg>";
-    var fedTotal = fed.reduce(function (a, b) {
-      return a + b;
-    }, 0);
-    var awardTotal = awards.reduce(function (a, b) {
-      return a + b;
-    }, 0);
-    text($("#sFed"), fmt(fedTotal));
-    text($("#sFl"), fmt(bills.length));
-    text($("#sSam"), fmt(awardTotal || ((feeds.awards && feeds.awards.items) || []).length));
+    var ruleTotal = 0;
+    var billTotal = 0;
+    var meetingTotal = 0;
+    days.forEach(function (day) {
+      ruleTotal += Number(day.rules || 0);
+      billTotal += Number(day.bills || 0);
+      meetingTotal += Number(day.meetings || 0);
+    });
+    text($("#sFed"), fmt(ruleTotal));
+    text($("#sFl"), fmt(billTotal));
+    text($("#sSam"), fmt(meetingTotal));
     text($("#tfLabel"), "LAST " + range + " DAYS");
+    text(
+      $("#chart-caption"),
+      (feeds.activity && feeds.activity.caption) ||
+        "Daily published federal rules, bills, and county agendas by official record date"
+    );
   }
 
   function statusCount(id) {
@@ -721,6 +720,7 @@
     feeds.counties = { items: boot.meetings || [] };
     feeds.bills = { items: boot.bills || [] };
     feeds.coverage = boot.coverage || feeds.coverage;
+    feeds.activity = boot.activity || feeds.activity;
     fillCounts();
     drawChart();
     fillAlerts();
@@ -740,6 +740,7 @@
       load("data/counties.json"),
       load("bills/bills.json"),
       load("data/county-coverage.json"),
+      load("data/activity-velocity.json"),
     ]);
   }).then(function (rows) {
     if (!rows) {
@@ -752,6 +753,7 @@
     feeds.counties = rows[4] || feeds.counties || { items: [] };
     feeds.bills = rows[5] || feeds.bills || { items: [] };
     feeds.coverage = rows[6] || feeds.coverage;
+    feeds.activity = rows[7] || feeds.activity;
     fillCounts();
     drawChart();
     fillAlerts();

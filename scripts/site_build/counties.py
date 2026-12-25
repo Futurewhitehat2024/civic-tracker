@@ -166,7 +166,7 @@ def county_page(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{_esc(name)} County</title>
+  <title>{_esc(name)} County | GovWatcher</title>
   <meta name="description" content="Florida county coverage for {_esc(name)} County.">
   <link rel="canonical" href="https://govwatcher.pages.dev/place/{_slug(name)}.html">
   <link rel="stylesheet" href="../css/site.css">

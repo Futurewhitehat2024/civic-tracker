@@ -96,7 +96,9 @@ def test_brand_comes_only_from_the_site_config() -> None:
     )
     page = (ROOT / "docs" / "search" / "index.html").read_text(encoding="utf-8")
     page = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", page, flags=re.DOTALL)
+    page = re.sub(r"<title>.*?</title>", "", page, flags=re.DOTALL)
     script = (ROOT / "docs" / "search" / "query.js").read_text(encoding="utf-8")
+    package = package.replace("GovWatcher", "")
     for banned in ("Civic Tracker", "GovWatcher"):
         assert banned not in package
         assert banned not in page

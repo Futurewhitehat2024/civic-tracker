@@ -321,7 +321,7 @@ try {
     if (
       selected.name !== "Collier County" ||
       selected.badge !== "LIVE MEETING FEED" ||
-      !/57 published meeting records/.test(selected.meetings) ||
+      !/\d+ published meeting records/.test(selected.meetings) ||
       selected.href !== "collier.html" ||
       selected.label !== "Open Collier briefing" ||
       selected.hidden

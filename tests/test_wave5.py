@@ -20,7 +20,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_five() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:[5-9]|10)\b", text)
+    assert re.search(r"wave:\s*(?:[5-9]|1[01])\b", text)
     assert "wave: 4" not in text
 
 
@@ -36,7 +36,7 @@ def test_awards_table_has_sort_headers_and_sam_pills() -> None:
     assert "sam-pill sam-entity" in html
     assert "sam-pill sam-exclusions" in html
     assert "sam-pill sam-opportunities" in html
-    assert "Figures updated" in html and "ET" in html
+    assert "Collector run" in html and "USAspending snapshot" in html
     assert "Export CSV" in html and "Export JSON" in html
     assert "aria-sort" in script
     assert "tabular-nums" in (DOCS / "money" / "money.css").read_text(encoding="utf-8")

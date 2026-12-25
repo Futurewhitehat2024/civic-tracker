@@ -6,7 +6,7 @@ The site is plain HTML, CSS, and vanilla JavaScript in `docs/`. Cloudflare Pages
 
 ## Live status
 
-Wave 1, Wave 2, Wave 3, Wave 4, Wave 5, Wave 6, Wave 7, Wave 8, and Wave 9 are on the public site.
+Wave 1 through Wave 11 are on the public site.
 
 Published counts from the current snapshot:
 
@@ -32,7 +32,7 @@ Congressional stock-trade pages are absent. `/trades`, `/trades.html`, and `/tra
 | `docs/alerts.html` | Alert preferences for rulemaking, awards, bills, and comment deadlines |
 | `docs/plans.html` | Free, Pro, and Business plans based on datasets, jurisdictions, and history |
 
-Primary calls to action: Start monitoring, Get alerts, Create free account.
+Primary calls to action: Start monitoring in the header, with search on the homepage.
 
 ## Accounts, watchlists, and alerts
 

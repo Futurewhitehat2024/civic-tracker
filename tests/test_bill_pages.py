@@ -37,6 +37,7 @@ def test_bill_pages_use_the_site_name_and_avoid_teaser_copy():
     for path in pages:
         text = path.read_text(encoding="utf-8").lower()
         text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", text, flags=re.DOTALL)
+        text = re.sub(r"<title>.*?</title>", "", text, flags=re.DOTALL)
         for phrase in TEASERS:
             assert phrase not in text, path.name
     listing = (ROOT / "docs" / "bills" / "index.html").read_text(encoding="utf-8")

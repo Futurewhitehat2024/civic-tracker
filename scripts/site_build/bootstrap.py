@@ -66,6 +66,7 @@ def build_bootstrap_from_repo(root: Path) -> None:
         "bills": (bills.get("items") or [])[:12],
         "coverage": coverage,
     }
+    bootstrap["activity"] = _load(data / "activity-velocity.json")
     (data / "home-bootstrap.json").write_text(
         json.dumps(bootstrap, indent=2) + "\n",
         encoding="utf-8",
