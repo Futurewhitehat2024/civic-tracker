@@ -3,6 +3,7 @@
   var results = document.querySelector("#results");
   var meta = document.querySelector("#as-of");
   var form = document.querySelector("#search-form");
+  var summary = document.querySelector("#search-summary");
   var index = null;
   var sourceFilter = "";
 
@@ -22,6 +23,72 @@
     note.setAttribute("role", "status");
     note.textContent = text;
     results.appendChild(note);
+  }
+
+  function sourceLabel(source) {
+    if (source === "awards") {
+      return "USAspending Award";
+    }
+    if (source === "federal-register") {
+      return "Federal Register";
+    }
+    if (source === "congress") {
+      return "Congress.gov";
+    }
+    if (source === "florida-legislature") {
+      return "Florida Legislature";
+    }
+    if (source === "florida-county") {
+      return "Florida County";
+    }
+    return "";
+  }
+
+  function hideSummary() {
+    if (!summary) {
+      return;
+    }
+    summary.hidden = true;
+    summary.replaceChildren();
+  }
+
+  function showSummary(count, query) {
+    if (!summary) {
+      return;
+    }
+    var filtered = Boolean(query || sourceFilter);
+    if (!filtered) {
+      hideSummary();
+      return;
+    }
+    summary.hidden = false;
+    summary.replaceChildren();
+    var text = document.createElement("span");
+    if (query) {
+      text.textContent =
+        "Showing " + count + " matching records for \"" + query + "\"";
+    } else {
+      text.textContent = "Showing " + count + " records in " + sourceLabel(sourceFilter);
+    }
+    summary.appendChild(text);
+    var clear = document.createElement("button");
+    clear.type = "button";
+    clear.className = "clear-filters";
+    clear.textContent = "Clear filters";
+    clear.addEventListener("click", function () {
+      input.value = "";
+      sourceFilter = "";
+      setChipState();
+      render();
+    });
+    summary.appendChild(clear);
+  }
+
+  function docsForSource() {
+    var docs = index && Array.isArray(index.docs) ? index.docs : [];
+    return docs.filter(function (item) {
+      return matchesSource(item, sourceFilter);
+    });
   }
 
   function formatDay(value) {
@@ -139,19 +206,31 @@
 
   function render() {
     var query = input.value.trim();
-    if (!query) {
+    if (!query && !sourceFilter) {
+      hideSummary();
       showStatus("Type a bill number, title, award, or county to search the published index.");
       return;
     }
-    var hits = window.CivicSearch.search(index, query, 50).filter(function (item) {
-      return matchesSource(item, sourceFilter);
-    });
-    hits = hits.slice().sort(function (a, b) {
-      var aq = query.toLowerCase();
-      var as = String(a.identifier || "").toLowerCase() === aq || String(a.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
-      var bs = String(b.identifier || "").toLowerCase() === aq || String(b.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
-      return as - bs || String(b.date || "").localeCompare(String(a.date || ""));
-    });
+    var hits;
+    if (query) {
+      hits = window.CivicSearch.search(index, query, 50).filter(function (item) {
+        return matchesSource(item, sourceFilter);
+      });
+      hits = hits.slice().sort(function (a, b) {
+        var aq = query.toLowerCase();
+        var as = String(a.identifier || "").toLowerCase() === aq || String(a.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
+        var bs = String(b.identifier || "").toLowerCase() === aq || String(b.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
+        return as - bs || String(b.date || "").localeCompare(String(a.date || ""));
+      });
+    } else {
+      hits = docsForSource()
+        .slice()
+        .sort(function (a, b) {
+          return String(b.date || "").localeCompare(String(a.date || ""));
+        })
+        .slice(0, 50);
+    }
+    showSummary(hits.length, query);
     if (!hits.length) {
       showStatus("No records match.");
       return;

@@ -214,7 +214,14 @@ def _awards_table(root: Path) -> str:
                 "</span>"
             )
         else:
-            sam = "No UEI on this USAspending row"
+            tip = (
+                "Agency aggregate total — no single recipient UEI"
+                if item.get("kind") == "agency"
+                else "NAICS sector total — no single recipient UEI"
+                if item.get("kind") == "naics"
+                else "No single recipient UEI on this row"
+            )
+            sam = f'<span class="sam-missing" title="{_esc(tip)}">—</span>'
         rows.append(
             "<tr>"
             '<th scope="row">'
@@ -224,7 +231,7 @@ def _awards_table(root: Path) -> str:
             f"<td>{_esc(agency)}</td>"
             f'<td>{_esc(item.get("place") or "United States")}</td>'
             f'<td class="num">{_esc(_money(item.get("amount")))}</td>'
-            f'<td class="num">{_esc(item.get("date") or item.get("asOf"))}</td>'
+            f'<td class="num as-of">{_esc(item.get("date") or item.get("asOf"))}</td>'
             f'<td class="sam-cell">{sam}</td>'
             "</tr>"
         )

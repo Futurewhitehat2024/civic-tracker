@@ -47,7 +47,11 @@
   }
 
   function matches(item) {
-    if (kind.value && item.kind !== kind.value) {
+    if (kind.value === "org") {
+      if (!item.samUrl) {
+        return false;
+      }
+    } else if (kind.value && item.kind !== kind.value) {
       return false;
     }
     if (place && place.value === "FL") {
@@ -97,7 +101,16 @@
     sam.className = "sam-cell";
     var samHref = Civic.safeUrl(item.samUrl);
     if (!samHref) {
-      sam.textContent = "No UEI on this USAspending row";
+      var missing = document.createElement("span");
+      missing.className = "sam-missing";
+      missing.textContent = "—";
+      missing.title =
+        item.kind === "agency"
+          ? "Agency aggregate total — no single recipient UEI"
+          : item.kind === "naics"
+            ? "NAICS sector total — no single recipient UEI"
+            : "No single recipient UEI on this row";
+      sam.appendChild(missing);
       return sam;
     }
     var wrap = document.createElement("span");
@@ -222,7 +235,7 @@
       amount.textContent = dollars(item.amount);
       row.appendChild(amount);
       var asOf = document.createElement("td");
-      asOf.className = "num";
+      asOf.className = "num as-of";
       asOf.textContent = item.date || item.asOf || "Date listed on the official record";
       row.appendChild(asOf);
       row.appendChild(samPills(item));
@@ -232,11 +245,69 @@
     list.appendChild(table);
   }
 
-  search.addEventListener("input", render);
-  kind.addEventListener("change", render);
-  if (place) {
-    place.addEventListener("change", render);
+  function syncQuickTabs() {
+    var active = "all";
+    if (place && place.value === "FL" && !kind.value) {
+      active = "florida";
+    } else if (kind.value === "org" && !(place && place.value)) {
+      active = "org";
+    } else if (kind.value === "agency" && !(place && place.value)) {
+      active = "agency";
+    } else if (!kind.value && !(place && place.value)) {
+      active = "all";
+    } else {
+      active = "";
+    }
+    document.querySelectorAll(".award-tab").forEach(function (tab) {
+      var on = tab.getAttribute("data-quick") === active;
+      tab.classList.toggle("on", on);
+      tab.setAttribute("aria-pressed", on ? "true" : "false");
+    });
   }
+
+  function applyQuick(name) {
+    if (name === "org") {
+      kind.value = "org";
+      if (place) {
+        place.value = "";
+      }
+    } else if (name === "agency") {
+      kind.value = "agency";
+      if (place) {
+        place.value = "";
+      }
+    } else if (name === "florida") {
+      kind.value = "";
+      if (place) {
+        place.value = "FL";
+      }
+    } else {
+      kind.value = "";
+      if (place) {
+        place.value = "";
+      }
+    }
+    syncQuickTabs();
+    render();
+  }
+
+  search.addEventListener("input", render);
+  kind.addEventListener("change", function () {
+    syncQuickTabs();
+    render();
+  });
+  if (place) {
+    place.addEventListener("change", function () {
+      syncQuickTabs();
+      render();
+    });
+  }
+  document.querySelectorAll(".award-tab").forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      applyQuick(tab.getAttribute("data-quick") || "all");
+    });
+  });
+  syncQuickTabs();
   Civic.loadFeed(document.body.getAttribute("data-feed"))
     .then(function (payload) {
       feed = payload || feed;

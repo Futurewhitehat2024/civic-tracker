@@ -352,6 +352,27 @@
     return String(item.identifier || item.id || item.url || item.title || "");
   }
 
+  function shortTickerSource(item) {
+    var source = String((item && item.source) || "");
+    var kind = String((item && item.kind) || "");
+    if (kind === "federal_register" || source.indexOf("Federal Register") !== -1) {
+      return "FED REG";
+    }
+    if (kind === "bill" || kind === "vote" || source.indexOf("Congress") !== -1) {
+      return "CONGRESS";
+    }
+    if (source.indexOf("USAspending") !== -1 || kind === "award" || kind === "grant") {
+      return "USASPEND";
+    }
+    if (kind === "fl-bill" || source.indexOf("Florida Legislature") !== -1) {
+      return "FL LEG";
+    }
+    if (kind === "meeting" || source.toLowerCase().indexOf("county") !== -1) {
+      return "FL COUNTY";
+    }
+    return source || "RECORD";
+  }
+
   function ticker() {
     if (document.querySelector(".ticker") || document.body.getAttribute("data-widget")) {
       return;
@@ -363,7 +384,7 @@
     host.className = "ticker";
     host.setAttribute("aria-label", "Live federal and Florida action strip");
     host.innerHTML =
-      '<div class="ticker-inner"><div class="label"><span class="dot"></span> LIVE ACTIONS</div><div class="track"><div class="row" id="tickrow"></div></div></div>';
+      '<div class="ticker-inner"><div class="label"><span class="dot"></span> <span class="label-full">LIVE ACTIONS</span><span class="label-short">LIVE</span></div><div class="track"><div class="row" id="tickrow"></div></div></div>';
     var header = document.querySelector("header.site-header, header.masthead");
     if (header && header.parentNode) {
       header.parentNode.insertBefore(host, header.nextSibling);
@@ -424,7 +445,14 @@
           time.textContent = item.date || "";
           var src = document.createElement("span");
           src.className = "src " + srcClass;
-          src.textContent = item.source || "Record";
+          var srcFull = document.createElement("span");
+          srcFull.className = "src-full";
+          srcFull.textContent = item.source || "Record";
+          var srcShort = document.createElement("span");
+          srcShort.className = "src-short";
+          srcShort.textContent = shortTickerSource(item);
+          src.appendChild(srcFull);
+          src.appendChild(srcShort);
           var title = document.createElement("b");
           title.textContent = item.title || "Record";
           title.setAttribute("title", item.title || "Record");
