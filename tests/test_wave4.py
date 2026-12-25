@@ -32,7 +32,7 @@ PUBLIC_PAGES = (
 
 def test_health_reports_wave_four() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:[4-9]|1[01])\b", text)
+    assert re.search(r"wave:\s*(?:[4-9]|1[0-2])\b", text)
     assert "wave: 2" not in text
 
 

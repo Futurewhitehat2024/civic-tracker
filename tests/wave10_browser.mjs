@@ -357,7 +357,7 @@ try {
         tableDisplay: table ? getComputedStyle(table.querySelector("tr")).display : "",
       };
     })()`);
-    if (coverage.kpiCount !== 4 || coverage.rows !== 2 || coverage.pills < 4) {
+    if (coverage.kpiCount !== 4 || coverage.rows !== 2 || coverage.pills !== 0) {
       fail(`coverage mobile briefing: ${JSON.stringify(coverage)}`);
     }
 
@@ -379,7 +379,7 @@ try {
         months: document.querySelectorAll(".money-table tbody tr").length,
       };
     })()`);
-    if (spending.kpiCount !== 4 || spending.rows !== 2 || spending.pills < 4 || spending.months < 1) {
+    if (spending.kpiCount !== 4 || spending.rows !== 2 || spending.pills !== 0 || spending.months < 1) {
       fail(`spending mobile briefing: ${JSON.stringify(spending)}`);
     }
     if (Number.parseFloat(spending.filterLeft) > 1.5 || Number.parseFloat(spending.filterLeft) !== Number.parseFloat(spending.filterRight)) {

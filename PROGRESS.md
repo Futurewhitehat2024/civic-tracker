@@ -2,6 +2,7 @@
 
 ## Done
 
+- Wave 12 elevates the editorial briefing: homepage duplicate stats are gone, Activity Velocity has padded legends and hover tooltips, legislation opens on the full bill index, category pages share headers, KPI strips, and freshness stamps, and primary navigation uses grouped dropdowns instead of a crowded link row. `/api/health` reports wave 12.
 - Wave 11 raises the public briefing with standardized titles, a tighter homepage hero, a paginated Congress.gov bill index, official-date activity bars, unified collector freshness, and a fast `/rules` first paint. `/api/health` reports wave 11.
 - Wave 10 polishes `/account`, `/place`, `/coverage`, and `/money/spending` to the same executive briefing bar, with full-width account fields, a county export toolbar, selected-county CTAs, and 2×2 mobile KPI grids. `/api/health` reports wave 10.
 - Wave 9 rebuilds rulemaking and legislation briefing cards, rounded filter panels, and a single live legislation count. `/api/health` reports wave 9.

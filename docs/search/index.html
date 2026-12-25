@@ -24,17 +24,37 @@
   <link rel="manifest" href="../manifest.webmanifest">
   <script src="../js/theme.js"></script>
 </head>
-<body class="page-shell" data-page-title="Search" data-monitor="search">
+<body class="page-shell page-search" data-page-title="Search" data-monitor="search">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../place/index.html">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html" aria-current="page">Search</a>
     </nav>
     <div class="mast-actions">
@@ -53,21 +73,33 @@
     <a href="../index.html">Briefing</a><span aria-hidden="true">/</span><span>Search</span>
   </nav>
   <main id="content" class="wrap">
+    <header class="page-hero exec-header">
+    <p class="page-kicker">Search</p>
     <h1>Search public records</h1>
     <p class="lead">Search Congress bills, Federal Register rules, USAspending awards, Florida bills, and county meeting records. Each result opens the record page, which cites the official source.</p>
+    <div class="kpi-strip" id="search-kpis">
+      <div><span>Indexed records</span><strong id="kpi-search-records">Published index</strong></div>
+      <div><span>Congress.gov</span><strong id="kpi-search-congress">Bills</strong></div>
+      <div><span>Federal Register</span><strong id="kpi-search-fr">Rules</strong></div>
+      <div><span>Florida sources</span><strong id="kpi-search-fl">Bills and counties</strong></div>
+    </div>
+    </header>
     <p id="as-of" class="note">Search uses the published record index.</p>
-    <form id="search-form" class="search-toolbar" role="search">
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
+    <form id="search-form" class="search-toolbar filters" role="search">
       <label class="search-field" for="q">Bill number, title, award, or county
         <input id="q" type="search" name="q" autocomplete="off">
       </label>
-      <div class="search-chips" role="group" aria-label="Filter by source">
-        <button class="search-chip on" type="button" data-source="" aria-pressed="true">All</button>
-        <button class="search-chip" type="button" data-source="awards" aria-pressed="false">USAspending Award</button>
-        <button class="search-chip" type="button" data-source="federal-register" aria-pressed="false">Federal Register</button>
-        <button class="search-chip" type="button" data-source="congress" aria-pressed="false">Congress.gov</button>
-        <button class="search-chip" type="button" data-source="florida-legislature" aria-pressed="false">Florida Legislature</button>
-        <button class="search-chip" type="button" data-source="florida-county" aria-pressed="false">Florida County</button>
-      </div>
+      <label class="search-source-label" for="search-source">Source
+        <select id="search-source" data-source="">
+          <option value="" data-source="">All sources</option>
+          <option value="awards" data-source="awards">USAspending Award</option>
+          <option value="federal-register" data-source="federal-register">Federal Register</option>
+          <option value="congress" data-source="congress">Congress.gov</option>
+          <option value="florida-legislature" data-source="florida-legislature">Florida Legislature</option>
+          <option value="florida-county" data-source="florida-county">Florida County</option>
+        </select>
+      </label>
       <button class="btn btn-ghost" type="button" id="save-search">Save this search</button>
     </form>
     <div id="saved-searches" aria-live="polite"></div>

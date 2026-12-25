@@ -29,11 +29,31 @@
     <a class="site-name" href="index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="index.html">Briefing</a>
-      <a href="money/awards.html">Contracts & Awards</a>
-      <a href="federal.html">Rulemaking</a>
-      <a href="bills/index.html">Legislation</a>
-      <a href="place/index.html">Florida Counties</a>
-      <a href="coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="federal.html">Rulemaking</a>
+          <a href="bills/index.html">Legislation</a>
+          <a href="money/awards.html">Contracts & Awards</a>
+          <a href="money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="place/index.html">Florida Counties</a>
+          <a href="place/collier.html">Collier County</a>
+          <a href="place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="coverage.html">Coverage</a>
+          <a href="widgets/feeds/index.html">Exports & API</a>
+          <a href="plans.html">Plans</a>
+        </div>
+      </div>
       <a href="search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -52,10 +72,19 @@
     <a href="index.html">Briefing</a><span aria-hidden="true">/</span><span>Account & Alerts</span>
   </nav>
   <main id="content" class="wrap">
+    <header class="page-hero exec-header">
     <p class="page-kicker">Account</p>
     <h1>Create free account</h1>
     <p class="lead">Your free account syncs watchlists, saved searches, and alert preferences across devices — or works immediately in this browser while you explore.</p>
+    <div class="kpi-strip" id="account-kpis">
+      <div><span>Starting plan</span><strong>Free</strong></div>
+      <div><span>Watchlists</span><strong>Browser or synced</strong></div>
+      <div><span>Saved searches</span><strong>3 on Free</strong></div>
+      <div><span>Alerts</span><strong>Email preferences</strong></div>
+    </div>
+    </header>
     <p class="account-preview" id="account-mode">Local preview on this device</p>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <div class="account-layout">
       <section class="account-card">
         <section id="hosted-account" hidden>

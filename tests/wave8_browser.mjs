@@ -287,6 +287,7 @@ try {
     }
 
     await goto(`${origin}/place/collier`, 1440, 900);
+    await evaluate(`document.querySelector(".export-menu")?.setAttribute("open", "")`);
     const county = await evaluate(`(() => {
       const badge = document.querySelector(".kpi-strip .badge-live, .kpi-strip .badge-listed");
       const card = badge && badge.closest(".kpi-strip > div");
@@ -301,7 +302,7 @@ try {
         badgeFit: badge ? getComputedStyle(badge).width : "",
         actionsDisplay: actions ? getComputedStyle(actions).display : "",
         portalTop: portal ? portal.getBoundingClientRect().top : 0,
-        jsonTop: actions?.querySelector(".export-strip a")?.getBoundingClientRect().top || 0,
+        jsonTop: actions?.querySelector(".export-menu summary, .export-strip a")?.getBoundingClientRect().top || 0,
         json,
         meetingCols: meetings ? getComputedStyle(meetings).gridTemplateColumns.split(" ").length : 0,
         layoutCols: layout ? getComputedStyle(layout).gridTemplateColumns.split(" ").length : 0,
@@ -336,17 +337,12 @@ try {
     }
 
     await goto(`${origin}/money/awards`, 1440, 900);
-    const pills = await evaluate(`(() => {
-      const links = [...document.querySelectorAll(".cross-links a")];
-      const first = links[0];
-      return {
-        count: links.length,
-        radius: first ? getComputedStyle(first).borderRadius : "",
-        decoration: first ? getComputedStyle(first).textDecorationLine : "",
-      };
-    })()`);
-    if (pills.count < 4 || !/px/.test(pills.radius) || pills.decoration !== "none") {
-      fail(`cross-link pills: ${JSON.stringify(pills)}`);
+    const pills = await evaluate(`(() => ({
+      count: document.querySelectorAll(".cross-links a").length,
+      drops: document.querySelectorAll(".nav-drop").length,
+    }))()`);
+    if (pills.count !== 0 || pills.drops < 3) {
+      fail(`nav organization: ${JSON.stringify(pills)}`);
     }
 
     await goto(`${origin}/`, 1440, 900);

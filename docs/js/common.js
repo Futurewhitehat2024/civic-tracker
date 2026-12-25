@@ -136,7 +136,25 @@
     safeUrl: safeUrl,
     loadStatus: loadStatus,
     collectorStamp: collectorStamp,
+    stampFreshness: stampFreshness,
   };
+
+  function stampFreshness() {
+    var nodes = document.querySelectorAll("[data-freshness]");
+    if (!nodes.length) {
+      return;
+    }
+    loadStatus()
+      .then(function (status) {
+        var text = collectorStamp(status);
+        for (var i = 0; i < nodes.length; i++) {
+          nodes[i].textContent = text;
+        }
+      })
+      .catch(function () {
+        /* Keep the published fallback copy. */
+      });
+  }
 
   function contactHref(base, current) {
     var queryAt = String(current || "").indexOf("?");
@@ -307,4 +325,5 @@
   applyBrand();
   formatTimes();
   polishRecord();
+  stampFreshness();
 })();
