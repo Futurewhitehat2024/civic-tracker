@@ -677,6 +677,129 @@ TAYLOR = {
     "portal": "https://taylorcofl.portal.civicclerk.com",
 }
 
+GADSDEN = {
+    "id": "gadsden-meetings",
+    "name": "Gadsden County meetings",
+    "slug": "gadsden",
+    "kind": "granicus",
+    "fips": "12039",
+    "state": "FL",
+    "label": "Gadsden County Granicus",
+    "api": "https://gadsdencountyfl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+    "portal": "https://gadsdencountyfl.granicus.com/ViewPublisher.php?view_id=1",
+}
+
+HOLMES = {
+    "id": "holmes-meetings",
+    "name": "Holmes County meetings",
+    "slug": "holmes",
+    "kind": "holmes-agenda",
+    "fips": "12059",
+    "state": "FL",
+    "label": "Holmes County Commission agendas",
+    "api": "https://holmescountyfla.com/agendas/",
+    "portal": "https://holmescountyfla.com/agendas/",
+}
+
+JEFFERSON = {
+    "id": "jefferson-meetings",
+    "name": "Jefferson County meetings",
+    "slug": "jefferson",
+    "kind": "towncloud",
+    "tenant": "jefferson-county-fl",
+    "fips": "12065",
+    "state": "FL",
+    "label": "Jefferson County TownCloud agendas",
+    "api": "https://towncloud.io/go/jefferson-county-fl/agendas/archive",
+    "portal": "https://towncloud.io/go/jefferson-county-fl/agendas/archive",
+}
+
+GLADES = {
+    "id": "glades-meetings",
+    "name": "Glades County meetings",
+    "slug": "glades",
+    "kind": "glades-agenda",
+    "fips": "12043",
+    "state": "FL",
+    "label": "Glades County Commission agendas",
+    "api": "https://www.myglades.com/commissioners/current_agenda.php",
+    "portal": "https://www.myglades.com/commissioners/current_agenda.php",
+}
+
+FRANKLIN = {
+    "id": "franklin-meetings",
+    "name": "Franklin County meetings",
+    "slug": "franklin",
+    "kind": "franklin-agenda",
+    "fips": "12037",
+    "state": "FL",
+    "label": "Franklin County Commission agendas",
+    "api": "https://www.franklincountyflorida.com/resources/agendas-minutes/",
+    "portal": "https://www.franklincountyflorida.com/resources/agendas-minutes/",
+}
+
+LIBERTY = {
+    "id": "liberty-meetings",
+    "name": "Liberty County meetings",
+    "slug": "liberty",
+    "kind": "liberty-agenda",
+    "fips": "12077",
+    "state": "FL",
+    "label": "Liberty County Commission agendas",
+    "api": "https://libertycountyfl.org/clerk-to-the-board/agendas-minutes/",
+    "portal": "https://libertycountyfl.org/clerk-to-the-board/agendas-minutes/",
+}
+
+DIXIE = {
+    "id": "dixie-meetings",
+    "name": "Dixie County meetings",
+    "slug": "dixie",
+    "kind": "dixie-agenda",
+    "fips": "12029",
+    "state": "FL",
+    "label": "Dixie County Clerk board records",
+    "api": "https://dixieclerk.com/departments-services/clerk-services/board-minutes/",
+    "portal": "https://dixieclerk.com/departments-services/clerk-services/board-minutes/",
+}
+
+GULF = {
+    "id": "gulf-meetings",
+    "name": "Gulf County meetings",
+    "slug": "gulf",
+    "kind": "civiclive",
+    "fips": "12045",
+    "state": "FL",
+    "label": "Gulf County Commission agendas",
+    "api": "https://www.gulfcounty-fl.gov/meeting/agendas",
+    "portal": "https://www.gulfcounty-fl.gov/meeting/agendas",
+    "service": "https://www.gulfcounty-fl.gov/portal/svc/ContentItemSvc.asmx/GetItemList",
+}
+
+MADISON = {
+    "id": "madison-meetings",
+    "name": "Madison County meetings",
+    "slug": "madison",
+    "kind": "civicweb",
+    "fips": "12079",
+    "state": "FL",
+    "label": "Madison County CivicWeb",
+    "api": "https://madisoncountyfl.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings",
+    "portal": "https://madisoncountyfl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx",
+}
+
+CALHOUN = {
+    "id": "calhoun-meetings",
+    "name": "Calhoun County meetings",
+    "slug": "calhoun",
+    "kind": "towncloud",
+    "tenant": "calhoun-county-fl",
+    "fips": "12013",
+    "state": "FL",
+    "label": "Calhoun County TownCloud agendas",
+    "api": "https://towncloud.io/go/calhoun-county-fl/agendas/archive",
+    "portal": "https://towncloud.io/go/calhoun-county-fl/agendas/archive",
+}
+
 COUNTIES = (
     COLLIER,
     LEE,
@@ -729,6 +852,16 @@ COUNTIES = (
     JACKSON,
     WASHINGTON,
     TAYLOR,
+    GADSDEN,
+    HOLMES,
+    JEFFERSON,
+    GLADES,
+    FRANKLIN,
+    LIBERTY,
+    DIXIE,
+    GULF,
+    MADISON,
+    CALHOUN,
 )
 
 _MONTHS = {
@@ -960,6 +1093,46 @@ def run_washington_meetings(ctx: RunContext) -> Outcome:
 
 def run_taylor_meetings(ctx: RunContext) -> Outcome:
     return run_county_meetings(ctx, TAYLOR)
+
+
+def run_gadsden_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, GADSDEN)
+
+
+def run_holmes_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, HOLMES)
+
+
+def run_jefferson_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, JEFFERSON)
+
+
+def run_glades_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, GLADES)
+
+
+def run_franklin_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, FRANKLIN)
+
+
+def run_liberty_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, LIBERTY)
+
+
+def run_dixie_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, DIXIE)
+
+
+def run_gulf_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, GULF)
+
+
+def run_madison_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MADISON)
+
+
+def run_calhoun_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, CALHOUN)
 
 
 def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
@@ -1204,6 +1377,20 @@ def _fetch_events(ctx: RunContext, county: dict, start: date, end: date) -> list
         return _fetch_putnam(ctx, county, start, end)
     if kind == "wakulla-agenda":
         return _fetch_wakulla(ctx, county, start, end)
+    if kind == "holmes-agenda":
+        return _fetch_holmes(ctx, county, start, end)
+    if kind == "towncloud":
+        return _fetch_towncloud(ctx, county, start, end)
+    if kind == "glades-agenda":
+        return _fetch_glades(ctx, county, start, end)
+    if kind == "franklin-agenda":
+        return _fetch_franklin(ctx, county, start, end)
+    if kind == "liberty-agenda":
+        return _fetch_liberty(ctx, county, start, end)
+    if kind == "dixie-agenda":
+        return _fetch_dixie(ctx, county, start, end)
+    if kind == "civiclive":
+        return _fetch_civiclive(ctx, county, start, end)
     raise HttpError(f"{county['id']} has no collector")
 
 
@@ -1897,6 +2084,415 @@ def _parse_wakulla_date(value: str) -> str | None:
     if not (1 <= month <= 12 and 1 <= day <= 31):
         return None
     return f"{year:04d}-{month:02d}-{day:02d}"
+
+
+def _fetch_holmes(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    events: list[dict] = []
+    seen: set[str] = set()
+    page = 1
+    while page <= 30:
+        url = county["api"] if page == 1 else f"{county['api']}?sf_paged={page}"
+        html_text = ctx.client.get_text(url, headers=BROWSER_HEADERS)
+        rows = re.findall(r"<tr[\s\S]*?</tr>", html_text, re.IGNORECASE)
+        added = 0
+        oldest: str | None = None
+        for row in rows:
+            text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", row)).split())
+            day = _parse_human_date(text)
+            if not day:
+                continue
+            oldest = day if oldest is None or day < oldest else oldest
+            if day < start.isoformat() or day > end.isoformat():
+                continue
+            hrefs = re.findall(r'href="(https://holmescountyfla.com/[^"]+)"', row, re.IGNORECASE)
+            document = next(
+                (
+                    href
+                    for href in hrefs
+                    if "/wp-content/uploads/" in href
+                    and "docs.google.com" not in href
+                ),
+                None,
+            )
+            detail = next((href for href in hrefs if "/agendas/" in href), None)
+            link = document or detail
+            title = _plain(text.replace(" Agenda", " "))
+            if not link or not title:
+                continue
+            event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", link.rsplit("/", 1)[-1])[:80]
+            if event_id in seen:
+                continue
+            seen.add(event_id)
+            events.append(
+                {
+                    "id": event_id,
+                    "title": title,
+                    "date": day,
+                    "url": link,
+                    "summary": "Official Holmes County Board of County Commissioners agenda.",
+                    "documentType": "Agenda",
+                }
+            )
+            added += 1
+        if added == 0 and page > 1:
+            break
+        if oldest and oldest < start.isoformat():
+            break
+        if f"sf_paged={page + 1}" not in html_text:
+            break
+        page += 1
+    return events
+
+
+def _fetch_towncloud(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    page = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    token_match = re.search(r'csrf-token" content="([^"]+)"', page)
+    class_match = re.search(r'data-table-class="([^"]+)"', page)
+    context_match = re.search(r'data-context="([^"]+)"', page)
+    if not token_match or not class_match or not context_match:
+        raise HttpError(f"{county['api']} did not include a TownCloud agenda table")
+    post_form = getattr(ctx.client, "post_form", None)
+    if post_form is None:
+        raise HttpError(f"{county['id']} TownCloud collector needs form POST support")
+    tenant = county["tenant"]
+    table_url = f"https://towncloud.io/go/{tenant}/agendas/table_data"
+    events: list[dict] = []
+    seen: set[str] = set()
+    offset = 0
+    total = None
+    while offset <= 500:
+        body = {
+            "draw": "1",
+            "start": str(offset),
+            "length": "50",
+            "order[0][column]": "1",
+            "order[0][dir]": "desc",
+            "columns[0][data]": "name",
+            "columns[1][data]": "meeting_date",
+            "columns[2][data]": "downloads",
+            "table_class": class_match.group(1),
+            "context": html.unescape(context_match.group(1)),
+            "menu_filters": "{}",
+        }
+        raw = post_form(
+            table_url,
+            body=body,
+            headers={
+                **BROWSER_HEADERS,
+                "Accept": "application/json, text/javascript, */*; q=0.01",
+                "X-Requested-With": "XMLHttpRequest",
+                "X-CSRF-Token": token_match.group(1),
+                "Referer": county["api"],
+                "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            },
+        )
+        try:
+            payload = json.loads(raw)
+        except ValueError as exc:
+            raise HttpError(f"{table_url} did not return TownCloud agenda JSON") from exc
+        rows = payload.get("data") if isinstance(payload, dict) else None
+        if not isinstance(rows, list):
+            raise HttpError(f"{table_url} did not return a TownCloud agenda array")
+        if total is None:
+            total = int(payload.get("recordsTotal") or 0)
+        if not rows:
+            break
+        oldest: str | None = None
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            title = _plain(row.get("name"))
+            day = _parse_human_date(str(row.get("meeting_date") or ""))
+            downloads = str(row.get("downloads") or "")
+            agenda = re.search(
+                rf'href="(/go/{re.escape(tenant)}/agendas/(\d+)/[^"]*)"',
+                downloads,
+            )
+            if not title or not day or not agenda:
+                continue
+            oldest = day if oldest is None or day < oldest else oldest
+            if day < start.isoformat() or day > end.isoformat():
+                continue
+            event_id = agenda.group(2)
+            if event_id in seen:
+                continue
+            seen.add(event_id)
+            events.append(
+                {
+                    "id": event_id,
+                    "title": title,
+                    "date": day,
+                    "url": f"https://towncloud.io/go/{tenant}/agendas/{event_id}",
+                    "summary": _plain(row.get("meeting_date")),
+                    "documentType": "Agenda",
+                }
+            )
+        offset += len(rows)
+        if total is not None and offset >= total:
+            break
+        if oldest and oldest < start.isoformat():
+            break
+    return events
+
+
+def _fetch_glades(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html_text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", html_text)).split())
+    day = _parse_human_date(text)
+    if not day or day < start.isoformat() or day > end.isoformat():
+        return []
+    amended = re.search(
+        r'href=\s*"([^"]*Amended Agenda[^"]+\.pdf[^"]*)"',
+        html_text,
+        re.IGNORECASE,
+    )
+    agenda = re.search(
+        r'href=\s*"([^"]*Agenda[^"]+\.pdf[^"]*)"',
+        html_text,
+        re.IGNORECASE,
+    )
+    chosen = amended or agenda
+    if not chosen:
+        raise HttpError(f"{county['api']} did not include a current agenda PDF")
+    href = html.unescape(chosen.group(1)).strip()
+    url = urljoin("https://www.myglades.com/", quote(href, safe="/:?=&%"))
+    title = (
+        f"Glades County Board of County Commissioners amended agenda {day}"
+        if amended
+        else f"Glades County Board of County Commissioners agenda {day}"
+    )
+    event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", href.split("?", 1)[0])[:80]
+    return [
+        {
+            "id": event_id,
+            "title": title,
+            "date": day,
+            "url": url,
+            "summary": "Official Glades County Board of County Commissioners agenda.",
+            "documentType": "Agenda",
+        }
+    ]
+
+
+def _fetch_franklin(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html_text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    for row in re.findall(r"<tr[\s\S]*?</tr>", html_text, re.IGNORECASE):
+        cells = [
+            " ".join(html.unescape(re.sub(r"<[^>]+>", " ", cell)).split())
+            for cell in re.findall(r"<td[\s\S]*?</td>", row, re.IGNORECASE)
+        ]
+        if len(cells) < 5:
+            continue
+        group, meeting_type, date_label, document_type, _download = cells[:5]
+        if document_type.lower() != "agenda":
+            continue
+        day = _parse_human_date(date_label)
+        href_match = re.search(r'href="([^"]+)"', row, re.IGNORECASE)
+        if not day or not href_match:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        url = urljoin(county["portal"], html.unescape(href_match.group(1)))
+        event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", url.rstrip("/").rsplit("/", 1)[-1])[:80]
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        title = f"Franklin County {group} {meeting_type} agenda {day}"
+        events.append(
+            {
+                "id": event_id,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official Franklin County Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _meeting_cards(html_text: str) -> list[str]:
+    return re.findall(
+        r'<div class="flex flex-wrap items-center gap-2[\s\S]*?</div>\s*</div>',
+        html_text,
+        re.IGNORECASE,
+    )
+
+
+def _fetch_liberty(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html_text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    for card in _meeting_cards(html_text):
+        date_match = re.search(
+            r'<span class="uppercase tracking-widest text-sm">([^<]+)</span>',
+            card,
+        )
+        title_match = re.search(
+            r'<span class="text-lg font-bold text-primary block">([^<]+)</span>',
+            card,
+        )
+        agenda = re.search(
+            r'href="(https://towncloud.io/go/liberty-county-fl/agendas/\d+)"[^>]*>\s*Agenda\s*<',
+            card,
+            re.IGNORECASE,
+        )
+        if not date_match or not title_match or not agenda:
+            continue
+        day = _parse_human_date(date_match.group(1))
+        title = _plain(html.unescape(title_match.group(1)))
+        url = agenda.group(1)
+        if not day or not title:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        event_id = url.rstrip("/").rsplit("/", 1)[-1]
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        events.append(
+            {
+                "id": event_id,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official Liberty County Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_dixie(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html_text = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    for card in _meeting_cards(html_text):
+        date_match = re.search(
+            r'<span class="uppercase tracking-widest text-sm"[^>]*>([^<]+)</span>',
+            card,
+        )
+        title_match = re.search(
+            r'<span class="text-lg font-bold text-primary block"[^>]*>([^<]+)</span>',
+            card,
+        )
+        pdf = re.search(
+            r'href="(https://dixie-clerk\.s3\.amazonaws\.com/uploads/[^"]+\.pdf)"',
+            card,
+            re.IGNORECASE,
+        )
+        if not date_match or not title_match or not pdf:
+            continue
+        title = _plain(html.unescape(title_match.group(1)))
+        day = _parse_human_date(date_match.group(1)) or _parse_human_date(title or "")
+        url = pdf.group(1)
+        if not day or not title:
+            continue
+        if "cancelled" in title.lower():
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        event_id = re.sub(r"[^A-Za-z0-9_-]+", "-", url.rsplit("/", 1)[-1])[:80]
+        if event_id in seen:
+            continue
+        seen.add(event_id)
+        events.append(
+            {
+                "id": event_id,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official Dixie County Clerk Board of County Commissioners record.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _fetch_civiclive(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    page = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    match = re.search(
+        r"new ContentItemListUI\('(\d+)', null, '\[\]', (\{.*?\})\, selectMultiSwitch",
+        page,
+    )
+    if not match:
+        raise HttpError(f"{county['api']} did not include a CivicLive document list")
+    folder_id = int(match.group(1))
+    params = match.group(2)
+    post_json = getattr(ctx.client, "post_json", None)
+    if post_json is None:
+        raise HttpError(f"{county['id']} CivicLive collector needs JSON POST support")
+    headers = {
+        **BROWSER_HEADERS,
+        "Content-Type": "application/json; charset=utf-8",
+        "requestFrom": "contentItem",
+        "Accept": "application/json",
+    }
+    root_items = _civiclive_items(post_json, county["service"], folder_id, params, headers)
+    events: list[dict] = []
+    seen: set[str] = set()
+    years = {str(year) for year in range(start.year, end.year + 1)}
+    folders = [
+        row
+        for row in root_items
+        if str(row.get("Type") or "") == "content_folder"
+        and any(year in str(row.get("Name") or "") for year in years)
+    ]
+    files = list(root_items)
+    for folder in folders:
+        child_id = folder.get("ObjectId") or folder.get("ItemId")
+        if child_id is None:
+            continue
+        files.extend(
+            _civiclive_items(post_json, county["service"], int(child_id), params, headers)
+        )
+    for row in files:
+        if str(row.get("Type") or "") != "content_item":
+            continue
+        title = _plain(row.get("Title") or row.get("Name"))
+        day = _parse_human_date(title or "")
+        url = _plain(row.get("DownloadLink") or row.get("Link"))
+        event_id = row.get("ObjectId") or row.get("ItemId")
+        if not title or not day or not url or event_id is None:
+            continue
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        key = str(event_id)
+        if key in seen:
+            continue
+        seen.add(key)
+        events.append(
+            {
+                "id": key,
+                "title": title,
+                "date": day,
+                "url": url,
+                "summary": "Official Gulf County Board of County Commissioners agenda.",
+                "documentType": "Agenda",
+            }
+        )
+    return events
+
+
+def _civiclive_items(
+    post_json,
+    service: str,
+    folder_id: int,
+    params: str,
+    headers: dict[str, str],
+) -> list[dict]:
+    payload = post_json(
+        service,
+        body={"parentId": folder_id, "Params": params},
+        headers=headers,
+    )
+    data = payload.get("d") if isinstance(payload, dict) else None
+    rows = data.get("DataObject") if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        raise HttpError(f"{service} did not return a CivicLive item array")
+    return [row for row in rows if isinstance(row, dict)]
 
 
 def _iqm2_field(info: str, label: str) -> str | None:

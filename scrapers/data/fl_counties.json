@@ -171,7 +171,7 @@
       "name": "Calhoun",
       "fullName": "Calhoun County, FL",
       "fips": "12013",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12005",
         "12039",
@@ -187,7 +187,13 @@
         "12063",
         "12077"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "towncloud",
+          "api": "https://towncloud.io/go/calhoun-county-fl/agendas/archive",
+          "portal": "https://towncloud.io/go/calhoun-county-fl/agendas/archive"
+        }
+      ]
     },
     {
       "name": "Charlotte",
@@ -367,7 +373,7 @@
       "name": "Dixie",
       "fullName": "Dixie County, FL",
       "fips": "12029",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12041",
         "12067",
@@ -381,7 +387,13 @@
         "12075",
         "12123"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "dixie-agenda",
+          "api": "https://dixieclerk.com/departments-services/clerk-services/board-minutes/",
+          "portal": "https://dixieclerk.com/departments-services/clerk-services/board-minutes/"
+        }
+      ]
     },
     {
       "name": "Duval",
@@ -459,7 +471,7 @@
       "name": "Franklin",
       "fullName": "Franklin County, FL",
       "fips": "12037",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12045",
         "12077",
@@ -471,13 +483,19 @@
         "12077",
         "12129"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "franklin-agenda",
+          "api": "https://www.franklincountyflorida.com/resources/agendas-minutes/",
+          "portal": "https://www.franklincountyflorida.com/resources/agendas-minutes/"
+        }
+      ]
     },
     {
       "name": "Gadsden",
       "fullName": "Gadsden County, FL",
       "fips": "12039",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12013",
         "12063",
@@ -494,7 +512,13 @@
         "12073",
         "12077"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "granicus",
+          "api": "https://gadsdencountyfl.granicus.com/ViewPublisherRSS.php?view_id=1&mode=agendas",
+          "portal": "https://gadsdencountyfl.granicus.com/ViewPublisher.php?view_id=1"
+        }
+      ]
     },
     {
       "name": "Gilchrist",
@@ -524,7 +548,7 @@
       "name": "Glades",
       "fullName": "Glades County, FL",
       "fips": "12043",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12015",
         "12027",
@@ -546,13 +570,19 @@
         "12093",
         "12099"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "glades-agenda",
+          "api": "https://www.myglades.com/commissioners/current_agenda.php",
+          "portal": "https://www.myglades.com/commissioners/current_agenda.php"
+        }
+      ]
     },
     {
       "name": "Gulf",
       "fullName": "Gulf County, FL",
       "fips": "12045",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12005",
         "12013",
@@ -566,7 +596,13 @@
         "12037",
         "12077"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civiclive",
+          "api": "https://www.gulfcounty-fl.gov/meeting/agendas",
+          "portal": "https://www.gulfcounty-fl.gov/meeting/agendas"
+        }
+      ]
     },
     {
       "name": "Hamilton",
@@ -739,7 +775,7 @@
       "name": "Holmes",
       "fullName": "Holmes County, FL",
       "fips": "12059",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "01061",
         "12063",
@@ -752,7 +788,13 @@
         "12131",
         "12133"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "holmes-agenda",
+          "api": "https://holmescountyfla.com/agendas/",
+          "portal": "https://holmescountyfla.com/agendas/"
+        }
+      ]
     },
     {
       "name": "Indian River",
@@ -817,7 +859,7 @@
       "name": "Jefferson",
       "fullName": "Jefferson County, FL",
       "fips": "12065",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12073",
         "12079",
@@ -833,7 +875,13 @@
         "12123",
         "12129"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "towncloud",
+          "api": "https://towncloud.io/go/jefferson-county-fl/agendas/archive",
+          "portal": "https://towncloud.io/go/jefferson-county-fl/agendas/archive"
+        }
+      ]
     },
     {
       "name": "Lafayette",
@@ -975,7 +1023,7 @@
       "name": "Liberty",
       "fullName": "Liberty County, FL",
       "fips": "12077",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12013",
         "12037",
@@ -995,13 +1043,19 @@
         "12073",
         "12129"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "liberty-agenda",
+          "api": "https://libertycountyfl.org/clerk-to-the-board/agendas-minutes/",
+          "portal": "https://libertycountyfl.org/clerk-to-the-board/agendas-minutes/"
+        }
+      ]
     },
     {
       "name": "Madison",
       "fullName": "Madison County, FL",
       "fips": "12079",
-      "status": "listed",
+      "status": "live",
       "borders": [
         "12047",
         "12065",
@@ -1019,7 +1073,13 @@
         "12121",
         "12123"
       ],
-      "sources": []
+      "sources": [
+        {
+          "type": "civicweb",
+          "api": "https://madisoncountyfl.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings",
+          "portal": "https://madisoncountyfl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx"
+        }
+      ]
     },
     {
       "name": "Manatee",
