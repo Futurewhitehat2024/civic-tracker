@@ -5,13 +5,21 @@ from scrapers.geo import county_pack, coverage_payload, load_florida_counties
 from scrapers.runner import parse_sources
 from scrapers.sources.county_meetings import (
     BAY,
+    CALHOUN,
     CLAY,
     COLLIER,
     COLUMBIA,
     COUNTIES,
+    DIXIE,
     DUVAL,
+    FRANKLIN,
+    GLADES,
+    GULF,
     HIGHLANDS,
+    HOLMES,
+    JEFFERSON,
     LEON,
+    LIBERTY,
     MANATEE,
     OKALOOSA,
     OSCEOLA,
@@ -51,7 +59,12 @@ def test_parse_sources_includes_live_county_collectors() -> None:
     assert "nassau-meetings" in parse_sources("counties")
     assert "flagler-meetings" in parse_sources("counties")
     assert "taylor-meetings" in parse_sources("counties")
-    assert len(parse_sources("counties")) == 51
+    assert "gadsden-meetings" in parse_sources("counties")
+    assert "holmes-meetings" in parse_sources("counties")
+    assert "jefferson-meetings" in parse_sources("counties")
+    assert "madison-meetings" in parse_sources("counties")
+    assert "calhoun-meetings" in parse_sources("counties")
+    assert len(parse_sources("counties")) == 61
 
 
 def test_florida_registry_lists_every_county() -> None:
@@ -72,7 +85,12 @@ def test_florida_registry_lists_every_county() -> None:
     assert counties["12089"]["status"] == "live"
     assert counties["12035"]["status"] == "live"
     assert counties["12123"]["status"] == "live"
+    assert counties["12039"]["status"] == "live"
+    assert counties["12059"]["status"] == "live"
+    assert counties["12065"]["status"] == "live"
+    assert counties["12013"]["status"] == "live"
     assert counties["12003"]["status"] == "listed"
+    assert counties["12047"]["status"] == "listed"
     assert {row["fips"] for row in live} == {county["fips"] for county in COUNTIES}
     pack = county_pack("12021")
     assert pack[0] == "12021"
@@ -686,3 +704,282 @@ def test_wakulla_collector_prefers_final_agenda_pdf(tmp_path) -> None:
         "https://www.mywakulla.com/December%2014%202026%20BOCC%20Final%20Agenda%20Outline.remediated.pdf"
     )
     assert item["jurisdiction"]["countyFips"] == "12129"
+
+
+def test_holmes_collector_reads_official_agenda_table(tmp_path) -> None:
+    html = """
+    <table>
+      <tr>
+        <td>Regular Session – Tuesday, December 01, 2026 at 6:00 PM</td>
+        <td>
+          <a href="https://holmescountyfla.com/agendas/uncategorized/regular-session-tuesday-december-01-2026-at-600-pm/">Details</a>
+          <a href="https://holmescountyfla.com/wp-content/uploads/Agenda-Regular-Session-December-01-2026-1.docx">Agenda</a>
+        </td>
+      </tr>
+    </table>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, HOLMES)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["date"] == "2026-12-01"
+    assert item["url"].endswith("Agenda-Regular-Session-December-01-2026-1.docx")
+    assert item["jurisdiction"]["countyFips"] == "12059"
+
+
+def test_franklin_collector_reads_agenda_rows(tmp_path) -> None:
+    html = """
+    <table>
+      <tr>
+        <td>Board of Commissioners</td>
+        <td>Regular Meeting</td>
+        <td>December 16, 2026</td>
+        <td>Agenda</td>
+        <td>
+          <a href="https://towncloud.io/go/franklin-county-fl/agendas/705">
+            Download Agenda
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>Board of Commissioners</td>
+        <td>Regular Meeting</td>
+        <td>November 18, 2026</td>
+        <td>Minutes</td>
+        <td>
+          <a href="https://www.franklincountyflorida.com/wp-content/uploads/2026/12/minutes.pdf">
+            Download Minutes
+          </a>
+        </td>
+      </tr>
+    </table>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, FRANKLIN)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-franklin-705"
+    assert item["date"] == "2026-12-16"
+    assert item["url"] == "https://towncloud.io/go/franklin-county-fl/agendas/705"
+
+
+def test_liberty_collector_reads_agenda_cards(tmp_path) -> None:
+    html = """
+    <div class="flex flex-wrap items-center gap-2">
+      <span class="uppercase tracking-widest text-sm">Dec 10, 2026 6:00pm</span>
+      <span class="text-lg font-bold text-primary block">
+        Liberty County Board of County Commissioners - Regular Meeting
+      </span>
+      <a href="https://towncloud.io/go/liberty-county-fl/agendas/830">Agenda</a>
+    </div>
+    </div>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, LIBERTY)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-liberty-830"
+    assert item["date"] == "2026-12-10"
+    assert item["url"] == "https://towncloud.io/go/liberty-county-fl/agendas/830"
+
+
+def test_dixie_collector_reads_clerk_board_records(tmp_path) -> None:
+    html = """
+    <div class="flex flex-wrap items-center gap-2">
+      <span class="uppercase tracking-widest text-sm" tabindex="0">Dec 17, 2026 6:00pm</span>
+      <span class="text-lg font-bold text-primary block" tabindex="0">
+        Board of County Commissioners Regular Meeting 12/17/2026 6:00 PM
+      </span>
+      <a href="https://dixie-clerk.s3.amazonaws.com/uploads/2026/12/agenda.pdf">
+        Minutes PDF
+      </a>
+    </div>
+    </div>
+    <div class="flex flex-wrap items-center gap-2">
+      <span class="uppercase tracking-widest text-sm" tabindex="0">Dec 10, 2026 10:00am</span>
+      <span class="text-lg font-bold text-primary block" tabindex="0">
+        Date Change: Board of County Commissioners Regular Meeting
+      </span>
+    </div>
+    </div>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, DIXIE)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["date"] == "2026-12-17"
+    assert item["url"].endswith("agenda.pdf")
+    assert item["jurisdiction"]["countyFips"] == "12029"
+
+
+def test_glades_collector_prefers_amended_agenda_pdf(tmp_path) -> None:
+    html = """
+    <base href="https://www.myglades.com/" />
+    Tuesday, December 8, 2026, at 9 A.M.
+    <a href= "Agenda - 12.8.2026.pdf?t=1">AGENDA</a>
+    <a href= "Amended Agenda - 12.8.2026.pdf?t=2">AMENDED AGENDA</a>
+    """
+    client = TextClient(html)
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, GLADES)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["date"] == "2026-12-08"
+    assert "Amended%20Agenda%20-%2012.8.2026.pdf" in item["url"]
+    assert item["jurisdiction"]["countyFips"] == "12043"
+
+
+class TownCloudClient:
+    def __init__(self, tenant: str, rows: list[dict]) -> None:
+        self.tenant = tenant
+        self.rows = rows
+        self.urls: list[str] = []
+
+    def get_text(self, url: str, *, params=None, headers=None) -> str:
+        self.urls.append(url)
+        return f"""
+        <meta name="csrf-token" content="token-1" />
+        <table data-context="{{&quot;city&quot;:{{&quot;slug&quot;:&quot;{self.tenant}&quot;}}}}"
+               data-table-class="Meetings::AgendaArchiveTable" id="agenda-datatable"></table>
+        """
+
+    def post_form(self, url: str, *, body: dict, headers=None) -> str:
+        self.urls.append(url)
+        assert body["table_class"] == "Meetings::AgendaArchiveTable"
+        return json.dumps({"recordsTotal": len(self.rows), "data": self.rows})
+
+
+def test_towncloud_collector_reads_jefferson_and_calhoun_tables(tmp_path) -> None:
+    jefferson = TownCloudClient(
+        "jefferson-county-fl",
+        [
+            {
+                "name": "Jefferson County Board of County Commissioners",
+                "meeting_date": "December 17, 2026 at 6:00pm",
+                "downloads": (
+                    '<a href="/go/jefferson-county-fl/agendas/632/'
+                    'PDF/get_agenda_document_link">Agenda</a>'
+                ),
+            }
+        ],
+    )
+    ctx = make_context(
+        tmp_path,
+        jefferson,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, JEFFERSON)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-jefferson-632"
+    assert item["url"] == "https://towncloud.io/go/jefferson-county-fl/agendas/632"
+    calhoun = TownCloudClient(
+        "calhoun-county-fl",
+        [
+            {
+                "name": "CALHOUN COUNTY BOARD OF COUNTY COMMISSIONERS",
+                "meeting_date": "December 15, 2026 at 5:00pm",
+                "downloads": (
+                    '<a href="/go/calhoun-county-fl/agendas/1206/'
+                    'PDF/get_agenda_document_link">Agenda</a>'
+                ),
+            }
+        ],
+    )
+    ctx = make_context(
+        tmp_path,
+        calhoun,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, CALHOUN)
+    assert outcome.records == 1
+    feed = load_feed(tmp_path / "counties.json")
+    assert any(row["id"] == "fl-calhoun-1206" for row in feed["items"])
+
+
+class CivicLiveClient:
+    def __init__(self) -> None:
+        self.urls: list[str] = []
+
+    def get_text(self, url: str, *, params=None, headers=None) -> str:
+        self.urls.append(url)
+        return (
+            "new ContentItemListUI('9101575', null, '[]', "
+            '{"ContextId":9101574,"searchVal":""}, selectMultiSwitch, selectedItems);'
+        )
+
+    def post_json(self, url: str, *, body: dict, headers=None) -> dict:
+        self.urls.append(url)
+        if body["parentId"] == 9101575:
+            return {
+                "d": {
+                    "DataObject": [
+                        {
+                            "Name": "2026 Agendas",
+                            "Type": "content_folder",
+                            "ObjectId": 21157860,
+                        }
+                    ]
+                }
+            }
+        return {
+            "d": {
+                "DataObject": [
+                    {
+                        "Name": "GCBOCC Information Agenda November 24, 2026",
+                        "Title": "GCBOCC Information Agenda November 24, 2026",
+                        "Type": "content_item",
+                        "ObjectId": 99,
+                        "DownloadLink": "https://www.gulfcounty-fl.gov/common/pages/GetFile.ashx?key=Ni9HAY7R",
+                    }
+                ]
+            }
+        }
+
+
+def test_civiclive_collector_reads_gulf_agenda_files(tmp_path) -> None:
+    client = CivicLiveClient()
+    ctx = make_context(
+        tmp_path,
+        client,
+        cli_start=date(2026, 11, 10),
+        cli_end=date(2026, 12, 31),
+    )
+    outcome = run_county_meetings(ctx, GULF)
+    assert outcome.records == 1
+    item = load_feed(tmp_path / "counties.json")["items"][0]
+    assert item["id"] == "fl-gulf-99"
+    assert item["date"] == "2026-11-24"
+    assert item["url"].startswith("https://www.gulfcounty-fl.gov/common/pages/GetFile.ashx")
+    assert item["jurisdiction"]["countyFips"] == "12045"

@@ -2,6 +2,7 @@
 
 ## 2026-12-25
 
+- Florida county live feeds Batch 4 adds 10 verified meeting collectors. The public map now shows 61 live-meeting counties and 6 statewide-only counties, with 908 published meeting records.
 - Florida county live feeds Batch 3 adds 16 verified meeting collectors. The public map now shows 51 live-meeting counties and 16 statewide-only counties, with 872 published meeting records.
 - Florida county live feeds Batch 2 adds 14 verified meeting collectors. The public map now shows 35 live-meeting counties and 32 statewide-only counties, with 684 published meeting records.
 - Wave 12 removes the duplicate homepage trust strip, pads the Activity Velocity chart, moves the Congress.gov bill index above curated dossiers, and aligns category headers, KPI strips, and Eastern Time freshness. Primary navigation uses Briefing, Federal, Florida, Coverage & Data, and Search dropdowns. Mid-page cross-link pills are gone, and export actions sit in compact Export menus. `/api/health` reports wave 12.
