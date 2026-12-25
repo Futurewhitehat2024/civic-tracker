@@ -232,7 +232,26 @@
     }
     showSummary(hits.length, query);
     if (!hits.length) {
-      showStatus("No records match.");
+      results.replaceChildren();
+      var empty = document.createElement("div");
+      empty.className = "empty empty-reset";
+      empty.setAttribute("role", "status");
+      var note = document.createElement("p");
+      note.textContent = "No records match these filters.";
+      empty.appendChild(note);
+      var reset = document.createElement("button");
+      reset.type = "button";
+      reset.className = "btn btn-ghost";
+      reset.textContent = "Reset filters";
+      reset.addEventListener("click", function () {
+        input.value = "";
+        sourceFilter = "";
+        setChipState();
+        render();
+        input.focus();
+      });
+      empty.appendChild(reset);
+      results.appendChild(empty);
       return;
     }
     results.replaceChildren();
@@ -285,6 +304,16 @@
   input.addEventListener("input", function () {
     if (index) {
       render();
+    }
+  });
+  input.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      input.value = "";
+      sourceFilter = "";
+      setChipState();
+      if (index) {
+        render();
+      }
     }
   });
 
