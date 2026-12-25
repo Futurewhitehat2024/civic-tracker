@@ -62,17 +62,21 @@ async function startServer() {
   return { server, origin: `http://127.0.0.1:${port}` };
 }
 
-async function waitFor(fn, tries = 50) {
+async function waitFor(fn, tries = 150) {
+  let lastErr = null;
   for (let i = 0; i < tries; i++) {
     try {
       const value = await fn();
       if (value) return value;
-    } catch {
-      /* retry */
+    } catch (err) {
+      lastErr = err;
+      if (String(err && err.message ? err.message : err).includes("chrome exited")) {
+        throw err;
+      }
     }
-    await sleep(120);
+    await sleep(200);
   }
-  throw new Error("timed out");
+  throw lastErr || new Error("timed out");
 }
 
 async function withChrome(run) {
@@ -83,14 +87,23 @@ async function withChrome(run) {
       "--headless=new",
       "--disable-gpu",
       "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--remote-debugging-address=127.0.0.1",
       `--remote-debugging-port=${port}`,
       `--user-data-dir=/tmp/govwatcher-wave4-${port}`,
       "about:blank",
     ],
-    { stdio: "ignore" },
+    { stdio: ["ignore", "ignore", "pipe"] },
   );
+  let chromeErr = "";
+  chrome.stderr.on("data", (chunk) => {
+    chromeErr += String(chunk);
+  });
   try {
     const version = await waitFor(async () => {
+      if (chrome.exitCode !== null) {
+        throw new Error(`chrome exited ${chrome.exitCode}: ${chromeErr.slice(-500)}`);
+      }
       const res = await fetch(`http://127.0.0.1:${port}/json/version`);
       return res.ok ? res.json() : null;
     });
@@ -171,6 +184,9 @@ async function withChrome(run) {
     const result = await run({ goto, evaluate, consoleErrors, cspViolations });
     ws.close();
     return result;
+  } catch (err) {
+    const detail = err instanceof Error ? err.message : String(err);
+    throw new Error(`${detail}${chromeErr ? `\n${chromeErr.slice(-800)}` : ""}`);
   } finally {
     chrome.kill("SIGKILL");
   }

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -131,16 +132,21 @@ def test_chrome_nav_matching_does_not_treat_nested_index_as_home() -> None:
 def test_wave4_browser_layout_and_search() -> None:
     chrome = (
         shutil.which("google-chrome")
+        or shutil.which("google-chrome-stable")
         or shutil.which("chromium")
         or shutil.which("chromium-browser")
     )
     if not chrome:
         raise AssertionError("Chrome is required for Wave 4 layout verification")
+    env = os.environ.copy()
+    env["CHROME_BIN"] = chrome
     completed = subprocess.run(
         ["node", str(ROOT / "tests" / "wave4_browser.mjs")],
         cwd=ROOT,
         check=False,
         capture_output=True,
         text=True,
+        env=env,
+        timeout=180,
     )
     assert completed.returncode == 0, completed.stdout + completed.stderr
