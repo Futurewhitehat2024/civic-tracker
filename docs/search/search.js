@@ -4,6 +4,7 @@
   var meta = document.querySelector("#as-of");
   var form = document.querySelector("#search-form");
   var index = null;
+  var sourceFilter = "";
 
   if (!input || !results || !window.CivicSearch) {
     return;
@@ -23,37 +24,128 @@
     results.appendChild(note);
   }
 
+  function formatDay(value) {
+    var raw = String(value || "").slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(raw)) {
+      return "";
+    }
+    var parsed = new Date(raw + "T12:00:00");
+    if (Number.isNaN(parsed.getTime())) {
+      return raw;
+    }
+    return parsed.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  }
+
+  function formatEastern(value) {
+    var stamp = new Date(value);
+    if (Number.isNaN(stamp.getTime())) {
+      return "";
+    }
+    var formatted = stamp.toLocaleString("en-US", {
+      timeZone: "America/New_York",
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+    });
+    return "Updated " + formatted + " ET";
+  }
+
+  function sourceBadge(item) {
+    var kind = item.kind || "";
+    var source = String(item.source || "");
+    if (kind === "award" || kind === "grant" || kind === "agency" || kind === "naics" || source.indexOf("USAspending") !== -1) {
+      return "USAspending Award";
+    }
+    if (kind === "federal_register" || source.indexOf("Federal Register") !== -1) {
+      return "Federal Register";
+    }
+    if (kind === "fl-bill" || source.indexOf("Florida Legislature") !== -1) {
+      return "Florida Legislature";
+    }
+    if (kind === "meeting" || source.toLowerCase().indexOf("county") !== -1) {
+      return "Florida County";
+    }
+    if (kind === "bill" || kind === "vote" || source.indexOf("Congress") !== -1) {
+      return "Congress.gov";
+    }
+    return source || "Public record";
+  }
+
+  function publicIdentifier(item) {
+    var ident = String(item.identifier || "");
+    if (!ident || /^usa-(award|grant|agency|naics)-/i.test(ident) || /CONT_AWD_/i.test(ident)) {
+      return "";
+    }
+    return ident;
+  }
+
+  function money(value) {
+    var amount = Number(value);
+    if (!Number.isFinite(amount) || amount <= 0) {
+      return "";
+    }
+    if (amount >= 1e9) {
+      return (amount / 1e9).toFixed(1).replace(/\.0$/, "") + " billion USD";
+    }
+    if (amount >= 1e6) {
+      return (amount / 1e6).toFixed(1).replace(/\.0$/, "") + " million USD";
+    }
+    return amount.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+  }
+
+  function recordHref(item) {
+    var href = item.href || "#";
+    if (href.indexOf("../") === 0 && !/\/search(\/|$)/.test(location.pathname)) {
+      href = href.replace(/^\.\.\//, "");
+    }
+    return href;
+  }
+
+  function matchesSource(item, source) {
+    if (!source) {
+      return true;
+    }
+    var blob = [item.source, item.kind, item.place].join(" ").toLowerCase();
+    if (source === "awards") {
+      return blob.indexOf("usaspending") !== -1 || item.kind === "award" || item.kind === "grant" || item.kind === "agency" || item.kind === "naics";
+    }
+    if (source === "federal-register") {
+      return item.kind === "federal_register";
+    }
+    if (source === "congress") {
+      return blob.indexOf("congress") !== -1 || item.kind === "bill" || item.kind === "vote";
+    }
+    if (source === "florida-legislature") {
+      return item.kind === "fl-bill" || blob.indexOf("florida legislature") !== -1;
+    }
+    if (source === "florida-county") {
+      return item.kind === "meeting" || blob.indexOf("county") !== -1;
+    }
+    if (source === "florida") {
+      return blob.indexOf("florida") !== -1 || item.kind === "meeting" || item.kind === "fl-bill";
+    }
+    return true;
+  }
+
+  function setChipState() {
+    document.querySelectorAll(".search-chip").forEach(function (chip) {
+      var active = (chip.getAttribute("data-source") || "") === sourceFilter;
+      chip.classList.toggle("on", active);
+      chip.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
   function render() {
     var query = input.value.trim();
     if (!query) {
-      showStatus("Type a bill number, title, or source.");
+      showStatus("Type a bill number, title, award, or county to search the published index.");
       return;
     }
-    var hits = window.CivicSearch.search(index, query, 50);
-    var source = "";
-    try {
-      source = new URLSearchParams(location.search).get("source") || "";
-    } catch (err) {
-      source = "";
-    }
-    if (source) {
-      hits = hits.filter(function (item) {
-        var blob = [item.source, item.kind, item.place].join(" ").toLowerCase();
-        if (source === "awards") {
-          return blob.indexOf("usaspending") !== -1 || item.kind === "award" || item.kind === "grant";
-        }
-        if (source === "federal-register") {
-          return item.kind === "federal_register";
-        }
-        if (source === "congress") {
-          return blob.indexOf("congress") !== -1 || item.kind === "bill" || item.kind === "vote";
-        }
-        if (source === "florida") {
-          return blob.indexOf("florida") !== -1 || item.kind === "meeting" || item.kind === "fl-bill";
-        }
-        return true;
-      });
-    }
+    var hits = window.CivicSearch.search(index, query, 50).filter(function (item) {
+      return matchesSource(item, sourceFilter);
+    });
     hits = hits.slice().sort(function (a, b) {
       var aq = query.toLowerCase();
       var as = String(a.identifier || "").toLowerCase() === aq || String(a.title || "").toLowerCase().indexOf(aq) === 0 ? 0 : 1;
@@ -65,35 +157,48 @@
       return;
     }
     results.replaceChildren();
-    var list = document.createElement("ul");
-    list.className = "link-list";
+    var list = document.createElement("div");
+    list.className = "result-list";
     hits.forEach(function (item) {
-      var row = document.createElement("li");
+      var card = document.createElement("article");
+      card.className = "result-card";
+      var top = document.createElement("div");
+      top.className = "result-top";
+      var badge = document.createElement("span");
+      badge.className = "src";
+      badge.textContent = sourceBadge(item);
+      top.appendChild(badge);
+      var day = formatDay(item.date);
+      if (day) {
+        var time = document.createElement("time");
+        time.dateTime = String(item.date).slice(0, 10);
+        time.textContent = day;
+        top.appendChild(time);
+      }
+      card.appendChild(top);
+      var title = document.createElement("h2");
       var link = document.createElement("a");
-      var href = item.href || "#";
-      if (href.indexOf("../") === 0 && !/\/search(\/|$)/.test(location.pathname)) {
-        href = href.replace(/^\.\.\//, "");
-      }
-      link.href = href;
-      link.setAttribute("data-official", "1");
-      link.textContent = item.title || "Untitled";
-      row.appendChild(link);
-      var detail = [item.identifier, item.date, item.source].filter(Boolean).join(" · ");
-      if (item.official) {
-        detail += (detail ? " · " : "") + "Official source";
-      }
-      if (detail) {
-        row.appendChild(document.createTextNode(" · " + detail));
+      link.href = recordHref(item);
+      link.textContent = item.title || "Untitled record";
+      title.appendChild(link);
+      card.appendChild(title);
+      var metaBits = [publicIdentifier(item), item.agency, item.place, money(item.amount)].filter(Boolean);
+      if (metaBits.length) {
+        var detail = document.createElement("p");
+        detail.className = "meta";
+        detail.textContent = metaBits.join(" · ");
+        card.appendChild(detail);
       }
       if (item.official) {
         var official = document.createElement("a");
+        official.className = "official-link";
         official.href = item.official;
         official.target = "_blank";
         official.rel = "noopener noreferrer";
-        official.textContent = " Official record";
-        row.appendChild(official);
+        official.textContent = "Official source";
+        card.appendChild(official);
       }
-      list.appendChild(row);
+      list.appendChild(card);
     });
     results.appendChild(list);
   }
@@ -104,15 +209,27 @@
     }
   });
 
+  document.querySelectorAll(".search-chip").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      sourceFilter = chip.getAttribute("data-source") || "";
+      setChipState();
+      if (index) {
+        render();
+      }
+    });
+  });
+
   try {
     var params = new URLSearchParams(location.search);
     var initial = params.get("q");
     if (initial) {
       input.value = initial;
     }
+    sourceFilter = params.get("source") || "";
   } catch (err) {
     /* Query bootstrap is optional. */
   }
+  setChipState();
 
   var indexUrl = /\/search\/(?:index\.html)?$/.test(location.pathname)
     ? "index.json"
@@ -127,7 +244,7 @@
     .then(function (json) {
       index = json && typeof json === "object" ? json : { docs: [], terms: {} };
       if (meta) {
-        meta.textContent = index.asOf ? "As of " + index.asOf + "." : "No snapshot time is recorded.";
+        meta.textContent = index.asOf ? formatEastern(index.asOf) : "No snapshot time is recorded.";
       }
       render();
     })

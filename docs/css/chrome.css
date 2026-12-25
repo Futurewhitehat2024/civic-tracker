@@ -452,6 +452,16 @@ body.home-briefing main.wrap {
   height: 17px;
 }
 
+.drawer-actions {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .header-search {
+    display: none;
+  }
+}
+
 .show-m {
   display: none;
 }
@@ -471,7 +481,7 @@ body.home-briefing main.wrap {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 767px) {
   .footer-grid {
     grid-template-columns: 1fr;
   }
@@ -491,14 +501,25 @@ body.home-briefing main.wrap {
 
   .utility .utility-inner {
     min-height: 34px;
+    flex-wrap: wrap;
+    padding: 6px 0;
+  }
+
+  .utility .l {
+    flex-wrap: wrap;
+    min-width: 0;
+    width: 100%;
   }
 
   .utility [data-utility-date],
   .utility [data-utility-health] {
-    white-space: nowrap;
+    white-space: normal;
   }
 
-  .mast-actions .btn-ghost {
+  .mast-actions .btn-ghost,
+  .mast-actions .mast-account,
+  .mast-actions .mast-start,
+  .mast-actions .btn-primary {
     display: none;
   }
 
@@ -507,15 +528,26 @@ body.home-briefing main.wrap {
   }
 
   .site-header {
-    min-height: 62px;
+    min-height: 58px;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+  }
+
+  .site-name {
+    order: 1;
+  }
+
+  .mast-actions {
+    order: 2;
   }
 
   .site-header nav {
     display: none;
+    order: 3;
     width: 100%;
     flex-direction: column;
-    align-items: flex-start;
-    padding-bottom: 0.75rem;
+    align-items: stretch;
+    padding-bottom: 0.35rem;
   }
 
   .site-header.nav-open nav {
@@ -526,28 +558,27 @@ body.home-briefing main.wrap {
     display: grid;
   }
 
-  .mast-actions .mast-account {
-    display: none;
+  .header-search {
+    display: grid;
   }
 
-  .mast-actions .btn-primary {
-    display: inline-flex;
-    padding: 0 10px;
-    font-size: 12px;
-  }
-
-  .site-header.nav-open .mast-actions .mast-account {
-    display: inline-flex;
-  }
-
-  .site-header.nav-open .mast-actions {
-    width: 100%;
+  .site-header.nav-open .drawer-actions {
+    display: flex;
+    order: 4;
     flex-wrap: wrap;
-    padding-bottom: 0.75rem;
+    gap: 8px;
+    width: 100%;
+    padding: 0.35rem 0 0.85rem;
   }
 
   .site-name {
-    font-size: 23px;
+    font-size: 20px;
+    min-width: 0;
+  }
+
+  .site-name::before {
+    width: 30px;
+    height: 30px;
   }
 }
 

@@ -81,18 +81,26 @@ def add_public_feeds(payload: dict, root: Path) -> dict:
     """Add awards, Florida bills, and county meetings to the public search index."""
     for item in _load_items(root / "docs" / "data" / "awards.json"):
         title = str(item.get("title") or "Award")
+        kind = str(item.get("kind") or "award")
+        identifier = ""
+        if kind == "naics":
+            identifier = str(item.get("naics") or item.get("agency") or "")
+        elif kind == "agency":
+            identifier = str(item.get("agency") or title)
         _append_doc(
             payload,
             {
-                "kind": item.get("kind") or "award",
+                "kind": kind,
                 "id": item.get("id"),
                 "title": title,
-                "identifier": item.get("id"),
+                "identifier": identifier,
                 "date": item.get("date") or item.get("asOf"),
                 "source": item.get("source") or "USAspending",
                 "href": "../money/awards.html",
                 "official": item.get("url"),
                 "place": item.get("place"),
+                "agency": item.get("agency") or item.get("naics"),
+                "amount": item.get("amount"),
             },
             " ".join(
                 str(part)

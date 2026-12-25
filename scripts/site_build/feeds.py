@@ -44,6 +44,14 @@ def build_feeds_from_repo(root: Path) -> int:
         (out_dir / filename).write_text(body, encoding="utf-8")
     (out_dir / "meetings.ics").write_text(_meetings_ics(root, name), encoding="utf-8")
     _write_awards_csv(root)
+    briefs = root / "docs" / "briefs" / "feed.xml"
+    briefs.parent.mkdir(parents=True, exist_ok=True)
+    briefing_rss = build_feeds(records, policy)["actions.xml"].replace(
+        f"{name} federal actions",
+        f"{name} briefings",
+        1,
+    )
+    briefs.write_text(briefing_rss, encoding="utf-8")
     return len(records)
 
 
