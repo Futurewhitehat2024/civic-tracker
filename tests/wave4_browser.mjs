@@ -256,7 +256,7 @@ try {
       ["/coverage", "Coverage"],
       ["/search", "Search"],
       ["/search/", "Search"],
-      ["/plans", null],
+      ["/plans", "Plans"],
       ["/account", null],
     ];
     for (const [path, expected] of routes) {

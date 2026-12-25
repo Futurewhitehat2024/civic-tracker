@@ -19,6 +19,39 @@ NAV_ITEMS = (
     ("Search", "search.html"),
 )
 
+NAV_GROUPS = (
+    ("Briefing", "index.html", ()),
+    (
+        "Federal",
+        None,
+        (
+            ("Rulemaking", "federal.html"),
+            ("Legislation", "bills/index.html"),
+            ("Contracts & Awards", "money/awards.html"),
+            ("Federal Spending", "money/spending.html"),
+        ),
+    ),
+    (
+        "Florida",
+        None,
+        (
+            ("Florida Counties", "place/index.html"),
+            ("Collier County", "place/collier.html"),
+            ("Live Meeting Feeds", "place/index.html#live-counties"),
+        ),
+    ),
+    (
+        "Coverage & Data",
+        None,
+        (
+            ("Coverage", "coverage.html"),
+            ("Exports & API", "widgets/feeds/index.html"),
+            ("Plans", "plans.html"),
+        ),
+    ),
+    ("Search", "search.html", ()),
+)
+
 BREADCRUMBS = {
     "index.html": None,
     "money/awards.html": "Contracts & Awards",
@@ -103,6 +136,10 @@ def current_nav(rel: str) -> str | None:
         return "coverage.html"
     if rel in {"search.html", "search/index.html"}:
         return "search.html"
+    if rel in {"money/spending.html", "money/index.html", "money/rates.html"}:
+        return "money/spending.html"
+    if rel in {"plans.html", "widgets/feeds/index.html"}:
+        return rel
     return None
 
 
@@ -133,11 +170,35 @@ def breadcrumb_label(rel: str, html: str) -> str | None:
 
 def nav_html(prefix: str, rel: str) -> str:
     current = current_nav(rel)
-    links = []
-    for label, href in NAV_ITEMS:
-        attr = ' aria-current="page"' if current == href else ""
-        links.append(f'<a href="{prefix}{href}"{attr}>{label}</a>')
-    return '<nav aria-label="Primary">\n      ' + "\n      ".join(links) + "\n    </nav>"
+    parts = ['<nav aria-label="Primary">']
+    for label, href, children in NAV_GROUPS:
+        if not children:
+            attr = ' aria-current="page"' if current == href else ""
+            parts.append(f'      <a href="{prefix}{href}"{attr}>{label}</a>')
+            continue
+        child_html = []
+        group_current = False
+        for child_label, child_href in children:
+            child_path = child_href.split("#", 1)[0]
+            is_current = current == child_path or (
+                child_path == "place/index.html" and rel.startswith("place/")
+            )
+            if is_current and child_label != "Live Meeting Feeds":
+                group_current = True
+            attr = ' aria-current="page"' if is_current and child_label != "Live Meeting Feeds" else ""
+            child_html.append(f'          <a href="{prefix}{child_href}"{attr}>{child_label}</a>')
+        current_attr = ' aria-current="true"' if group_current else ""
+        parts.append('      <div class="nav-drop">')
+        parts.append(
+            f'        <button type="button" class="nav-drop-btn" aria-expanded="false" '
+            f'aria-haspopup="true"{current_attr}>{label}</button>'
+        )
+        parts.append('        <div class="nav-drop-menu">')
+        parts.extend(child_html)
+        parts.append("        </div>")
+        parts.append("      </div>")
+    parts.append("    </nav>")
+    return "\n".join(parts)
 
 
 def header_html(prefix: str, rel: str) -> str:

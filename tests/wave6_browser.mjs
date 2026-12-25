@@ -320,13 +320,13 @@ try {
     await goto(`${origin}/`, 1440, 900);
     await sleep(700);
     const home = await evaluate(`(() => {
-      const trust = document.querySelector(".trust");
-      const items = [...trust.querySelectorAll("div")];
+      const trust = document.querySelector(".kpis");
+      const items = [...(trust ? trust.querySelectorAll(".kpi") : [])];
       const tops = items.map((el) => Math.round(el.getBoundingClientRect().top));
       return {
         health: document.querySelector("[data-utility-health]")?.textContent || "",
         sameRow: tops.length === 4 && tops.every((top) => top === tops[0]),
-        text: trust.innerText,
+        text: trust ? trust.innerText : "",
         themeIcons: document.querySelectorAll("#theme-toggle svg").length,
       };
     })()`);

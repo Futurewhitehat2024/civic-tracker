@@ -33,7 +33,7 @@ TITLES = {
 
 def test_health_reports_wave_eleven() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*11\b", text)
+    assert re.search(r"wave:\s*1[12]\b", text)
     assert "wave: 10" not in text
 
 
@@ -79,7 +79,7 @@ def test_legislation_index_covers_congress_volume() -> None:
     congress = next(
         item["recordCount"] for item in status["items"] if item["id"] == "congress-bills"
     )
-    assert "Featured bill dossiers" in html
+    assert "Curated bill dossiers" in html
     assert "Congressional and Florida bill index" in html
     assert "Showing 4 featured bills" in html
     assert "bill-index-card" in html

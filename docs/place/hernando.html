@@ -31,11 +31,31 @@
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../place/index.html" aria-current="page">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true" aria-current="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html" aria-current="page">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -57,28 +77,32 @@
     <header class="page-hero exec-header">
       <p class="page-kicker">Florida Counties</p>
       <h1>Hernando County</h1>
-      <p class="lead">Live meeting and agenda records from the county portal.</p>
+      <p class="lead">Statewide Florida Legislature and federal coverage. No live county meeting feed.</p>
     </header>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <section class="county-brief card" aria-label="County summary">
       <div class="kpi-strip">
-        <div><span>Coverage</span><strong><span class="badge-live">LIVE MEETING FEED</span></strong></div>
+        <div><span>Coverage</span><strong><span class="badge-listed">STATEWIDE COVERAGE</span></strong></div>
         <div><span>FIPS</span><strong>12053</strong></div>
-        <div><span>Meetings</span><strong>24</strong></div>
-        <div><span>Updated</span><strong>Dec 25, 2026, 3:50 PM ET</strong></div>
+        <div><span>Meetings</span><strong>0</strong></div>
+        <div><span>Updated</span><strong>Dec 25, 2026, 3:18 PM ET</strong></div>
       </div>
       <div class="county-actions">
-        <a class="btn btn-primary" data-official="1" href="https://hernandocountyfl.legistar.com/Calendar.aspx">Official county portal</a>
-        <p class="export-strip">
-          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-        </p>
+        <p>No live county meeting portal is published for this county.</p>
+        <details class="export-menu">
+          <summary>Export</summary>
+          <p class="export-strip">
+            <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+            <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+            <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+          </p>
+        </details>
       </div>
     </section>
     <div class="county-layout">
       <section class="county-meetings">
         <h2>Meetings and agendas</h2>
-        <ol class="meeting-list"><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-12">2027-01-12</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar.com/MeetingDetail.aspx?LEGID=2467&amp;GID=881&amp;G=6D9E70B1-EE34-4778-AE40-08B82D73C4B2">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar.com/MeetingDetail.aspx?LEGID=2467&amp;GID=881&amp;G=6D9E70B1-EE34-4778-AE40-08B82D73C4B2">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-07">2027-01-07</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar.com/MeetingDetail.aspx?LEGID=2505&amp;GID=881&amp;G=6D9E70B1-EE34-4778-AE40-08B82D73C4B2">Metropolitan Planning Organization</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar.com/MeetingDetail.aspx?LEGID=2505&amp;GID=881&amp;G=6D9E70B1-EE34-4778-AE40-08B82D73C4B2">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-05">2027-01-05</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2027/1/2455_A_Board_of_County_Commissioners_27-01-05_Agenda.pdf">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2027/1/2455_A_Board_of_County_Commissioners_27-01-05_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-22">2026-12-22</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1590_A_Value_Adjustment_Board_26-12-22_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1590_A_Value_Adjustment_Board_26-12-22_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-21">2026-12-21</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1588_A_Value_Adjustment_Board_26-12-21_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1588_A_Value_Adjustment_Board_26-12-21_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-18">2026-12-18</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1562_A_Value_Adjustment_Board_26-12-18_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1562_A_Value_Adjustment_Board_26-12-18_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-17">2026-12-17</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1561_A_Value_Adjustment_Board_26-12-17_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1561_A_Value_Adjustment_Board_26-12-17_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-16">2026-12-16</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1589_A_Value_Adjustment_Board_26-12-16_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1589_A_Value_Adjustment_Board_26-12-16_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-15">2026-12-15</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/2454_A_Port_Authority_26-12-15_Agenda.pdf">Port Authority</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/2454_A_Port_Authority_26-12-15_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-14">2026-12-14</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1531_A_Planning___Zoning_Commission_26-12-14_Agenda.pdf">Planning &amp; Zoning Commission</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1531_A_Planning___Zoning_Commission_26-12-14_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-11">2026-12-11</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1560_A_Value_Adjustment_Board_26-12-11_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1560_A_Value_Adjustment_Board_26-12-11_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-08">2026-12-08</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/2504_A_Board_of_County_Commissioners_26-12-08_Agenda.pdf">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/2504_A_Board_of_County_Commissioners_26-12-08_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-07">2026-12-07</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1558_A_Value_Adjustment_Board_26-12-07_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1558_A_Value_Adjustment_Board_26-12-07_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-04">2026-12-04</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1557_A_Value_Adjustment_Board_26-12-04_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1557_A_Value_Adjustment_Board_26-12-04_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-03">2026-12-03</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1520_A_Metropolitan_Planning_Organization_26-12-03_Agenda.pdf">Metropolitan Planning Organization</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1520_A_Metropolitan_Planning_Organization_26-12-03_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-03">2026-12-03</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1556_A_Value_Adjustment_Board_26-12-03_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1556_A_Value_Adjustment_Board_26-12-03_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-01">2026-12-01</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1500_A_Board_of_County_Commissioners_26-12-01_Agenda.pdf">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/12/1500_A_Board_of_County_Commissioners_26-12-01_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-20">2026-11-20</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1555_A_Value_Adjustment_Board_26-11-20_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1555_A_Value_Adjustment_Board_26-11-20_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-19">2026-11-19</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1554_A_Value_Adjustment_Board_26-11-19_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1554_A_Value_Adjustment_Board_26-11-19_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1497_A_Board_of_County_Commissioners_26-11-17_Agenda.pdf">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1497_A_Board_of_County_Commissioners_26-11-17_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/2453_A_Community_Redevelopment_Agency_26-11-17_Agenda.pdf">Community Redevelopment Agency</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/2453_A_Community_Redevelopment_Agency_26-11-17_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-16">2026-11-16</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1553_A_Value_Adjustment_Board_26-11-16_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1553_A_Value_Adjustment_Board_26-11-16_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-13">2026-11-13</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1552_A_Value_Adjustment_Board_26-11-13_Agenda.pdf">Value Adjustment Board</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1552_A_Value_Adjustment_Board_26-11-13_Agenda.pdf">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-10">2026-11-10</time></p><h3><a data-official="1" href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1496_A_Board_of_County_Commissioners_26-11-10_Agenda.pdf">Board of County Commissioners</a></h3><p class="meta">Hernando County Legistar · <a href="https://hernandocountyfl.legistar1.com/hernandocountyfl/meetings/2026/11/1496_A_Board_of_County_Commissioners_26-11-10_Agenda.pdf">Official county portal</a></p></li></ol>
+        <p class="empty">This county currently has statewide Florida Legislature and federal coverage. A live county meeting feed is not published for this county.</p>
       </section>
       <aside class="county-side" aria-label="County navigation">
         <section class="county-side-card">
@@ -104,13 +128,6 @@
       Each item links to the bill page and the official Senate record.</p>
       <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
     </section>
-    <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../money/awards.html">Contracts &amp; Awards</a>
-      <a href="../money/spending.html">Federal spending</a>
-      <a href="index.html">Florida Counties</a>
-    </nav>
   </main>
   <footer class="site-footer wrap">
     <div class="footer-grid">

@@ -19,7 +19,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_eight() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:[89]|1[01])\b", text)
+    assert re.search(r"wave:\s*(?:[89]|1[0-2])\b", text)
     assert "wave: 7" not in text
 
 
@@ -64,7 +64,7 @@ def test_category_cross_links_are_pills() -> None:
         "place/index.html",
     ):
         html = (DOCS / rel).read_text(encoding="utf-8")
-        assert 'class="cross-links"' in html, rel
+        assert 'class="cross-links"' not in html, rel
         assert "Florida Counties" in html or "Rulemaking" in html, rel
 
 

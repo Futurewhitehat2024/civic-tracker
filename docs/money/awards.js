@@ -299,6 +299,10 @@
       tab.classList.toggle("on", on);
       tab.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    var quick = document.querySelector("#award-quick");
+    if (quick && active) {
+      quick.value = active;
+    }
   }
 
   function applyQuick(name) {
@@ -348,6 +352,12 @@
       applyQuick(tab.getAttribute("data-quick") || "all");
     });
   });
+  var quickSelect = document.querySelector("#award-quick");
+  if (quickSelect) {
+    quickSelect.addEventListener("change", function () {
+      applyQuick(quickSelect.value || "all");
+    });
+  }
   syncQuickTabs();
   Civic.loadFeed(document.body.getAttribute("data-feed"))
     .then(function (payload) {

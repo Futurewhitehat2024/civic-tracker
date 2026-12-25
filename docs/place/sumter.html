@@ -31,11 +31,31 @@
     <a class="site-name" href="../index.html" data-site-name></a>
     <nav aria-label="Primary">
       <a href="../index.html">Briefing</a>
-      <a href="../money/awards.html">Contracts & Awards</a>
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../place/index.html" aria-current="page">Florida Counties</a>
-      <a href="../coverage.html">Coverage</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Federal</button>
+        <div class="nav-drop-menu">
+          <a href="../federal.html">Rulemaking</a>
+          <a href="../bills/index.html">Legislation</a>
+          <a href="../money/awards.html">Contracts & Awards</a>
+          <a href="../money/spending.html">Federal Spending</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true" aria-current="true">Florida</button>
+        <div class="nav-drop-menu">
+          <a href="../place/index.html" aria-current="page">Florida Counties</a>
+          <a href="../place/collier.html">Collier County</a>
+          <a href="../place/index.html#live-counties">Live Meeting Feeds</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-haspopup="true">Coverage & Data</button>
+        <div class="nav-drop-menu">
+          <a href="../coverage.html">Coverage</a>
+          <a href="../widgets/feeds/index.html">Exports & API</a>
+          <a href="../plans.html">Plans</a>
+        </div>
+      </div>
       <a href="../search.html">Search</a>
     </nav>
     <div class="mast-actions">
@@ -57,28 +77,32 @@
     <header class="page-hero exec-header">
       <p class="page-kicker">Florida Counties</p>
       <h1>Sumter County</h1>
-      <p class="lead">Live meeting and agenda records from the county portal.</p>
+      <p class="lead">Statewide Florida Legislature and federal coverage. No live county meeting feed.</p>
     </header>
+    <p id="freshness" class="note" data-freshness>Collector run from the latest completed pass.</p>
     <section class="county-brief card" aria-label="County summary">
       <div class="kpi-strip">
-        <div><span>Coverage</span><strong><span class="badge-live">LIVE MEETING FEED</span></strong></div>
+        <div><span>Coverage</span><strong><span class="badge-listed">STATEWIDE COVERAGE</span></strong></div>
         <div><span>FIPS</span><strong>12119</strong></div>
-        <div><span>Meetings</span><strong>35</strong></div>
-        <div><span>Updated</span><strong>Dec 25, 2026, 3:50 PM ET</strong></div>
+        <div><span>Meetings</span><strong>0</strong></div>
+        <div><span>Updated</span><strong>Dec 25, 2026, 3:18 PM ET</strong></div>
       </div>
       <div class="county-actions">
-        <a class="btn btn-primary" data-official="1" href="https://sumterclerkfl.portal.civicclerk.com">Official county portal</a>
-        <p class="export-strip">
-          <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
-          <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
-          <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
-        </p>
+        <p>No live county meeting portal is published for this county.</p>
+        <details class="export-menu">
+          <summary>Export</summary>
+          <p class="export-strip">
+            <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+            <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+            <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+          </p>
+        </details>
       </div>
     </section>
     <div class="county-layout">
       <section class="county-meetings">
         <h2>Meetings and agendas</h2>
-        <ol class="meeting-list"><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-23">2027-03-23</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1776">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1776">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-16">2027-03-16</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1897">BOCC Workshop</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1897">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-16">2027-03-16</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1982">Code Enforcement Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1982">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-15">2027-03-15</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1944">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1944">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-09">2027-03-09</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1191">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1191">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-09">2027-03-09</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/2038">Board of Sumter County Commissioners Special Called Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/2038">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-03-01">2027-03-01</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1909">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1909">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-23">2027-02-23</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1775">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1775">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-16">2027-02-16</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1896">BOCC Workshop</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1896">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-16">2027-02-16</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1969">Code Enforcement Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1969">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-15">2027-02-15</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1943">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1943">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-10">2027-02-10</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1893">Value Adjustment Board</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1893">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-09">2027-02-09</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1190">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1190">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-09">2027-02-09</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1892">Value Adjustment Board</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1892">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-09">2027-02-09</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/2037">Board of Sumter County Commissioners Special Called Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/2037">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-03">2027-02-03</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1891">Value Adjustment Board 2/3/2027 Hearings</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1891">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-02-01">2027-02-01</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1908">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1908">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-26">2027-01-26</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1774">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1774">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-19">2027-01-19</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1895">BOCC Workshop</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1895">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-19">2027-01-19</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1968">Code Enforcement Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1968">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-12">2027-01-12</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1189">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1189">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-06">2027-01-06</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1788">Affordable Housing Advisory Committee</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1788">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2027-01-04">2027-01-04</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1907">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1907">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-29">2026-12-29</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/2036">Board of Sumter County Commissioners Special Called Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/2036">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-15">2026-12-15</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1109">Code Enforcement Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1109">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-15">2026-12-15</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1967">BOCC Workshop</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1967">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-10">2026-12-10</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1890">Value Adjustment Board 12/10/2026 Hearings</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1890">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-08">2026-12-08</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1098">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1098">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-07">2026-12-07</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1157">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1157">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-02">2026-12-02</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1886">Value Adjustment Board</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1886">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-24">2026-11-24</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1097">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1097">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1108">Code Enforcement Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1108">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1200">Board of Sumter County Commissioners Workshop</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1200">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-16">2026-11-16</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1120">Planning and Zoning Special Master Hearing</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1120">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-10">2026-11-10</time></p><h3><a data-official="1" href="https://sumterclerkfl.portal.civicclerk.com/event/1096">BOCC Regular Meeting</a></h3><p class="meta">Sumter County CivicClerk · <a href="https://sumterclerkfl.portal.civicclerk.com/event/1096">Official county portal</a></p></li></ol>
+        <p class="empty">This county currently has statewide Florida Legislature and federal coverage. A live county meeting feed is not published for this county.</p>
       </section>
       <aside class="county-side" aria-label="County navigation">
         <section class="county-side-card">
@@ -104,13 +128,6 @@
       Each item links to the bill page and the official Senate record.</p>
       <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
     </section>
-    <nav class="cross-links" aria-label="Related coverage">
-      <a href="../federal.html">Rulemaking</a>
-      <a href="../bills/index.html">Legislation</a>
-      <a href="../money/awards.html">Contracts &amp; Awards</a>
-      <a href="../money/spending.html">Federal spending</a>
-      <a href="index.html">Florida Counties</a>
-    </nav>
   </main>
   <footer class="site-footer wrap">
     <div class="footer-grid">

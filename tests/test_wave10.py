@@ -19,7 +19,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_ten() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:10|11)\b", text)
+    assert re.search(r"wave:\s*(?:10|11|12)\b", text)
     assert "wave: 9" not in text
 
 
@@ -72,12 +72,12 @@ def test_coverage_and_spending_match_executive_briefing() -> None:
     for html in (coverage, spending):
         assert 'class="page-hero exec-header"' in html
         assert 'class="kpi-strip"' in html
-        assert 'class="cross-links"' in html
+        assert 'class="cross-links"' not in html
         assert "border-left" not in html
     assert "page-coverage" in coverage
     assert "page-spending" in spending
     assert "Official sources" in coverage
-    assert "Compare plans" in coverage
+    assert "Plans" in coverage
     assert "Statement months" in spending
     assert "Treasury checks" in spending
     compact = css.split("@media (max-width: 640px)", 1)[1]

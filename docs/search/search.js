@@ -84,6 +84,39 @@
     summary.appendChild(clear);
   }
 
+  function fillSearchKpis(feed) {
+    var docs = feed && Array.isArray(feed.docs) ? feed.docs : [];
+    var congress = 0;
+    var rules = 0;
+    var florida = 0;
+    docs.forEach(function (item) {
+      var source = String((item && item.source) || "");
+      if (source === "Congress.gov") {
+        congress += 1;
+      } else if (source === "Federal Register") {
+        rules += 1;
+      } else if (source.indexOf("Florida") !== -1) {
+        florida += 1;
+      }
+    });
+    var records = document.querySelector("#kpi-search-records");
+    var congressEl = document.querySelector("#kpi-search-congress");
+    var rulesEl = document.querySelector("#kpi-search-fr");
+    var floridaEl = document.querySelector("#kpi-search-fl");
+    if (records) {
+      records.textContent = docs.length.toLocaleString("en-US");
+    }
+    if (congressEl) {
+      congressEl.textContent = congress.toLocaleString("en-US");
+    }
+    if (rulesEl) {
+      rulesEl.textContent = rules.toLocaleString("en-US");
+    }
+    if (floridaEl) {
+      floridaEl.textContent = florida.toLocaleString("en-US");
+    }
+  }
+
   function docsForSource() {
     var docs = index && Array.isArray(index.docs) ? index.docs : [];
     return docs.filter(function (item) {
@@ -202,6 +235,10 @@
       chip.classList.toggle("on", active);
       chip.setAttribute("aria-pressed", active ? "true" : "false");
     });
+    var sourceSelect = document.querySelector("#search-source");
+    if (sourceSelect) {
+      sourceSelect.value = sourceFilter;
+    }
   }
 
   function render() {
@@ -326,6 +363,16 @@
       }
     });
   });
+  var sourceSelect = document.querySelector("#search-source");
+  if (sourceSelect) {
+    sourceSelect.addEventListener("change", function () {
+      sourceFilter = sourceSelect.value || "";
+      setChipState();
+      if (index) {
+        render();
+      }
+    });
+  }
 
   try {
     var params = new URLSearchParams(location.search);
@@ -354,6 +401,7 @@
       if (meta) {
         meta.textContent = index.asOf ? formatEastern(index.asOf) : "No snapshot time is recorded.";
       }
+      fillSearchKpis(index);
       render();
     })
     .catch(function () {

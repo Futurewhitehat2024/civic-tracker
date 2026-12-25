@@ -165,11 +165,11 @@
     }
     var n = days.length;
     var W = 600;
-    var H = 228;
-    var L = 38;
-    var R = 14;
-    var T = 16;
-    var B = 42;
+    var H = 214;
+    var L = 40;
+    var R = 16;
+    var T = 14;
+    var B = 36;
     var totals = days.map(function (day) {
       return Number(day.rules || 0) + Number(day.bills || 0) + Number(day.meetings || 0);
     });
@@ -220,7 +220,7 @@
         y +
         '" stroke="' +
         cssVar("--line") +
-        '"/><text x="' +
+        '" stroke-opacity="0.85"/><text x="' +
         (L - 8) +
         '" y="' +
         (y + 3.5) +
@@ -252,9 +252,15 @@
           '" width="' +
           barW.toFixed(1) +
           '" height="' +
-          h.toFixed(1) +
+          Math.max(h, value ? 1.5 : 0).toFixed(1) +
           '" fill="' +
           row[1] +
+          '" data-date="' +
+          tickLabel(day.date) +
+          '" data-series="' +
+          row[2] +
+          '" data-value="' +
+          value +
           '"><title>' +
           tickLabel(day.date) +
           ": " +
@@ -276,6 +282,7 @@
       bars +
       ticks +
       "</svg>";
+    bindChartTips(host);
     var ruleTotal = 0;
     var billTotal = 0;
     var meetingTotal = 0;
@@ -293,6 +300,40 @@
       (feeds.activity && feeds.activity.caption) ||
         "Daily published federal rules, bills, and county agendas by official record date"
     );
+  }
+
+  function bindChartTips(host) {
+    var tip = $("#chart-tooltip");
+    var card = host.closest(".brief-chart") || host.parentNode;
+    if (!tip || !card) {
+      return;
+    }
+    function hide() {
+      tip.hidden = true;
+    }
+    function show(bar, event) {
+      var date = bar.getAttribute("data-date") || "";
+      var series = bar.getAttribute("data-series") || "";
+      var value = bar.getAttribute("data-value") || "0";
+      tip.hidden = false;
+      tip.textContent = date + " · " + series + " · " + fmt(value);
+      var box = card.getBoundingClientRect();
+      var x = (event.clientX || box.left) - box.left + 12;
+      var y = (event.clientY || box.top) - box.top - 36;
+      var maxX = Math.max(8, box.width - tip.offsetWidth - 8);
+      tip.style.left = Math.min(Math.max(8, x), maxX) + "px";
+      tip.style.top = Math.max(8, y) + "px";
+    }
+    $all(".chart-bar", host).forEach(function (bar) {
+      bar.addEventListener("pointerenter", function (event) {
+        show(bar, event);
+      });
+      bar.addEventListener("pointermove", function (event) {
+        show(bar, event);
+      });
+      bar.addEventListener("pointerleave", hide);
+    });
+    host.addEventListener("pointerleave", hide);
   }
 
   function statusCount(id) {
@@ -317,9 +358,6 @@
       ((feeds.federal && feeds.federal.items) || []).filter(function (i) {
         return i.kind === "vote";
       }).length;
-    text($("#trust-bills"), fmt(bills));
-    text($("#trust-fr"), fmt(fr));
-    text($("#trust-votes"), fmt(votes));
     var liveCount = 0;
     if (feeds.coverage && feeds.coverage.summary && feeds.coverage.summary.liveCount != null) {
       liveCount = feeds.coverage.summary.liveCount;

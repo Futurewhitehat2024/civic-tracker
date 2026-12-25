@@ -6,7 +6,7 @@ The site is plain HTML, CSS, and vanilla JavaScript in `docs/`. Cloudflare Pages
 
 ## Live status
 
-Wave 1 through Wave 11 are on the public site.
+Wave 1 through Wave 12 are on the public site.
 
 Published counts from the current snapshot:
 
@@ -117,6 +117,8 @@ node tests/wave5_browser.mjs
 node tests/wave6_browser.mjs
 node tests/wave7_browser.mjs
 node tests/wave10_browser.mjs
+node tests/wave11_browser.mjs
+node tests/wave12_browser.mjs
 ```
 
 ## Progress
