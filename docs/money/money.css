@@ -14,6 +14,40 @@ body.wide .site-footer.wrap {
   font-variant-numeric: tabular-nums;
 }
 
+.awards-table td.as-of,
+.awards-table .as-of {
+  white-space: nowrap;
+}
+
+.award-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.55rem 0 0.7rem;
+}
+
+.award-tab {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.28rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.award-tab.on {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.sam-missing {
+  color: var(--muted);
+  font-weight: 600;
+}
+
 body.page-awards .lead,
 body.page-awards .note {
   max-width: none;

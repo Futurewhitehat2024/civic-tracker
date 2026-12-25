@@ -122,17 +122,89 @@
     location.href = prefix + slug(name) + ".html";
   }
 
+  function countyMeetings(name) {
+    var cards = document.querySelectorAll("#live-counties .county-card");
+    for (var i = 0; i < cards.length; i++) {
+      var heading = cards[i].querySelector("h2 a");
+      var label = heading ? heading.textContent.replace(/ County$/i, "") : "";
+      if (label === name) {
+        var meta = cards[i].querySelector(".meta");
+        var match = meta ? String(meta.textContent || "").match(/(\d+)/) : null;
+        return match ? Number(match[1]) : 0;
+      }
+    }
+    return 0;
+  }
+
+  function isLiveCounty(name) {
+    var live = false;
+    document.querySelectorAll("#live-counties .county-card h2 a").forEach(function (link) {
+      if (link.textContent.replace(/ County$/i, "") === name) {
+        live = true;
+      }
+    });
+    return live;
+  }
+
+  function showCountySummary(name) {
+    var panel = document.getElementById("county-summary");
+    if (!panel || !name) {
+      return;
+    }
+    var live = isLiveCounty(name);
+    var meetings = countyMeetings(name);
+    var title = document.getElementById("county-summary-name");
+    var badge = document.getElementById("county-summary-badge");
+    var meta = document.getElementById("county-summary-meetings");
+    var open = document.getElementById("county-summary-open");
+    if (title) {
+      title.textContent = name + " County";
+    }
+    if (badge) {
+      badge.className = live ? "badge-live" : "badge-listed";
+      badge.textContent = live ? "LIVE MEETING FEED" : "Statewide only";
+    }
+    if (meta) {
+      meta.textContent = live
+        ? meetings + " published meeting records"
+        : "Statewide Florida Legislature and federal coverage";
+    }
+    if (open) {
+      open.hidden = false;
+      open.href = slug(name) + ".html";
+    }
+    document.querySelectorAll(".place-map .flmap path[data-c]").forEach(function (path) {
+      path.classList.toggle("is-selected", path.getAttribute("data-c") === name);
+    });
+  }
+
   function bindMap(root) {
     (root || document).querySelectorAll(".flmap path[data-c]").forEach(function (path) {
       path.setAttribute("tabindex", "0");
-      path.setAttribute("role", "link");
+      path.setAttribute("role", "button");
+      path.addEventListener("mouseenter", function () {
+        showCountySummary(path.getAttribute("data-c"));
+      });
+      path.addEventListener("focus", function () {
+        showCountySummary(path.getAttribute("data-c"));
+      });
       path.addEventListener("click", function () {
-        go(path.getAttribute("data-c"));
+        var name = path.getAttribute("data-c");
+        if (document.getElementById("county-summary")) {
+          showCountySummary(name);
+          return;
+        }
+        go(name);
       });
       path.addEventListener("keydown", function (event) {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
-          go(path.getAttribute("data-c"));
+          var name = path.getAttribute("data-c");
+          if (document.getElementById("county-summary")) {
+            showCountySummary(name);
+            return;
+          }
+          go(name);
         }
       });
     });

@@ -52,7 +52,7 @@
       if (status) {
         status.textContent = live
           ? "Hosted accounts sync watchlists and alert preferences when the plan includes them."
-          : "Hosted sign-in is not configured on this deploy. A free account on this device still stores the watchlist and alert preferences.";
+          : "Your free account works immediately in this browser. Watchlists and alert preferences stay with you while you explore.";
       }
     });
     if (form) {

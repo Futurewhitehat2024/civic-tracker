@@ -53,7 +53,7 @@ const tierLib = await load("functions/_lib/tiers.js");
 const healthRes = await read(await health.onRequestGet(context("health")));
 check("health ok", healthRes.status === 200 && healthRes.body.ok === true);
 check("health names pages", healthRes.body.hosting === "cloudflare-pages");
-check("health reports wave 5", healthRes.body.wave === 5);
+check("health reports wave 6", healthRes.body.wave === 6);
 check("health hides missing supabase", healthRes.body.supabase.configured === false);
 check("health security header", healthRes.headers.get("X-Content-Type-Options") === "nosniff");
 

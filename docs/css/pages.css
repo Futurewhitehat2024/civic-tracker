@@ -140,6 +140,36 @@ label.check {
   border-color: var(--ink);
 }
 
+.search-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: 0.85rem 0 0.75rem;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.search-summary[hidden] {
+  display: none;
+}
+
+.search-summary .clear-filters {
+  border: 0;
+  background: transparent;
+  color: var(--cobalt);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
 .result-list {
   display: grid;
   gap: 12px;
@@ -269,21 +299,79 @@ label.check {
   font-size: 0.78rem;
 }
 
+body.page-place main.wrap,
+body.page-place main#content {
+  padding-top: 0.4rem;
+}
+
+body.page-place .crumbs {
+  margin-top: 0.35rem;
+  margin-bottom: 0.2rem;
+}
+
+body.page-place h1 {
+  max-width: none;
+  margin-bottom: 0.2rem;
+  font-size: 1.7rem;
+}
+
+body.page-place .lead,
+body.page-place .note {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+body.page-place .lookup-row {
+  margin: 0.45rem 0 0.25rem;
+}
+
 .place-map {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 0.8fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.85fr);
   gap: 16px;
   align-items: center;
-  margin: 1rem 0 1.4rem;
-  padding: 1rem;
+  margin: 0.35rem 0 1.2rem;
+  padding: 0.4rem 0.85rem 0.7rem;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 16px;
 }
 
 .place-map .flmap {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
   height: auto;
+  max-height: 420px;
+  margin-inline: auto;
+}
+
+.map-side {
+  display: grid;
+  gap: 0.9rem;
+  align-content: start;
+}
+
+.county-summary {
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper2);
+}
+
+.county-summary h2 {
+  margin: 0.15rem 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.county-summary .page-kicker {
+  margin: 0;
+}
+
+.county-summary .btn[hidden] {
+  display: none;
 }
 
 .place-map .flmap path {
@@ -300,7 +388,8 @@ label.check {
 }
 
 .place-map .flmap path:hover,
-.place-map .flmap path:focus {
+.place-map .flmap path:focus,
+.place-map .flmap path.is-selected {
   fill: #047857;
   outline: none;
 }
@@ -411,6 +500,11 @@ label.check {
   .county-directory,
   .place-map {
     grid-template-columns: 1fr;
+  }
+
+  .place-map .flmap {
+    width: 100%;
+    max-height: 420px;
   }
 }
 

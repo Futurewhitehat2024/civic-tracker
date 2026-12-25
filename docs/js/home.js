@@ -161,11 +161,11 @@
     var awards = countByDate((feeds.awards && feeds.awards.items) || [], dates);
     var n = dates.length;
     var W = 600;
-    var H = 210;
+    var H = 228;
     var L = 38;
     var R = 14;
     var T = 16;
-    var B = 28;
+    var B = 42;
     var mx = Math.max.apply(null, fed.concat(fl, awards, [4]));
     mx = Math.ceil((mx * 1.15) / 4) * 4 || 4;
     function X(i) {
@@ -181,6 +181,30 @@
         })
         .join("");
     }
+    function tickLabel(iso) {
+      var parsed = new Date(String(iso) + "T12:00:00");
+      if (Number.isNaN(parsed.getTime())) {
+        return String(iso).slice(5);
+      }
+      return parsed.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    }
+    var tickIdx = [0, Math.floor((n - 1) / 2), n - 1];
+    var ticks = "";
+    tickIdx.forEach(function (idx, order) {
+      var anchor = order === 0 ? "start" : order === 2 ? "end" : "middle";
+      ticks +=
+        '<text class="chart-tick" x="' +
+        X(idx).toFixed(1) +
+        '" y="' +
+        (H - 12) +
+        '" text-anchor="' +
+        anchor +
+        '" font-size="10" fill="' +
+        cssVar("--faint") +
+        '">' +
+        tickLabel(dates[idx]) +
+        "</text>";
+    });
     var grid = "";
     for (var k = 0; k <= 4; k++) {
       var v = (mx * k) / 4;
@@ -258,6 +282,7 @@
       '" stroke="' +
       cssVar("--cobalt") +
       '" stroke-width="2"/>' +
+      ticks +
       "</svg>";
     var fedTotal = fed.reduce(function (a, b) {
       return a + b;
