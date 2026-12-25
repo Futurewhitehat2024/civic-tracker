@@ -20,7 +20,7 @@ ISO = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}")
 
 def test_health_reports_wave_seven() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*[789]\b", text)
+    assert re.search(r"wave:\s*(?:[789]|10)\b", text)
     assert "wave: 6" not in text
 
 
@@ -60,7 +60,7 @@ def test_place_map_preview_and_redirects() -> None:
     script = (DOCS / "js" / "counties.js").read_text(encoding="utf-8")
     redirects = (DOCS / "_redirects").read_text(encoding="utf-8")
     assert "Open county briefing" in html
-    assert "Open county briefing" in script
+    assert 'Open " + name + " briefing"' in script or "Open county briefing" in script
     assert "is-hover" in script
     assert "/place/fl/:county /place/:county 301" in redirects
     assert "/contracts /money/awards.html 200" in redirects

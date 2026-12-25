@@ -116,6 +116,7 @@ node tests/cloudflare_functions.mjs
 node tests/wave5_browser.mjs
 node tests/wave6_browser.mjs
 node tests/wave7_browser.mjs
+node tests/wave10_browser.mjs
 ```
 
 ## Progress

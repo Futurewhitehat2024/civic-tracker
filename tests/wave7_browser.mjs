@@ -282,7 +282,7 @@ try {
       name: document.querySelector("#county-summary-name")?.textContent || "",
       open: document.querySelector("#county-summary-open")?.textContent || "",
     }))()`);
-    if (!/Collier County/.test(preview.name) || !/Open county briefing/.test(preview.open)) {
+    if (!/Collier County/.test(preview.name) || !/Open (county|Collier) briefing/.test(preview.open)) {
       fail(`map preview: ${JSON.stringify(preview)}`);
     }
 

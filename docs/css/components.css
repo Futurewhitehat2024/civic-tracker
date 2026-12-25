@@ -261,11 +261,22 @@ button {
 input,
 select {
   width: 100%;
+  box-sizing: border-box;
   min-height: 44px;
   padding: 0.45rem 0.6rem;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--card);
+}
+
+input:focus,
+input:focus-visible,
+select:focus,
+select:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-color: var(--cobalt);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus) 22%, transparent);
 }
 
 input[type="checkbox"] {

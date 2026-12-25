@@ -409,7 +409,7 @@ def _coverage_html(root: Path) -> str:
         )
     return (
         '<div class="table-scroll" role="region" aria-label="Official sources and freshness">'
-        "<table><caption class=\"note\">Official sources and freshness</caption>"
+        "<table class=\"coverage-table\"><caption class=\"note\">Official sources and freshness</caption>"
         "<thead><tr><th>Source</th><th>Last run</th><th>Latest record</th>"
         "<th>Published records</th><th>Status</th><th>Terms</th></tr></thead><tbody>"
         + "".join(rows)

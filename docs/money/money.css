@@ -285,7 +285,23 @@ body.page-place .note {
 
 .checks li {
   background: var(--card);
-  border: 1px solid var(--line);
-  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
   margin: 0.75rem 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.checks li h3 {
+  margin: 0 0 0.35rem;
+}
+
+.checks li h3 a {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.page-spending .page-hero,
+body.page-spending .page-hero {
+  margin-bottom: 0.15rem;
 }

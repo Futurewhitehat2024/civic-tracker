@@ -30,16 +30,28 @@
           " Florida counties have live meeting or agenda feeds. " +
           listed +
           " counties are listed with statewide Florida Legislature and federal coverage, without a live county meeting feed.";
+        var liveKpi = document.getElementById("kpi-coverage-live");
+        var listedKpi = document.getElementById("kpi-coverage-listed");
+        if (liveKpi) liveKpi.textContent = String(live);
+        if (listedKpi) listedKpi.textContent = String(listed);
       })
       .catch(function () {
         return null;
       });
+    var currentCount = sources.filter(function (source) {
+      return source.enabled !== false && !source.stale;
+    }).length;
+    var sourcesKpi = document.getElementById("kpi-coverage-sources");
+    var currentKpi = document.getElementById("kpi-coverage-current");
+    if (sourcesKpi) sourcesKpi.textContent = String(sources.length);
+    if (currentKpi) currentKpi.textContent = String(currentCount);
     if (sources.length === 0) {
       Civic.showMessage(list, "No sources are listed.");
       return;
     }
 
     var table = document.createElement("table");
+    table.className = "coverage-table";
     var caption = document.createElement("caption");
     caption.textContent = "Official sources and freshness";
     caption.className = "note";
@@ -106,10 +118,7 @@
     scroller.setAttribute("role", "region");
     scroller.setAttribute("aria-label", "Official sources and freshness");
     scroller.appendChild(table);
-    var hint = document.createElement("p");
-    hint.className = "note";
-    hint.textContent = "Scroll sideways to see status and terms.";
-    list.replaceChildren(hint, scroller);
+    list.replaceChildren(scroller);
   }
 
   Civic.loadFeed("data/coverage.json")

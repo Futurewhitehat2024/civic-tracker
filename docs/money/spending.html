@@ -24,7 +24,7 @@
   <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
-<body class="page-shell wide" data-page-title="Federal spending" data-flag="money.spending" data-feed="../data/spending.json">
+<body class="page-shell wide page-spending" data-page-title="Federal spending" data-flag="money.spending" data-feed="../data/spending.json">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="../index.html" data-site-name></a>
@@ -54,8 +54,23 @@
   </nav>
   <main id="content" class="wrap">
     <div id="dashboard">
+      <header class="page-hero exec-header">
+      <p class="page-kicker">Federal spending</p>
       <h1>Federal spending</h1>
       <p class="lead">Receipts, outlays, and the deficit or surplus from the Monthly Treasury Statement, and debt outstanding from Debt to the Penny. Each check compares a total Treasury published with the sum of the components on that same statement.</p>
+      <div class="kpi-strip" id="spending-kpis">
+        <div><span>Statement months</span><strong id="kpi-spend-months">14</strong></div>
+        <div><span>Treasury checks</span><strong id="kpi-spend-checks">21</strong></div>
+        <div><span>Debt figures</span><strong id="kpi-spend-debt">3</strong></div>
+        <div><span>Latest statement</span><strong id="kpi-spend-latest">Nov 2026</strong></div>
+      </div>
+      <nav class="cross-links" aria-label="Related briefings">
+        <a href="awards.html">Contracts &amp; Awards</a>
+        <a href="../federal.html">Rulemaking</a>
+        <a href="../bills/index.html">Legislation</a>
+        <a href="../place/index.html">Florida Counties</a>
+      </nav>
+      </header>
       <p class="note">Source: U.S. Department of the Treasury, Fiscal Data. A negative deficit is a surplus. Information only. It may be delayed or wrong. Verify at the source. Not legal, financial, or investment advice.</p>
       <p id="updated" class="note"></p>
       <form id="filters" class="filters">
@@ -71,7 +86,7 @@
       <h2>Debt to the Penny</h2>
       <div id="debt"></div>
       <h2>Monthly Treasury Statement</h2>
-      <div id="months" class="table-scroll"></div>
+      <div id="months"></div>
     </div>
   </main>
   <footer class="site-footer wrap">

@@ -83,11 +83,18 @@
           <h2 id="county-summary-name">Florida</h2>
           <p><span class="badge-listed" id="county-summary-badge">67 counties</span></p>
           <p class="meta" id="county-summary-meetings">Hover a county to see its coverage tier and meeting count.</p>
-          <p><a class="btn btn-primary" id="county-summary-open" href="index.html" hidden>Open county briefing →</a></p>
+          <p><a class="btn btn-primary" id="county-summary-open" href="index.html" hidden>Open county briefing</a></p>
         </aside>
       </div>
     </section>
-    <p class="note">Meeting records: <a href="../data/counties.json">JSON</a> · <a href="../data/v1/counties.csv">CSV</a> · <a href="../widgets/feeds/meetings.ics">ICS calendar</a>. Each meeting links to the official county portal.</p>
+    <div class="place-export county-actions" aria-label="Meeting record exports">
+      <p class="export-strip">
+        <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+        <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+        <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS calendar</a>
+      </p>
+      <p class="note">Each meeting links to the official county portal.</p>
+    </div>
     <form id="county-lookup" class="lookup-row" role="search">
       <label for="county-q">Find a county by name, city, or ZIP
         <input id="county-q" name="q" type="search" autocomplete="off" placeholder="Collier, Naples, or 34102" list="county-suggest">

@@ -56,8 +56,37 @@ label.check {
 .account-form {
   display: grid;
   gap: 0.9rem;
-  max-width: 28rem;
-  margin: 1.1rem 0;
+  width: 100%;
+  max-width: none;
+  margin: 1.1rem 0 0.35rem;
+}
+
+.account-form label {
+  display: grid;
+  gap: 0.35rem;
+  width: 100%;
+}
+
+.account-form label.check {
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+}
+
+.account-form input[type="text"],
+.account-form input[type="email"],
+.account-form input[type="password"],
+.account-form input[type="search"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.account-form input:focus,
+.account-form input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-color: var(--cobalt);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus) 22%, transparent);
 }
 
 .account-layout {
@@ -68,6 +97,8 @@ label.check {
 
 .account-card,
 .account-unlocks {
+  display: flex;
+  flex-direction: column;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -80,25 +111,124 @@ label.check {
   margin-top: 0;
 }
 
-.account-unlocks ul {
-  margin: 0.6rem 0 0;
-  padding-left: 1.15rem;
+.account-unlocks ul.unlock-list {
+  list-style: none;
+  margin: 0.55rem 0 1rem;
+  padding: 0;
 }
 
-.account-unlocks li {
-  margin: 0.4rem 0;
+.account-unlocks .unlock-list li {
+  position: relative;
+  margin: 0;
+  padding: 0.42rem 0 0.42rem 1.7rem;
+  color: var(--body);
+  line-height: 1.45;
+}
+
+.account-unlocks .unlock-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 999px;
+  background: var(--emerald-soft);
+  box-shadow: inset 0 0 0 1.5px var(--emerald);
+}
+
+.account-unlocks .unlock-list li::after {
+  content: "";
+  position: absolute;
+  left: 0.28rem;
+  top: 0.82rem;
+  width: 0.34rem;
+  height: 0.18rem;
+  border-left: 1.6px solid var(--emerald);
+  border-bottom: 1.6px solid var(--emerald);
+  transform: rotate(-45deg);
+}
+
+.plans-glance {
+  margin: 0.15rem 0 0.85rem;
+  padding: 0.8rem 0.85rem 0.75rem;
+  background: var(--paper2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.plans-glance h3 {
+  margin: 0 0 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.plans-glance ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.plans-glance li {
+  display: grid;
+  grid-template-columns: 5.4rem minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: start;
+}
+
+.plans-glance strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26px;
+  padding: 0 0.55rem;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.plans-glance span {
+  color: var(--body);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.account-unlocks .cta-row {
+  margin-top: auto;
+}
+
+.account-unlocks .cta-row .btn {
+  flex: 1 1 8.5rem;
 }
 
 @media (min-width: 960px) {
   .account-layout {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    align-items: start;
+    align-items: stretch;
   }
 }
 
-.account-form .btn {
-  width: fit-content;
-  min-width: 12rem;
+.account-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.account-form .btn,
+.account-actions .btn {
+  flex: 1 1 12rem;
+  width: auto;
+  min-width: 0;
 }
 
 .search-toolbar {
@@ -382,6 +512,38 @@ body.page-place .lookup-row {
   display: none;
 }
 
+.county-summary .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.place-export {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0.15rem 0 0.95rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.place-export .export-strip {
+  margin: 0;
+}
+
+.place-export .btn {
+  border-radius: 999px;
+}
+
+.place-export .note {
+  margin: 0;
+  max-width: 28rem;
+}
+
 .place-map .flmap path {
   fill: #94a3b8;
   stroke: #fff;
@@ -503,6 +665,33 @@ body.page-place .lookup-row {
   flex-wrap: wrap;
   gap: 0.6rem;
   margin: 1rem 0 0;
+}
+
+.page-coverage .table-scroll,
+.page-spending .table-scroll,
+.page-spending #months.table-scroll {
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  background: var(--card);
+}
+
+.page-coverage .table-scroll table,
+.page-spending .table-scroll table {
+  border-radius: 16px;
+}
+
+.page-spending #debt .card {
+  border-radius: 16px;
+}
+
+.page-coverage .lead a,
+.page-spending .lead a,
+.page-coverage .coverage-table a,
+.page-spending .money-table a,
+.page-spending .checks a,
+.page-spending #debt a {
+  text-decoration: none;
 }
 
 @media (max-width: 900px) {
@@ -981,6 +1170,105 @@ body.page-place .lookup-row {
 }
 
 @media (max-width: 640px) {
+  .account-actions {
+    flex-direction: column;
+  }
+
+  .account-form .btn,
+  .account-actions .btn,
+  .account-unlocks .cta-row .btn {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .plans-glance li {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .place-export {
+    align-items: stretch;
+  }
+
+  .place-export .export-strip,
+  .place-export .btn {
+    width: 100%;
+  }
+
+  .place-export .btn {
+    justify-content: center;
+  }
+
+  .coverage-table,
+  .coverage-table tbody,
+  .coverage-table tr,
+  .coverage-table td,
+  .page-spending .money-table,
+  .page-spending .money-table tbody,
+  .page-spending .money-table tr,
+  .page-spending .money-table th,
+  .page-spending .money-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .coverage-table thead,
+  .page-spending .money-table thead {
+    display: none;
+  }
+
+  .coverage-table tr,
+  .page-spending .money-table tr {
+    margin: 0 0 0.75rem;
+    padding: 0.8rem 0.85rem;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .coverage-table td,
+  .page-spending .money-table th,
+  .page-spending .money-table td {
+    display: grid;
+    grid-template-columns: minmax(7.4rem, 40%) minmax(0, 1fr);
+    gap: 0.4rem;
+    padding: 0.28rem 0;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .coverage-table td::before,
+  .page-spending .money-table th::before,
+  .page-spending .money-table td::before {
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .coverage-table td:nth-child(1)::before { content: "Source"; }
+  .coverage-table td:nth-child(2)::before { content: "Last run"; }
+  .coverage-table td:nth-child(3)::before { content: "Latest record"; }
+  .coverage-table td:nth-child(4)::before { content: "Published records"; }
+  .coverage-table td:nth-child(5)::before { content: "Status"; }
+  .coverage-table td:nth-child(6)::before { content: "Terms"; }
+
+  .page-spending .money-table th::before { content: "Month"; }
+  .page-spending .money-table td:nth-child(2)::before { content: "Receipts"; }
+  .page-spending .money-table td:nth-child(3)::before { content: "Outlays"; }
+  .page-spending .money-table td:nth-child(4)::before { content: "Deficit or surplus"; }
+
+  .page-coverage .table-scroll,
+  .page-spending .table-scroll {
+    overflow: visible;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
   .kpi-strip,
   .lead-signals {
     grid-template-columns: 1fr 1fr;

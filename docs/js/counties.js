@@ -162,7 +162,7 @@
     }
     if (badge) {
       badge.className = live ? "badge-live" : "badge-listed";
-      badge.textContent = live ? "LIVE MEETING FEED" : "Statewide only";
+      badge.textContent = live ? "LIVE MEETING FEED" : "STATEWIDE COVERAGE";
     }
     if (meta) {
       meta.textContent = live
@@ -172,7 +172,7 @@
     if (open) {
       open.hidden = false;
       open.href = slug(name) + ".html";
-      open.textContent = "Open county briefing →";
+      open.textContent = "Open " + name + " briefing";
     }
     document.querySelectorAll(".place-map .flmap path[data-c]").forEach(function (path) {
       var match = path.getAttribute("data-c") === name;
