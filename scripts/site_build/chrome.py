@@ -109,7 +109,13 @@ def breadcrumb_label(rel: str, html: str) -> str | None:
         return None
     if rel in BREADCRUMBS:
         return BREADCRUMBS[rel]
-    if rel.startswith("place/") and rel.endswith(".html"):
+    if rel.startswith("place/") and rel.endswith(".html") and rel != "place/index.html":
+        title = re.search(r'data-page-title="([^"]+)"', html)
+        if title:
+            return title.group(1)
+        heading = re.search(r"<h1>([^<]+)</h1>", html)
+        if heading:
+            return heading.group(1)
         slug = Path(rel).stem.replace("-", " ")
         return slug.title() + " County"
     if rel.startswith("legal/"):
@@ -160,12 +166,16 @@ def breadcrumb_html(prefix: str, rel: str, html: str) -> str:
     label = breadcrumb_label(rel, html)
     if not label:
         return ""
+    parts = [f'<a href="{prefix}index.html">Briefing</a>']
+    if rel.startswith("place/") and rel.endswith(".html") and rel != "place/index.html":
+        parts.append('<span aria-hidden="true">/</span>')
+        parts.append('<a href="index.html">Florida Counties</a>')
+    parts.append('<span aria-hidden="true">/</span>')
+    parts.append(f"<span>{label}</span>")
     return (
-        '<nav class="crumbs wrap" aria-label="Breadcrumb">\n'
-        f'    <a href="{prefix}index.html">Briefing</a>'
-        '<span aria-hidden="true">/</span>'
-        f"<span>{label}</span>\n"
-        "  </nav>"
+        '<nav class="crumbs wrap" aria-label="Breadcrumb">\n    '
+        + "".join(parts)
+        + "\n  </nav>"
     )
 
 

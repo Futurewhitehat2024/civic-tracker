@@ -23,7 +23,7 @@ body.wide .site-footer.wrap {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin: 0.55rem 0 0.7rem;
+  margin: 0.3rem 0 0.35rem;
 }
 
 .award-tab {
@@ -43,9 +43,47 @@ body.wide .site-footer.wrap {
   border-color: var(--ink);
 }
 
+[data-theme="dark"] .award-tab.on {
+  background: var(--cobalt);
+  color: #04111c;
+  border-color: var(--cobalt);
+}
+
 .sam-missing {
   color: var(--muted);
-  font-weight: 600;
+  font-weight: 700;
+}
+
+.sam-verified {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e3a8a;
+  border: 1px solid #93c5fd;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+[data-theme="dark"] .sam-verified {
+  background: rgba(37, 99, 235, 0.22);
+  color: #dbeafe;
+}
+
+.award-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1rem;
+  margin: 0.15rem 0 0.3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.award-summary strong {
+  color: var(--ink);
 }
 
 body.page-awards .lead,
@@ -58,8 +96,19 @@ body.page-awards h1 {
 }
 
 body.page-awards .lead {
-  font-size: 1rem;
-  margin-bottom: 0.4rem;
+  font-size: 0.98rem;
+  margin-bottom: 0.25rem;
+}
+
+body.page-awards .page-hero,
+body.page-place .page-hero {
+  margin-bottom: 0.15rem;
+}
+
+body.page-awards .note,
+body.page-place .note {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
 }
 
 .award-toolbar {
@@ -68,7 +117,7 @@ body.page-awards .lead {
   align-items: center;
   justify-content: space-between;
   gap: 0.6rem 1rem;
-  margin: 0.55rem 0 0.2rem;
+  margin: 0.25rem 0 0.1rem;
 }
 
 .award-toolbar .export-strip {
@@ -81,8 +130,12 @@ body.page-awards .lead {
 
 .awards-table th,
 .awards-table td {
-  padding: 0.38rem 0.5rem;
+  padding: 0.28rem 0.45rem;
   vertical-align: middle;
+}
+
+.awards-table caption {
+  margin-bottom: 0.25rem;
 }
 
 .awards-table .sort {
@@ -167,6 +220,62 @@ body.page-awards .lead {
 [data-theme="dark"] .sam-opportunities {
   color: #a7f3d0;
   background: rgba(16, 185, 129, 0.18);
+}
+
+@media (max-width: 640px) {
+  .table-scroll {
+    overflow-x: visible;
+  }
+
+  .awards-table,
+  .awards-table tbody,
+  .awards-table tr,
+  .awards-table th,
+  .awards-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .awards-table thead {
+    display: none;
+  }
+
+  .awards-table tr {
+    margin: 0 0 0.75rem;
+    padding: 0.8rem 0.85rem;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+  }
+
+  .awards-table th,
+  .awards-table td {
+    display: grid;
+    grid-template-columns: minmax(8.8rem, 42%) minmax(0, 1fr);
+    gap: 0.45rem;
+    padding: 0.28rem 0;
+    text-align: left;
+    border: 0;
+    white-space: normal;
+  }
+
+  .awards-table th::before,
+  .awards-table td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+  }
+
+  .awards-table .num,
+  .awards-table td.as-of {
+    text-align: left;
+    white-space: normal;
+  }
 }
 
 .checks {

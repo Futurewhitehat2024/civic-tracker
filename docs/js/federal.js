@@ -84,7 +84,15 @@
     }
     var shown = items.filter(matches);
     if (shown.length === 0) {
-      Civic.showMessage(list, "No items match these filters.");
+      Civic.showMessage(list, "No items match these filters.", function () {
+        if (search) {
+          search.value = "";
+        }
+        if (kind) {
+          kind.value = "";
+        }
+        render();
+      });
       return;
     }
     var skeleton = document.querySelector("#feed-skeleton");

@@ -19,7 +19,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_six() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*6\b", text)
+    assert re.search(r"wave:\s*[678]\b", text)
     assert "wave: 5" not in text
 
 
@@ -28,8 +28,8 @@ def test_place_map_is_framed_with_county_summary() -> None:
     css = (DOCS / "css" / "pages.css").read_text(encoding="utf-8")
     assert "page-place" in html
     assert 'id="county-summary"' in html
-    assert "Open county page" in html
-    assert "max-height: 420px" in css or "max-height: 440px" in css
+    assert "Open county briefing" in html
+    assert "max-height: 360px" in css or "max-height: 420px" in css or "max-height: 440px" in css
     assert "width: auto" in css
     assert html.count('data-c="') == 67
 

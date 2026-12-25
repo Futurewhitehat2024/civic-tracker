@@ -620,8 +620,20 @@
     });
     if (!body.children.length) {
       var empty = document.createElement("tr");
-      empty.innerHTML = '<td colspan="7">No records match these filters.</td>';
+      empty.innerHTML = '<td colspan="7"><div class="empty-reset"><p>No records match these filters.</p><button type="button" class="btn btn-ghost" id="award-reset">Reset filters</button></div></td>';
       body.appendChild(empty);
+      var reset = document.getElementById("award-reset");
+      if (reset) {
+        reset.addEventListener("click", function () {
+          if ($("#award-q")) {
+            $("#award-q").value = "";
+          }
+          if ($("#award-place")) {
+            $("#award-place").value = "";
+          }
+          fillTable();
+        });
+      }
     }
   }
 

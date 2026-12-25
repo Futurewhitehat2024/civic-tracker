@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+from scripts.site_build.counties import format_et
+
 PRIORITY = re.compile(
     r"<!-- prerender:priority:start -->.*?<!-- prerender:priority:end -->",
     re.DOTALL,
@@ -208,7 +210,10 @@ def _awards_table(root: Path) -> str:
         if sam_url:
             sam = (
                 '<span class="sam-pills">'
-                f'<a class="sam-pill sam-entity" data-official="1" href="{_esc(sam_url)}">SAM.gov Entity</a>'
+                f'<a class="sam-verified" data-official="1" href="{_esc(sam_url)}">'
+                "Verified SAM.gov</a>"
+                f'<a class="sam-pill sam-entity" data-official="1" href="{_esc(sam_url)}">'
+                "SAM.gov Entity</a>"
                 '<a class="sam-pill sam-exclusions" href="https://sam.gov/search/?index=ex">Exclusions</a>'
                 '<a class="sam-pill sam-opportunities" href="https://sam.gov/search/?index=opp">Opportunities</a>'
                 "</span>"
@@ -222,17 +227,25 @@ def _awards_table(root: Path) -> str:
                 else "No single recipient UEI on this row"
             )
             sam = f'<span class="sam-missing" title="{_esc(tip)}">—</span>'
+        kind_label = {
+            "award": "Contract",
+            "grant": "Grant",
+            "agency": "Agency",
+            "naics": "NAICS sector",
+        }.get(str(item.get("kind") or ""), str(item.get("kind") or ""))
         rows.append(
             "<tr>"
-            '<th scope="row">'
+            '<th scope="row" data-label="Recipient">'
             f'<a data-official="1" href="{_esc(href)}">{_esc(item.get("title"))}</a>'
             "</th>"
-            f'<td>{_esc(item.get("kind"))}</td>'
-            f"<td>{_esc(agency)}</td>"
-            f'<td>{_esc(item.get("place") or "United States")}</td>'
-            f'<td class="num">{_esc(_money(item.get("amount")))}</td>'
-            f'<td class="num as-of">{_esc(item.get("date") or item.get("asOf"))}</td>'
-            f'<td class="sam-cell">{sam}</td>'
+            f'<td data-label="Type">{_esc(kind_label)}</td>'
+            f'<td data-label="Agency">{_esc(agency)}</td>'
+            f'<td data-label="State/Jurisdiction">{_esc(item.get("place") or "United States")}</td>'
+            f'<td class="num" data-label="Amount/Obligation">'
+            f'{_esc(_money(item.get("amount")))}</td>'
+            f'<td class="num as-of" data-label="As-of Date">'
+            f'{_esc(item.get("date") or item.get("asOf"))}</td>'
+            f'<td class="sam-cell" data-label="SAM.gov">{sam}</td>'
             "</tr>"
         )
     caption = "USAspending obligations. Each name links to the official record."
@@ -340,7 +353,13 @@ def _coverage_html(root: Path) -> str:
         rows.append(
             "<tr>"
             f"<td>{name_html}<div class=\"note\">{_esc(source.get('attribution'))}</div></td>"
-            f"<td>{_esc(source.get('lastRun') or 'Never')}</td>"
+            "<td>"
+            + _esc(
+                format_et(str(source.get("lastRun")))
+                if source.get("lastRun")
+                else "Never"
+            )
+            + "</td>"
             f"<td>{_esc(source.get('latestRecordDate') or 'No dated record')}</td>"
             "<td>"
             + _esc(
@@ -386,7 +405,11 @@ def _status_html(root: Path) -> str:
         rows.append(
             "<tr>"
             f"<td>{_esc(item.get('name') or item.get('id'))}</td>"
-            f"<td>{_esc(item.get('lastRun') or 'Never')}</td>"
+            "<td>"
+            + _esc(
+                format_et(str(item.get("lastRun"))) if item.get("lastRun") else "Never"
+            )
+            + "</td>"
             f"<td>{_esc(record_text)}</td>"
             f"<td>{_esc(freshness)}</td>"
             f"<td>{_esc('; '.join(str(err) for err in errors if err) or 'None')}</td>"
