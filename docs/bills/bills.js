@@ -114,7 +114,12 @@
       });
       results.replaceChildren();
       if (!matches.length) {
-        window.Civic.showMessage(results, "No bills match these filters.");
+        window.Civic.showMessage(results, "No bills match these filters.", function () {
+          search.value = "";
+          jurisdiction.value = "";
+          topic.value = "";
+          draw();
+        });
         return;
       }
       var count = matches.length === 1 ? "1 bill" : matches.length + " bills";

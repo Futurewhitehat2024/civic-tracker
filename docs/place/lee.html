@@ -25,7 +25,7 @@
   <link rel="icon" href="../favicon.ico" sizes="32x32">
   <script src="../js/theme.js"></script>
 </head>
-<body class="page-shell" data-page-title="Lee County">
+<body class="page-shell page-county" data-page-title="Lee County">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="../index.html" data-site-name></a>
@@ -51,27 +51,49 @@
     </div>
   </header>
   <nav class="crumbs wrap" aria-label="Breadcrumb">
-    <a href="../index.html">Briefing</a><span aria-hidden="true">/</span><span>Lee County</span>
+    <a href="../index.html">Briefing</a><span aria-hidden="true">/</span><a href="index.html">Florida Counties</a><span aria-hidden="true">/</span><span>Lee County</span>
   </nav>
   <main id="content" class="wrap">
-    <p class="page-kicker">Florida Counties</p>
-    <h1>Lee County</h1>
-    <p><span class="badge-live">LIVE MEETING FEED</span></p>
-    <p class="lead">Live meeting and agenda records from the county portal.</p>
-    <p class="note">As of 2026-12-24T14:38:44-05:00. FIPS 12071.
-    Each meeting links to the official county portal.</p>
-    <p><a data-official="1" href="https://leecofl.portal.civicclerk.com/">Official county portal</a></p>
-    <h2>Meetings and agendas</h2>
-    <ol class="meeting-list"><li><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1348">Lee Board of County Commissioners Workshop</a><p class="meta">2026-12-15 · Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1348">Official county portal</a></p></li><li><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1350">Lee Board of County Commissioners Special Meeting</a><p class="meta">2026-12-15 · Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1350">Official county portal</a></p></li><li><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/302">Lee Board of County Commissioners</a><p class="meta">2026-12-01 · Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/302">Official county portal</a></p></li><li><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1347">Lee Board of County Commissioners Workshop</a><p class="meta">2026-11-17 · Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1347">Official county portal</a></p></li><li><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/314">Lee Board of County Commissioners</a><p class="meta">2026-11-17 · Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/314">Official county portal</a></p></li></ol>
-    <h2>Florida Legislature bills</h2>
-    <p class="lead">Statewide Florida bills apply in every county.
-    Each item links to the bill page and the official Senate record.</p>
-    <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
-    <p><a href="../federal.html">Federal rulemaking</a> ·
-    <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a></p>
-    <p><a href="index.html">All Florida counties</a> ·
-    <a href="../coverage.html">Coverage and freshness</a> ·
-    <a href="../widgets/feeds/meetings.ics">County meetings calendar</a></p>
+    <header class="page-hero exec-header">
+      <p class="page-kicker">Florida Counties</p>
+      <h1>Lee County</h1>
+      <p class="lead">Live meeting and agenda records from the county portal.</p>
+    </header>
+    <section class="county-brief card" aria-label="County summary">
+      <div class="kpi-strip">
+        <div><span>Coverage</span><strong><span class="badge-live">LIVE MEETING FEED</span></strong></div>
+        <div><span>FIPS</span><strong>12071</strong></div>
+        <div><span>Meetings</span><strong>5</strong></div>
+        <div><span>Updated</span><strong>Dec 24, 2026, 8:14 PM ET</strong></div>
+      </div>
+      <p><a class="btn btn-primary" data-official="1" href="https://leecofl.portal.civicclerk.com/">Official county portal</a></p>
+      <p class="export-strip">
+        <a class="btn btn-ghost" href="../data/counties.json">JSON</a>
+        <a class="btn btn-ghost" href="../data/v1/counties.csv">CSV</a>
+        <a class="btn btn-ghost" href="../widgets/feeds/meetings.ics">ICS</a>
+      </p>
+    </section>
+    <section>
+      <h2>Meetings and agendas</h2>
+      <ol class="meeting-list"><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-15">2026-12-15</time></p><h3><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1348">Lee Board of County Commissioners Workshop</a></h3><p class="meta">Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1348">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-15">2026-12-15</time></p><h3><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1350">Lee Board of County Commissioners Special Meeting</a></h3><p class="meta">Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1350">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-12-01">2026-12-01</time></p><h3><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/302">Lee Board of County Commissioners</a></h3><p class="meta">Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/302">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/1347">Lee Board of County Commissioners Workshop</a></h3><p class="meta">Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/1347">Official county portal</a></p></li><li class="meeting-card"><p class="meeting-date"><time datetime="2026-11-17">2026-11-17</time></p><h3><a data-official="1" href="https://leecofl.portal.civicclerk.com/event/314">Lee Board of County Commissioners</a></h3><p class="meta">Lee County CivicClerk · <a href="https://leecofl.portal.civicclerk.com/event/314">Official county portal</a></p></li></ol>
+    </section>
+    <section>
+      <h2>Nearby Florida counties</h2>
+      <p class="nearby-counties"><a href="charlotte.html">Charlotte County</a> · <a href="collier.html">Collier County</a> · <a href="glades.html">Glades County</a> · <a href="hendry.html">Hendry County</a></p>
+    </section>
+    <section>
+      <h2>Florida Legislature bills</h2>
+      <p class="lead">Statewide Florida bills apply in every county.
+      Each item links to the bill page and the official Senate record.</p>
+      <ul class="link-list"><li><a href="../bills/bill.html?id=fl-2026-sb100">SB 100: Florida Statutes</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/100">Official Florida Senate record</a></li><li><a href="../bills/bill.html?id=fl-2026-sb52">CS/SB 52: Security Services at Places of Worship</a> · <a data-official="1" href="https://www.flsenate.gov/Session/Bill/2026/52">Official Florida Senate record</a></li></ul>
+    </section>
+    <nav class="cross-links" aria-label="Related coverage">
+      <a href="../federal.html">Federal rulemaking</a>
+      <a href="../bills/index.html?jurisdiction=fl">All Florida bills</a>
+      <a href="index.html">All Florida counties</a>
+      <a href="../coverage.html">Coverage and freshness</a>
+      <a href="../money/awards.html">Contracts and awards</a>
+    </nav>
   </main>
   <footer class="site-footer wrap">
     <div class="footer-grid">
