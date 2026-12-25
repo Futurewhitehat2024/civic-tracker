@@ -410,8 +410,14 @@ def _stamp_site_counts(root: Path, coverage: dict, meetings: list[dict]) -> None
             count=1,
         )
         text = re.sub(
-            r"(<p class=\"meta\">)\d+"
+            r'(<p class="meta">)(?:\d+|Nine|nine)'
             r"( live meeting counties and statewide coverage for all 67 Florida counties\.</p>)",
+            rf"\g<1>{live_count}\g<2>",
+            text,
+            count=1,
+        )
+        text = re.sub(
+            r'(<b id="cov-packs">)\d+(</b>)',
             rf"\g<1>{live_count}\g<2>",
             text,
             count=1,
