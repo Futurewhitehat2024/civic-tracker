@@ -1,0 +1,75 @@
+{
+  "id": "fl-lake-4100",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "72413c5f26332dc45bb31103d591fb1269c569ec9455530d3f69af959fc8cff3",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-lake-4100"
+        },
+        "identifier": {
+          "from": null,
+          "to": "4100"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12069"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Lake County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of County Commissioners"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Public Lands and Trails Acquisition Advisory Committee"
+        },
+        "url": {
+          "from": null,
+          "to": "https://lakecountyfl.portal.civicclerk.com/event/4100"
+        }
+      }
+    }
+  ]
+}

@@ -133,7 +133,7 @@
       "termsUrl": "https://www.colliercountyfl.gov/",
       "sourceUrl": "https://colliercofl.portal.civicclerk.com/",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -153,7 +153,7 @@
       "termsUrl": "https://www.leegov.com/",
       "sourceUrl": "https://leecofl.portal.civicclerk.com/",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -173,7 +173,7 @@
       "termsUrl": "https://www.miamidade.gov/",
       "sourceUrl": "https://miamidade.granicus.com/ViewPublisher.php?view_id=3",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -193,7 +193,7 @@
       "termsUrl": "https://www.broward.org/",
       "sourceUrl": "https://broward.legistar.com/Calendar.aspx",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -213,7 +213,7 @@
       "termsUrl": "https://discover.pbc.gov/",
       "sourceUrl": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -233,7 +233,7 @@
       "termsUrl": "https://www.ocfl.net/",
       "sourceUrl": "https://netapps.ocfl.net/Mod/meetings/1",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -253,7 +253,7 @@
       "termsUrl": "https://www.hillsboroughcounty.org/",
       "sourceUrl": "https://hillsboroughcounty.legistar.com/Calendar.aspx",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -273,7 +273,7 @@
       "termsUrl": "https://pinellas.gov/",
       "sourceUrl": "https://pinellas.granicus.com/ViewPublisher.php?view_id=1",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
@@ -293,13 +293,253 @@
       "termsUrl": "https://www.scgov.net/",
       "sourceUrl": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52",
       "enabled": true,
-      "lastUpdated": "2026-12-25T14:26:43-05:00",
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
       "staleAfterHours": 72,
       "kinds": [
         "meeting"
       ],
       "idPrefixes": [
         "fl-sarasota-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "duval-meetings",
+      "name": "Duval County meetings",
+      "license": "Public record. Duval County, Florida.",
+      "attribution": "Jacksonville City Council, consolidated government of Duval County",
+      "termsUrl": "https://www.jacksonville.gov/city-council",
+      "sourceUrl": "https://jaxcityc.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-duval-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "polk-meetings",
+      "name": "Polk County meetings",
+      "license": "Public record. Polk County, Florida.",
+      "attribution": "Polk County Board of County Commissioners",
+      "termsUrl": "https://www.polkfl.gov/",
+      "sourceUrl": "https://polkcountyfl.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-polk-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "brevard-meetings",
+      "name": "Brevard County meetings",
+      "license": "Public record. Brevard County, Florida.",
+      "attribution": "Brevard County Board of County Commissioners",
+      "termsUrl": "https://www.brevardfl.gov/",
+      "sourceUrl": "https://brevardfl.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-brevard-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "pasco-meetings",
+      "name": "Pasco County meetings",
+      "license": "Public record. Pasco County, Florida.",
+      "attribution": "Pasco County Board of County Commissioners",
+      "termsUrl": "https://www.pascocountyfl.gov/",
+      "sourceUrl": "https://pascocofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-pasco-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "volusia-meetings",
+      "name": "Volusia County meetings",
+      "license": "Public record. Volusia County, Florida.",
+      "attribution": "Volusia County Council",
+      "termsUrl": "https://www.volusia.org/",
+      "sourceUrl": "https://www.volusia.org/government/county-council/county-council-meetings/agendas/",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-volusia-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "seminole-meetings",
+      "name": "Seminole County meetings",
+      "license": "Public record. Seminole County, Florida.",
+      "attribution": "Seminole County Board of County Commissioners",
+      "termsUrl": "https://www.seminolecountyfl.gov/",
+      "sourceUrl": "https://seminolecountyfl.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-seminole-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "marion-meetings",
+      "name": "Marion County meetings",
+      "license": "Public record. Marion County, Florida.",
+      "attribution": "Marion County Board of County Commissioners",
+      "termsUrl": "https://www.marionfl.org/",
+      "sourceUrl": "https://marionfl.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-marion-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "lake-meetings",
+      "name": "Lake County meetings",
+      "license": "Public record. Lake County, Florida.",
+      "attribution": "Lake County Board of County Commissioners",
+      "termsUrl": "https://www.lakecountyfl.gov/",
+      "sourceUrl": "https://lakecountyfl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-lake-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "st-lucie-meetings",
+      "name": "St. Lucie County meetings",
+      "license": "Public record. St. Lucie County, Florida.",
+      "attribution": "St. Lucie County Board of County Commissioners",
+      "termsUrl": "https://www.stlucieco.gov/",
+      "sourceUrl": "https://stluciecofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-st-lucie-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "escambia-meetings",
+      "name": "Escambia County meetings",
+      "license": "Public record. Escambia County, Florida.",
+      "attribution": "Escambia County Board of County Commissioners",
+      "termsUrl": "https://myescambia.com/",
+      "sourceUrl": "https://escambiacofl.portal.civicclerk.com/",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-escambia-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "alachua-meetings",
+      "name": "Alachua County meetings",
+      "license": "Public record. Alachua County, Florida.",
+      "attribution": "Alachua County Board of County Commissioners",
+      "termsUrl": "https://alachuacounty.us/",
+      "sourceUrl": "https://alachua.granicus.com/ViewPublisher.php?view_id=3",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-alachua-"
+      ],
+      "feeds": [
+        "counties"
+      ]
+    },
+    {
+      "id": "charlotte-meetings",
+      "name": "Charlotte County meetings",
+      "license": "Public record. Charlotte County, Florida.",
+      "attribution": "Charlotte County Board of County Commissioners",
+      "termsUrl": "https://www.charlottecountyfl.gov/",
+      "sourceUrl": "https://charlottecountyfl.legistar.com/Calendar.aspx",
+      "enabled": true,
+      "lastUpdated": "2026-12-25T15:18:40-05:00",
+      "staleAfterHours": 72,
+      "kinds": [
+        "meeting"
+      ],
+      "idPrefixes": [
+        "fl-charlotte-"
       ],
       "feeds": [
         "counties"

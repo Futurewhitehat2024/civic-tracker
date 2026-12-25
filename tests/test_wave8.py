@@ -33,7 +33,7 @@ def test_mobile_kpi_strip_stays_two_by_two() -> None:
 
 def test_county_pages_compact_badge_actions_and_side_panel() -> None:
     html = (DOCS / "place" / "collier.html").read_text(encoding="utf-8")
-    listed = (DOCS / "place" / "alachua.html").read_text(encoding="utf-8")
+    listed = (DOCS / "place" / "baker.html").read_text(encoding="utf-8")
     generator = (ROOT / "scripts" / "site_build" / "counties.py").read_text(encoding="utf-8")
     css = (DOCS / "css" / "pages.css").read_text(encoding="utf-8")
     assert "county-actions" in html

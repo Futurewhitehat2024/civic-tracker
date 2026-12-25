@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:26:43-05:00",
+  "updated": "2026-12-25T15:18:40-05:00",
   "schemaVersion": "1.1.0",
   "states": [
     {
@@ -11,7 +11,7 @@
           "name": "Alachua",
           "fullName": "Alachua County, FL",
           "fips": "12001",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12007",
             "12023",
@@ -31,7 +31,13 @@
             "12107",
             "12125"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "granicus",
+              "api": "https://alachua.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+              "portal": "https://alachua.granicus.com/ViewPublisher.php?view_id=3"
+            }
+          ]
         },
         {
           "name": "Baker",
@@ -108,7 +114,7 @@
           "name": "Brevard",
           "fullName": "Brevard County, FL",
           "fips": "12009",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12061",
             "12095",
@@ -124,7 +130,13 @@
             "12117",
             "12127"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/brevardfl/events",
+              "portal": "https://brevardfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Broward",
@@ -178,7 +190,7 @@
           "name": "Charlotte",
           "fullName": "Charlotte County, FL",
           "fips": "12015",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12027",
             "12043",
@@ -196,7 +208,13 @@
             "12071",
             "12115"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/charlottecountyfl/events",
+              "portal": "https://charlottecountyfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Citrus",
@@ -263,9 +281,8 @@
           "sources": [
             {
               "type": "civicclerk",
-              "tenant": "colliercofl",
               "api": "https://colliercofl.api.civicclerk.com/v1/Events",
-              "portal": "https://colliercofl.portal.civicclerk.com/"
+              "portal": "https://colliercofl.portal.civicclerk.com"
             }
           ]
         },
@@ -343,7 +360,7 @@
           "name": "Duval",
           "fullName": "Duval County, FL",
           "fips": "12031",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12003",
             "12019",
@@ -357,13 +374,19 @@
             "12089",
             "12109"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/jaxcityc/events",
+              "portal": "https://jaxcityc.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Escambia",
           "fullName": "Escambia County, FL",
           "fips": "12033",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "01003",
             "01053",
@@ -373,7 +396,13 @@
             "12033",
             "12113"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://escambiacofl.api.civicclerk.com/v1/Events",
+              "portal": "https://escambiacofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Flagler",
@@ -763,7 +792,7 @@
           "name": "Lake",
           "fullName": "Lake County, FL",
           "fips": "12069",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12083",
             "12095",
@@ -783,7 +812,13 @@
             "12119",
             "12127"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://lakecountyfl.api.civicclerk.com/v1/Events",
+              "portal": "https://lakecountyfl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Lee",
@@ -806,9 +841,8 @@
           "sources": [
             {
               "type": "civicclerk",
-              "tenant": "leecofl",
               "api": "https://leecofl.api.civicclerk.com/v1/Events",
-              "portal": "https://leecofl.portal.civicclerk.com/"
+              "portal": "https://leecofl.portal.civicclerk.com"
             }
           ]
         },
@@ -932,7 +966,7 @@
           "name": "Marion",
           "fullName": "Marion County, FL",
           "fips": "12083",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12001",
             "12017",
@@ -952,7 +986,13 @@
             "12119",
             "12127"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/marionfl/events",
+              "portal": "https://marionfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Martin",
@@ -1106,7 +1146,7 @@
           ],
           "sources": [
             {
-              "type": "meetings-html",
+              "type": "orange-meetings",
               "api": "https://netapps.ocfl.net/Mod/meetings/1",
               "portal": "https://netapps.ocfl.net/Mod/meetings/1"
             }
@@ -1160,7 +1200,7 @@
           ],
           "sources": [
             {
-              "type": "agenda-html",
+              "type": "pbc-agenda",
               "api": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx",
               "portal": "https://discover.pbc.gov/countycommissioners/Pages/Agenda.aspx"
             }
@@ -1170,7 +1210,7 @@
           "name": "Pasco",
           "fullName": "Pasco County, FL",
           "fips": "12101",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12053",
             "12057",
@@ -1186,7 +1226,13 @@
             "12105",
             "12119"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://pascocofl.api.civicclerk.com/v1/Events",
+              "portal": "https://pascocofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Pinellas",
@@ -1214,7 +1260,7 @@
           "name": "Polk",
           "fullName": "Polk County, FL",
           "fips": "12105",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12049",
             "12055",
@@ -1240,7 +1286,13 @@
             "12101",
             "12119"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/polkcountyfl/events",
+              "portal": "https://polkcountyfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Putnam",
@@ -1292,7 +1344,7 @@
           "name": "St. Lucie",
           "fullName": "St. Lucie County, FL",
           "fips": "12111",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12061",
             "12085",
@@ -1304,7 +1356,13 @@
             "12085",
             "12093"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "civicclerk",
+              "api": "https://stluciecofl.api.civicclerk.com/v1/Events",
+              "portal": "https://stluciecofl.portal.civicclerk.com"
+            }
+          ]
         },
         {
           "name": "Santa Rosa",
@@ -1351,7 +1409,7 @@
           "name": "Seminole",
           "fullName": "Seminole County, FL",
           "fips": "12117",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12009",
             "12069",
@@ -1365,7 +1423,13 @@
             "12095",
             "12127"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "legistar",
+              "api": "https://webapi.legistar.com/v1/seminolecountyfl/events",
+              "portal": "https://seminolecountyfl.legistar.com/Calendar.aspx"
+            }
+          ]
         },
         {
           "name": "Sumter",
@@ -1457,7 +1521,7 @@
           "name": "Volusia",
           "fullName": "Volusia County, FL",
           "fips": "12127",
-          "status": "listed",
+          "status": "live",
           "borders": [
             "12009",
             "12035",
@@ -1477,7 +1541,13 @@
             "12107",
             "12117"
           ],
-          "sources": []
+          "sources": [
+            {
+              "type": "volusia-agenda",
+              "api": "https://vcservices.vcgov.org/agenda/agenda-minutes.asp",
+              "portal": "https://www.volusia.org/government/county-council/county-council-meetings/agendas/"
+            }
+          ]
         },
         {
           "name": "Wakulla",
@@ -1546,31 +1616,38 @@
   ],
   "summary": {
     "live": [
+      "12001",
+      "12009",
       "12011",
+      "12015",
       "12021",
+      "12031",
+      "12033",
       "12057",
+      "12069",
       "12071",
+      "12083",
       "12086",
       "12095",
       "12099",
+      "12101",
       "12103",
-      "12115"
+      "12105",
+      "12111",
+      "12115",
+      "12117",
+      "12127"
     ],
     "listed": [
-      "12001",
       "12003",
       "12005",
       "12007",
-      "12009",
       "12013",
-      "12015",
       "12017",
       "12019",
       "12023",
       "12027",
       "12029",
-      "12031",
-      "12033",
       "12035",
       "12037",
       "12039",
@@ -1587,36 +1664,29 @@
       "12063",
       "12065",
       "12067",
-      "12069",
       "12073",
       "12075",
       "12077",
       "12079",
       "12081",
-      "12083",
       "12085",
       "12087",
       "12089",
       "12091",
       "12093",
       "12097",
-      "12101",
-      "12105",
       "12107",
       "12109",
-      "12111",
       "12113",
-      "12117",
       "12119",
       "12121",
       "12123",
       "12125",
-      "12127",
       "12129",
       "12131",
       "12133"
     ],
-    "liveCount": 9,
-    "listedCount": 58
+    "liveCount": 21,
+    "listedCount": 46
   }
 }

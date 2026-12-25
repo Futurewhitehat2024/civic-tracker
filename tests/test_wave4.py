@@ -90,8 +90,11 @@ def test_place_lookup_is_an_inline_action_row() -> None:
     assert 'href="../data/counties.json"' in html
     assert 'href="../data/v1/counties.csv"' in html
     assert 'href="../widgets/feeds/meetings.ics"' in html
-    assert html.count("badge-live") >= 9
-    assert html.count("badge-listed") >= 58
+    coverage = json.loads((DOCS / "data" / "county-coverage.json").read_text(encoding="utf-8"))
+    live = coverage["summary"]["liveCount"]
+    listed = coverage["summary"]["listedCount"]
+    assert html.count("badge-live") >= live
+    assert html.count("badge-listed") >= listed
 
 
 def test_account_checkbox_markup_stays_inline() -> None:
