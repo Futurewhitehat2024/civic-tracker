@@ -207,9 +207,11 @@ def _awards_table(root: Path) -> str:
         sam_url = item.get("samUrl")
         if sam_url:
             sam = (
-                f'<a data-official="1" href="{_esc(sam_url)}">SAM.gov entity</a>'
-                ' · <a href="https://sam.gov/search/?index=ex">Exclusions</a>'
-                ' · <a href="https://sam.gov/search/?index=opp">Opportunities</a>'
+                '<span class="sam-pills">'
+                f'<a class="sam-pill sam-entity" data-official="1" href="{_esc(sam_url)}">SAM.gov Entity</a>'
+                '<a class="sam-pill sam-exclusions" href="https://sam.gov/search/?index=ex">Exclusions</a>'
+                '<a class="sam-pill sam-opportunities" href="https://sam.gov/search/?index=opp">Opportunities</a>'
+                "</span>"
             )
         else:
             sam = "No UEI on this USAspending row"
@@ -222,15 +224,29 @@ def _awards_table(root: Path) -> str:
             f"<td>{_esc(agency)}</td>"
             f'<td>{_esc(item.get("place") or "United States")}</td>'
             f'<td class="num">{_esc(_money(item.get("amount")))}</td>'
-            f'<td>{_esc(item.get("date") or item.get("asOf"))}</td>'
-            f"<td>{sam}</td>"
+            f'<td class="num">{_esc(item.get("date") or item.get("asOf"))}</td>'
+            f'<td class="sam-cell">{sam}</td>'
             "</tr>"
         )
     caption = "USAspending obligations. Each name links to the official record."
+    headers = (
+        '<th scope="col" aria-sort="none"><button type="button" class="sort" data-sort="title">'
+        '<span>Recipient</span><span class="sort-arrow" aria-hidden="true">↕</span></button></th>'
+        '<th scope="col" aria-sort="none"><button type="button" class="sort" data-sort="kind">'
+        '<span>Type</span><span class="sort-arrow" aria-hidden="true">↕</span></button></th>'
+        '<th scope="col" aria-sort="none"><button type="button" class="sort" data-sort="agency">'
+        '<span>Agency</span><span class="sort-arrow" aria-hidden="true">↕</span></button></th>'
+        '<th scope="col" aria-sort="none"><button type="button" class="sort" data-sort="place">'
+        '<span>State/Jurisdiction</span><span class="sort-arrow" aria-hidden="true">↕</span></button></th>'
+        '<th scope="col" class="num" aria-sort="descending"><button type="button" class="sort is-active" data-sort="amount">'
+        '<span>Amount/Obligation</span><span class="sort-arrow" aria-hidden="true">▼</span></button></th>'
+        '<th scope="col" aria-sort="none"><button type="button" class="sort" data-sort="date">'
+        '<span>As-of Date</span><span class="sort-arrow" aria-hidden="true">↕</span></button></th>'
+        '<th scope="col">SAM.gov</th>'
+    )
     return (
-        f'<table class="money-table"><caption>{caption}</caption>'
-        "<thead><tr><th>Record</th><th>Type</th><th>Agency or NAICS sector</th>"
-        "<th>Place</th><th>Amount</th><th>Date</th><th>SAM.gov</th></tr></thead><tbody>"
+        f'<table class="money-table awards-table"><caption>{caption}</caption>'
+        f"<thead><tr>{headers}</tr></thead><tbody>"
         + "".join(rows)
         + "</tbody></table>"
     )

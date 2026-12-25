@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from pathlib import Path
 
 from scripts.site_build.chrome import stamp_html
@@ -106,7 +107,7 @@ def county_page(
         else "Statewide Florida Legislature and federal coverage. No live county meeting feed."
     )
     badge = (
-        '<span class="badge-live">Live meeting feed</span>'
+        '<span class="badge-live">LIVE MEETING FEED</span>'
         if live
         else '<span class="badge-listed">Statewide only</span>'
     )
@@ -183,7 +184,7 @@ def index_lists(coverage: dict, meetings: list[dict]) -> tuple[str, str]:
         live_html.append(
             '<article class="card county-card">'
             f'<h2><a href="{_slug(name)}.html">{_esc(name)} County</a></h2>'
-            '<p><span class="badge-live">Live meeting feed</span></p>'
+            '<p><span class="badge-live">LIVE MEETING FEED</span></p>'
             f'<p class="meta">{counts.get(fips, 0)} published meeting records</p>'
             f'<p><a class="btn btn-ghost" href="{_slug(name)}.html">Open county page</a></p>'
             "</article>"
@@ -191,11 +192,10 @@ def index_lists(coverage: dict, meetings: list[dict]) -> tuple[str, str]:
     for row in listed:
         name = str(row.get("name") or "")
         listed_html.append(
-            '<article class="card county-card">'
+            '<article class="county-card county-dir-item">'
             f'<h2><a href="{_slug(name)}.html">{_esc(name)} County</a></h2>'
             '<p><span class="badge-listed">Statewide only</span></p>'
             "<p class=\"meta\">Statewide Florida Legislature and federal coverage</p>"
-            f'<p><a class="btn btn-ghost" href="{_slug(name)}.html">Open county page</a></p>'
             "</article>"
         )
     return "".join(live_html), "".join(listed_html)
@@ -232,8 +232,29 @@ def build_counties_from_repo(root: Path) -> int:
         text = index.read_text(encoding="utf-8")
         text = _fill(text, "live-counties", live_html)
         text = _fill(text, "listed-counties", listed_html)
+        live_names = {
+            str(row.get("name") or "")
+            for row in _county_rows(coverage)
+            if row.get("status") == "live"
+        }
+        text = _paint_place_map(text, live_names)
         index.write_text(text, encoding="utf-8")
     return written
+
+
+def _paint_place_map(text: str, live_names: set[str]) -> str:
+    def replace(match: re.Match[str]) -> str:
+        tag = match.group(0)
+        name_match = re.search(r'data-c="([^"]+)"', tag)
+        if not name_match:
+            return tag
+        name = name_match.group(1)
+        tag = re.sub(r'\sclass="[^"]*"', "", tag)
+        if name in live_names:
+            return tag.replace("<path ", '<path class="live" ', 1)
+        return tag
+
+    return re.sub(r"<path\b[^>]*data-c=\"[^\"]+\"[^>]*>", replace, text)
 
 
 def _fill(text: str, name: str, body: str) -> str:

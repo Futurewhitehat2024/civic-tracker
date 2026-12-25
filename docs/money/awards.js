@@ -18,6 +18,15 @@
   var labels = { award: "Contract", grant: "Grant", agency: "Agency", naics: "NAICS sector" };
   var sortKey = "amount";
   var sortDir = -1;
+  var columns = [
+    ["Recipient", "title"],
+    ["Type", "kind"],
+    ["Agency", "agency"],
+    ["State/Jurisdiction", "place"],
+    ["Amount/Obligation", "amount"],
+    ["As-of Date", "date"],
+    ["SAM.gov", ""],
+  ];
 
   function dollars(value) {
     if (value == null || value === "") {
@@ -63,15 +72,61 @@
       .indexOf(query) !== -1;
   }
 
+  function sortValue(item, key) {
+    if (key === "amount") {
+      return Number(item.amount || 0);
+    }
+    if (key === "agency") {
+      return String(item.agency || item.naics || "");
+    }
+    if (key === "date") {
+      return String(item.date || item.asOf || "");
+    }
+    return String(item[key] || "");
+  }
+
+  function ariaSort(key) {
+    if (sortKey !== key) {
+      return "none";
+    }
+    return sortDir === 1 ? "ascending" : "descending";
+  }
+
+  function samPills(item) {
+    var sam = document.createElement("td");
+    sam.className = "sam-cell";
+    var samHref = Civic.safeUrl(item.samUrl);
+    if (!samHref) {
+      sam.textContent = "No UEI on this USAspending row";
+      return sam;
+    }
+    var wrap = document.createElement("span");
+    wrap.className = "sam-pills";
+    [
+      [samHref, "SAM.gov Entity", "sam-entity"],
+      ["https://sam.gov/search/?index=ex", "Exclusions", "sam-exclusions"],
+      ["https://sam.gov/search/?index=opp", "Opportunities", "sam-opportunities"],
+    ].forEach(function (row) {
+      var link = document.createElement("a");
+      link.className = "sam-pill " + row[2];
+      link.href = row[0];
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = row[1];
+      wrap.appendChild(link);
+    });
+    sam.appendChild(wrap);
+    return sam;
+  }
+
   function render() {
     var items = (feed.items || []).filter(matches);
     if (window.CivicDedupe) {
       items = CivicDedupe.unique(items);
     }
     items = items.slice().sort(function (a, b) {
-      var key = sortKey;
-      var av = key === "amount" ? Number(a.amount || 0) : String(a[key] || "");
-      var bv = key === "amount" ? Number(b.amount || 0) : String(b[key] || "");
+      var av = sortValue(a, sortKey);
+      var bv = sortValue(b, sortKey);
       if (av < bv) {
         return -1 * sortDir;
       }
@@ -86,39 +141,47 @@
       return;
     }
     var table = document.createElement("table");
-    table.className = "money-table";
+    table.className = "money-table awards-table";
     var caption = document.createElement("caption");
     caption.textContent = "USAspending obligations. Each name links to the official record.";
     table.appendChild(caption);
     var head = document.createElement("thead");
     var headRow = document.createElement("tr");
-    [
-      ["Record", "title"],
-      ["Type", "kind"],
-      ["Agency or NAICS sector", "agency"],
-      ["Place", "place"],
-      ["Amount", "amount"],
-      ["Date", "date"],
-      ["SAM.gov", ""],
-    ].forEach(function (pair, index) {
+    columns.forEach(function (pair, index) {
       var cell = document.createElement("th");
       cell.scope = "col";
       if (index === 4) {
         cell.className = "num";
       }
       if (pair[1]) {
+        cell.setAttribute("aria-sort", ariaSort(pair[1]));
         var button = document.createElement("button");
         button.type = "button";
-        button.className = "sort";
-        button.textContent = pair[0];
-        button.addEventListener("click", function () {
+        button.className = "sort" + (sortKey === pair[1] ? " is-active" : "");
+        button.setAttribute("data-sort", pair[1]);
+        var label = document.createElement("span");
+        label.textContent = pair[0];
+        var arrow = document.createElement("span");
+        arrow.className = "sort-arrow";
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = sortKey === pair[1] ? (sortDir === 1 ? "▲" : "▼") : "↕";
+        button.appendChild(label);
+        button.appendChild(arrow);
+        function toggleSort() {
           if (sortKey === pair[1]) {
             sortDir = sortDir * -1;
           } else {
             sortKey = pair[1];
-            sortDir = pair[1] === "amount" ? -1 : 1;
+            sortDir = pair[1] === "amount" || pair[1] === "date" ? -1 : 1;
           }
           render();
+        }
+        button.addEventListener("click", toggleSort);
+        cell.addEventListener("click", function (event) {
+          if (event.target === button || button.contains(event.target)) {
+            return;
+          }
+          toggleSort();
         });
         cell.appendChild(button);
       } else {
@@ -151,43 +214,18 @@
       var who = document.createElement("td");
       who.textContent = item.agency || (item.naics ? "NAICS " + item.naics : "Listed on the official record");
       row.appendChild(who);
-      var place = document.createElement("td");
-      place.textContent = item.place || "United States";
-      row.appendChild(place);
+      var placeCell = document.createElement("td");
+      placeCell.textContent = item.place || "United States";
+      row.appendChild(placeCell);
       var amount = document.createElement("td");
       amount.className = "num";
       amount.textContent = dollars(item.amount);
       row.appendChild(amount);
       var asOf = document.createElement("td");
+      asOf.className = "num";
       asOf.textContent = item.date || item.asOf || "Date listed on the official record";
       row.appendChild(asOf);
-      var sam = document.createElement("td");
-      var samHref = Civic.safeUrl(item.samUrl);
-      if (samHref) {
-        var samLink = document.createElement("a");
-        samLink.href = samHref;
-        samLink.target = "_blank";
-        samLink.rel = "noopener noreferrer";
-        samLink.textContent = "SAM.gov entity";
-        sam.appendChild(samLink);
-        sam.appendChild(document.createTextNode(" · "));
-        var excl = document.createElement("a");
-        excl.href = "https://sam.gov/search/?index=ex";
-        excl.target = "_blank";
-        excl.rel = "noopener noreferrer";
-        excl.textContent = "Exclusions";
-        sam.appendChild(excl);
-        sam.appendChild(document.createTextNode(" · "));
-        var opp = document.createElement("a");
-        opp.href = "https://sam.gov/search/?index=opp";
-        opp.target = "_blank";
-        opp.rel = "noopener noreferrer";
-        opp.textContent = "Opportunities";
-        sam.appendChild(opp);
-      } else {
-        sam.textContent = "No UEI on this USAspending row";
-      }
-      row.appendChild(sam);
+      row.appendChild(samPills(item));
       body.appendChild(row);
     });
     table.appendChild(body);
@@ -205,7 +243,7 @@
       updatedEl.textContent =
         "Figures updated " +
         Civic.formatWhen(feed.updated) +
-        ". Source: USAspending. The As of column is the end of the 12-month window.";
+        ". Source: USAspending. The As-of Date column is the end of the 12-month window.";
       render();
     })
     .catch(function () {

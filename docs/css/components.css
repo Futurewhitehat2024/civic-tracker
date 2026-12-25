@@ -82,6 +82,16 @@ button:hover {
   }
 }
 
+@media (min-width: 900px) {
+  .filters.cols-3 {
+    grid-template-columns: minmax(0, 1.7fr) minmax(10rem, 0.7fr) minmax(10rem, 0.7fr);
+    align-items: end;
+    position: static;
+    padding: 0.7rem 0.85rem;
+    margin: 0.7rem 0;
+  }
+}
+
 @media (max-width: 40rem) {
   .filters {
     position: static;

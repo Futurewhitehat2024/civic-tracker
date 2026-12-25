@@ -25,3 +25,7 @@ jobs:
         run: node --test docs/search/query.test.js
       - name: Extension tests
         run: node --test extension/test/highlight.test.js
+      - name: Tier tests
+        run: node --test tests/js/tiers.test.js
+      - name: Pages function tests
+        run: node tests/cloudflare_functions.mjs

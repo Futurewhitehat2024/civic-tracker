@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25
+
+- Wave 5 upgrades the awards table with a 3-column filter row, sortable columns, SAM.gov pills, and Eastern Time freshness. Florida county lookup covers all 67 counties, cities, and ZIP prefixes, with an inline SVG coverage map. LIVE ACTIONS stays unique and shows the headline on a 390px screen. Theme toggle uses one icon, the homepage proof metrics stay on one desktop row, and `/account` uses a two-column layout. `/api/health` reports wave 5.
+
 ## 2026-12-24
 
 - Wave 4 fits the mobile header and freshness bar on a 390px screen, keeps one active nav underline per route, and replaces search lists with source-badged result cards. Account checkboxes, county lookup, `/briefs/feed.xml`, and `/api/health` report the current Wave 4 build.
