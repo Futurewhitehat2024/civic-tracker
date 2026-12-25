@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+- Wave 4 fits the mobile header and freshness bar on a 390px screen, keeps one active nav underline per route, and replaces search lists with source-badged result cards. Account checkboxes, county lookup, `/briefs/feed.xml`, and `/api/health` report the current Wave 4 build.
 - Wave 3 unifies the public shell: Briefing, Contracts & Awards, Rulemaking, Legislation, Florida Counties, Coverage, and Search on every page, with Start monitoring, a theme toggle, breadcrumbs, and a universal footer.
 - The homepage is a daily briefing with KPI cards, an activity chart, priority actions, a clickable Florida county map, and export links. LIVE ACTIONS lists each record once.
 - Florida county pages cover all 67 counties. Nine live counties show meeting records and official portals. The other 58 show statewide and federal coverage. County lookup accepts a name, city, or ZIP.

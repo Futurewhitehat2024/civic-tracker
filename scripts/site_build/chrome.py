@@ -150,8 +150,12 @@ def header_html(prefix: str, rel: str) -> str:
         '<path d="m20 20-3.5-3.5"/></svg></a>\n'
         f'      <a class="btn btn-ghost mast-account" href="{prefix}account.html">Account</a>\n'
         f"      {THEME_BUTTON}\n"
-        f'      <a class="btn btn-primary" href="{prefix}watch.html">Start monitoring</a>\n'
+        f'      <a class="btn btn-primary mast-start" href="{prefix}watch.html">Start monitoring</a>\n'
         f"      {MENU_BUTTON}\n"
+        "    </div>\n"
+        '    <div class="drawer-actions">\n'
+        f'      <a class="btn btn-ghost" href="{prefix}account.html">Account</a>\n'
+        f'      <a class="btn btn-primary" href="{prefix}watch.html">Start monitoring</a>\n'
         "    </div>\n"
         "  </header>"
     )

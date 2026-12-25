@@ -67,6 +67,15 @@
         apply();
         var query = input.value.trim().toLowerCase();
         var name = lookup.cities[query] || lookup.zips[query] || lookup.zips[query.slice(0, 3)];
+        if (!name) {
+          var cards = document.querySelectorAll("#live-counties .county-card:not([hidden]), #listed-counties .county-card:not([hidden])");
+          if (cards.length === 1) {
+            var heading = cards[0].querySelector("h2 a");
+            name = heading ? heading.textContent.replace(/ County$/i, "") : "";
+          } else if (query) {
+            name = query.replace(/\s+county$/i, "");
+          }
+        }
         if (name) {
           go(name);
         }

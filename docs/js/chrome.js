@@ -108,10 +108,28 @@
 
   function currentPath() {
     var path = location.pathname.replace(/\\/g, "/");
-    if (path.endsWith("/")) {
-      path += "index.html";
+    if (path.length > 1 && path.endsWith("/")) {
+      path = path.slice(0, -1);
     }
     return path;
+  }
+
+  function isBriefing(path) {
+    return (
+      path === "/" ||
+      path === "/index.html" ||
+      path.endsWith("/docs") ||
+      path.endsWith("/docs/index.html")
+    );
+  }
+
+  function inSection(path, folder) {
+    return (
+      path === "/" + folder ||
+      path.endsWith("/" + folder) ||
+      path.indexOf("/" + folder + "/") !== -1 ||
+      path.endsWith("/" + folder + ".html")
+    );
   }
 
   function navItems() {
@@ -141,14 +159,13 @@
       link.textContent = pair[0];
       var target = pair[1];
       var current =
-        path.endsWith("/" + target) ||
-        (target === "index.html" && (path.endsWith("/index.html") || path.endsWith("/"))) ||
-        (target === "federal.html" && (path.indexOf("/federal") !== -1 || path.indexOf("/r/federal_register/") !== -1)) ||
-        (target === "bills/index.html" && (path.indexOf("/bills/") !== -1 || path.indexOf("/r/bill/") !== -1 || path.indexOf("/r/vote/") !== -1)) ||
-        (target === "place/index.html" && path.indexOf("/place/") !== -1) ||
-        (target === "coverage.html" && (path.indexOf("coverage") !== -1 || path.indexOf("status") !== -1)) ||
-        (target === "search.html" && path.indexOf("search") !== -1) ||
-        (target === "money/awards.html" && path.indexOf("awards") !== -1);
+        (target === "index.html" && isBriefing(path)) ||
+        (target === "federal.html" && (path.endsWith("/federal") || path.endsWith("/federal.html") || path.indexOf("/r/federal_register/") !== -1)) ||
+        (target === "bills/index.html" && (inSection(path, "bills") || path.indexOf("/r/bill/") !== -1 || path.indexOf("/r/vote/") !== -1)) ||
+        (target === "place/index.html" && inSection(path, "place")) ||
+        (target === "coverage.html" && (path.endsWith("/coverage") || path.endsWith("/coverage.html") || path.endsWith("/status") || path.endsWith("/status.html"))) ||
+        (target === "search.html" && (inSection(path, "search") || path.endsWith("/search.html"))) ||
+        (target === "money/awards.html" && (path.endsWith("/money/awards") || path.endsWith("/money/awards.html") || path.endsWith("/awards.html")));
       if (current) {
         link.setAttribute("aria-current", "page");
       }
@@ -211,10 +228,26 @@
     }
     if (!actions.querySelector(".btn-primary")) {
       var start = document.createElement("a");
-      start.className = "btn btn-primary";
+      start.className = "btn btn-primary mast-start";
       start.href = rel("watch.html");
       start.textContent = "Start monitoring";
       actions.appendChild(start);
+    }
+    var drawer = header.querySelector(".drawer-actions");
+    if (!drawer) {
+      drawer = document.createElement("div");
+      drawer.className = "drawer-actions";
+      var drawerAccount = document.createElement("a");
+      drawerAccount.className = "btn btn-ghost";
+      drawerAccount.href = rel("account.html");
+      drawerAccount.textContent = "Account";
+      var drawerStart = document.createElement("a");
+      drawerStart.className = "btn btn-primary";
+      drawerStart.href = rel("watch.html");
+      drawerStart.textContent = "Start monitoring";
+      drawer.appendChild(drawerAccount);
+      drawer.appendChild(drawerStart);
+      header.appendChild(drawer);
     }
     var menu = actions.querySelector(".menu-btn");
     if (!menu) {
@@ -251,10 +284,10 @@
     var now = new Date();
     var dateNode = bar.querySelector("[data-utility-date]");
     if (dateNode) {
-      var wide = window.matchMedia("(min-width: 761px)").matches;
+      var wide = window.matchMedia("(min-width: 768px)").matches;
       dateNode.textContent = now.toLocaleDateString("en-US", wide
         ? { weekday: "long", year: "numeric", month: "long", day: "numeric" }
-        : { weekday: "short", month: "short", day: "numeric", year: "numeric" });
+        : { month: "short", day: "numeric" });
     }
     var selected = jurisdiction();
     document.documentElement.setAttribute("data-jurisdiction", selected);
@@ -291,7 +324,10 @@
         if (bad.length) {
           health.textContent = bad.length + " collector" + (bad.length === 1 ? "" : "s") + " need attention";
         } else {
-          health.textContent = "All collectors healthy" + (when ? " · updated " + when : "");
+          var compact = !window.matchMedia("(min-width: 768px)").matches;
+          health.textContent = compact
+            ? "Collectors healthy"
+            : "All collectors healthy" + (when ? " · updated " + when : "");
         }
       })
       .catch(function () {

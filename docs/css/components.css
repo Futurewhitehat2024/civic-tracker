@@ -123,6 +123,15 @@ select {
   background: var(--card);
 }
 
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  padding: 0;
+  flex: none;
+  accent-color: var(--cobalt);
+}
+
 ::placeholder {
   color: var(--muted);
   opacity: 1;

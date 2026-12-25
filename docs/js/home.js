@@ -583,7 +583,7 @@
       tr.querySelector(".tt a").href = href;
       tr.querySelector(".tt a").setAttribute("data-official", "1");
       tr.querySelector(".tt a").textContent = item.title || "Record";
-      tr.querySelector(".id").textContent = (item.identifier || item.id || "") + " · " + (item.date || "") + (item.asOf ? " · as of " + item.asOf : "");
+      tr.querySelector(".id").textContent = (item.date || "") + (item.asOf ? " · as of " + item.asOf : "");
       tr.querySelector(".src").textContent = item.source || "";
       tr.querySelector(".src").className = "src " + sourceClass(item);
       tr.children[2].textContent = item.agency || (item.agencies && item.agencies[0]) || "Agency listed on the official record";

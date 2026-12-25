@@ -163,7 +163,7 @@ def _award_rows(root: Path) -> str:
             '<td><div class="tt">'
             f'<a data-official="1" href="{_esc(href)}">{_esc(item.get("title"))}</a>'
             "</div>"
-            f'<div class="id">{_esc(item.get("id"))} · {_esc(item.get("date"))}</div></td>'
+            f'<div class="id">{_esc(item.get("date"))}</div></td>'
             f'<td><span class="src">{_esc(item.get("source"))}</span></td>'
             f"<td>{_esc(agency)}</td>"
             f'<td>{_esc(item.get("place") or "United States")}</td>'
