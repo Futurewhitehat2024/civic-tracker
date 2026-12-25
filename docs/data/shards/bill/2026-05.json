@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-25T03:54:01-05:00",
+  "updated": "2026-12-25T06:45:20-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-25T03:54:01-05:00"
+    "asOf": "2026-12-25T06:45:20-05:00"
   },
   "items": [
     {
@@ -379,24 +379,6 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "H.R. 2616",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-3164-119",
-      "kind": "bill",
-      "title": "Ensuring Community Access to Pharmacist Services Act",
-      "date": "2026-05-21",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3164",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
-      "identifier": "H.R. 3164",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2665,6 +2647,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 552.",
       "identifier": "H.R. 1163",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8657-119",
+      "kind": "bill",
+      "title": "Campus Lifeline Act of 2026",
+      "date": "2026-05-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8657",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 8657",
       "chamber": "house",
       "documentType": null,
       "tags": [],

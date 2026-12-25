@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-25T03:54:01-05:00",
+  "updated": "2026-12-25T06:45:20-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-25T03:54:01-05:00"
+    "asOf": "2026-12-25T06:45:20-05:00"
   },
   "items": [
     {
@@ -947,6 +947,24 @@
       }
     },
     {
+      "id": "hr-9908-119",
+      "kind": "bill",
+      "title": "Rural Hospital Cybersecurity Enhancement Act",
+      "date": "2026-07-23",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9908",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9908",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9914-119",
       "kind": "bill",
       "title": "Collaboration on Adversarial Threats and Security Risks Act",
@@ -1441,6 +1459,60 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 9827",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9831-119",
+      "kind": "bill",
+      "title": "Medicaid Dental Benefit Act of 2026",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9831",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9831",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9832-119",
+      "kind": "bill",
+      "title": "Medicare Dental Benefit Act of 2026",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9832",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9832",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9833-119",
+      "kind": "bill",
+      "title": "Ensuring Kids Have Access to Medically Necessary Dental Care Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9833",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9833",
       "chamber": "house",
       "documentType": null,
       "tags": [],

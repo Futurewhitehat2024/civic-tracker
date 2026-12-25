@@ -30,6 +30,31 @@
           "to": "Money Follows the Person Permanency Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T06:45:20-05:00",
+      "action": "changed",
+      "hash": "19e921674f28005973e8a19034f82c34b893fc44a2d8471548b1f4d204e83a6d",
+      "previousHash": "c62f16bcefd712de788fe448bbbcfebb86e7d39735d18ae4e032f670a7c6f25b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

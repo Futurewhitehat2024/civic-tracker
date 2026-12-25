@@ -56,6 +56,41 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/10334"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T06:45:20-05:00",
+      "action": "changed",
+      "hash": "f489cdc849b52e13e5d3657da3eeda70bbcbfabf65a33fd6a7d949d8b888071e",
+      "previousHash": "dc4d3299b78d53328551f6dae92bc8325a279202510a112e5315b454a2efd55f",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-09-16",
+          "to": "2026-12-24"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
+          "to": "Placed on the Union Calendar, Calendar No. 828."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

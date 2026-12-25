@@ -1,15 +1,321 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-25T03:54:01-05:00",
+  "updated": "2026-12-25T06:45:20-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-25T03:54:01-05:00"
+    "asOf": "2026-12-25T06:45:20-05:00"
   },
   "items": [
+    {
+      "id": "hr-10334-119",
+      "kind": "bill",
+      "title": "EFIN Verification Act of 2026",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10334",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 828.",
+      "identifier": "H.R. 10334",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11612-119",
+      "kind": "bill",
+      "title": "To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11612",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Veterans' Affairs.",
+      "identifier": "H.R. 11612",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11613-119",
+      "kind": "bill",
+      "title": "To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11613",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 11613",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11614-119",
+      "kind": "bill",
+      "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11614",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 11614",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11615-119",
+      "kind": "bill",
+      "title": "To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11615",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 11615",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11616-119",
+      "kind": "bill",
+      "title": "Drive Down Your Bill Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11616",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 11616",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11617-119",
+      "kind": "bill",
+      "title": "Mandatory Groundstop Transparency Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11617",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 11617",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11618-119",
+      "kind": "bill",
+      "title": "PLATE Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11618",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 11618",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11619-119",
+      "kind": "bill",
+      "title": "PAID Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11619",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 11619",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11620-119",
+      "kind": "bill",
+      "title": "To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11620",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 11620",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11621-119",
+      "kind": "bill",
+      "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11621",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Natural Resources.",
+      "identifier": "H.R. 11621",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11622-119",
+      "kind": "bill",
+      "title": "Identifying Vulnerabilities in Surveillance Technologies Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11622",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Permanent Select Committee on Intelligence.",
+      "identifier": "H.R. 11622",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-11623-119",
+      "kind": "bill",
+      "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11623",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Veterans' Affairs.",
+      "identifier": "H.R. 11623",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3164-119",
+      "kind": "bill",
+      "title": "Ensuring Community Access to Pharmacist Services Act",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3164",
+      "source": "Congress.gov",
+      "summary": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I.",
+      "identifier": "H.R. 3164",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4993-119",
+      "kind": "bill",
+      "title": "Joe Fiandra Access to Home Infusion Act of 2025",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4993",
+      "source": "Congress.gov",
+      "summary": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I.",
+      "identifier": "H.R. 4993",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8875-119",
+      "kind": "bill",
+      "title": "Improving Home Dialysis Act of 2026",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8875",
+      "source": "Congress.gov",
+      "summary": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I.",
+      "identifier": "H.R. 8875",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1711-119",
+      "kind": "bill",
+      "title": "Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation's right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine's admission to the United Nations as a full member state with voting rights.",
+      "date": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1711",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Foreign Affairs.",
+      "identifier": "H.Res. 1711",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "hr-2001-119",
       "kind": "bill",
@@ -36479,6 +36785,24 @@
       }
     },
     {
+      "id": "hr-10514-119",
+      "kind": "bill",
+      "title": "Disaster Relief Fairness Act of 2026",
+      "date": "2026-09-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10514",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10514",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10518-119",
       "kind": "bill",
       "title": "Diversify Act",
@@ -37153,24 +37477,6 @@
       "source": "Congress.gov",
       "summary": "Motion to Report Measure Defeated by the Yeas and Nays: 21 - 28.",
       "identifier": "H.R. 10325",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-10334-119",
-      "kind": "bill",
-      "title": "EFIN Verification Act of 2026",
-      "date": "2026-09-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10334",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
-      "identifier": "H.R. 10334",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -42095,6 +42401,24 @@
       }
     },
     {
+      "id": "hr-9908-119",
+      "kind": "bill",
+      "title": "Rural Hospital Cybersecurity Enhancement Act",
+      "date": "2026-07-23",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9908",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9908",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-9914-119",
       "kind": "bill",
       "title": "Collaboration on Adversarial Threats and Security Risks Act",
@@ -42589,6 +42913,60 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.R. 9827",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9831-119",
+      "kind": "bill",
+      "title": "Medicaid Dental Benefit Act of 2026",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9831",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9831",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9832-119",
+      "kind": "bill",
+      "title": "Medicare Dental Benefit Act of 2026",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9832",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9832",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9833-119",
+      "kind": "bill",
+      "title": "Ensuring Kids Have Access to Medically Necessary Dental Care Act",
+      "date": "2026-07-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9833",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 9833",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -48683,24 +49061,6 @@
       }
     },
     {
-      "id": "hr-3164-119",
-      "kind": "bill",
-      "title": "Ensuring Community Access to Pharmacist Services Act",
-      "date": "2026-05-21",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3164",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
-      "identifier": "H.R. 3164",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-4544-119",
       "kind": "bill",
       "title": "American Access to Banking Act",
@@ -50959,6 +51319,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 552.",
       "identifier": "H.R. 1163",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8657-119",
+      "kind": "bill",
+      "title": "Campus Lifeline Act of 2026",
+      "date": "2026-05-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8657",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Energy and Commerce.",
+      "identifier": "H.R. 8657",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -68095,6 +68473,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 5350",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5356-119",
+      "kind": "bill",
+      "title": "National Infrastructure Bank Act of 2025",
+      "date": "2025-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5356",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Transportation and Infrastructure, Financial Services, Education and Workforce, Natural Resources, and the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 5356",
       "chamber": "house",
       "documentType": null,
       "tags": [],

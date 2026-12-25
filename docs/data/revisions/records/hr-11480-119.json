@@ -30,6 +30,31 @@
           "to": "Protecting Married Seniors from Impoverishment Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-25T06:45:20-05:00",
+      "action": "changed",
+      "hash": "0a5086806ac134f8a320cb9e4624d658d73d5ffbbf64e825a7bb980ddf8003da",
+      "previousHash": "0973b125b569ee047946c74ff92bb5adba55ec642bba98bf6eea455bd06941cd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

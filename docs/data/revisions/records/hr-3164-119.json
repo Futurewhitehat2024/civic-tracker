@@ -125,6 +125,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-25T06:45:20-05:00",
+      "action": "changed",
+      "hash": "551763279bd856b70043f5f13395c3d96a56f91caf3f19bb19643f4cd041fcdb",
+      "previousHash": "6ff1a677ca00d9ac0017b4d42da4f8b4021c1374818c4adbbf98a1d4f0525215",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-05-21",
+          "to": "2026-12-24"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+          "to": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
