@@ -234,6 +234,14 @@ body.wide {
   height: 17px;
 }
 
+.icon-btn svg[hidden] {
+  display: none;
+}
+
+#theme-toggle .theme-icon {
+  display: block;
+}
+
 .btn,
 a.btn {
   display: inline-flex;
@@ -322,20 +330,20 @@ a.btn-ghost {
 }
 
 .tick {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   max-width: 42rem;
+  min-width: 0;
+  font-size: 12.5px;
+  color: var(--body);
 }
 
 .tick b {
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-.tick {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 12.5px;
-  color: var(--body);
+  white-space: nowrap;
+  min-width: 0;
 }
 
 .tick time {
@@ -482,6 +490,41 @@ body.home-briefing main.wrap {
 }
 
 @media (max-width: 767px) {
+  .ticker .ticker-inner {
+    width: calc(100% - 1rem);
+    height: 40px;
+  }
+
+  .ticker .label {
+    padding-right: 8px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+
+  .ticker .row {
+    padding-left: 10px;
+    gap: 18px;
+  }
+
+  .tick {
+    width: calc(100vw - 8.4rem);
+    max-width: calc(100vw - 8.4rem);
+  }
+
+  .tick time {
+    display: none;
+  }
+
+  .tick .src {
+    flex: none;
+  }
+
+  .tick b {
+    flex: 1 1 auto;
+    max-width: none;
+    min-width: 7.5rem;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
   }

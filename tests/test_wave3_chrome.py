@@ -64,7 +64,7 @@ def test_county_pages_exist_for_live_and_listed_counties() -> None:
     assert listed.is_file()
     live_html = live.read_text(encoding="utf-8")
     listed_html = listed.read_text(encoding="utf-8")
-    assert "Live meeting" in live_html
+    assert "Live meeting" in live_html or "LIVE MEETING FEED" in live_html
     assert "statewide Florida Legislature and federal coverage" in listed_html
     assert "Official county portal" in live_html or "official county portal" in live_html
 

@@ -2,6 +2,7 @@
 
 ## Done
 
+- Wave 5 upgrades the awards table, Florida 67-county lookup and SVG coverage map, 390px LIVE ACTIONS headline, single-icon theme toggle, Eastern Time freshness, homepage proof metrics, and the `/account` two-column layout. `/api/health` reports wave 5.
 - Wave 4 tightens the 390px header, single-section nav underlines, executive search cards, account and county forms, the briefings RSS feed, and `/api/health` wave metadata.
 - Wave 3 unifies navigation, footer, breadcrumbs, county pages, exports, and pre-rendered public lists on top of Wave 1 and Wave 2.
 - Wave 1 shipped the Concept B civic briefing design, unified navigation, live award and county counts, CSP-safe pages, and Cloudflare Pages config. Pull request: https://github.com/Futurewhitehat2024/civic-tracker/pull/72

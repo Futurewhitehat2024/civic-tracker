@@ -55,10 +55,16 @@
     if (Number.isNaN(date.getTime())) {
       return String(value);
     }
-    return date.toLocaleString(undefined, {
-      dateStyle: "medium",
-      timeStyle: "short",
-    });
+    return (
+      date.toLocaleString("en-US", {
+        timeZone: "America/New_York",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+      }) + " ET"
+    );
   }
 
   function safeUrl(url) {
@@ -115,10 +121,16 @@
     if (Number.isNaN(date.getTime())) {
       return null;
     }
-    return date.toLocaleString(undefined, {
-      dateStyle: "medium",
-      timeStyle: "short",
-    });
+    return (
+      date.toLocaleString("en-US", {
+        timeZone: "America/New_York",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+      }) + " ET"
+    );
   }
 
   function formatTimes() {

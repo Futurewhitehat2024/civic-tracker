@@ -8,9 +8,131 @@ body.wide .site-footer.wrap {
 }
 
 .money-table th.num,
-.money-table td.num {
+.money-table td.num,
+.awards-table .num {
   text-align: right;
   font-variant-numeric: tabular-nums;
+}
+
+body.page-awards .lead,
+body.page-awards .note {
+  max-width: none;
+}
+
+body.page-awards h1 {
+  margin-bottom: 0.35rem;
+}
+
+body.page-awards .lead {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.award-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0.55rem 0 0.2rem;
+}
+
+.award-toolbar .export-strip {
+  margin: 0;
+}
+
+.awards-table {
+  font-size: 0.9rem;
+}
+
+.awards-table th,
+.awards-table td {
+  padding: 0.38rem 0.5rem;
+  vertical-align: middle;
+}
+
+.awards-table .sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-weight: 700;
+}
+
+.awards-table .sort:hover,
+.awards-table .sort:focus {
+  background: transparent;
+  border-color: transparent;
+  color: var(--ink);
+}
+
+.awards-table th {
+  cursor: pointer;
+}
+
+.awards-table .sort-arrow {
+  font-size: 0.7rem;
+  opacity: 0.55;
+}
+
+.awards-table .sort.is-active .sort-arrow {
+  opacity: 1;
+}
+
+.sam-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.sam-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.sam-entity {
+  color: #0b192c;
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+.sam-exclusions {
+  color: #9a3412;
+  background: #ffedd5;
+  border-color: #fdba74;
+}
+
+.sam-opportunities {
+  color: #065f46;
+  background: #d1fae5;
+  border-color: #6ee7b7;
+}
+
+[data-theme="dark"] .sam-entity {
+  color: #dbeafe;
+  background: rgba(37, 99, 235, 0.22);
+}
+
+[data-theme="dark"] .sam-exclusions {
+  color: #fed7aa;
+  background: rgba(234, 88, 12, 0.2);
+}
+
+[data-theme="dark"] .sam-opportunities {
+  color: #a7f3d0;
+  background: rgba(16, 185, 129, 0.18);
 }
 
 .checks {

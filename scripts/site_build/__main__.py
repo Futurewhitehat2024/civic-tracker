@@ -13,6 +13,7 @@ from scripts.site_build.records import build_from_repo
 from scripts.site_build.search_index import build_search_from_repo
 from scripts.site_build.stories import build_stories_from_repo
 from scripts.site_build.widgets import build_widgets_from_repo
+from scripts.sync_seo import sync as sync_seo
 
 
 def main() -> None:
@@ -28,6 +29,7 @@ def main() -> None:
     prerender_from_repo(root)
     stamped = stamp_from_repo(root)
     counties = build_counties_from_repo(root)
+    sync_seo()
     print(
         f"Wrote {count} record pages and indexed {indexed} records; "
         f"stamped {stamped} pages and {counties} county pages"

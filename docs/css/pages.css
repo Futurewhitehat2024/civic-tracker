@@ -59,6 +59,42 @@ label.check {
   margin: 1.1rem 0;
 }
 
+.account-layout {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.1rem;
+}
+
+.account-card,
+.account-unlocks {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.15rem 1.2rem 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.account-unlocks h2,
+.account-card h2 {
+  margin-top: 0;
+}
+
+.account-unlocks ul {
+  margin: 0.6rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.account-unlocks li {
+  margin: 0.4rem 0;
+}
+
+@media (min-width: 960px) {
+  .account-layout {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: start;
+  }
+}
+
 .account-form .btn {
   width: fit-content;
   min-width: 12rem;
@@ -209,6 +245,111 @@ label.check {
   margin: 1rem 0 1.5rem;
 }
 
+.county-directory {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 1rem 0 1.5rem;
+}
+
+.county-dir-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.55rem 0.7rem;
+}
+
+.county-dir-item h2 {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.county-dir-item .meta {
+  margin: 0.2rem 0 0;
+  font-size: 0.78rem;
+}
+
+.place-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(12rem, 0.8fr);
+  gap: 16px;
+  align-items: center;
+  margin: 1rem 0 1.4rem;
+  padding: 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.place-map .flmap {
+  width: 100%;
+  height: auto;
+}
+
+.place-map .flmap path {
+  fill: #94a3b8;
+  stroke: #fff;
+  stroke-width: 0.7;
+  cursor: pointer;
+}
+
+.place-map .flmap path.live {
+  fill: #047857;
+  stroke: #0b192c;
+  stroke-width: 1.1;
+}
+
+.place-map .flmap path:hover,
+.place-map .flmap path:focus {
+  fill: #047857;
+  outline: none;
+}
+
+.map-legend {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.map-legend i {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.map-legend .live-swatch {
+  background: #047857;
+  box-shadow: inset 0 0 0 2px #0b192c;
+}
+
+.map-legend .listed-swatch {
+  background: #94a3b8;
+}
+
+.county-suggest {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0.35rem 0 0.8rem;
+}
+
+.county-suggest button {
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
 .county-card h2 {
   margin: 0 0 0.35rem;
   font-size: 1.15rem;
@@ -266,7 +407,9 @@ label.check {
 }
 
 @media (max-width: 900px) {
-  .county-grid {
+  .county-grid,
+  .county-directory,
+  .place-map {
     grid-template-columns: 1fr;
   }
 }

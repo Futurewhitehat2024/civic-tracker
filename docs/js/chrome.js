@@ -38,15 +38,17 @@
     if (!btn) {
       return;
     }
-    var moon = btn.querySelector(".moon");
-    var sun = btn.querySelector(".sun");
-    if (moon) {
-      moon.hidden = theme === "dark";
-    }
-    if (sun) {
-      sun.hidden = theme !== "dark";
-    }
+    var moonPath = '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/>';
+    var sunPath =
+      '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+    btn.innerHTML =
+      '<svg class="theme-icon ' +
+      (theme === "dark" ? "sun" : "moon") +
+      '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">' +
+      (theme === "dark" ? sunPath : moonPath) +
+      "</svg>";
     btn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    btn.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
   }
 
   function jurisdiction() {
@@ -96,10 +98,9 @@
     btn.type = "button";
     btn.className = "icon-btn";
     btn.id = "theme-toggle";
-    btn.setAttribute("aria-label", "Toggle light or dark theme");
+    btn.setAttribute("aria-label", "Switch to dark theme");
     btn.innerHTML =
-      '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>' +
-      '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+      '<svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>';
     btn.addEventListener("click", function () {
       setTheme(currentTheme() === "dark" ? "light" : "dark");
     });
@@ -319,14 +320,20 @@
         var stamp = feed.updated ? new Date(feed.updated) : null;
         var when =
           stamp && !Number.isNaN(stamp.getTime())
-            ? stamp.toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })
+            ? stamp.toLocaleString("en-US", {
+                timeZone: "America/New_York",
+                month: "short",
+                day: "numeric",
+                hour: "numeric",
+                minute: "2-digit",
+              }) + " ET"
             : "";
         if (bad.length) {
           health.textContent = bad.length + " collector" + (bad.length === 1 ? "" : "s") + " need attention";
         } else {
           var compact = !window.matchMedia("(min-width: 768px)").matches;
           health.textContent = compact
-            ? "Collectors healthy"
+            ? "Collectors healthy" + (when ? " · " + when : "")
             : "All collectors healthy" + (when ? " · updated " + when : "");
         }
       })
@@ -380,6 +387,26 @@
             return true;
           });
         }
+        var seenHref = {};
+        var seenTitle = {};
+        items = items.filter(function (item) {
+          var href = String((item && (item.url || item.href || item.id)) || "")
+            .trim()
+            .toLowerCase();
+          var title = String((item && item.title) || "")
+            .trim()
+            .toLowerCase();
+          if ((href && seenHref[href]) || (title && seenTitle[title])) {
+            return false;
+          }
+          if (href) {
+            seenHref[href] = true;
+          }
+          if (title) {
+            seenTitle[title] = true;
+          }
+          return Boolean(href || title);
+        });
         items.sort(function (a, b) {
           return String(b.date || "").localeCompare(String(a.date || ""));
         });
@@ -400,6 +427,7 @@
           src.textContent = item.source || "Record";
           var title = document.createElement("b");
           title.textContent = item.title || "Record";
+          title.setAttribute("title", item.title || "Record");
           link.appendChild(time);
           link.appendChild(src);
           link.appendChild(title);
