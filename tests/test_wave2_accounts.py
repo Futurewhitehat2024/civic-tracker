@@ -49,7 +49,7 @@ def test_account_watch_alert_and_plans_pages_are_wired() -> None:
     home = (DOCS / "index.html").read_text(encoding="utf-8")
     assert 'href="watch.html">Start monitoring' in home
     assert 'href="alerts.html">Get alerts' in home
-    assert 'href="account.html">Create free account' in home
+    assert 'href="account.html">Create a free account' in home
     assert "js/session.js" in account
     assert "hosted-form" in account
     assert "watch-form" in watch

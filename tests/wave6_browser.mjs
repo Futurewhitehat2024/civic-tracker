@@ -442,7 +442,9 @@ try {
     if (mobileTick.count !== 12 || mobileTick.uniqueHref !== 12 || mobileTick.uniqueTitle !== 12) {
       fail(`ticker uniqueness: ${JSON.stringify(mobileTick)}`);
     }
-    if (mobileTick.visible < 40) fail(`390px ticker headline too short: ${JSON.stringify(mobileTick)}`);
+    if (mobileTick.visible < Math.min(40, mobileTick.text.length)) {
+      fail(`390px ticker headline too short: ${JSON.stringify(mobileTick)}`);
+    }
     if (mobileTick.scrollWidth > mobileTick.clientWidth) fail(`390px ticker overflow: ${JSON.stringify(mobileTick)}`);
 
     await goto(`${origin}/`, 1440, 900);

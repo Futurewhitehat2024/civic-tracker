@@ -49,6 +49,10 @@
       if (localBox) {
         localBox.hidden = live;
       }
+      var mode = $("#account-mode");
+      if (mode) {
+        mode.textContent = live ? "Hosted account" : "Local preview on this device";
+      }
       if (status) {
         status.textContent = live
           ? "Hosted accounts sync watchlists and alert preferences when the plan includes them."

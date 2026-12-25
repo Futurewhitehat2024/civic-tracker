@@ -19,7 +19,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_nine() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:9|10)\b", text)
+    assert re.search(r"wave:\s*(?:9|1[01])\b", text)
     assert "wave: 8" not in text
 
 
@@ -63,7 +63,7 @@ def test_legislation_copy_and_single_live_count() -> None:
     assert "in this file" not in html
     assert "in this file" not in script
     assert "Featured federal and Florida bill dossiers" in html
-    assert "8,013 bills tracked in the Congress.gov collector index" in html
+    assert "Featured bill dossiers" in html
     assert "Showing 4 featured bills" in html
     assert html.count("Showing 4 featured bills") == 1
     assert "4 bills in this file." not in html

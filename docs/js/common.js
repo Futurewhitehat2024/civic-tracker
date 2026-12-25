@@ -26,7 +26,37 @@
     setMeta("name", "application-name", name);
     setMeta("property", "og:site_name", name);
     var page = document.body && document.body.getAttribute("data-page-title");
-    document.title = page ? page + " · " + name : name;
+    if (document.title && document.title.indexOf(name) !== -1) {
+      return;
+    }
+    if (page && page.indexOf(name) !== -1) {
+      document.title = page;
+      return;
+    }
+    document.title = page ? page + " | " + name : name;
+  }
+
+  var statusCache = null;
+
+  function assetUrl(path) {
+    var script = document.querySelector('script[src*="js/common.js"]');
+    var root = script ? new URL("../", script.src) : new URL("./", location.href);
+    return new URL(path, root).href;
+  }
+
+  function loadStatus() {
+    if (statusCache) {
+      return Promise.resolve(statusCache);
+    }
+    return loadFeed(assetUrl("data/status.json")).then(function (feed) {
+      statusCache = feed;
+      return feed;
+    });
+  }
+
+  function collectorStamp(status) {
+    var stamp = status && status.updated ? formatWhen(status.updated) : "";
+    return stamp ? "Collector run " + stamp : "Collector run from the latest completed pass";
   }
 
   function showMessage(container, text, reset) {
@@ -104,6 +134,8 @@
     loadFeed: loadFeed,
     formatWhen: formatWhen,
     safeUrl: safeUrl,
+    loadStatus: loadStatus,
+    collectorStamp: collectorStamp,
   };
 
   function contactHref(base, current) {

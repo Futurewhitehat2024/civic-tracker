@@ -343,8 +343,11 @@ try {
       fail(`legislation filter panel: ${JSON.stringify(bills)}`);
     }
     const showingLines = bills.counts.filter((line) => /^Showing /.test(line));
-    if (showingLines.length !== 1) {
-      fail(`duplicate legislation counts: ${JSON.stringify(bills.counts)}`);
+    if (!showingLines.some((line) => /featured bills?/.test(line))) {
+      fail(`missing featured legislation count: ${JSON.stringify(bills.counts)}`);
+    }
+    if (!showingLines.some((line) => /of [\d,]+ bills/.test(line))) {
+      fail(`missing bill index count: ${JSON.stringify(bills.counts)}`);
     }
 
     await evaluate(`(() => {

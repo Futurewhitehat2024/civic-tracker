@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 from scripts.site_build.counties import format_et
+from scripts.site_build.wave11 import collect_bills
 
 PRIORITY = re.compile(
     r"<!-- prerender:priority:start -->.*?<!-- prerender:priority:end -->",
@@ -47,6 +48,10 @@ STATUS = re.compile(
 )
 BILLS = re.compile(
     r"<!-- prerender:bills:start -->.*?<!-- prerender:bills:end -->",
+    re.DOTALL,
+)
+BILL_INDEX = re.compile(
+    r"<!-- prerender:billindex:start -->.*?<!-- prerender:billindex:end -->",
     re.DOTALL,
 )
 
@@ -473,6 +478,46 @@ def _bill_latest(item: dict) -> tuple[str, str]:
     return best_date, best_event
 
 
+def _bill_index_html(root: Path) -> str:
+    payload = _load(root / "docs" / "data" / "bills-recent.json")
+    items = payload.get("items") or []
+    if not items:
+        items = collect_bills(root)[:25]
+    parts = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        href = str(item.get("u") or "")
+        title = str(item.get("t") or item.get("n") or "Bill")
+        ident = str(item.get("n") or "")
+        day = str(item.get("d") or "")
+        chamber = str(item.get("c") or "")
+        jurisdiction = "Florida" if item.get("j") == "fl" else "Congress.gov"
+        badge = "FL SENATE" if item.get("j") == "fl" else "CONGRESS"
+        link = (
+            f'<a data-official="1" href="{_esc(href)}">{_esc(title)}</a>'
+            if href
+            else _esc(title)
+        )
+        pills = [f'<span class="briefing-badge">{badge}</span>']
+        if ident:
+            pills.append(f'<span class="briefing-id">{_esc(ident)}</span>')
+        if chamber:
+            pills.append(f'<span class="briefing-id">{_esc(chamber.title())}</span>')
+        if day:
+            pills.append(f'<time class="briefing-date" datetime="{_esc(day)}">{_esc(day)}</time>')
+        parts.append(
+            '<article class="card briefing-card bill-index-card">'
+            f'<div class="briefing-pills">{"".join(pills)}</div>'
+            f"<h2>{link}</h2>"
+            "<p class=\"meta\">"
+            f"{_esc(jurisdiction)} · Latest action {_esc(day) or 'date not listed'}"
+            "</p>"
+            "</article>"
+        )
+    return "".join(parts) or '<p class="empty">No records in this feed.</p>'
+
+
 def _bills_html(root: Path) -> str:
     feed = _load(root / "docs" / "bills" / "bills.json")
     items = (feed.get("items") or [])[:24]
@@ -621,4 +666,24 @@ def prerender_from_repo(root: Path) -> None:
             bills_html,
             count=1,
         )
+        if "<!-- prerender:billindex:start -->" in bills_html:
+            bills_html = _fill(
+                BILL_INDEX,
+                "<!-- prerender:billindex:start -->",
+                _bill_index_html(root),
+                "<!-- prerender:billindex:end -->",
+                bills_html,
+            )
+            index = _load(root / "docs" / "data" / "bills-index.json")
+            total = int(index.get("count") or 0)
+            shown = min(25, total)
+            index_label = (
+                f"Showing 1–{shown} of {total:,} bills" if total else "Showing 0 bills"
+            )
+            bills_html = re.sub(
+                r'(<p id="bill-index-count" class="result-count">).*?(</p>)',
+                rf"\1{index_label}\2",
+                bills_html,
+                count=1,
+            )
         bills.write_text(bills_html, encoding="utf-8")

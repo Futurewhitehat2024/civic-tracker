@@ -367,10 +367,21 @@
       if (samEl) samEl.textContent = String(samCount);
       if (flEl) flEl.textContent = String(flCount);
       if (naicsEl) naicsEl.textContent = String(naicsCount);
-      updatedEl.textContent =
-        "Figures updated " +
-        Civic.formatWhen(feed.updated) +
-        ". Source: USAspending. The As-of Date column is the end of the 12-month window.";
+      Civic.loadStatus()
+        .then(function (status) {
+          var snapshot = feed.updated ? Civic.formatWhen(feed.updated) : "the published award file";
+          updatedEl.textContent =
+            Civic.collectorStamp(status) +
+            " · USAspending snapshot " +
+            snapshot +
+            ". The As-of Date column is the end of the 12-month window.";
+        })
+        .catch(function () {
+          updatedEl.textContent =
+            "Collector run from the latest completed pass · USAspending snapshot " +
+            (feed.updated ? Civic.formatWhen(feed.updated) : "from the published award file") +
+            ".";
+        });
       render();
     })
     .catch(function () {

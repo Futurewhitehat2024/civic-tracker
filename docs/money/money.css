@@ -54,6 +54,12 @@ body.wide .site-footer.wrap {
   font-weight: 700;
 }
 
+.page-awards .awards-table th,
+.page-awards .awards-table td {
+  padding: 0.48rem 0.55rem;
+  vertical-align: top;
+}
+
 .sam-verified {
   display: inline-flex;
   align-items: center;

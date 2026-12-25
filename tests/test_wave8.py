@@ -19,7 +19,7 @@ BANNED = re.compile(
 
 def test_health_reports_wave_eight() -> None:
     text = HEALTH.read_text(encoding="utf-8")
-    assert re.search(r"wave:\s*(?:[89]|10)\b", text)
+    assert re.search(r"wave:\s*(?:[89]|1[01])\b", text)
     assert "wave: 7" not in text
 
 

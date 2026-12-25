@@ -59,8 +59,11 @@ def test_pages_hide_product_ui_and_make_no_accuracy_claim() -> None:
             html,
             flags=re.DOTALL,
         )
-        assert stripped == page_html(title, page)
-        html = stripped
+        expected = page_html(title, page)
+        stripped_title = re.sub(r"<title>.*?</title>", "", stripped, flags=re.DOTALL)
+        expected_title = re.sub(r"<title>.*?</title>", "", expected, flags=re.DOTALL)
+        assert stripped_title == expected_title
+        html = re.sub(r"<title>.*?</title>", "", stripped, flags=re.DOTALL)
         assert 'id="intel-main"' in html
         assert " hidden " in html
         assert f'data-intel-page="{page}"' in html

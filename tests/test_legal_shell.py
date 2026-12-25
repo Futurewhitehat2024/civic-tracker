@@ -88,6 +88,7 @@ def test_brand_name_is_only_in_config() -> None:
             continue
         text = path.read_text(encoding="utf-8")
         text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", text, flags=re.DOTALL)
+        text = re.sub(r"<title>.*?</title>", "", text, flags=re.DOTALL)
         if "GovWatcher" in text:
             hits.append(path.name)
     assert not hits, hits

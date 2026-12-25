@@ -86,6 +86,9 @@ def _quoted_data(path: Path) -> bool:
             "data/deadlines-recent.json",
             "data/federal-recent.json",
             "data/home-bootstrap.json",
+            "data/bills-index.json",
+            "data/bills-recent.json",
+            "data/activity-velocity.json",
         )
     )
 

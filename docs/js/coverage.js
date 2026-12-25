@@ -14,9 +14,15 @@
     sources = sources.filter(function (source) {
       return !hidden[source && source.id];
     });
-    meta.textContent = data && data.updated
-      ? "As of " + Civic.formatWhen(data.updated) + "."
-      : "Not yet updated.";
+    Civic.loadStatus()
+      .then(function (status) {
+        meta.textContent = Civic.collectorStamp(status) + ".";
+      })
+      .catch(function () {
+        meta.textContent = data && data.updated
+          ? "As of " + Civic.formatWhen(data.updated) + "."
+          : "Not yet updated.";
+      });
     Civic.loadFeed("data/county-coverage.json")
       .then(function (coverage) {
         var note = document.querySelector("#county-coverage-note");

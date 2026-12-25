@@ -377,7 +377,7 @@
     if (document.querySelector(".ticker") || document.body.getAttribute("data-widget")) {
       return;
     }
-    if (!document.body.classList.contains("home-briefing") && document.body.getAttribute("data-page-title") !== "Home") {
+    if (!document.body.classList.contains("home-briefing")) {
       return;
     }
     var host = document.createElement("div");

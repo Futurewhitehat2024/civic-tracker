@@ -7,6 +7,8 @@ import json
 import re
 from pathlib import Path
 
+from scripts.site_build.titles import apply_title, title_for
+
 NAV_ITEMS = (
     ("Briefing", "index.html"),
     ("Contracts & Awards", "money/awards.html"),
@@ -273,6 +275,9 @@ def stamp_html(html: str, rel: str) -> str:
     html = BODY_RE.sub(_ensure_page_shell, html, count=1)
     html = re.sub(r"</nav>\s+<main", "</nav>\n  <main", html)
     html = re.sub(r"</header>\s+<main", "</header>\n  <main", html)
+    title = title_for(rel, html)
+    if title:
+        html = apply_title(html, title)
     return html
 
 

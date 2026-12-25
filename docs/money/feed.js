@@ -256,7 +256,16 @@
 
   function render() {
     var items = Array.isArray(feed.items) ? feed.items : [];
-    updatedEl.textContent = "Figures updated " + Civic.formatWhen(feed.updated) + ".";
+    Civic.loadStatus()
+      .then(function (status) {
+        updatedEl.textContent =
+          Civic.collectorStamp(status) +
+          (feed.updated ? " · Treasury snapshot " + Civic.formatWhen(feed.updated) : "") +
+          ".";
+      })
+      .catch(function () {
+        updatedEl.textContent = "Figures updated " + Civic.formatWhen(feed.updated) + ".";
+      });
     fillYears(items);
     fillKpis(items);
     renderChecks(items);

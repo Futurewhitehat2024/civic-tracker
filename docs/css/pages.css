@@ -1292,6 +1292,62 @@ body.page-place .lookup-row {
   }
 }
 
+.bill-featured,
+.bill-index {
+  margin-top: 1.4rem;
+}
+
+.bill-index-filters {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 56rem) {
+  .bill-index-filters {
+    grid-template-columns: 1.4fr 0.8fr 0.8fr 0.7fr 0.9fr;
+  }
+}
+
+.bill-index-card h2 {
+  font-size: 1.02rem;
+}
+
+.bill-pager {
+  display: flex;
+  gap: 0.6rem;
+  margin: 1rem 0 0;
+}
+
+.archive-actions {
+  margin: 0.4rem 0 0.8rem;
+}
+
+.account-preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.8rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+}
+
+.account-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 0.8rem;
+}
+
+.page-county .county-brief,
+.page-place .place-map,
+.page-awards .award-toolbar {
+  box-shadow: var(--shadow-sm);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .skeleton span,
   .card,

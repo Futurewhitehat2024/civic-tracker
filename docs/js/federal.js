@@ -5,6 +5,9 @@
   var meta = document.querySelector("#updated");
   var data = { updated: null, items: [] };
   var notices = null;
+  var archiveLoaded = false;
+  var archiveLoading = false;
+  var collectorNote = "";
 
   var kindLabels = {
     bill: "BILL",
@@ -216,7 +219,7 @@
       var cite = document.createElement("p");
       cite.className = "briefing-source";
       cite.setAttribute("data-disclosure", "d2");
-      var retrieved = source.updated ? Civic.formatWhen(source.updated) : "the latest collector run";
+      var retrieved = collectorNote || (source.updated ? Civic.formatWhen(source.updated) : "the latest collector run");
       cite.textContent =
         (item.source || "Official source") + " · Retrieved " + retrieved;
       foot.appendChild(cite);
@@ -233,7 +236,39 @@
   document.querySelector("#filters").addEventListener("submit", function (event) {
     event.preventDefault();
   });
-  search.addEventListener("input", render);
+  function needsArchive() {
+    return Boolean((search && search.value.trim()) || (kind && kind.value && kind.value !== "notice"));
+  }
+
+  function loadArchive() {
+    if (archiveLoaded || archiveLoading) {
+      return Promise.resolve();
+    }
+    archiveLoading = true;
+    if (meta) {
+      meta.textContent = (collectorNote || "Collector run") + ". Loading the full archive.";
+    }
+    return Civic.loadFeed("data/federal.json")
+      .then(function (json) {
+        archiveLoaded = true;
+        archiveLoading = false;
+        applyFeed(json, false);
+      })
+      .catch(function () {
+        archiveLoading = false;
+        if (meta) {
+          meta.textContent = (collectorNote || "Collector run") + ". The full archive could not be loaded.";
+        }
+      });
+  }
+
+  search.addEventListener("input", function () {
+    if (needsArchive()) {
+      loadArchive().then(render);
+      return;
+    }
+    render();
+  });
   kind.addEventListener("change", function () {
     if (kind.value === "notice" && !notices) {
       Civic.loadFeed("data/federal-notices.json")
@@ -247,24 +282,37 @@
         });
       return;
     }
+    if (needsArchive()) {
+      loadArchive().then(render);
+      return;
+    }
     render();
   });
+  var archiveBtn = document.querySelector("#load-archive");
+  if (archiveBtn) {
+    archiveBtn.addEventListener("click", function () {
+      loadArchive();
+    });
+  }
 
   function applyFeed(json, partial) {
     data = json && typeof json === "object" ? json : { items: [] };
-    meta.textContent = data.updated
-      ? "Updated " + Civic.formatWhen(data.updated) + (partial ? ". Showing the newest records first." : ".")
-      : "Not yet updated.";
+    meta.textContent =
+      (collectorNote || "Collector run") +
+      (partial ? ". Showing the newest records first." : ". Full archive loaded.");
+    if (archiveBtn) {
+      archiveBtn.hidden = !partial;
+    }
     render();
   }
 
-  Civic.loadFeed("data/federal-recent.json")
-    .then(function (json) {
-      applyFeed(json, true);
-      return Civic.loadFeed("data/federal.json");
+  Civic.loadStatus()
+    .then(function (status) {
+      collectorNote = Civic.collectorStamp(status);
+      return Civic.loadFeed("data/federal-recent.json");
     })
     .then(function (json) {
-      applyFeed(json, false);
+      applyFeed(json, true);
     })
     .catch(function () {
       if (!data.items.length) {

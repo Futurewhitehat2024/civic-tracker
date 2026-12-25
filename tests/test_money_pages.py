@@ -51,6 +51,7 @@ def test_money_pages_take_the_brand_from_config() -> None:
             continue
         text = path.read_text(encoding="utf-8")
         text = re.sub(r"<!-- seo:start -->.*?<!-- seo:end -->", "", text, flags=re.DOTALL)
+        text = re.sub(r"<title>.*?</title>", "", text, flags=re.DOTALL)
         assert "GovWatcher" not in text
         assert "Civic Tracker" not in text
         if path.suffix == ".html":
