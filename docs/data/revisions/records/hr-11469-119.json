@@ -125,6 +125,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-25T03:54:01-05:00",
+      "action": "changed",
+      "hash": "6d8f871d3413854c4434c45aac18a303def39f2a0d94b268262e30817ab65d80",
+      "previousHash": "963b327066a6a6c67c94ba9d70762b54e07ecfd1d9182ec03c998370f4f01c9f",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To authorize the Director of the Centers for Disease Control and Prevention to carry out a Social Determinants of Health Program, and for other purposes.",
+          "to": "Improving Social Determinants of Health Act of 2026"
+        }
+      }
     }
   ]
 }

@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-25T03:54:01-05:00",
+      "action": "changed",
+      "hash": "ee18cb6492ee42191eb83a379b7b2bbe8dafb8bf65561c92f5bf414035ffd539",
+      "previousHash": "b1ad828dca3497251dad327e697c9b68d377c279b6fb66cf3b4fdab9dbacf502",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Epstein Files Transparency Act to protect victims, witnesses, innocent individuals, and Federal law enforcement personnel, and for other purposes.",
+          "to": "Epstein Files Victim and Witness Protection Act of 2026"
+        }
+      }
     }
   ]
 }

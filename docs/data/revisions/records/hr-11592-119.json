@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-25T03:54:01-05:00",
+      "action": "changed",
+      "hash": "f69089c63f35b9ad5b17d08b55910f934f96a8b0bdcf20895ad39912057169c7",
+      "previousHash": "762691ebfd919f840ee5d0bcdb2664fe3792f036bb91ec9a2ea684106894519c",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To make permanent the program titled \"Assessing the Security and Quality of the U.S. Military Health System Pharmaceutical Supply Chain\", to direct the Secretary of Defense to prioritize purchasing medicines with a National Drug Code categorized as low-risk on the Department Essential Medicine list, and for other purposes.",
+          "to": "TraQ Pharma Act of 2026"
+        }
+      }
     }
   ]
 }

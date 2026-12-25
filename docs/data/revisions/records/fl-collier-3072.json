@@ -1,0 +1,75 @@
+{
+  "id": "fl-collier-3072",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T03:54:01-05:00",
+      "action": "added",
+      "hash": "37214ae21ca149b71ec1124b39871a666acf4617adfe4a639ae1175d8841fbb3",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-03-25"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-collier-3072"
+        },
+        "identifier": {
+          "from": null,
+          "to": "3072"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12021"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Collier County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Hearing Examiner"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "March 25, 2027, Hearing Examiner Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://colliercofl.portal.civicclerk.com/event/3072"
+        }
+      }
+    }
+  ]
+}

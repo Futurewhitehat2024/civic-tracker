@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-24T22:20:05-05:00",
+  "updated": "2026-12-25T03:54:01-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-24T22:20:05-05:00"
+    "asOf": "2026-12-25T03:54:01-05:00"
   },
   "items": [
     {
@@ -2755,6 +2755,24 @@
       "source": "Congress.gov",
       "summary": "Motion to Report Measure Defeated by the Yeas and Nays: 21 - 28.",
       "identifier": "H.R. 10325",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10334-119",
+      "kind": "bill",
+      "title": "EFIN Verification Act of 2026",
+      "date": "2026-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10334",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.",
+      "identifier": "H.R. 10334",
       "chamber": "house",
       "documentType": null,
       "tags": [],
