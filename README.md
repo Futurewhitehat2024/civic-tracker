@@ -11,8 +11,8 @@ Wave 1 through Wave 12 are on the public site.
 Published counts from the current snapshot:
 
 - 79 USAspending awards, including 29 Florida place-of-performance rows and 69 SAM.gov entity links
-- 97 Florida county meetings across 9 live counties: Broward, Collier, Hillsborough, Lee, Miami-Dade, Orange, Palm Beach, Pinellas, and Sarasota
-- 58 Florida counties listed with statewide and federal coverage only
+- 400 Florida county meetings across 21 live counties: Alachua, Brevard, Broward, Charlotte, Collier, Duval, Escambia, Hillsborough, Lake, Lee, Marion, Miami-Dade, Orange, Palm Beach, Pasco, Pinellas, Polk, Sarasota, Seminole, St. Lucie, and Volusia
+- 46 Florida counties listed with statewide and federal coverage only
 
 Congressional stock-trade pages are absent. `/trades`, `/trades.html`, and `/trades/*` redirect to `/`.
 

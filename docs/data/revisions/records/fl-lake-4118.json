@@ -1,0 +1,75 @@
+{
+  "id": "fl-lake-4118",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "9216a8cdf20f285b27187957d222b0a27fdc8af4569bc2bd4ae32e24eaf0de9a",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-25"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-lake-4118"
+        },
+        "identifier": {
+          "from": null,
+          "to": "4118"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12069"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Lake County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Lake County Schools"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "School Board - Regular Meeting - 4th Monday"
+        },
+        "url": {
+          "from": null,
+          "to": "https://lakecountyfl.portal.civicclerk.com/event/4118"
+        }
+      }
+    }
+  ]
+}

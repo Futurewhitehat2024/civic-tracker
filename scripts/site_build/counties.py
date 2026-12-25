@@ -321,8 +321,130 @@ def build_counties_from_repo(root: Path) -> int:
             if row.get("status") == "live"
         }
         text = _paint_place_map(text, live_names)
+        live_count = len(live_names)
+        listed_count = max(len(rows) - live_count, 0)
+        meeting_count = len(meetings)
+        text = _stamp_place_counts(text, live_count, listed_count, meeting_count)
         index.write_text(text, encoding="utf-8")
+    _stamp_site_counts(root, coverage, meetings)
     return written
+
+
+def _stamp_place_counts(
+    text: str, live_count: int, listed_count: int, meeting_count: int
+) -> str:
+    text = re.sub(
+        r'(<p class="lead">)(?:\d+|Nine) counties publish live meeting and agenda records\. '
+        r"The other (?:\d+|58) Florida counties are listed with statewide Florida Legislature "
+        r"and federal coverage\. Empty county meeting feeds are not shown as live\.(</p>)",
+        (
+            rf"\g<1>{live_count} counties publish live meeting and agenda records. "
+            rf"The other {listed_count} Florida counties are listed with statewide "
+            rf"Florida Legislature and federal coverage. Empty county meeting feeds "
+            rf"are not shown as live.\g<2>"
+        ),
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r'(<div><span>Live meeting feeds</span><strong>)\d+(</strong></div>)',
+        rf"\g<1>{live_count}\g<2>",
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r'(<div><span>Statewide only</span><strong>)\d+(</strong></div>)',
+        rf"\g<1>{listed_count}\g<2>",
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r'(<div><span>Meeting records</span><strong>)\d+(</strong></div>)',
+        rf"\g<1>{meeting_count}\g<2>",
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r'(<i class="live-swatch" aria-hidden="true"></i> )\d+( live-meeting counties)',
+        rf"\g<1>{live_count}\g<2>",
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r'(<i class="listed-swatch" aria-hidden="true"></i> )\d+( statewide-only counties)',
+        rf"\g<1>{listed_count}\g<2>",
+        text,
+        count=1,
+    )
+    return text
+
+
+def _stamp_site_counts(root: Path, coverage: dict, meetings: list[dict]) -> None:
+    summary = coverage.get("summary") if isinstance(coverage.get("summary"), dict) else {}
+    live_count = int(summary.get("liveCount") or 0)
+    listed_count = int(summary.get("listedCount") or 0)
+    meeting_count = len(meetings)
+    home = root / "docs" / "index.html"
+    if home.exists():
+        text = home.read_text(encoding="utf-8")
+        text = re.sub(
+            r'(<b id="trust-counties">)\d+(</b>)',
+            rf"\g<1>{live_count}\g<2>",
+            text,
+            count=1,
+        )
+        text = re.sub(
+            r'(<div class="v" id="kpi-geo">)\d+',
+            rf"\g<1>{live_count}",
+            text,
+            count=1,
+        )
+        text = re.sub(
+            r'(<p class="fallback-note" id="county-fallback">).*?(</p>)',
+            (
+                rf"\g<1>{meeting_count} county meeting records from {live_count} live "
+                rf"county feeds. The other {listed_count} Florida counties are listed "
+                rf"with statewide and federal coverage.\g<2>"
+            ),
+            text,
+            count=1,
+        )
+        home.write_text(text, encoding="utf-8")
+    coverage_page = root / "docs" / "coverage.html"
+    if coverage_page.exists():
+        text = coverage_page.read_text(encoding="utf-8")
+        source_count = 0
+        coverage_feed = _load(root / "docs" / "data" / "coverage.json")
+        hidden = {"house-ptr", "senate-efd"}
+        for source in coverage_feed.get("sources") or []:
+            if isinstance(source, dict) and source.get("id") not in hidden:
+                source_count += 1
+        if source_count:
+            text = re.sub(
+                r'(<strong id="kpi-coverage-sources">)\d+(</strong>)',
+                rf"\g<1>{source_count}\g<2>",
+                text,
+                count=1,
+            )
+            text = re.sub(
+                r'(<strong id="kpi-coverage-current">)\d+(</strong>)',
+                rf"\g<1>{source_count}\g<2>",
+                text,
+                count=1,
+            )
+        text = re.sub(
+            r'(<strong id="kpi-coverage-live">)\d+(</strong>)',
+            rf"\g<1>{live_count}\g<2>",
+            text,
+            count=1,
+        )
+        text = re.sub(
+            r'(<strong id="kpi-coverage-listed">)\d+(</strong>)',
+            rf"\g<1>{listed_count}\g<2>",
+            text,
+            count=1,
+        )
+        coverage_page.write_text(text, encoding="utf-8")
 
 
 def _paint_place_map(text: str, live_names: set[str]) -> str:

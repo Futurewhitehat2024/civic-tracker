@@ -1,0 +1,70 @@
+{
+  "id": "fl-polk-1908",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "fae90b71994787a3d57f682b379011d43ef3212cd9916b04d9ee950f6e9e6871",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-05"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-polk-1908"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1908"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12105"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Polk County Legistar"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of County Commissioners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://polkcountyfl.legistar.com/MeetingDetail.aspx?LEGID=1908&GID=899&G=8E3CAEE1-3439-4CE8-90D8-F1ABD849BB66"
+        }
+      }
+    }
+  ]
+}

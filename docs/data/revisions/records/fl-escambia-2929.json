@@ -1,0 +1,75 @@
+{
+  "id": "fl-escambia-2929",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "033872dbce5b18a9c8e284396d6c024932aa435bf244e6dc7e63d7b846cfaa5c",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-12-16"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-escambia-2929"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2929"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12033"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Escambia County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Board of Adjustment"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of Adjustment"
+        },
+        "url": {
+          "from": null,
+          "to": "https://escambiacofl.portal.civicclerk.com/event/2929"
+        }
+      }
+    }
+  ]
+}

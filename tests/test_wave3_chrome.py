@@ -59,7 +59,7 @@ def test_ticker_does_not_duplicate_rows() -> None:
 
 def test_county_pages_exist_for_live_and_listed_counties() -> None:
     live = DOCS / "place" / "collier.html"
-    listed = DOCS / "place" / "alachua.html"
+    listed = DOCS / "place" / "baker.html"
     assert live.is_file()
     assert listed.is_file()
     live_html = live.read_text(encoding="utf-8")

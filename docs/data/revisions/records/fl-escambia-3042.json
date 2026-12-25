@@ -1,0 +1,75 @@
+{
+  "id": "fl-escambia-3042",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "9f10855c3446097b14418c1e1e1705bebfbc1655403fc4995c8fb9b413563f01",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-16"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-escambia-3042"
+        },
+        "identifier": {
+          "from": null,
+          "to": "3042"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12033"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Escambia County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Electrical Examiner"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Board of Electrical Examiners"
+        },
+        "url": {
+          "from": null,
+          "to": "https://escambiacofl.portal.civicclerk.com/event/3042"
+        }
+      }
+    }
+  ]
+}

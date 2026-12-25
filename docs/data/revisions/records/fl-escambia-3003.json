@@ -1,0 +1,75 @@
+{
+  "id": "fl-escambia-3003",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "e77ebc6c341286d30acffc26b53e85c9853386dfbc9be9876b463253ecbd9c53",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-02-02"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-escambia-3003"
+        },
+        "identifier": {
+          "from": null,
+          "to": "3003"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12033"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Escambia County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Planning Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Planning Board-Regular"
+        },
+        "url": {
+          "from": null,
+          "to": "https://escambiacofl.portal.civicclerk.com/event/3003"
+        }
+      }
+    }
+  ]
+}

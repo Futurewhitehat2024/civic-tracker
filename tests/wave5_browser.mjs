@@ -271,12 +271,12 @@ try {
     const place = await evaluate(`(() => ({
       paths: document.querySelectorAll(".place-map .flmap path[data-c]").length,
       live: document.querySelectorAll(".place-map .flmap path.live").length,
-      legend: document.body.innerText.includes("9 live-meeting counties") && document.body.innerText.includes("58 statewide-only counties"),
+      legend: document.body.innerText.includes("live-meeting counties") && document.body.innerText.includes("statewide-only counties"),
       liveBadges: document.querySelectorAll(".badge-live").length,
       listed: document.querySelectorAll("#listed-counties .county-card").length,
     }))()`);
-    if (place.paths !== 67 || place.live !== 9 || !place.legend) fail(`place map incomplete: ${JSON.stringify(place)}`);
-    if (place.liveBadges < 9 || place.listed < 58) fail(`county directories incomplete: ${JSON.stringify(place)}`);
+    if (place.paths !== 67 || place.live + place.listed !== 67 || !place.legend) fail(`place map incomplete: ${JSON.stringify(place)}`);
+    if (place.liveBadges < place.live || place.listed < 1) fail(`county directories incomplete: ${JSON.stringify(place)}`);
     for (const query of ["Collier", "Naples", "34102", "34112", "34119", "Miami", "Tampa", "Orlando", "Jacksonville", "Tallahassee", "Fort Lauderdale", "Sarasota", "Fort Myers"]) {
       await evaluate(`(() => { const input = document.querySelector("#county-q"); input.value = ${JSON.stringify(query)}; input.dispatchEvent(new Event("input")); })()`);
       await sleep(80);

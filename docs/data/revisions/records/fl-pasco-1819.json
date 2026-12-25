@@ -1,0 +1,75 @@
+{
+  "id": "fl-pasco-1819",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "c12f4fcafa3646c7beb96e03d7cb3a8d9fcf77abdff1833933b527ee5c1f01d4",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-14"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-pasco-1819"
+        },
+        "identifier": {
+          "from": null,
+          "to": "1819"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12101"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Pasco County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Metropolitan Planning Organization"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Metropolitan Planning Organization (MPO) Board Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://pascocofl.portal.civicclerk.com/event/1819"
+        }
+      }
+    }
+  ]
+}

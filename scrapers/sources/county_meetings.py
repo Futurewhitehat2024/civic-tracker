@@ -148,6 +148,154 @@ SARASOTA = {
     "portal": "https://sarasotacounty.granicus.com/ViewPublisher.php?view_id=52",
 }
 
+DUVAL = {
+    "id": "duval-meetings",
+    "name": "Duval County meetings",
+    "slug": "duval",
+    "kind": "legistar",
+    "fips": "12031",
+    "state": "FL",
+    "label": "Jacksonville City Council Legistar",
+    "api": "https://webapi.legistar.com/v1/jaxcityc/events",
+    "portal": "https://jaxcityc.legistar.com/Calendar.aspx",
+}
+
+POLK = {
+    "id": "polk-meetings",
+    "name": "Polk County meetings",
+    "slug": "polk",
+    "kind": "legistar",
+    "fips": "12105",
+    "state": "FL",
+    "label": "Polk County Legistar",
+    "api": "https://webapi.legistar.com/v1/polkcountyfl/events",
+    "portal": "https://polkcountyfl.legistar.com/Calendar.aspx",
+}
+
+BREVARD = {
+    "id": "brevard-meetings",
+    "name": "Brevard County meetings",
+    "slug": "brevard",
+    "kind": "legistar",
+    "fips": "12009",
+    "state": "FL",
+    "label": "Brevard County Legistar",
+    "api": "https://webapi.legistar.com/v1/brevardfl/events",
+    "portal": "https://brevardfl.legistar.com/Calendar.aspx",
+}
+
+PASCO = {
+    "id": "pasco-meetings",
+    "name": "Pasco County meetings",
+    "slug": "pasco",
+    "kind": "civicclerk",
+    "tenant": "pascocofl",
+    "fips": "12101",
+    "state": "FL",
+    "label": "Pasco County CivicClerk",
+    "api": "https://pascocofl.api.civicclerk.com/v1/Events",
+    "portal": "https://pascocofl.portal.civicclerk.com",
+}
+
+VOLUSIA = {
+    "id": "volusia-meetings",
+    "name": "Volusia County meetings",
+    "slug": "volusia",
+    "kind": "volusia-agenda",
+    "fips": "12127",
+    "state": "FL",
+    "label": "Volusia County Council",
+    "api": "https://vcservices.vcgov.org/agenda/agenda-minutes.asp",
+    "portal": "https://www.volusia.org/government/county-council/county-council-meetings/agendas/",
+}
+
+SEMINOLE = {
+    "id": "seminole-meetings",
+    "name": "Seminole County meetings",
+    "slug": "seminole",
+    "kind": "legistar",
+    "fips": "12117",
+    "state": "FL",
+    "label": "Seminole County Legistar",
+    "api": "https://webapi.legistar.com/v1/seminolecountyfl/events",
+    "portal": "https://seminolecountyfl.legistar.com/Calendar.aspx",
+}
+
+MARION = {
+    "id": "marion-meetings",
+    "name": "Marion County meetings",
+    "slug": "marion",
+    "kind": "legistar",
+    "fips": "12083",
+    "state": "FL",
+    "label": "Marion County Legistar",
+    "api": "https://webapi.legistar.com/v1/marionfl/events",
+    "portal": "https://marionfl.legistar.com/Calendar.aspx",
+}
+
+LAKE = {
+    "id": "lake-meetings",
+    "name": "Lake County meetings",
+    "slug": "lake",
+    "kind": "civicclerk",
+    "tenant": "lakecountyfl",
+    "fips": "12069",
+    "state": "FL",
+    "label": "Lake County CivicClerk",
+    "api": "https://lakecountyfl.api.civicclerk.com/v1/Events",
+    "portal": "https://lakecountyfl.portal.civicclerk.com",
+}
+
+ST_LUCIE = {
+    "id": "st-lucie-meetings",
+    "name": "St. Lucie County meetings",
+    "slug": "st-lucie",
+    "kind": "civicclerk",
+    "tenant": "stluciecofl",
+    "fips": "12111",
+    "state": "FL",
+    "label": "St. Lucie County CivicClerk",
+    "api": "https://stluciecofl.api.civicclerk.com/v1/Events",
+    "portal": "https://stluciecofl.portal.civicclerk.com",
+}
+
+ESCAMBIA = {
+    "id": "escambia-meetings",
+    "name": "Escambia County meetings",
+    "slug": "escambia",
+    "kind": "civicclerk",
+    "tenant": "escambiacofl",
+    "fips": "12033",
+    "state": "FL",
+    "label": "Escambia County CivicClerk",
+    "api": "https://escambiacofl.api.civicclerk.com/v1/Events",
+    "portal": "https://escambiacofl.portal.civicclerk.com",
+}
+
+ALACHUA = {
+    "id": "alachua-meetings",
+    "name": "Alachua County meetings",
+    "slug": "alachua",
+    "kind": "granicus",
+    "fips": "12001",
+    "state": "FL",
+    "label": "Alachua County Granicus",
+    "api": "https://alachua.granicus.com/ViewPublisherRSS.php?view_id=3&mode=agendas",
+    "portal": "https://alachua.granicus.com/ViewPublisher.php?view_id=3",
+}
+
+CHARLOTTE = {
+    "id": "charlotte-meetings",
+    "name": "Charlotte County meetings",
+    "slug": "charlotte",
+    "kind": "legistar",
+    "fips": "12015",
+    "state": "FL",
+    "label": "Charlotte County Legistar",
+    "api": "https://webapi.legistar.com/v1/charlottecountyfl/events",
+    "portal": "https://charlottecountyfl.legistar.com/Calendar.aspx",
+}
+
 COUNTIES = (
     COLLIER,
     LEE,
@@ -158,6 +306,18 @@ COUNTIES = (
     HILLSBOROUGH,
     PINELLAS,
     SARASOTA,
+    DUVAL,
+    POLK,
+    BREVARD,
+    PASCO,
+    VOLUSIA,
+    SEMINOLE,
+    MARION,
+    LAKE,
+    ST_LUCIE,
+    ESCAMBIA,
+    ALACHUA,
+    CHARLOTTE,
 )
 
 _MONTHS = {
@@ -221,6 +381,54 @@ def run_pinellas_meetings(ctx: RunContext) -> Outcome:
 
 def run_sarasota_meetings(ctx: RunContext) -> Outcome:
     return run_county_meetings(ctx, SARASOTA)
+
+
+def run_duval_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, DUVAL)
+
+
+def run_polk_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, POLK)
+
+
+def run_brevard_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, BREVARD)
+
+
+def run_pasco_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, PASCO)
+
+
+def run_volusia_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, VOLUSIA)
+
+
+def run_seminole_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, SEMINOLE)
+
+
+def run_marion_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, MARION)
+
+
+def run_lake_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, LAKE)
+
+
+def run_st_lucie_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, ST_LUCIE)
+
+
+def run_escambia_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, ESCAMBIA)
+
+
+def run_alachua_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, ALACHUA)
+
+
+def run_charlotte_meetings(ctx: RunContext) -> Outcome:
+    return run_county_meetings(ctx, CHARLOTTE)
 
 
 def run_county_meetings(ctx: RunContext, county: dict) -> Outcome:
@@ -443,6 +651,8 @@ def _fetch_events(ctx: RunContext, county: dict, start: date, end: date) -> list
         return _fetch_pbc(ctx, county, start, end)
     if kind == "orange-meetings":
         return _fetch_orange(ctx, county, start, end)
+    if kind == "volusia-agenda":
+        return _fetch_volusia(ctx, county, start, end)
     raise HttpError(f"{county['id']} has no collector")
 
 
@@ -624,6 +834,35 @@ def _fetch_orange(ctx: RunContext, county: dict, start: date, end: date) -> list
                 "url": f"https://netapps.ocfl.net{path}",
                 "summary": "Official Orange County Board of County Commissioners meeting.",
                 "documentType": "Meeting",
+            }
+        )
+    return events
+
+
+def _fetch_volusia(ctx: RunContext, county: dict, start: date, end: date) -> list[dict]:
+    html = ctx.client.get_text(county["api"], headers=BROWSER_HEADERS)
+    events: list[dict] = []
+    seen: set[str] = set()
+    pattern = re.compile(
+        r'<option value="(20\d{6})">(\d{1,2}/\d{1,2}/\d{4})</option>',
+        re.IGNORECASE,
+    )
+    for match in pattern.finditer(html):
+        stamp, label = match.group(1), match.group(2)
+        day = f"{stamp[0:4]}-{stamp[4:6]}-{stamp[6:8]}"
+        if day < start.isoformat() or day > end.isoformat():
+            continue
+        if stamp in seen:
+            continue
+        seen.add(stamp)
+        events.append(
+            {
+                "id": stamp,
+                "title": f"Volusia County Council agenda {label}",
+                "date": day,
+                "url": f"https://vcservices.vcgov.org/agenda/agendas/{stamp}/agenda.htm",
+                "summary": "Official Volusia County Council meeting agenda.",
+                "documentType": "Agenda",
             }
         )
     return events

@@ -1,10 +1,34 @@
 {
-  "updated": "2026-12-25T14:26:43-05:00",
+  "updated": "2026-12-25T15:18:40-05:00",
   "items": [
+    {
+      "id": "alachua-meetings",
+      "name": "Alachua County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 9,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2026-12-16",
+      "recordCount": 9
+    },
+    {
+      "id": "brevard-meetings",
+      "name": "Brevard County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 10,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2026-12-30",
+      "recordCount": 10
+    },
     {
       "id": "broward-meetings",
       "name": "Broward County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -14,9 +38,21 @@
       "recordCount": 3
     },
     {
+      "id": "charlotte-meetings",
+      "name": "Charlotte County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 5,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-01-12",
+      "recordCount": 5
+    },
+    {
       "id": "collier-meetings",
       "name": "Collier County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 39,
       "errors": [],
       "stale": false,
@@ -38,6 +74,30 @@
       "recordCount": 8037
     },
     {
+      "id": "duval-meetings",
+      "name": "Duval County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 27,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-01-05",
+      "recordCount": 27
+    },
+    {
+      "id": "escambia-meetings",
+      "name": "Escambia County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 77,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-03-24",
+      "recordCount": 77
+    },
+    {
       "id": "federal-register",
       "name": "Federal Register",
       "lastRun": "2026-12-25T14:26:43-05:00",
@@ -52,7 +112,7 @@
     {
       "id": "hillsborough-meetings",
       "name": "Hillsborough County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -74,9 +134,21 @@
       "recordCount": 66
     },
     {
+      "id": "lake-meetings",
+      "name": "Lake County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 32,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-03-25",
+      "recordCount": 32
+    },
+    {
       "id": "lee-meetings",
       "name": "Lee County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -86,9 +158,21 @@
       "recordCount": 5
     },
     {
+      "id": "marion-meetings",
+      "name": "Marion County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 28,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-01-13",
+      "recordCount": 28
+    },
+    {
       "id": "miami-dade-meetings",
       "name": "Miami-Dade County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -100,7 +184,7 @@
     {
       "id": "orange-meetings",
       "name": "Orange County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -112,7 +196,7 @@
     {
       "id": "palm-beach-meetings",
       "name": "Palm Beach County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -122,15 +206,39 @@
       "recordCount": 3
     },
     {
+      "id": "pasco-meetings",
+      "name": "Pasco County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 32,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-03-18",
+      "recordCount": 32
+    },
+    {
       "id": "pinellas-meetings",
       "name": "Pinellas County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
       "staleAfterHours": 72,
       "alarm": null,
       "latestRecordDate": "2026-12-16",
+      "recordCount": 11
+    },
+    {
+      "id": "polk-meetings",
+      "name": "Polk County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 11,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-01-05",
       "recordCount": 11
     },
     {
@@ -143,7 +251,7 @@
     {
       "id": "sarasota-meetings",
       "name": "Sarasota County meetings",
-      "lastRun": "2026-12-25T14:26:43-05:00",
+      "lastRun": "2026-12-25T15:18:40-05:00",
       "records": 0,
       "errors": [],
       "stale": false,
@@ -151,6 +259,18 @@
       "alarm": null,
       "latestRecordDate": "2026-12-16",
       "recordCount": 5
+    },
+    {
+      "id": "seminole-meetings",
+      "name": "Seminole County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 11,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2026-12-16",
+      "recordCount": 11
     },
     {
       "id": "senate-votes",
@@ -165,6 +285,18 @@
       "recordCount": 84
     },
     {
+      "id": "st-lucie-meetings",
+      "name": "St. Lucie County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 56,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2027-03-24",
+      "recordCount": 56
+    },
+    {
       "id": "treasury",
       "name": "Treasury Fiscal Data",
       "lastRun": "2026-12-25T14:26:43-05:00",
@@ -177,6 +309,18 @@
       "lastRun": "2026-12-25T14:26:43-05:00",
       "records": 79,
       "errors": []
+    },
+    {
+      "id": "volusia-meetings",
+      "name": "Volusia County meetings",
+      "lastRun": "2026-12-25T15:18:40-05:00",
+      "records": 3,
+      "errors": [],
+      "stale": false,
+      "staleAfterHours": 72,
+      "alarm": null,
+      "latestRecordDate": "2026-12-15",
+      "recordCount": 3
     }
   ]
 }

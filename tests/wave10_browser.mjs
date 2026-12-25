@@ -330,8 +330,8 @@ try {
     }
 
     await evaluate(`(() => {
-      const alachua = document.querySelector('.place-map .flmap path[data-c="Alachua"]');
-      alachua.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+      const baker = document.querySelector('.place-map .flmap path[data-c="Baker"]');
+      baker.dispatchEvent(new MouseEvent("click", { bubbles: true }));
     })()`);
     await sleep(200);
     const listed = await evaluate(`(() => ({
@@ -339,7 +339,7 @@ try {
       label: document.querySelector("#county-summary-open")?.textContent.trim() || "",
       href: document.querySelector("#county-summary-open")?.getAttribute("href") || "",
     }))()`);
-    if (listed.badge !== "STATEWIDE COVERAGE" || listed.label !== "Open Alachua briefing" || listed.href !== "alachua.html") {
+    if (listed.badge !== "STATEWIDE COVERAGE" || listed.label !== "Open Baker briefing" || listed.href !== "baker.html") {
       fail(`listed county panel: ${JSON.stringify(listed)}`);
     }
 

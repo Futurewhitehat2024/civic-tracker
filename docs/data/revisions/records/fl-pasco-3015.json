@@ -1,0 +1,75 @@
+{
+  "id": "fl-pasco-3015",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-25T15:18:40-05:00",
+      "action": "added",
+      "hash": "f741d2103d277931a249898143dc8f5048a9349b5b570415b1a67f85d8139a7f",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2026-11-10"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-pasco-3015"
+        },
+        "identifier": {
+          "from": null,
+          "to": "3015"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12101"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Pasco County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Opioid Task Force"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Opioid Task Force"
+        },
+        "url": {
+          "from": null,
+          "to": "https://pascocofl.portal.civicclerk.com/event/3015"
+        }
+      }
+    }
+  ]
+}
