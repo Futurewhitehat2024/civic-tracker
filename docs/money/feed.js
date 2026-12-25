@@ -172,7 +172,13 @@
       body.appendChild(row);
     });
     table.appendChild(body);
-    monthsEl.appendChild(table);
+    var scroller = document.createElement("div");
+    scroller.className = "table-scroll";
+    scroller.tabIndex = 0;
+    scroller.setAttribute("role", "region");
+    scroller.setAttribute("aria-label", "Monthly Treasury Statement");
+    scroller.appendChild(table);
+    monthsEl.appendChild(scroller);
     var note = document.createElement("p");
     note.className = "meta";
     var sample = shown[0];
@@ -182,6 +188,47 @@
       (sample.asOf || "—") +
       ". Each row links to the dataset.";
     monthsEl.appendChild(note);
+  }
+
+  function setKpi(id, value) {
+    var node = document.getElementById(id);
+    if (node) {
+      node.textContent = value;
+    }
+  }
+
+  function latestMonthLabel(items) {
+    var months = items.filter(function (item) {
+      return item.kind === "treasury-month";
+    });
+    var latest = months[months.length - 1];
+    if (!latest) {
+      return "—";
+    }
+    var title = String(latest.title || "");
+    var parts = title.split("·");
+    var monthName = parts.length > 1 ? parts[1].trim() : title;
+    var year = String(latest.asOf || latest.date || "").slice(0, 4);
+    if (monthName && year) {
+      return monthName.slice(0, 3) + " " + year;
+    }
+    return title || "—";
+  }
+
+  function fillKpis(items) {
+    setKpi(
+      "kpi-spend-months",
+      String(items.filter(function (item) { return item.kind === "treasury-month"; }).length)
+    );
+    setKpi(
+      "kpi-spend-checks",
+      String(items.filter(function (item) { return item.kind === "reconciliation"; }).length)
+    );
+    setKpi(
+      "kpi-spend-debt",
+      String(items.filter(function (item) { return item.kind === "debt"; }).length)
+    );
+    setKpi("kpi-spend-latest", latestMonthLabel(items));
   }
 
   function fillYears(items) {
@@ -211,6 +258,7 @@
     var items = Array.isArray(feed.items) ? feed.items : [];
     updatedEl.textContent = "Figures updated " + Civic.formatWhen(feed.updated) + ".";
     fillYears(items);
+    fillKpis(items);
     renderChecks(items);
     renderDebt(items);
     renderMonths(items);

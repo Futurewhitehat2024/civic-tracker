@@ -23,7 +23,7 @@
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <script src="js/theme.js"></script>
 </head>
-<body class="page-shell" data-page-title="Create free account" data-monitor="account">
+<body class="page-shell page-account" data-page-title="Create free account" data-monitor="account">
   <a class="skip-link" href="#content">Skip to main content</a>
   <header class="site-header wrap">
     <a class="site-name" href="index.html" data-site-name></a>
@@ -70,8 +70,10 @@
               <input id="hosted-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
             </label>
             <label class="check"><input id="hosted-age" type="checkbox"> I confirm that I am 18 or older</label>
-            <button class="btn btn-primary" type="submit">Create free account</button>
-            <button class="btn btn-ghost" type="button" id="use-signin">Have an account? Sign in</button>
+            <div class="account-actions">
+              <button class="btn btn-primary" type="submit">Create free account</button>
+              <button class="btn btn-ghost" type="button" id="use-signin">Have an account? Sign in</button>
+            </div>
           </form>
         </section>
         <section id="local-account">
@@ -81,24 +83,34 @@
               <input id="display-name" name="name" type="text" autocomplete="nickname" required>
             </label>
             <label class="check"><input id="age-confirm" type="checkbox" required> I confirm that I am 18 or older</label>
-            <button class="btn btn-primary" type="submit">Create free account</button>
+            <div class="account-actions">
+              <button class="btn btn-primary" type="submit">Create free account</button>
+            </div>
           </form>
         </section>
         <p id="account-status" class="note" role="status">Use this account to start monitoring and get alerts.</p>
-        <div class="cta-row">
-          <a class="btn btn-ghost" href="alerts.html">Get alerts</a>
-          <a class="btn btn-ghost" href="plans.html">Plans</a>
-        </div>
       </section>
       <aside class="account-unlocks">
         <h2>What a free account unlocks</h2>
-        <ul>
+        <ul class="unlock-list">
           <li>Watchlists for bills, agencies, NAICS sectors, and Florida counties.</li>
           <li>Saved searches across rulemaking, awards, legislation, and county coverage.</li>
           <li>Alert cadence for rulemaking, awards, bills, and comment deadlines.</li>
           <li>Works immediately in this browser, and stays with you when you sign in on another device.</li>
         </ul>
+        <section class="plans-glance" aria-label="Plans at a glance">
+          <h3>Plans at a glance</h3>
+          <ul>
+            <li><strong>Free</strong><span>Federal feeds plus one state or local feed. 30-day archive.</span></li>
+            <li><strong>Pro</strong><span>Multiple states, every live Florida county feed, and 1-year history.</span></li>
+            <li><strong>Business</strong><span>Full historical dataset, bulk export, and workspaces.</span></li>
+          </ul>
+        </section>
         <p class="note">This site does not collect payment. Every new account starts on Free.</p>
+        <div class="cta-row">
+          <a class="btn btn-ghost" href="alerts.html">Get alerts</a>
+          <a class="btn btn-ghost" href="plans.html">Compare plans</a>
+        </div>
       </aside>
     </div>
   </main>

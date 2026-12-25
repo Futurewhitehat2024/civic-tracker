@@ -2,6 +2,10 @@
 
 ## Done
 
+- Wave 10 polishes `/account`, `/place`, `/coverage`, and `/money/spending` to the same executive briefing bar, with full-width account fields, a county export toolbar, selected-county CTAs, and 2×2 mobile KPI grids. `/api/health` reports wave 10.
+- Wave 9 rebuilds rulemaking and legislation briefing cards, rounded filter panels, and a single live legislation count. `/api/health` reports wave 9.
+- Wave 8 keeps category KPI cards in a 2×2 grid at 390px, polishes all 67 Florida county briefings, styles category cross-links as pills, tightens the homepage briefing hierarchy, and raises light/dark contrast. `/api/health` reports wave 8.
+- Wave 7 polishes the civic briefing layout, category headers, awards mobile rows, Florida county briefings, map preview, and Eastern Time freshness. `/api/health` reports wave 7.
 - Wave 6 frames the Florida map above the 900px desktop fold, polishes the awards table and search summary, shortens the 390px LIVE ACTIONS labels, adds Activity Velocity date ticks, and rewrites `/account` copy. `/api/health` reports wave 6.
 - Wave 5 upgrades the awards table, Florida 67-county lookup and SVG coverage map, 390px LIVE ACTIONS headline, single-icon theme toggle, Eastern Time freshness, homepage proof metrics, and the `/account` two-column layout. `/api/health` reports wave 5.
 - Wave 4 tightens the 390px header, single-section nav underlines, executive search cards, account and county forms, the briefings RSS feed, and `/api/health` wave metadata.

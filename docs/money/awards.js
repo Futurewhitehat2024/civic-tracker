@@ -111,10 +111,18 @@
             ? "NAICS sector total — no single recipient UEI"
             : "No single recipient UEI on this row";
       sam.appendChild(missing);
+      sam.setAttribute("data-label", "SAM.gov");
       return sam;
     }
     var wrap = document.createElement("span");
     wrap.className = "sam-pills";
+    var verified = document.createElement("a");
+    verified.className = "sam-verified";
+    verified.href = samHref;
+    verified.target = "_blank";
+    verified.rel = "noopener noreferrer";
+    verified.textContent = "Verified SAM.gov";
+    wrap.appendChild(verified);
     [
       [samHref, "SAM.gov Entity", "sam-entity"],
       ["https://sam.gov/search/?index=ex", "Exclusions", "sam-exclusions"],
@@ -129,6 +137,7 @@
       wrap.appendChild(link);
     });
     sam.appendChild(wrap);
+    sam.setAttribute("data-label", "SAM.gov");
     return sam;
   }
 
@@ -149,8 +158,27 @@
       return 0;
     });
     list.replaceChildren();
+    var summary = document.querySelector("#award-summary");
+    if (summary) {
+      summary.textContent =
+        "Showing " +
+        items.length +
+        " of " +
+        (feed.items || []).length +
+        " published rows. Sorted by " +
+        sortKey +
+        (sortDir === 1 ? " ascending." : " descending.");
+    }
     if (items.length === 0) {
-      Civic.showMessage(list, "No award rows match these filters. Clear the search or choose All rows.");
+      Civic.showMessage(list, "No award rows match these filters.", function () {
+        search.value = "";
+        kind.value = "";
+        if (place) {
+          place.value = "";
+        }
+        syncQuickTabs();
+        render();
+      });
       return;
     }
     var table = document.createElement("table");
@@ -209,6 +237,7 @@
       var row = document.createElement("tr");
       var name = document.createElement("th");
       name.scope = "row";
+      name.setAttribute("data-label", "Recipient");
       var href = Civic.safeUrl(item.url);
       if (href) {
         var link = document.createElement("a");
@@ -222,20 +251,25 @@
       }
       row.appendChild(name);
       var type = document.createElement("td");
+      type.setAttribute("data-label", "Type");
       type.textContent = labels[item.kind] || item.kind;
       row.appendChild(type);
       var who = document.createElement("td");
+      who.setAttribute("data-label", "Agency");
       who.textContent = item.agency || (item.naics ? "NAICS " + item.naics : "Listed on the official record");
       row.appendChild(who);
       var placeCell = document.createElement("td");
+      placeCell.setAttribute("data-label", "State/Jurisdiction");
       placeCell.textContent = item.place || "United States";
       row.appendChild(placeCell);
       var amount = document.createElement("td");
       amount.className = "num";
+      amount.setAttribute("data-label", "Amount/Obligation");
       amount.textContent = dollars(item.amount);
       row.appendChild(amount);
       var asOf = document.createElement("td");
       asOf.className = "num as-of";
+      asOf.setAttribute("data-label", "As-of Date");
       asOf.textContent = item.date || item.asOf || "Date listed on the official record";
       row.appendChild(asOf);
       row.appendChild(samPills(item));
@@ -253,6 +287,8 @@
       active = "org";
     } else if (kind.value === "agency" && !(place && place.value)) {
       active = "agency";
+    } else if (kind.value === "naics" && !(place && place.value)) {
+      active = "naics";
     } else if (!kind.value && !(place && place.value)) {
       active = "all";
     } else {
@@ -280,6 +316,11 @@
       kind.value = "";
       if (place) {
         place.value = "FL";
+      }
+    } else if (name === "naics") {
+      kind.value = "naics";
+      if (place) {
+        place.value = "";
       }
     } else {
       kind.value = "";
@@ -311,6 +352,21 @@
   Civic.loadFeed(document.body.getAttribute("data-feed"))
     .then(function (payload) {
       feed = payload || feed;
+      var rows = feed.items || [];
+      var samCount = rows.filter(function (item) { return item.samUrl; }).length;
+      var flCount = rows.filter(function (item) {
+        var loc = String(item.place || "").toLowerCase();
+        return loc === "fl" || loc === "florida";
+      }).length;
+      var naicsCount = rows.filter(function (item) { return item.kind === "naics"; }).length;
+      var rowEl = document.querySelector("#kpi-award-rows");
+      var samEl = document.querySelector("#kpi-award-sam");
+      var flEl = document.querySelector("#kpi-award-fl");
+      var naicsEl = document.querySelector("#kpi-award-naics");
+      if (rowEl) rowEl.textContent = String(rows.length);
+      if (samEl) samEl.textContent = String(samCount);
+      if (flEl) flEl.textContent = String(flCount);
+      if (naicsEl) naicsEl.textContent = String(naicsCount);
       updatedEl.textContent =
         "Figures updated " +
         Civic.formatWhen(feed.updated) +

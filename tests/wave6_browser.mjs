@@ -379,7 +379,7 @@ try {
       open: document.querySelector("#county-summary-open")?.textContent || "",
       href: document.querySelector("#county-summary-open")?.getAttribute("href") || "",
     }))()`);
-    if (!/Collier County/.test(summary.name) || !/LIVE MEETING FEED/.test(summary.badge) || !/meeting/.test(summary.meetings) || !/Open county page/.test(summary.open) || !/collier\.html/.test(summary.href)) {
+    if (!/Collier County/.test(summary.name) || !/LIVE MEETING FEED/.test(summary.badge) || !/meeting/.test(summary.meetings) || !/Open (county|Collier) briefing/.test(summary.open) || !/collier\.html/.test(summary.href)) {
       fail(`county summary panel: ${JSON.stringify(summary)}`);
     }
 

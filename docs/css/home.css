@@ -378,7 +378,12 @@
 }
 
 .home-briefing section {
-  padding: 36px 0;
+  padding: 28px 0;
+}
+
+.home-briefing #lead-signals {
+  padding-top: 22px;
+  padding-bottom: 18px;
 }
 
 .sec-head {
@@ -615,6 +620,19 @@
   background: var(--cobalt);
   border-color: var(--cobalt);
   color: #fff;
+}
+
+[data-theme="dark"] .pill.solid {
+  color: #04111c;
+}
+
+.home-briefing .pcard {
+  transition: background-color 160ms ease;
+}
+
+.home-briefing .pcard:hover,
+.home-briefing .pcard:focus-within {
+  background: var(--hover);
 }
 
 .mapwrap {

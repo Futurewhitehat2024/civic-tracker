@@ -7,11 +7,35 @@
   var notices = null;
 
   var kindLabels = {
-    bill: "Bill",
-    vote: "Vote",
-    executive_order: "Executive order",
-    federal_register: "Federal Register",
+    bill: "BILL",
+    vote: "VOTE",
+    executive_order: "EXECUTIVE ORDER",
+    federal_register: "RULE",
   };
+
+  function typeBadge(item) {
+    var doc = String(item.documentType || "").trim();
+    if (doc) {
+      return doc.toUpperCase();
+    }
+    return kindLabels[item.kind] || String(item.kind || "RECORD").replace(/_/g, " ").toUpperCase();
+  }
+
+  function uniqueBits(values) {
+    var seen = {};
+    return values.filter(function (value) {
+      var text = String(value || "").trim();
+      if (!text) {
+        return false;
+      }
+      var key = text.toLowerCase();
+      if (seen[key]) {
+        return false;
+      }
+      seen[key] = true;
+      return true;
+    });
+  }
 
   var partyLabels = {
     democratic: "Democratic",
@@ -84,7 +108,15 @@
     }
     var shown = items.filter(matches);
     if (shown.length === 0) {
-      Civic.showMessage(list, "No items match these filters.");
+      Civic.showMessage(list, "No items match these filters.", function () {
+        if (search) {
+          search.value = "";
+        }
+        if (kind) {
+          kind.value = "";
+        }
+        render();
+      });
       return;
     }
     var skeleton = document.querySelector("#feed-skeleton");
@@ -98,7 +130,29 @@
     list.replaceChildren();
     shown.forEach(function (item) {
       var article = document.createElement("article");
-      article.className = "card";
+      article.className = "card briefing-card";
+
+      var pills = document.createElement("div");
+      pills.className = "briefing-pills";
+      var badge = document.createElement("span");
+      badge.className = "briefing-badge";
+      badge.textContent = typeBadge(item);
+      pills.appendChild(badge);
+      uniqueBits([item.identifier, item.chamber]).forEach(function (bit) {
+        var chip = document.createElement("span");
+        chip.className = "briefing-id";
+        chip.textContent = bit;
+        pills.appendChild(chip);
+      });
+      if (item.date) {
+        var date = document.createElement("time");
+        date.className = "briefing-date";
+        date.setAttribute("datetime", item.date);
+        date.textContent = item.date;
+        pills.appendChild(date);
+      }
+      article.appendChild(pills);
+
       var heading = document.createElement("h2");
       var href = Civic.safeUrl(item.url);
       var title = item.title || "Untitled";
@@ -113,40 +167,6 @@
         heading.textContent = title;
       }
       article.appendChild(heading);
-
-      var details = document.createElement("p");
-      details.className = "meta";
-      details.textContent = [
-        kindLabels[item.kind] || item.kind,
-        item.documentType,
-        item.identifier,
-        item.date,
-        item.chamber,
-        item.source,
-      ]
-        .filter(Boolean)
-        .join(" · ");
-      article.appendChild(details);
-
-      var cite = document.createElement("p");
-      cite.className = "meta";
-      cite.setAttribute("data-disclosure", "d2");
-      var retrieved = source.updated ? Civic.formatWhen(source.updated) : "[DATE TIME]";
-      cite.textContent =
-        "Source: " +
-        (item.source || "[AGENCY]") +
-        ". Date " +
-        (item.date || "listed on the official record") +
-        ". Retrieved " +
-        retrieved +
-        ".";
-      article.appendChild(cite);
-      var report = document.createElement("p");
-      var reportLink = document.createElement("a");
-      reportLink.href = "corrections.html";
-      reportLink.textContent = "Report an error";
-      report.appendChild(reportLink);
-      article.appendChild(report);
 
       var parties = partyLine(item.partyTallies);
       if (parties) {
@@ -186,9 +206,26 @@
 
       if (item.summary) {
         var summary = document.createElement("p");
+        summary.className = "briefing-summary";
         summary.textContent = item.summary;
         article.appendChild(summary);
       }
+
+      var foot = document.createElement("div");
+      foot.className = "briefing-foot";
+      var cite = document.createElement("p");
+      cite.className = "briefing-source";
+      cite.setAttribute("data-disclosure", "d2");
+      var retrieved = source.updated ? Civic.formatWhen(source.updated) : "the latest collector run";
+      cite.textContent =
+        (item.source || "Official source") + " · Retrieved " + retrieved;
+      foot.appendChild(cite);
+      var reportLink = document.createElement("a");
+      reportLink.className = "briefing-report";
+      reportLink.href = "corrections.html";
+      reportLink.textContent = "Report an error";
+      foot.appendChild(reportLink);
+      article.appendChild(foot);
       list.appendChild(article);
     });
   }

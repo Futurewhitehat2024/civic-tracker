@@ -29,13 +29,23 @@
     document.title = page ? page + " · " + name : name;
   }
 
-  function showMessage(container, text) {
+  function showMessage(container, text, reset) {
     container.replaceChildren();
+    var wrap = document.createElement("div");
+    wrap.className = "empty empty-reset";
+    wrap.setAttribute("role", "status");
     var p = document.createElement("p");
-    p.className = "empty";
-    p.setAttribute("role", "status");
     p.textContent = text;
-    container.appendChild(p);
+    wrap.appendChild(p);
+    if (typeof reset === "function") {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn btn-ghost";
+      button.textContent = "Reset filters";
+      button.addEventListener("click", reset);
+      wrap.appendChild(button);
+    }
+    container.appendChild(wrap);
   }
 
   function loadFeed(url) {
@@ -146,6 +156,27 @@
         node.setAttribute("title", raw);
       }
       node.textContent = formatted;
+    }
+    formatVisibleIso();
+  }
+
+  function formatVisibleIso() {
+    var iso = /\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})/g;
+    var root = document.querySelector("main") || document.body;
+    if (!root) {
+      return;
+    }
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    var node = walker.nextNode();
+    while (node) {
+      var value = node.nodeValue || "";
+      if (iso.test(value)) {
+        node.nodeValue = value.replace(iso, function (stamp) {
+          return formatStamp(stamp) || stamp;
+        });
+      }
+      iso.lastIndex = 0;
+      node = walker.nextNode();
     }
   }
 
