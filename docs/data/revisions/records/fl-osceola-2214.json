@@ -1,0 +1,75 @@
+{
+  "id": "fl-osceola-2214",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-26T03:31:32-05:00",
+      "action": "added",
+      "hash": "1fbe231b6f23f138878742464a78e2556974051269caeab0957e8cc0de842349",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-05"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2214"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2214"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "Community Development Pre-Applicant Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Pre-Applicant Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}
