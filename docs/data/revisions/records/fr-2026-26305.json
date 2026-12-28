@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26305/evaluation-of-the-louisiana-coastal-management-program-notice-of-public-meeting-request-for-comments"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "31c428f63bbdbc564816e34f167081d449a9b0b7cd9388a8bc70c5cf8636a34f",
+      "previousHash": "750f9c8863dcc60a6ed0e5befdb7449f864d936b5c46b8b93ee4f749779a96ee",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

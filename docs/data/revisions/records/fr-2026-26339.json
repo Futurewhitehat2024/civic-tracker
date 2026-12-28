@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26339/forged-steel-fluid-end-blocks-from-germany-notice-of-court-decision-not-in-harmony-with-the-final"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "949d5717b724349684e33b618767d8eb982f10d27e07b5c97a895bce4aa9f134",
+      "previousHash": "1b5066070ccefbd7b5139cc827fa20c00f1da40a44534ff3f2a8d1683440ad23",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

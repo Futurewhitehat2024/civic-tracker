@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26349/certification-of-mississippi-capital-counsel-mechanism"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "0e9600f1f1c4b418312b515a0e0ca653e9765b0bef0a9542ba33534fbc9dd8da",
+      "previousHash": "20c1e155335dd8beeec5768983a1edd64208cb22f1b204236e7819bdff61eed9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

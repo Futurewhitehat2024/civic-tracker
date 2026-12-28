@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26289/air-plan-approval-pennsylvania-redesignation-of-the-warren-county-nonattainment-area-to-attainment"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "27aadfd6969390dfefabaf2421162f6ed3bcc3340ad3424e5b628ce76b05213e",
+      "previousHash": "9e9023846e634e1943a46c052bbe12d537e9cd0a90e268873270fae4eb8e812a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

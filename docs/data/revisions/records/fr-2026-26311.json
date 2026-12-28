@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26311/combined-notice-of-filings"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "a58ceee51ca7c6e2aa944e6632b7370bffaac4f4449efaa9bd920cb0e13e3e2f",
+      "previousHash": "a5462317c4cee56e8ae97f7c4d1ecf85aa97c0af3107343b77976aec5aa237e1",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

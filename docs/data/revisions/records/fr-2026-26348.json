@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26348/public-hearing"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "eb61886a1d337e96fe4e6333209a9f9e09e3481d88b1c7b4efcc92a7483ccf1c",
+      "previousHash": "8f2ae1973e4b8e09dc8fa8b0d87ba7f3efc310ec35815caf1d06b7f79dd02f9d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

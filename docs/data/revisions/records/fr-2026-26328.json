@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26328/request-for-comments-on-the-renewal-of-a-previously-approved-information-collection-war-risk"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "8bb9503a9c098ad7303ce551241bf23fb2708026dc42e28bdaaaedc6a8c77d09",
+      "previousHash": "6e14eec1c7b859d2556a85302a6b56c76eb7e0bd7420ab029a14619ba0f2f6d6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

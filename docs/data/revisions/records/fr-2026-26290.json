@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26290/fisheries-of-the-exclusive-economic-zone-off-alaska-north-pacific-halibut-and-sablefish-individual"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "97ff6b3304290e7e5b996dd642a393ea72a1176e8f303e1321ea016c8706fd2c",
+      "previousHash": "284a72a4495865fb76a16f325691f21b1bcbec300867eb94ea360ba1b7f10004",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "df9c4dae320c07ab52fe5f0694657f3c1c0050bce408fa132cc1bbf6fb3aebde",
+      "previousHash": "75bc2a66173adc627e99c72909bcf367821ebd6e9d751a57c8b80f9e487f8513",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

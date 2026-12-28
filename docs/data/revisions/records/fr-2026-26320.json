@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26320/agency-information-collection-activities-comment-request-application-for-the-educational-flexibility"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "3a7a5fa6d6c60257c2f679f90c5f45521b2bc76d8a094ee72449c128a890bf73",
+      "previousHash": "7c2ac07eaefa05a6af2216ae7727c893b182103ef5abfcb317514a3f33eaf98b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

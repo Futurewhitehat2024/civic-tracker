@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26275/self-regulatory-organizations-cboe-exchange-inc-notice-of-filing-and-immediate-effectiveness-of-a"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "c02609820680ae82b12e349007618f7925ba81d770ba0f094f33331c1898b24b",
+      "previousHash": "0573aaf54646e2563d715815f1ac7b18e1e187ec406b6b533aa52f226d3fc411",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

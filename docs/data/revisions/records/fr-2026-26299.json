@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26299/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-georgia"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "68eb3daafa8e8b0e10a94eee28577f557f7edcabeaa7be548fd47477ab1d694b",
+      "previousHash": "79e9250a8dfe36c9b185ba2b7dea82914fbc11c4b11bf52b95c1d3c79acdedd3",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

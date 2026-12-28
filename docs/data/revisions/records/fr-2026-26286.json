@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26286/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-notice-of-intent-to-conduct"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "c32241d82652c35d308f248118b24d297811641cdf4ef1ca44a7262ce145bb83",
+      "previousHash": "0d8bebcc3d44d601da8778fae8df6bc396626269066cd15d89e68b6c43007e09",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

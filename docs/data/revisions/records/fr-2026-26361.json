@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26361/magnuson-stevens-fishery-conservation-and-management-act-provisions-atlantic-coastal-fisheries"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "885e638116922a3711f314667740ed42ee6e4e508f7b41aac612d9dc498b3790",
+      "previousHash": "37e1da818eba4bae31b21174e52d35d790962459377f271ae2d009e711097faf",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

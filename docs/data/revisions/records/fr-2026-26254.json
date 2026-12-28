@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26254/self-regulatory-organizations-miami-international-securities-exchange-llc-notice-of-filing-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "c0b58ab78fb32f3b05e0b2e85d090beb31ae55373f30d846a126b92b8e584d54",
+      "previousHash": "409d7eb049c4988617661b5c2fc0f85d12ef65f567bf54c61e016c9f09cf3e39",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

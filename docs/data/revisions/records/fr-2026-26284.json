@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26284/agency-information-collection-activities-proposed-information-collection-request-comment-request"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "5ebb08a72d62f35c9abdd85e5594a625fbb6e9b99f2e4aa790a5d5a4945a0a28",
+      "previousHash": "b86287c29e0e2e14e2277549609e08cbf15e963cb58ccf7ac51ed94a0285d3d8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

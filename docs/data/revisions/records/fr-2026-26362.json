@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26362/agency-information-collection-activities-proposed-collection-comment-request-disaster-assistance"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "7ae9d66804d91d622a529e2fc37e625784bd8efd456d5c62c470bb99be122542",
+      "previousHash": "db437a230c354ba2378eb51feab986a377204bc1c8169f776691d00af88a491e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

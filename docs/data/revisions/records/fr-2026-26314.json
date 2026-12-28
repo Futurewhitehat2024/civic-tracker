@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26314/agency-information-collection-activities-proposed-collection-comment-request-direct-housing"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "f20739d4fec0731b6450c4f477fa244c89b275d4f405078afffb375b14cf1a5a",
+      "previousHash": "b3c5479022e6c7c1ec2a24ef26c7d84518ce6925e98001ebbafc1b8bf73b8b00",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

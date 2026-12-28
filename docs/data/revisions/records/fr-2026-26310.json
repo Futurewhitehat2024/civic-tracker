@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26310/commission-information-collection-activities-ferc-583-comment-request-extension"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "46057c8e721753bb58eb2fb3d3543d5316dcbb43e9b9ea85144ffe1ea2dc4197",
+      "previousHash": "97d4f9f9d94dccfb449c4196e9d01cbf82481d55a17e29260815de64d63ea243",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

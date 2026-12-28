@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26308/florida-gas-transmission-llc-notice-of-schedule-for-the-preparation-of-an-environmental-assessment"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "8cc95a9f847fe4e15f95f8ab3458a97c1a693885bf23f48d212ce1a7a2dfadfe",
+      "previousHash": "d496128200140479543da3f9be27a44de977102c20bd2fe91ef0249b3d0bb2ca",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

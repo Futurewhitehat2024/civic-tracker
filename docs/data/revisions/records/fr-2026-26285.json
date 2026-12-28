@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26285/agency-information-collection-activities-renewal-of-an-approved-information-collection-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "ea7bd4767d8ffefe63ff10e65ba24361dcc9b329b04c9f2b74c600b00825bbf0",
+      "previousHash": "dded19a13b8a0e9389f8f9aa98507bbb014a3826121c85c945f9747a2ac03a53",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

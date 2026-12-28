@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26304/order-under-consumer-product-safety-act-section-15c1-15-usc-2064c1"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "ae7f6b039319c9d1be90deee2bb17cd7c8a4c45ef97d8acb1f99fbc7a1dcea11",
+      "previousHash": "2db046f0024d180bf04de1a212fd15000186ed3b71d7ef61bcac26d1f14af651",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

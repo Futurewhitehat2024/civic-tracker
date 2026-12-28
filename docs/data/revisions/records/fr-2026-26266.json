@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26266/self-regulatory-organizations-nyse-national-inc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "12838d3a1f1b07661e5aa82fd6c58388a9fbf9da2bd656c7a64dfa3071c3b327",
+      "previousHash": "2066bc46ec8e5cd59b6f956be785cd91f90d5f9a6c5dc1966fe1d9ee13ae0c03",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

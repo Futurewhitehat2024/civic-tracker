@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26274/self-regulatory-organizations-cboe-byx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "f602ebe807f18686668c74a7de88ca76c693185c565e1f3b6b3ab879edec862a",
+      "previousHash": "331b5295c6400f8b07a2f9ab74da72d2ed58692139739619db764a06f1ce5d24",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

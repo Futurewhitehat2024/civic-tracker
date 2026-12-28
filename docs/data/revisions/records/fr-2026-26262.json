@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26262/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "6a3acd2eb66778dba749d86065bbdab76332056ef6731b0eaa3015d9a682bac4",
+      "previousHash": "1835e57da82464bf90f505c8625a0b96b8017582668f288c6bdb8b54be414905",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

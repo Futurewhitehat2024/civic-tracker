@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26243/idaho-notice-of-determination-of-adequacy-of-idahos-research-development-and-demonstration-permit"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "34fced918ab693e3512e1a5d47ce4fa3cd4c67000d0d1038bb54eaba7e6310dc",
+      "previousHash": "0d784a2c670510ab2db08f238afc4f7f173dcae136d505e536e6ad1c8c4ee0f5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

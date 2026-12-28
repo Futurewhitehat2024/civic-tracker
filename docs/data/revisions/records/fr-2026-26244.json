@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26244/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "7a8893b0333f5bbe61c6071a5fee742278b172c93e86f06ab5f19174c26e9064",
+      "previousHash": "4098695ba100ebb37cd07687ae7462988f52cab6843a1b033283852cc879a747",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

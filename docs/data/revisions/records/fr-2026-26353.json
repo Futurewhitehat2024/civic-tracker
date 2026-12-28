@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26353/intent-to-request-revision-from-omb-of-one-current-public-collection-of-information-real-id-minimum"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "c72ebf6a73fa8eb373c60d044ea38aa3120680aa65f8de716b622a6fe8a20229",
+      "previousHash": "fb95da060622ee084232d0484d2888717b95bf645bb60030e5ee1bb728d231a4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

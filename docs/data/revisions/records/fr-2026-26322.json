@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26322/agency-information-collection-activities-recordation-of-location-notices-and-mining-claims-payment"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "bdd5e89f240a67526e067b1cc89931c7ef5e4fef460dd3c94e78dc677e8a7d52",
+      "previousHash": "674b6f6a2dfaf19fd90169fbb134a4e84b5b44d546b70c45754115380e3b385b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

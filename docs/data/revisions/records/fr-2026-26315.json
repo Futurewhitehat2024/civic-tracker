@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26315/information-collection-being-reviewed-by-the-federal-communications-commission-under-delegated"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "09a18dae47e554269c4c67b186e5713b361554a6d4c5cb2b9c249a45f44b0426",
+      "previousHash": "e217ef2e40f0b4b21ee7a40a4ef2c978235518206dc37d466279b8f836556e88",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26342/environmental-management-site-specific-advisory-board-northern-new-mexico"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "b1719ad77fb3cf48b8aa5d70dba2795136a2d23fae30f918d1ad6a269908ee9f",
+      "previousHash": "4885d0a76927849f9e539094928d5dd408a068c0323fbfcfa2dde9d04b18dadd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

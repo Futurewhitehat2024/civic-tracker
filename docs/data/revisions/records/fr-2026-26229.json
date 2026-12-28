@@ -70,6 +70,35 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26229/determination-regarding-price-based-beef-safeguard-under-the-us-australia-free-trade-agreement"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "18d9b108f37100f9f034c7ea8188251aad6b622bb35f172a59577feb4d19c44f",
+      "previousHash": "06992b5451aeb211b8cd56404c9286bc5f2199c4c9981daa255c68d702f40471",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "hts",
+            "tariff",
+            "ustr"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

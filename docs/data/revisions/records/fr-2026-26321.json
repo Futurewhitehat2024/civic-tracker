@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26321/notice-of-lodging-of-proposed-consent-decree-under-the-clean-water-act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "2f98a2781e6e94702256d47bbd57d78548eee10b938d83addeb8509171577c74",
+      "previousHash": "a783a56979b843b8bc20679d65e2be3e4f9bc9a9f0810cadc6eb636f2a502247",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

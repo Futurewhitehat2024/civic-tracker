@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26307/notice-of-intent-to-extend-and-revise-a-previously-approved-information-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "bfebfae0706107dcdc5039b744f12e94cd5e23e69d5ae779d21b8b1c3f224c38",
+      "previousHash": "21e1ef04c89b1bea6b7509df9304cf4d69276368ed436e89a1524a27b4ec5ea0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

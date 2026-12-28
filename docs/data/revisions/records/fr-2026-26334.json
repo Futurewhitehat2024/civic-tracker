@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26334/allocation-of-assets-in-single-employer-plans-valuation-of-benefits-and-assets-expected-retirement"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "ef55059c9383e8225bb84502efa4968e40ce6651fd19d8f020ba73d621a92bed",
+      "previousHash": "7665b9134f92a0e9fe9b77522880dd6315b8423ca2ad77ea993c9cc2d3320dea",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

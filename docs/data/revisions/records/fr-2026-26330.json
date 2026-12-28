@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/28/2026-26330/30-day-notice-of-proposed-information-collection-medical-clearance-update-form"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T08:37:51-05:00",
+      "action": "changed",
+      "hash": "90a2840a0b059d8ace6de7ce50ebd87706b4940eaf99d57d67f78cfca47b8f5d",
+      "previousHash": "4c1407a214cacb93ab46305cd1b07409a08d8b18570b5c59fa885094d479d12b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
