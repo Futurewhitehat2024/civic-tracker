@@ -100,6 +100,34 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "6786d3db3a49a28e2d8fd366c0e7d930f11f3fdd992ed557bc5a21c4bf8676f7",
+      "previousHash": "e4414eeface930c9edc18b72c85b461ca4ea87861068e728f474e8242d259aae",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita",
+            "tariff"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

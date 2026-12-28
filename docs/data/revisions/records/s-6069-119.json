@@ -206,6 +206,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "1bf55e9807bfe54300677ce6ca4bf9e09ab826ed41d383d497f42ed3bdce1ed2",
+      "previousHash": "a3c1c32db2a1a07bd3537e91fbd4fd14640587b815189a1e854087dcc852891e",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Read twice and referred to the Committee on Finance.",
+          "to": "Read twice and referred to the Committee on Finance. (Sponsor introductory remarks on measure: CR S6747-6748)"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

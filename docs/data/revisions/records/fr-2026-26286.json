@@ -100,6 +100,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "78ce9b134ec5eed3b8b1037a95b235793caf890a45a39c1aaaf3b262dbdbcc5e",
+      "previousHash": "0d8bebcc3d44d601da8778fae8df6bc396626269066cd15d89e68b6c43007e09",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NRC-2026-5578-0003"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

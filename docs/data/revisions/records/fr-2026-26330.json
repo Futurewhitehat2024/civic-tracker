@@ -100,6 +100,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 3,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "9498918233bad57e90413f386166c57c2cb4b677c85fd617963ca81c54ded6b3",
+      "previousHash": "4c1407a214cacb93ab46305cd1b07409a08d8b18570b5c59fa885094d479d12b",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOS_FRDOC_0001-7364"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

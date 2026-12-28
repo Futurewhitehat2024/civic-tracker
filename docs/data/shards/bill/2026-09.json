@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -3727,6 +3727,78 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Transportation and Infrastructure.",
       "identifier": "H.R. 10383",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10384-119",
+      "kind": "bill",
+      "title": "To authorize the Secretary of the Army to conduct a study to determine the feasibility of carrying out a project for flood risk management, including riverbank stabilization, ecosystem restoration, and recreation, along the Maumee River in the vicinity of Glass City Riverwalk, Toledo, Ohio, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10384",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10384",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10385-119",
+      "kind": "bill",
+      "title": "To amend the Water Resources Development Act of 1992 to increase the amount of funds authorized for the Secretary of the Army to carry out wastewater infrastructure projects in Village of Kelleys Island, Ohio, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10385",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10385",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10386-119",
+      "kind": "bill",
+      "title": "To amend the Water Resources Development Act of 1992 to increase the amount and purposes of funds authorized for the Secretary of the Army to carry out water and wastewater infrastructure projects in Toledo and Oregon, Ohio, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10386",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10386",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10388-119",
+      "kind": "bill",
+      "title": "To clarify and update Federal policy governing operation and maintenance of the Toussaint River Federal navigation project in Carroll Township, Ohio, as authorized under section 107 of the River and Harbor Act of 1960, and for other purposes.",
+      "date": "2026-09-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10388",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Transportation and Infrastructure.",
+      "identifier": "H.R. 10388",
       "chamber": "house",
       "documentType": null,
       "tags": [],

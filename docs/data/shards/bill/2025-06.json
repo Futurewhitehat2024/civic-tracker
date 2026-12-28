@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -559,6 +559,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 4180",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4186-119",
+      "kind": "bill",
+      "title": "Connecting Students with Mental Health Services Act",
+      "date": "2025-06-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4186",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 4186",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2107,6 +2125,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 3979",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3994-119",
+      "kind": "bill",
+      "title": "Understanding Student Parent Outcomes Act of 2025",
+      "date": "2025-06-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3994",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 3994",
       "chamber": "house",
       "documentType": null,
       "tags": [],

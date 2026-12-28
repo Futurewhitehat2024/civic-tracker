@@ -1115,6 +1115,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 45,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "f389ab0e3d9c1f331449bc36331a2f792d69561d33ffd3b018593adab3493fb2",
+      "previousHash": "932571d9ea14de84564135757c9ec24907bec6ce160421634158bb9c0a173ba3",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
+          "to": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote. (CR S6814)"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

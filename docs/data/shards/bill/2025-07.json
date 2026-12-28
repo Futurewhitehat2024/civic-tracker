@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -2099,6 +2099,24 @@
       }
     },
     {
+      "id": "s-2330-119",
+      "kind": "bill",
+      "title": "Preparing And Retaining All (PARA) Educators Act",
+      "date": "2025-07-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2330",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 2330",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-2347-119",
       "kind": "bill",
       "title": "Equal Health Care for All Act",
@@ -3151,6 +3169,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "S. 2219",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2221-119",
+      "kind": "bill",
+      "title": "SAWMILL Act",
+      "date": "2025-07-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2221",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "identifier": "S. 2221",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

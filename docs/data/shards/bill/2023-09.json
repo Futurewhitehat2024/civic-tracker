@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -361,6 +361,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Environment and Public Works.",
       "identifier": "S. 2928",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2931-118",
+      "kind": "bill",
+      "title": "Protecting Future Farmland Act of 2023",
+      "date": "2023-09-26",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2931",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "identifier": "S. 2931",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

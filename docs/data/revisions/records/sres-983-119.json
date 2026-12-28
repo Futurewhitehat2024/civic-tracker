@@ -310,6 +310,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 13,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "65fb0dbf6fea112a66459436fb485686ff96cab46d561e02c609adbe219ff796",
+      "previousHash": "d9d6a80a4882c030ad9efc8c2ab17f3980326237d3f9c898a79cb4411d586ff1",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+          "to": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S6760)"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

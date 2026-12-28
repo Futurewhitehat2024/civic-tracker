@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -173,6 +173,24 @@
       }
     },
     {
+      "id": "hr-4236-118",
+      "kind": "bill",
+      "title": "1890s Advancing and Building Leadership and Excellence Opportunity Act of 2023",
+      "date": "2023-07-28",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4236",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+      "identifier": "H.R. 4236",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-4290-118",
       "kind": "bill",
       "title": "Acequia Communities Empowered by Qualifying Upgrades for Infrastructure Act",
@@ -199,6 +217,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 4832",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4990-118",
+      "kind": "bill",
+      "title": "Reclaiming the Solar Supply Chain Act of 2023",
+      "date": "2023-07-28",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4990",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy, Climate and Grid Security.",
+      "identifier": "H.R. 4990",
       "chamber": "house",
       "documentType": null,
       "tags": [],

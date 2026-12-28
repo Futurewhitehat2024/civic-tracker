@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -1325,6 +1325,24 @@
       }
     },
     {
+      "id": "hr-6532-119",
+      "kind": "bill",
+      "title": "PATHS to Tutor Act of 2025",
+      "date": "2025-12-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6532",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 6532",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-6542-119",
       "kind": "bill",
       "title": "First Home Savings Opportunity Act of 2025",
@@ -2233,6 +2251,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
       "identifier": "H.R. 5875",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6070-119",
+      "kind": "bill",
+      "title": "Community Connect Grant Program Act of 2025",
+      "date": "2025-12-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6070",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "identifier": "H.R. 6070",
       "chamber": "house",
       "documentType": null,
       "tags": [],

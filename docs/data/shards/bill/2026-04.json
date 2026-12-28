@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -380,6 +380,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2160; text: CR S2180)",
       "identifier": "S.Res. 719",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7331-119",
+      "kind": "bill",
+      "title": "Dakota Mainstem Water Supply Project Feasibility Study Act",
+      "date": "2026-04-29",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7331",
+      "source": "Congress.gov",
+      "summary": "Subcommittee Hearings Held",
+      "identifier": "H.R. 7331",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -1045,6 +1063,24 @@
       "source": "Congress.gov",
       "summary": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 401.",
       "identifier": "S. 4378",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4385-119",
+      "kind": "bill",
+      "title": "Community Connect Grant Program Act of 2026",
+      "date": "2026-04-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4385",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "identifier": "S. 4385",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1783,6 +1819,24 @@
       "source": "Congress.gov",
       "summary": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
       "identifier": "H.R. 6848",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7288-119",
+      "kind": "bill",
+      "title": "Western South Dakota Water Supply Project Feasibility Study Act",
+      "date": "2026-04-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7288",
+      "source": "Congress.gov",
+      "summary": "Subcommittee Hearings Held",
+      "identifier": "H.R. 7288",
       "chamber": "house",
       "documentType": null,
       "tags": [],

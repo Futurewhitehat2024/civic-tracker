@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -20,6 +20,24 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 7733",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3936-119",
+      "kind": "bill",
+      "title": "USDA Loan Modernization Act",
+      "date": "2026-02-26",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3936",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+      "identifier": "S. 3936",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -1045,6 +1063,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 3865",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3868-119",
+      "kind": "bill",
+      "title": "Count the Crimes to Cut Act",
+      "date": "2026-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3868",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 3868",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

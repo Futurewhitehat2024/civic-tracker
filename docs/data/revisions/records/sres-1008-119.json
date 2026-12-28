@@ -381,6 +381,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 15,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "changed",
+      "hash": "5eeb27431eb01726086e9d8c24ec8b63c0a40557d431437e59835c39c1354729",
+      "previousHash": "cdc0c27cd9ccaddac3a86650b15a7ad8321adb5bbe8dd24803990606067e92a7",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Referred to the Committee on Rules and Administration.",
+          "to": "Referred to the Committee on Rules and Administration. (text: CR S6822)"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

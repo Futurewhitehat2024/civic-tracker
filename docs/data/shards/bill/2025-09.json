@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -55,6 +55,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 5664",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5668-119",
+      "kind": "bill",
+      "title": "Stronger Schools Act",
+      "date": "2025-09-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5668",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 5668",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -533,6 +551,24 @@
       }
     },
     {
+      "id": "hr-5524-119",
+      "kind": "bill",
+      "title": "Universal Prekindergarten and Early Childhood Education Act of 2025",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5524",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 5524",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5526-119",
       "kind": "bill",
       "title": "Biosimilar Red Tape Elimination Act",
@@ -757,6 +793,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 2858",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2892-119",
+      "kind": "bill",
+      "title": "Jumpstart on College Act",
+      "date": "2025-09-18",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2892",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+      "identifier": "S. 2892",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1315,6 +1369,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Ways and Means.",
       "identifier": "H.R. 5390",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5399-119",
+      "kind": "bill",
+      "title": "Equitable Arts Education Enhancement Act",
+      "date": "2025-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5399",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.R. 5399",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,0 +1,75 @@
+{
+  "id": "fl-citrus-9304",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-28T16:30:00-05:00",
+      "action": "added",
+      "hash": "f92eb002d419472d09780778369fdcec4ae604b6fbb37ca224e1f9f6b02b9e9a",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-07"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-citrus-9304"
+        },
+        "identifier": {
+          "from": null,
+          "to": "9304"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12017"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Citrus County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Value Adjustment Board"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "CANCELLED - Value Adjustment Board Special Magistrate Hearings"
+        },
+        "url": {
+          "from": null,
+          "to": "https://citrusclerk.portal.civicclerk.com/event/9304"
+        }
+      }
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T08:37:51-05:00",
+  "updated": "2026-12-28T16:30:00-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T08:37:51-05:00"
+    "asOf": "2026-12-28T16:30:00-05:00"
   },
   "items": [
     {
@@ -2359,6 +2359,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
       "identifier": "H.R. 349",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-388-119",
+      "kind": "bill",
+      "title": "Cattle Fever Tick Eradication Program Enhancement Act",
+      "date": "2025-02-14",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/388",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
+      "identifier": "H.R. 388",
       "chamber": "house",
       "documentType": null,
       "tags": [],
