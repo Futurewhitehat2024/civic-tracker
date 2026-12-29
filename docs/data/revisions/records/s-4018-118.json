@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/4018"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T21:03:53-05:00",
+      "action": "changed",
+      "hash": "d296f56308452c95ef00240e5f688b6186851a87326a88d18a8fb23143a0271d",
+      "previousHash": "8d081413a5bc75851aaaada1d4d1ad305237dd5f838f8fbb9a918224f377260a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

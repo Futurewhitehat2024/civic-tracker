@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/4236"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T21:03:53-05:00",
+      "action": "changed",
+      "hash": "517e9f2fc33f50361a103f8be8ae06aec15eaff44f002c9b6dd2e113ed5047ff",
+      "previousHash": "b6354f09403a656a7b5f3ea2527ff75eafc37b3ce363b468ec7fb44f9c85993e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

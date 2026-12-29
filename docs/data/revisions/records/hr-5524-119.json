@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/5524"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T21:03:53-05:00",
+      "action": "changed",
+      "hash": "6cb24d119e57379829797ddf6bd4f103a291ddb6b77e295d87c2f513e14d3697",
+      "previousHash": "66c15d4458374d8ba64958aa0b1d450fc1ccdda6dc3d0810d4e48b152098054a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

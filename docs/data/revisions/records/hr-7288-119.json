@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/7288"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-28T21:03:53-05:00",
+      "action": "changed",
+      "hash": "4c00e2d20ca31438cb2ef0dcc20d6cd0647dd759878987a08f49ed2fe4d36a79",
+      "previousHash": "79b717e8725857504e99df8cc6ccff0cd97f7ef817af23e4bce2622142d9ec4e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

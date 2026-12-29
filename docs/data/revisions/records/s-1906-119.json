@@ -1,0 +1,30 @@
+{
+  "id": "s-1906-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-28T21:03:53-05:00",
+      "action": "changed",
+      "hash": "4066e21faff827c8d3d1230fe43518f6067f41fc59afd396310ded62f72e16e2",
+      "previousHash": "95a551b6d5d89d21221e04bcebb36b0212394a90e82cfbf783d6b24f441c7aa0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}
