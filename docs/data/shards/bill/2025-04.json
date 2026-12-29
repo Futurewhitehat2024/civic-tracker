@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T21:03:53-05:00",
+  "updated": "2026-12-29T04:25:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T21:03:53-05:00"
+    "asOf": "2026-12-29T04:25:04-05:00"
   },
   "items": [
     {
@@ -2773,6 +2773,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 2797",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2799-119",
+      "kind": "bill",
+      "title": "Closing the Bump Stock Loophole Act of 2025",
+      "date": "2025-04-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2799",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on the Judiciary, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 2799",
       "chamber": "house",
       "documentType": null,
       "tags": [],

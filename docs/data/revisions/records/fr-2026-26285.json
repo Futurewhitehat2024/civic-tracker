@@ -155,6 +155,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 5,
+      "at": "2026-12-29T04:25:04-05:00",
+      "action": "changed",
+      "hash": "480893162cd2d4bc5ce50cc1f9cdbf2aeec4bd73ed2357e548e5cdfb5aeab2d1",
+      "previousHash": "3f7449cd2c4deea1677f453d4e9a1c5ba6218651c5c883460498d646546e12ab",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": "https://www.regulations.gov/commenton/ASC_FRDOC_0001-0202",
+          "to": "https://www.regulations.gov/commenton/ASC-2026-0265-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

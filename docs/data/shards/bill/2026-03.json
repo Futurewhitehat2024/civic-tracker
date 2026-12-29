@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-28T21:03:53-05:00",
+  "updated": "2026-12-29T04:25:04-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-28T21:03:53-05:00"
+    "asOf": "2026-12-29T04:25:04-05:00"
   },
   "items": [
     {
@@ -2017,24 +2017,6 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Financial Services.",
       "identifier": "H.R. 7888",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-3553-119",
-      "kind": "bill",
-      "title": "BRUSH Fires Act",
-      "date": "2026-03-05",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3553",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by Unanimous Consent.",
-      "identifier": "H.R. 3553",
       "chamber": "house",
       "documentType": null,
       "tags": [],
