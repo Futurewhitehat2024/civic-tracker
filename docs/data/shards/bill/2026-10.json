@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -937,6 +937,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Emergency Management and Technology.",
       "identifier": "H.R. 10899",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-220-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States relating to a national referendum process.",
+      "date": "2026-10-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/220",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 220",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2935,6 +2953,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Border Security and Enforcement.",
       "identifier": "H.R. 10698",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-218-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to abolish the electoral college and to provide for the direct election of the President and Vice President of the United States.",
+      "date": "2026-10-01",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/218",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 218",
       "chamber": "house",
       "documentType": null,
       "tags": [],

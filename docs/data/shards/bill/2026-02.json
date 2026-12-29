@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -199,6 +199,114 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 451.",
       "identifier": "H.R. 6541",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6550-119",
+      "kind": "bill",
+      "title": "American FIRST Act of 2025",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6550",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 454.",
+      "identifier": "H.R. 6550",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6551-119",
+      "kind": "bill",
+      "title": "New BANK Act of 2025",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6551",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 455.",
+      "identifier": "H.R. 6551",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6552-119",
+      "kind": "bill",
+      "title": "Bank-Fintech Partnership Enhancement Act",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6552",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 456.",
+      "identifier": "H.R. 6552",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6554-119",
+      "kind": "bill",
+      "title": "Community Bank Representation Act",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6554",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 458.",
+      "identifier": "H.R. 6554",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6555-119",
+      "kind": "bill",
+      "title": "Enhancing Bank Resolution Participation Act",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6555",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 459.",
+      "identifier": "H.R. 6555",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6570-119",
+      "kind": "bill",
+      "title": "Merger Agreement Approvals Clarity and Predictability Act",
+      "date": "2026-02-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6570",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 460.",
+      "identifier": "H.R. 6570",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -775,6 +883,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on the Judiciary, House Administration, Oversight and Government Reform, and Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 7583",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-72-119",
+      "kind": "bill",
+      "title": "Relating to a national emergency by the President on February 1, 2025.",
+      "date": "2026-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/72",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+      "identifier": "H.J.Res. 72",
       "chamber": "house",
       "documentType": null,
       "tags": [],

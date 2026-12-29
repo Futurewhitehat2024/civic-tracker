@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -685,6 +685,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "H.R. 7685",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8958-118",
+      "kind": "bill",
+      "title": "NASA Reauthorization Act of 2024",
+      "date": "2024-09-24",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8958",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "H.R. 8958",
       "chamber": "house",
       "documentType": null,
       "tags": [],

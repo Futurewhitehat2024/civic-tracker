@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -541,6 +541,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Armed Services.",
       "identifier": "S. 5601",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sjres-218-119",
+      "kind": "bill",
+      "title": "A joint resolution proposing an amendment to the Constitution of the United States to abolish the electoral college and to provide for the direct election of the President and Vice President of the United States.",
+      "date": "2026-09-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/218",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S.J.Res. 218",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3457,6 +3475,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 622.",
       "identifier": "H.R. 979",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9834-119",
+      "kind": "bill",
+      "title": "No Racketeers on our Shores Act",
+      "date": "2026-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9834",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.",
+      "identifier": "H.R. 9834",
       "chamber": "house",
       "documentType": null,
       "tags": [],

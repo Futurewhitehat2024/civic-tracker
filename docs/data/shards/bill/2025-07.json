@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -2179,6 +2179,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Energy and Commerce.",
       "identifier": "H.Con.Res. 44",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-107-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to prohibit voting in Federal, State, or local elections by individuals who are not citizens of the United States.",
+      "date": "2025-07-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/107",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 107",
       "chamber": "house",
       "documentType": null,
       "tags": [],

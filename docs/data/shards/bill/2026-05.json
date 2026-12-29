@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -937,6 +937,42 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 36 - 4.",
       "identifier": "H.R. 3087",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3482-119",
+      "kind": "bill",
+      "title": "Veterans Community Care Scheduling Improvement Act",
+      "date": "2026-05-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3482",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "H.R. 3482",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-3726-119",
+      "kind": "bill",
+      "title": "Fisher House Availability Act of 2026",
+      "date": "2026-05-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3726",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "H.R. 3726",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -2647,6 +2683,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 552.",
       "identifier": "H.R. 1163",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2137-119",
+      "kind": "bill",
+      "title": "Review Every Veterans Claim Act of 2025",
+      "date": "2026-05-04",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2137",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 549.",
+      "identifier": "H.R. 2137",
       "chamber": "house",
       "documentType": null,
       "tags": [],

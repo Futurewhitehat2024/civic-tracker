@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -37,6 +37,24 @@
       "source": "Congress.gov",
       "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 23.",
       "identifier": "H.R. 5775",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6835-119",
+      "kind": "bill",
+      "title": "Veterans STAND Act",
+      "date": "2026-06-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6835",
+      "source": "Congress.gov",
+      "summary": "Subcommittee Hearings Held",
+      "identifier": "H.R. 6835",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -235,6 +253,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Ways and Means, and in addition to the Committees on Education and Workforce, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 9519",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-198-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to repeal the seventeenth article of amendment.",
+      "date": "2026-06-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/198",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 198",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1739,6 +1775,24 @@
       }
     },
     {
+      "id": "hjres-196-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States regarding the right to vote.",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/196",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 196",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8312-119",
       "kind": "bill",
       "title": "Fraud Prevention and Accountability Act",
@@ -3170,6 +3224,24 @@
       "summary": "Committee on Indian Affairs. Hearings held.",
       "identifier": "S. 630",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6047-119",
+      "kind": "bill",
+      "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026",
+      "date": "2026-06-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6047",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "H.R. 6047",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

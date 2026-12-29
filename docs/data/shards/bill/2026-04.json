@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -479,6 +479,42 @@
       }
     },
     {
+      "id": "s-3647-119",
+      "kind": "bill",
+      "title": "Disabled Veterans Dignity Act of 2026",
+      "date": "2026-04-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3647",
+      "source": "Congress.gov",
+      "summary": "Committee on Veterans' Affairs. Hearings held.",
+      "identifier": "S. 3647",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-3988-119",
+      "kind": "bill",
+      "title": "Veterans STAND Act",
+      "date": "2026-04-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3988",
+      "source": "Congress.gov",
+      "summary": "Committee on Veterans' Affairs. Hearings held.",
+      "identifier": "S. 3988",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-4043-119",
       "kind": "bill",
       "title": "Health Care for Homeless Veterans Act",
@@ -487,6 +523,24 @@
       "source": "Congress.gov",
       "summary": "Committee on Veterans' Affairs. Hearings held.",
       "identifier": "S. 4043",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4400-119",
+      "kind": "bill",
+      "title": "Optimizing the VA Workforce for Veterans Act of 2026",
+      "date": "2026-04-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4400",
+      "source": "Congress.gov",
+      "summary": "Committee on Veterans' Affairs. Hearings held.",
+      "identifier": "S. 4400",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1117,6 +1171,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 4391",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sjres-186-119",
+      "kind": "bill",
+      "title": "A joint resolution proposing an amendment to the Constitution of the United States relative to the fundamental right to vote.",
+      "date": "2026-04-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/186",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary. (text: CR S2055)",
+      "identifier": "S.J.Res. 186",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1963,6 +2035,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 4330",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4341-119",
+      "kind": "bill",
+      "title": "Faster Department of Veterans Affairs Construction Act of 2026",
+      "date": "2026-04-16",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4341",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "S. 4341",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -703,6 +703,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "H.R. 4593",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5577-119",
+      "kind": "bill",
+      "title": "NFIP Extension Act of 2026",
+      "date": "2026-01-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5577",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 391.",
+      "identifier": "H.R. 5577",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1747,6 +1765,24 @@
       "source": "Congress.gov",
       "summary": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-434, Part I.",
       "identifier": "H.R. 2405",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2641-119",
+      "kind": "bill",
+      "title": "To amend the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 to require all Federal contractors to participate in the E-verify program.",
+      "date": "2026-01-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2641",
+      "source": "Congress.gov",
+      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 17 - 8.",
+      "identifier": "H.R. 2641",
       "chamber": "house",
       "documentType": null,
       "tags": [],

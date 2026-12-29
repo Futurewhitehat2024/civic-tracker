@@ -1,0 +1,75 @@
+{
+  "id": "fl-jackson-836",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-29T13:44:40-05:00",
+      "action": "added",
+      "hash": "6a2eafd8ab547b949e8483e16cc19e9fd0749b8886828b295f7f44b05a83c107",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-jackson-836"
+        },
+        "identifier": {
+          "from": null,
+          "to": "836"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12063"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Jackson County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "TDC Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "TDC Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://jacksoncofl.portal.civicclerk.com/event/836"
+        }
+      }
+    }
+  ]
+}

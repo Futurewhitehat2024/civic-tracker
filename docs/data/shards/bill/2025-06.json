@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -704,6 +704,24 @@
       "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "identifier": "S. 2195",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hjres-102-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States providing that the Senate is made more representative by adding twelve Senators to be elected using a national popular vote, and providing for twelve Electors at-large for President and Vice-President, who shall cast their ballots for the respective winners of the national popular vote.",
+      "date": "2025-06-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/102",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 102",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

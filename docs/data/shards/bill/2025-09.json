@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T07:59:17-05:00",
+  "updated": "2026-12-29T13:44:40-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T07:59:17-05:00"
+    "asOf": "2026-12-29T13:44:40-05:00"
   },
   "items": [
     {
@@ -1955,6 +1955,24 @@
       }
     },
     {
+      "id": "hjres-119-119",
+      "kind": "bill",
+      "title": "Proposing an amendment to the Constitution of the United States to set limits on Federal campaign contributions and spending, prohibit corporate spending in the political process, require Congress to develop a system of public campaign financing for all Federal candidates who qualify for the ballot, and allow the States to set reasonable limits on campaign contributions and spending in State and local elections, and for other purposes.",
+      "date": "2025-09-10",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/119",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.J.Res. 119",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-2693-119",
       "kind": "bill",
       "title": "District of Columbia Electronic Transmittal of Legislation Act",
@@ -2161,6 +2179,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 211.",
       "identifier": "H.R. 3673",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-4460-119",
+      "kind": "bill",
+      "title": "SAFE Guidance Act",
+      "date": "2025-09-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4460",
+      "source": "Congress.gov",
+      "summary": "Placed on the Union Calendar, Calendar No. 208.",
+      "identifier": "H.R. 4460",
       "chamber": "house",
       "documentType": null,
       "tags": [],
