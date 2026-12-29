@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/1646"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "changed",
+      "hash": "1801af10b31c953da6e062b33a11838c2e09839deab1dec3674a4b270b433a67",
+      "previousHash": "1f6973383be07f2db0ade1e9cbe41e0df82e137280e993d230e320a19697750f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

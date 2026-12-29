@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/4400"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "changed",
+      "hash": "4f087751a2c3de345f86b935392c1d0d658a7bb11c551555b183ef7771a83800",
+      "previousHash": "576bfce50d9d085614c24e36dd5acca3b40cf8f13284ee5a33793825117f44f1",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

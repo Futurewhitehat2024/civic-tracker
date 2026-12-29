@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/8958"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "changed",
+      "hash": "4f394bfbd8d9a7f2edcb599a20c497392a97ec1ada5a743a75ffcc849705b18b",
+      "previousHash": "f100f8d46fb7893f98f1a16ba3b94457c107f56bd1fc9bb0efd848eed1e3ef39",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

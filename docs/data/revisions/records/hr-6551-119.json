@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/6551"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "changed",
+      "hash": "dcdf50da2d8195ce4ac838f21d1d912ee85e7edf8ec5364660b5497ded7e1869",
+      "previousHash": "ba18390ba12eb3efc61e913c1313e7dd9e5eed62301c984ea6647c4eed3d23b0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

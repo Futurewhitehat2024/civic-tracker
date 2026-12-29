@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/186"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "changed",
+      "hash": "0998303a04895c7fe2262e56f804f38fec78e71c7fbbb0b049403802870944c6",
+      "previousHash": "763fc49e1675f4b1c4ef23821c5a9d1f563186549d42cf08228fa31c58269792",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

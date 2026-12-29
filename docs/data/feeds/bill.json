@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T13:44:40-05:00",
+  "updated": "2026-12-29T15:56:25-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T13:44:40-05:00"
+    "asOf": "2026-12-29T15:56:25-05:00"
   },
   "items": [
     {
@@ -76295,6 +76295,24 @@
       }
     },
     {
+      "id": "s-2156-119",
+      "kind": "bill",
+      "title": "MASS Act",
+      "date": "2025-06-24",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2156",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 2156",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-300-119",
       "kind": "bill",
       "title": "A resolution designating June 15, 2025, as \"World Elder Abuse Awareness Day\" and the month of June 2025 as \"Elder Abuse Awareness Month\".",
@@ -82730,6 +82748,24 @@
       "summary": "Referred to the House Committee on House Administration.",
       "identifier": "H.Res. 365",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1531-119",
+      "kind": "bill",
+      "title": "Assault Weapons Ban of 2025",
+      "date": "2025-04-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1531",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 1531",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -91495,6 +91531,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 886",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-889-119",
+      "kind": "bill",
+      "title": "Extreme Risk Protection Order Expansion Act of 2025",
+      "date": "2025-03-06",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/889",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on the Judiciary.",
+      "identifier": "S. 889",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

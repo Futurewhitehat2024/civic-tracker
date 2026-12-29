@@ -1,0 +1,70 @@
+{
+  "id": "fl-clay-2100",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-29T15:56:25-05:00",
+      "action": "added",
+      "hash": "ef126cd8002e40b26849464808760e789c50d2edae9444a119c33975312ca8ed",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-04"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-clay-2100"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2100"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12019"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Clay County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Construction Trade Licensing Board Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clay.primegov.com/Portal/Meeting?meetingTemplateId=9486"
+        }
+      }
+    }
+  ]
+}
