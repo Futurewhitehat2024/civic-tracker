@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/9621"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T07:59:17-05:00",
+      "action": "changed",
+      "hash": "e5b3487d50eba992b76470064cc3ada361a2de50e51bdf7fff355116872176eb",
+      "previousHash": "ca03e787d0d4ecca5a594859e4c439b3d0fa31aaa1d4d04ff0cf9a428f531543",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

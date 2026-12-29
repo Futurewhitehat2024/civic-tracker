@@ -30,6 +30,31 @@
           "to": "Buy Green Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T07:59:17-05:00",
+      "action": "changed",
+      "hash": "e081bfbb745a1968cb6aa434dbdb606a024657d59a6601bf1161a7bc62f76d72",
+      "previousHash": "29818098a0ed098f28d289116b3b03a3bd76bbf8addc761db88c2b2c4e9a1916",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

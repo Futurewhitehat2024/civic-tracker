@@ -30,6 +30,31 @@
           "to": "No Betting on Patients Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T07:59:17-05:00",
+      "action": "changed",
+      "hash": "460070ec39545f5615046d9e2ef7d07a215caf2ff63ad5481d02285fd2c82dec",
+      "previousHash": "0587c69cea9655f8143a0135fe17d0a99b8b64e98137b0d70d79abe053a8bb2c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

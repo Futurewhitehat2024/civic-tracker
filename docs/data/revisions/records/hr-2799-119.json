@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/2799"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-29T07:59:17-05:00",
+      "action": "changed",
+      "hash": "5ab8f44d291491d8a2966308fc726f1cf67f9f0a95dbe20b10f3812dd43b3f4a",
+      "previousHash": "0dcab86eb3ca4be681016fc4a5a5564277abf3725bf1080462ebad8fa6543ef6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
