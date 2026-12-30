@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "b4abfcfc850793fcfd36fef3987d90d17d116d161b495c75c8bce882bfede0a9",
+      "previousHash": "22c685036d9fb8de57885a05886c617e5fcff86adb2e55275b1b33dc4df3e21c",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend title XVIII of the Social Security Act to extend the Medicare work geographic index floor.",
+          "to": "Keep Physicians Serving Patients Act"
+        }
+      }
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -929,6 +929,24 @@
       }
     },
     {
+      "id": "sres-519-119",
+      "kind": "bill",
+      "title": "A resolution recognizing the achievements and contributions of the AH-64 Apache attack helicopter to the national defense of the United States and its allies and honoring the dedication, service, and sacrifice of the United States Army aviators, maintainers, and support personnel who operate and sustain the Apache.",
+      "date": "2026-01-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/519",
+      "source": "Congress.gov",
+      "summary": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "identifier": "S.Res. 519",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5169-119",
       "kind": "bill",
       "title": "Retire through Ownership Act",
@@ -1297,6 +1315,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Livestock, Dairy, and Poultry.",
       "identifier": "H.R. 5020",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5037-119",
+      "kind": "bill",
+      "title": "Middle Mile for Rural America Act",
+      "date": "2026-01-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5037",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+      "identifier": "H.R. 5037",
       "chamber": "house",
       "documentType": null,
       "tags": [],

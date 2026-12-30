@@ -210,6 +210,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "7f00b9b17a72ec894ae6b3bd3d4db7921a7271a4a42981c6d77f262bd39fe179",
+      "previousHash": "d19edfc69d981fcf9d5f950768e34937be3a40694c13a7ee8771e714dedec91d",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-18",
+          "to": "2026-12-30"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Presented to President.",
+          "to": "Signed by President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

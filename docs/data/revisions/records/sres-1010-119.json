@@ -461,6 +461,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 18,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "1e5c60730f4066197f3cd709c46be2d465b8a1fb5a507fb8eae3812903c230cf",
+      "previousHash": "9a737d17cd7b7ab7f5b606034f5ad4140320d7f444b12e6431b483ad34fa0c93",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Referred to the Committee on the Judiciary. (text: CR S6823)",
+          "to": "Referred to the Committee on the Judiciary."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

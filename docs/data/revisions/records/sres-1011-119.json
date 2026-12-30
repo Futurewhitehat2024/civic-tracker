@@ -286,6 +286,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 11,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "d4abd0355182ba4443d6c8a0cba2bb8042ad3372874a91496a6f7001b16cb86c",
+      "previousHash": "fdd3cd55883f871701bbd1e63dd3417209bbb1515439e2d1e9faba3c8202ed3d",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S6832; text: CR S6823)",
+          "to": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

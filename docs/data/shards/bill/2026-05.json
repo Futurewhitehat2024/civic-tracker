@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -1495,6 +1495,24 @@
       "source": "Congress.gov",
       "summary": "Became Public Law No: 119-91.",
       "identifier": "H.R. 972",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1305-119",
+      "kind": "bill",
+      "title": "Congratulating the Jewish War Veterans on the 130th anniversary of the organization's founding and honoring their commitment to Jewish war veterans.",
+      "date": "2026-05-19",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1305",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Veterans' Affairs.",
+      "identifier": "H.Res. 1305",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "deadlines",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "federal-register",
     "name": "Federal Register",
     "attribution": "Federal Register, National Archives and Records Administration",
     "termsUrl": "https://www.federalregister.gov/reader-aids/policy/legal-status",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -1130,6 +1130,67 @@
       ],
       "agencyTags": [
         "federal-communications-commission"
+      ]
+    },
+    {
+      "id": "fr-2026-26516-effective",
+      "recordId": "fr-2026-26516",
+      "kind": "effective",
+      "date": "2027-03-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Bank Appeals Process",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Treasury Department",
+        "Comptroller of the Currency"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "comptroller-of-the-currency"
+      ]
+    },
+    {
+      "id": "fr-2026-26568-comment-due",
+      "recordId": "fr-2026-26568",
+      "kind": "comment_due",
+      "date": "2027-03-01",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Form 990 Fiscal Sponsorship Reporting",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "internal-revenue-service"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/IRS-2026-1486-0001"
+    },
+    {
+      "id": "fr-2026-26575-effective",
+      "recordId": "fr-2026-26575",
+      "kind": "effective",
+      "date": "2027-03-01",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Trump Accounts Contribution Pilot Program",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Treasury Department",
+        "Internal Revenue Service"
+      ],
+      "agencyTags": [
+        "treasury-department",
+        "internal-revenue-service"
       ]
     },
     {
@@ -4401,6 +4462,27 @@
       "agencyTags": [
         "federal-deposit-insurance-corporation"
       ]
+    },
+    {
+      "id": "fr-2026-26571-comment-due",
+      "recordId": "fr-2026-26571",
+      "kind": "comment_due",
+      "date": "2027-02-16",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Airworthiness Directives; General Electric Company GE Aerospace Engines",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines",
+      "source": "Federal Register",
+      "documentType": "Proposed Rule",
+      "agencies": [
+        "Transportation Department",
+        "Federal Aviation Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-aviation-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-15326-0001"
     },
     {
       "id": "fr-2026-25434-effective",
@@ -8474,6 +8556,745 @@
         "federal-aviation-administration"
       ],
       "regulationsGovUrl": "https://www.regulations.gov/commenton/FAA-2026-2732-0001"
+    },
+    {
+      "id": "fr-2026-26518-comment-due",
+      "recordId": "fr-2026-26518",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Replacement/Initial Nonimmigrant Arrival-Departure Document",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26518/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0011-0099"
+    },
+    {
+      "id": "fr-2026-26520-comment-due",
+      "recordId": "fr-2026-26520",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Nonimmigrant Petition Based on Blanket L Petition",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26520/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2006-0050-0100"
+    },
+    {
+      "id": "fr-2026-26521-comment-due",
+      "recordId": "fr-2026-26521",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Carrier Documentation",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26521/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2015-0004-0040"
+    },
+    {
+      "id": "fr-2026-26522-comment-due",
+      "recordId": "fr-2026-26522",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Relief Under Former Section 212(c) of the Immigration and Nationality Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26522/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2006-0070-0074"
+    },
+    {
+      "id": "fr-2026-26523-comment-due",
+      "recordId": "fr-2026-26523",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Advance Permission To Enter as a Nonimmigrant",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26523/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0009-0077"
+    },
+    {
+      "id": "fr-2026-26524-comment-due",
+      "recordId": "fr-2026-26524",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Permission To Reapply for Admission Into the United States After Deportation or Removal",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26524/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0068-0057"
+    },
+    {
+      "id": "fr-2026-26525-comment-due",
+      "recordId": "fr-2026-26525",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Notice of Appeal or Motion",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0027-0118"
+    },
+    {
+      "id": "fr-2026-26526-comment-due",
+      "recordId": "fr-2026-26526",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Amerasian, Widow(er), or Special Immigrant",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26526/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0024-0108"
+    },
+    {
+      "id": "fr-2026-26527-comment-due",
+      "recordId": "fr-2026-26527",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Immigrant Petition by Standalone Investor; Immigrant Petition by Regional Center Investor",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26527/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0021-0102"
+    },
+    {
+      "id": "fr-2026-26528-comment-due",
+      "recordId": "fr-2026-26528",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0041-0068"
+    },
+    {
+      "id": "fr-2026-26529-comment-due",
+      "recordId": "fr-2026-26529",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26529/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0042-0116"
+    },
+    {
+      "id": "fr-2026-26530-comment-due",
+      "recordId": "fr-2026-26530",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Provisional Unlawful Presence Waiver",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26530/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2012-0003-4418"
+    },
+    {
+      "id": "fr-2026-26531-comment-due",
+      "recordId": "fr-2026-26531",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application by Refugee for Waiver of Inadmissibility Grounds",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26531/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2006-0042-0076"
+    },
+    {
+      "id": "fr-2026-26532-comment-due",
+      "recordId": "fr-2026-26532",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of the Foreign Residence Requirement of Section 212(e) of the Immigration and Nationality Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26532/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0012-0067"
+    },
+    {
+      "id": "fr-2026-26533-comment-due",
+      "recordId": "fr-2026-26533",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26533/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2006-0047-0083"
+    },
+    {
+      "id": "fr-2026-26534-comment-due",
+      "recordId": "fr-2026-26534",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Adjust Status From Temporary to Permanent Resident",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26534/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0019-0070"
+    },
+    {
+      "id": "fr-2026-26535-comment-due",
+      "recordId": "fr-2026-26535",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2016-0004-0039"
+    },
+    {
+      "id": "fr-2026-26536-comment-due",
+      "recordId": "fr-2026-26536",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Family Unity Benefits",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26536/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2009-0021-0096"
+    },
+    {
+      "id": "fr-2026-26537-comment-due",
+      "recordId": "fr-2026-26537",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Temporary Protected Status",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26537/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0013-0063"
+    },
+    {
+      "id": "fr-2026-26538-comment-due",
+      "recordId": "fr-2026-26538",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Consideration of Deferred Action for Childhood Arrivals",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26538/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2012-0012-0141"
+    },
+    {
+      "id": "fr-2026-26539-comment-due",
+      "recordId": "fr-2026-26539",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Action on an Approved Application or Petition",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26539/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0012-0100"
+    },
+    {
+      "id": "fr-2026-26540-comment-due",
+      "recordId": "fr-2026-26540",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Suspension of Deportation or Special Rule Cancellation of Removal (NACARA)",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26540/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0077-0069"
+    },
+    {
+      "id": "fr-2026-26541-comment-due",
+      "recordId": "fr-2026-26541",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Qualifying Family Member of a U-1 Nonimmigrant",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26541/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2009-0010-0066"
+    },
+    {
+      "id": "fr-2026-26542-comment-due",
+      "recordId": "fr-2026-26542",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Request for Hearing on a Decision in Naturalization Proceedings Under Section 336",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26542/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2007-0020-0109"
+    },
+    {
+      "id": "fr-2026-26543-comment-due",
+      "recordId": "fr-2026-26543",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Naturalization",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26543/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2008-0025-0284"
+    },
+    {
+      "id": "fr-2026-26544-comment-due",
+      "recordId": "fr-2026-26544",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Preserve Residence for Naturalization",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "U.S. Citizenship and Immigration Services"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/USCIS-2006-0030-0078"
+    },
+    {
+      "id": "fr-2026-26547-comment-due",
+      "recordId": "fr-2026-26547",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Qualification of Drivers; Exemption Applications; Hearing",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26547/qualification-of-drivers-exemption-applications-hearing",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FMCSA-2014-0384-0029"
+    },
+    {
+      "id": "fr-2026-26552-comment-due",
+      "recordId": "fr-2026-26552",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Commercial Driver's License: Exemption for Experienced Current and Former Military Service Members",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26552/commercial-drivers-license-exemption-for-experienced-current-and-former-military-service-members",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/FMCSA-2026-4126-0001"
+    },
+    {
+      "id": "fr-2026-26558-comment-due",
+      "recordId": "fr-2026-26558",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Community Development Financial Institutions Fund Information Collection Requests",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26558/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Treasury Department"
+      ],
+      "agencyTags": [
+        "treasury-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26570-comment-due",
+      "recordId": "fr-2026-26570",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activity Under OMB Review: VA Pilot Program on Graduate Medical Education and Residency (PPGMER)",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26570/agency-information-collection-activity-under-omb-review-va-pilot-program-on-graduate-medical",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Veterans Affairs Department"
+      ],
+      "agencyTags": [
+        "veterans-affairs-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26572-comment-due",
+      "recordId": "fr-2026-26572",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activity Under OMB Review: Per Diem to States for Care of Eligible Veterans in State Homes",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26572/agency-information-collection-activity-under-omb-review-per-diem-to-states-for-care-of-eligible",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Veterans Affairs Department"
+      ],
+      "agencyTags": [
+        "veterans-affairs-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26577-comment-due",
+      "recordId": "fr-2026-26577",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Pipeline Safety: Information Collection Activities",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26577/pipeline-safety-information-collection-activities",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Pipeline and Hazardous Materials Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "pipeline-and-hazardous-materials-safety-administration"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/PHMSA-2026-0529-0029"
+    },
+    {
+      "id": "fr-2026-26578-comment-due",
+      "recordId": "fr-2026-26578",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Trends in International Mathematics and Science Study (TIMSS 2027) Main Study Amendment 1",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26578/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Education Department"
+      ],
+      "agencyTags": [
+        "education-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26580-comment-due",
+      "recordId": "fr-2026-26580",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities: Proposed Collection, Comment Request; FEMA Preparedness Grants: Tribal Homeland Security Grant Program (THSGP)",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26580/agency-information-collection-activities-proposed-collection-comment-request-fema-preparedness",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Homeland Security Department",
+        "Federal Emergency Management Agency"
+      ],
+      "agencyTags": [
+        "homeland-security-department",
+        "federal-emergency-management-agency"
+      ]
+    },
+    {
+      "id": "fr-2026-26581-comment-due",
+      "recordId": "fr-2026-26581",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: General Applicability Public Interest Waiver to Indian Tribes Final Determination Extension of Manufactured Products Waiver",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Office of the Secretary"
+      ],
+      "agencyTags": [
+        "interior-department"
+      ],
+      "regulationsGovUrl": "https://www.regulations.gov/commenton/DOI-2026-0397-0001"
+    },
+    {
+      "id": "fr-2026-26582-comment-due",
+      "recordId": "fr-2026-26582",
+      "kind": "comment_due",
+      "date": "2027-01-29",
+      "dateSource": "comments_close_on",
+      "official": true,
+      "title": "Comment due: Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26582/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Treasury Department"
+      ],
+      "agencyTags": [
+        "treasury-department"
+      ]
     },
     {
       "id": "fr-2026-25366-comment-due",
@@ -20848,6 +21669,202 @@
       "agencyTags": [
         "homeland-security-department",
         "coast-guard"
+      ]
+    },
+    {
+      "id": "fr-2026-26504-effective",
+      "recordId": "fr-2026-26504",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Agua Caliente Band of Cahuilla Indians and State of California Gaming Compact Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26504/indian-gaming-approval-by-operation-of-law-of-the-agua-caliente-band-of-cahuilla-indians-and-state",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26506-effective",
+      "recordId": "fr-2026-26506",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Santa Ynez Band of Chumash Indians and State of California Gaming Compact Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26506/indian-gaming-approval-by-operation-of-law-of-the-santa-ynez-band-of-chumash-indians-and-state-of",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26512-effective",
+      "recordId": "fr-2026-26512",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Pechanga Band of Indians and State of California Gaming Compact Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26512/indian-gaming-approval-by-operation-of-law-of-the-pechanga-band-of-indians-and-state-of-california",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26513-effective",
+      "recordId": "fr-2026-26513",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Fort Mojave Indian Tribe of Arizona, California & Nevada, and State of California Gaming Compact",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26513/indian-gaming-approval-by-operation-of-law-of-the-fort-mojave-indian-tribe-of-arizona-california-and",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26514-effective",
+      "recordId": "fr-2026-26514",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Yuhaaviatam of San Manuel Nation and State of California Gaming Compact Amendment",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26514/indian-gaming-approval-by-operation-of-law-of-the-yuhaaviatam-of-san-manuel-nation-and-state-of",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26515-effective",
+      "recordId": "fr-2026-26515",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Indian Gaming; Approval by Operation of Law of the Yurok Tribe of the Yurok Reservation and State of California Gaming Compact",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26515/indian-gaming-approval-by-operation-of-law-of-the-yurok-tribe-of-the-yurok-reservation-and-state-of",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Interior Department",
+        "Indian Affairs Bureau"
+      ],
+      "agencyTags": [
+        "interior-department",
+        "indian-affairs-bureau"
+      ]
+    },
+    {
+      "id": "fr-2026-26517-effective",
+      "recordId": "fr-2026-26517",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Authorization To Manufacture and Distribute Postage Evidencing Systems",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26517/authorization-to-manufacture-and-distribute-postage-evidencing-systems",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Postal Service"
+      ],
+      "agencyTags": [
+        "postal-service"
+      ]
+    },
+    {
+      "id": "fr-2026-26548-effective",
+      "recordId": "fr-2026-26548",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Treasury Department"
+      ],
+      "agencyTags": [
+        "treasury-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26549-effective",
+      "recordId": "fr-2026-26549",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Uniform Compliance Date for Food Labeling Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26549/uniform-compliance-date-for-food-labeling-regulations",
+      "source": "Federal Register",
+      "documentType": "Rule",
+      "agencies": [
+        "Agriculture Department",
+        "Food Safety and Inspection Service"
+      ],
+      "agencyTags": [
+        "agriculture-department",
+        "food-safety-and-inspection-service"
+      ]
+    },
+    {
+      "id": "fr-2026-26553-effective",
+      "recordId": "fr-2026-26553",
+      "kind": "effective",
+      "date": "2026-12-30",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Parts and Accessories Necessary for Safe Operation; Application for Exemption From Aumovio SE",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26553/parts-and-accessories-necessary-for-safe-operation-application-for-exemption-from-aumovio-se",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Transportation Department",
+        "Federal Motor Carrier Safety Administration"
+      ],
+      "agencyTags": [
+        "transportation-department",
+        "federal-motor-carrier-safety-administration"
       ]
     },
     {
@@ -34511,6 +35528,24 @@
       "agencies": [
         "Justice Department",
         "Office of the Attorney General"
+      ],
+      "agencyTags": [
+        "justice-department"
+      ]
+    },
+    {
+      "id": "fr-2026-26545-effective",
+      "recordId": "fr-2026-26545",
+      "kind": "effective",
+      "date": "1999-08-02",
+      "dateSource": "effective_on",
+      "official": true,
+      "title": "Effective date: Certification of Texas Capital Counsel Mechanism",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26545/certification-of-texas-capital-counsel-mechanism",
+      "source": "Federal Register",
+      "documentType": "Notice",
+      "agencies": [
+        "Justice Department"
       ],
       "agencyTags": [
         "justice-department"

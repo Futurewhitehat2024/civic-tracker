@@ -461,6 +461,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 18,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "2c2ee342339a1ddc4384f9b50a24007a664b005834cfea52a4c9a500cf0f933c",
+      "previousHash": "cb58936c5d2bc4531e87cd0a81be55cee733063039770ef2b0f65b5c5c7b4167",
+      "changed": [
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Referred to the Committee on Armed Services. (text: CR S6824)",
+          "to": "Referred to the Committee on Armed Services."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

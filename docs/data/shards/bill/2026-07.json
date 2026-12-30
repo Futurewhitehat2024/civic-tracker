@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -541,6 +541,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 9970",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1460-119",
+      "kind": "bill",
+      "title": "Acknowledging the courage and sacrifice of veterans of the Korean War and Korean Defense Veterans.",
+      "date": "2026-07-27",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1460",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Veterans' Affairs.",
+      "identifier": "H.Res. 1460",
       "chamber": "house",
       "documentType": null,
       "tags": [],

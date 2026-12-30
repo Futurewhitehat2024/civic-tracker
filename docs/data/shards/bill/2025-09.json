@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -307,6 +307,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Agriculture.",
       "identifier": "H.R. 5614",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-765-119",
+      "kind": "bill",
+      "title": "Recognizing the 10-year anniversary of the TORQE 62 crash in Jalalabad, Afghanistan.",
+      "date": "2025-09-26",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/765",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 765",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -659,6 +677,24 @@
       }
     },
     {
+      "id": "sres-415-119",
+      "kind": "bill",
+      "title": "A resolution designating the week of September 21 through September 27, 2025, as \"Gold Star Families Remembrance Week\".",
+      "date": "2025-09-19",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/415",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)",
+      "identifier": "S.Res. 415",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-5355-119",
       "kind": "bill",
       "title": "Ian Kalvinskas Pediatric Liver Cancer Early Detection and Screening Act",
@@ -775,6 +811,42 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 5486",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-742-119",
+      "kind": "bill",
+      "title": "Recognizing the 250th birthday of the United States Navy.",
+      "date": "2025-09-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/742",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 742",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-744-119",
+      "kind": "bill",
+      "title": "Supporting the designation of the week of September 21 through September 27, 2025, as \"Gold Star Families Remembrance Week\".",
+      "date": "2025-09-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/744",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 744",
       "chamber": "house",
       "documentType": null,
       "tags": [],

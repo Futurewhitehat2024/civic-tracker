@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -146,6 +146,24 @@
       "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3008; text: CR S3006-3007)",
       "identifier": "S.Res. 682",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2773-117",
+      "kind": "bill",
+      "title": "Recovering America’s Wildlife Act of 2022",
+      "date": "2022-06-15",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2773",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 424.",
+      "identifier": "H.R. 2773",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

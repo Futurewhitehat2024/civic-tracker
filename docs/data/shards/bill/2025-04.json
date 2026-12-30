@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -307,6 +307,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1538",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-191-119",
+      "kind": "bill",
+      "title": "A resolution supporting the designation of April 2025 as the \"Month of the Military Child\".",
+      "date": "2025-04-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/191",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2710; text: CR S2718)",
+      "identifier": "S.Res. 191",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1757,6 +1775,24 @@
       }
     },
     {
+      "id": "hres-335-119",
+      "kind": "bill",
+      "title": "Supporting the designation of the week of April 21 through April 25, 2025, as \"National Home Visiting Week\".",
+      "date": "2025-04-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/335",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 335",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-337-119",
       "kind": "bill",
       "title": "Recognizing linemen, the profession of linemen, the contributions of these brave men and women who protect public safety, and expressing support for the designation of April 18, 2025, as \"National Lineman Appreciation Day\".",
@@ -2503,6 +2539,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S2568-2569)",
       "identifier": "S.Res. 169",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-176-119",
+      "kind": "bill",
+      "title": "A resolution designating April 5, 2025, as \"Gold Star Wives Day\".",
+      "date": "2025-04-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/176",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2577; text: CR S2573)",
+      "identifier": "S.Res. 176",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3287,6 +3341,42 @@
       }
     },
     {
+      "id": "hres-301-119",
+      "kind": "bill",
+      "title": "Honoring the life and celebrating the birthday of Ulysses S. Grant, America's 18th President and native son of Ohio's Second Congressional District.",
+      "date": "2025-04-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/301",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 301",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-306-119",
+      "kind": "bill",
+      "title": "Recognizing the 60th anniversary of Pacific Northwest National Laboratory.",
+      "date": "2025-04-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/306",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Science, Space, and Technology.",
+      "identifier": "H.Res. 306",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-1326-119",
       "kind": "bill",
       "title": "Food Security and Farm Protection Act",
@@ -3583,6 +3673,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Res. 297",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-299-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of July 2025 as Veterans Appreciation Month.",
+      "date": "2025-04-07",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/299",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 299",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -919,6 +919,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
       "identifier": "S. 2177",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-290-119",
+      "kind": "bill",
+      "title": "A resolution commemorating June 19, 2025, as \"Juneteenth National Independence Day\" in recognition of June 19, 1865, the date on which news of the end of slavery reached the slaves in the Southwestern States.",
+      "date": "2025-06-25",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/290",
+      "source": "Congress.gov",
+      "summary": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S3536; text: 6/18/2025 CR S3475)",
+      "identifier": "S.Res. 290",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3179,6 +3197,24 @@
       }
     },
     {
+      "id": "hres-483-119",
+      "kind": "bill",
+      "title": "Recognizing the 250th birthday of the United States Army.",
+      "date": "2025-06-06",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/483",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 483",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-487-119",
       "kind": "bill",
       "title": "Expressing the sense of the House of Representatives that fatherhood is essential to the development of all children, and that the increased involvement of fathers in the home will lead to economic prosperity, educational excellence, and improved social mobility for children across all racial and ethnic groups.",
@@ -3331,6 +3367,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
       "identifier": "S. 1969",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-264-119",
+      "kind": "bill",
+      "title": "A resolution to support the naming of certain United States Navy ships after notable civil rights leaders and to strongly encourage the Department of Defense not to change the names of such ships.",
+      "date": "2025-06-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/264",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Armed Services. (text: CR S3256)",
+      "identifier": "S.Res. 264",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -3763,6 +3817,24 @@
       "source": "Congress.gov",
       "summary": "Sponsor introductory remarks on measure. (CR H2412-2414)",
       "identifier": "H.Res. 457",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-459-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of \"National Poppy Day\".",
+      "date": "2025-06-03",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/459",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 459",
       "chamber": "house",
       "documentType": null,
       "tags": [],

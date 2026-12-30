@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "821001a96ea463372d8b760da01d915c6afb7d8afda80c27215480401a6e1153",
+      "previousHash": "78f61eda6a81f60f096ee8c03944f274febe55c8be14793992a449988b704471",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+          "to": "Transparency in Grant Review Act"
+        }
+      }
     }
   ]
 }

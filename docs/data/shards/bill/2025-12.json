@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -595,6 +595,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S. 3544",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-562-119",
+      "kind": "bill",
+      "title": "A resolution recognizing that ozone pollution can cause lung disease, asthma attacks, cardiovascular problems, and reproductive issues.",
+      "date": "2025-12-17",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/562",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Environment and Public Works.",
+      "identifier": "S.Res. 562",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -1549,6 +1567,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 3406",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-539-119",
+      "kind": "bill",
+      "title": "A resolution recognizing the 80th anniversary of the commencement of continuous operations of Stars and Stripes in the Pacific and the invaluable service of the Stars and Stripes as the \"hometown newspaper\" for members of the Armed Forces, civilian employees, and family members stationed around the world.",
+      "date": "2025-12-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/539",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8580; text: CR S8580)",
+      "identifier": "S.Res. 539",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

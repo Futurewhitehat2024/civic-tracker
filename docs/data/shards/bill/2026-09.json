@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -371,6 +371,24 @@
       }
     },
     {
+      "id": "sres-946-119",
+      "kind": "bill",
+      "title": "A resolution designating September 30, 2026, as \"National Veterans Suicide Prevention Day\".",
+      "date": "2026-09-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/946",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5299; text: CR S5272-5273)",
+      "identifier": "S.Res. 946",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-948-119",
       "kind": "bill",
       "title": "A resolution commending and congratulating Texas A&M University for 150 years of service to the State of Texas and the United States.",
@@ -559,6 +577,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on the Judiciary.",
       "identifier": "S.J.Res. 218",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "sres-922-119",
+      "kind": "bill",
+      "title": "A resolution designating October 26, 2026, as the \"Day of the Deployed.\"",
+      "date": "2026-09-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/922",
+      "source": "Congress.gov",
+      "summary": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5186; text: CR S5176)",
+      "identifier": "S.Res. 922",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -2081,6 +2117,24 @@
       }
     },
     {
+      "id": "s-5453-119",
+      "kind": "bill",
+      "title": "Grid Resiliency Tax Credit Act",
+      "date": "2026-09-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5453",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5453",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10512-119",
       "kind": "bill",
       "title": "Child Care Tax Benefit Outreach and Assistance Act",
@@ -3511,6 +3565,24 @@
       "source": "Congress.gov",
       "summary": "Subcommittee Hearings Held",
       "identifier": "H.R. 9999",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-1552-119",
+      "kind": "bill",
+      "title": "Supporting the designation of the week of September 20 through September 26, 2026, as \"Gold Star Families Remembrance Week\".",
+      "date": "2026-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1552",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 1552",
       "chamber": "house",
       "documentType": null,
       "tags": [],

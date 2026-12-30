@@ -30,6 +30,31 @@
           "to": "PRC Military and Human Rights Capital Markets Sanctions Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "611b7ce6c5558bc4ed7da24f3f490863859178b2eceb343a1693493b593418fa",
+      "previousHash": "89138b58ced05a07daef0d228129fd069ab26fe9f63ccf1374d500d822b8f3dd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

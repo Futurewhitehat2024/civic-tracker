@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -307,6 +307,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Antitrust, Commercial, and Administrative Law.",
       "identifier": "H.R. 1016",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2822-117",
+      "kind": "bill",
+      "title": "Advancing Grid Storage Act of 2021",
+      "date": "2021-04-23",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2822",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Energy.",
+      "identifier": "H.R. 2822",
       "chamber": "house",
       "documentType": null,
       "tags": [],

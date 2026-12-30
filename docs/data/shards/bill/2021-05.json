@@ -1,15 +1,33 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
+    {
+      "id": "hr-3631-117",
+      "kind": "bill",
+      "title": "To require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.",
+      "date": "2021-05-31",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/3631",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Environment and Climate Change.",
+      "identifier": "H.R. 3631",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "s-1886-117",
       "kind": "bill",
@@ -19,6 +37,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
       "identifier": "S. 1886",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1903-117",
+      "kind": "bill",
+      "title": "A bill to require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.",
+      "date": "2021-05-27",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1903",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Environment and Public Works. (text: CR S3899)",
+      "identifier": "S. 1903",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

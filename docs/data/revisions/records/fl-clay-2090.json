@@ -1,0 +1,70 @@
+{
+  "id": "fl-clay-2090",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "added",
+      "hash": "bcb4dc761600e1fdb41f57dccc378e5306df6ca9f619956e7738427bb0716343",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-06"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-clay-2090"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2090"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12019"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Clay County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Clay County Tourism Development Council"
+        },
+        "url": {
+          "from": null,
+          "to": "https://clay.primegov.com/Portal/Meeting?meetingTemplateId=9436"
+        }
+      }
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -182,6 +182,24 @@
       "summary": "Referred to the House Committee on Foreign Affairs.",
       "identifier": "H.R. 8651",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2372-117",
+      "kind": "bill",
+      "title": "Recovering America’s Wildlife Act of 2022",
+      "date": "2022-08-02",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2372",
+      "source": "Congress.gov",
+      "summary": "By Senator Carper from Committee on Environment and Public Works filed written report. Report No. 117-135.",
+      "identifier": "S. 2372",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

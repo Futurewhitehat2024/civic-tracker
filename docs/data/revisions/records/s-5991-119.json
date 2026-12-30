@@ -1,0 +1,35 @@
+{
+  "id": "s-5991-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-30T18:06:43-05:00",
+      "action": "changed",
+      "hash": "b4f7fd08220ebfef1b3f51e142b7b0301b6a64bb3ebd7b620676e670c77a8172",
+      "previousHash": "39d18accd45a685b4e15a6fe640471ac12be4594fd8ebea46769ec8615b0d855",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to amend titles XVIII and XIX of the Social Security Act to reform and improve mental health and substance use care under the Medicare and Medicaid programs, and for other purposes.",
+          "to": "Better Mental Health Care for Americans Act"
+        }
+      }
+    }
+  ]
+}

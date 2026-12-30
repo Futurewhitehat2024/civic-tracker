@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -739,6 +739,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 176.",
       "identifier": "H.R. 940",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-612-119",
+      "kind": "bill",
+      "title": "Celebrating 250 years of Army Medicine.",
+      "date": "2025-07-25",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/612",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 612",
       "chamber": "house",
       "documentType": null,
       "tags": [],

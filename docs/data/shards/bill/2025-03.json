@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -181,6 +181,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Res. 269",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-275-119",
+      "kind": "bill",
+      "title": "Supporting the goals and ideals of Social Work Month and World Social Work Day on March 18, 2025.",
+      "date": "2025-03-31",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/275",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Education and Workforce.",
+      "identifier": "H.Res. 275",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -803,6 +821,24 @@
       }
     },
     {
+      "id": "hres-266-119",
+      "kind": "bill",
+      "title": "Expressing support for the designation of March 27, 2025, as \"Tuskegee Airmen Commemoration Day\", and calling on each State, the District of Columbia, and each territory to recognize the Tuskegee Airmen for their heroism, valor, and exemplary service to the Nation.",
+      "date": "2025-03-27",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/266",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Oversight and Government Reform.",
+      "identifier": "H.Res. 266",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hres-267-119",
       "kind": "bill",
       "title": "Recognizing the 10th Anniversary of Educators Rising.",
@@ -811,6 +847,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.Res. 267",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-268-119",
+      "kind": "bill",
+      "title": "Of inquiry requesting the President and directing the Secretary of Defense to transmit information to the House of Representatives relating to certain military activities against the Houthis and information referring or relating to certain laws and certain policies, guidance, instructions, standards, practices, and procedures of the Department of Defense applicable to the control, communication, transmission, or delivery of classified or sensitive information.",
+      "date": "2025-03-27",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/268",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Armed Services.",
+      "identifier": "H.Res. 268",
       "chamber": "house",
       "documentType": null,
       "tags": [],

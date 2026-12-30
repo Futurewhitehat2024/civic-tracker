@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T07:11:14-05:00",
+  "updated": "2026-12-30T18:06:43-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T07:11:14-05:00"
+    "asOf": "2026-12-30T18:06:43-05:00"
   },
   "items": [
     {
@@ -757,6 +757,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 295.",
       "identifier": "H.R. 647",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hres-814-119",
+      "kind": "bill",
+      "title": "Recognizing and honoring the White House Medical Unit for its service to the Commander in Chief.",
+      "date": "2025-10-17",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/814",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.Res. 814",
       "chamber": "house",
       "documentType": null,
       "tags": [],
