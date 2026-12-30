@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-30T07:11:14-05:00",
+      "action": "changed",
+      "hash": "94974933878582d677dc5a737b803e550841f8e5eca48f7c40dd074a682f5c87",
+      "previousHash": "5c782713fdeac17cd1f4beb670fc46b6aea267703b8edb3645673b906515713a",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Food and Nutrition Act of 2008 to allow the Secretary of Agriculture, at the request of a State agency, to carry out a demonstration project in that State regarding staffing flexibility under the supplemental nutrition assistance program, and for other purposes.",
+          "to": "SNAP Staffing Flexibility Act of 2026"
+        }
+      }
     }
   ]
 }

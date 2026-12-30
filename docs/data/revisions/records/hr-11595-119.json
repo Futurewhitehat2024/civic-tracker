@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-30T07:11:14-05:00",
+      "action": "changed",
+      "hash": "0edaea5d3afb2e326e10dd5609f3ff34632829003fc5eec5bcf4ffdc6654638f",
+      "previousHash": "ecee5e6eb79c6bd8004bd04a40b9f7e10570d20539c9dd4d76bafb650ec8590e",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance with procurement requirements relating to rare earth elements and strategic and critical materials, and for other purposes.",
+          "to": "Extending Oversight of Critical Minerals Procurement Act"
+        }
+      }
     }
   ]
 }

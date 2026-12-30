@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-30T07:11:14-05:00",
+      "action": "changed",
+      "hash": "6db53873c9706417bc3a5bef2c3e1e59ae74a9631fde98fd28e275932c2924ec",
+      "previousHash": "75607e3a16d0906adb3c60bf1ad6f28596a323f6fbbdb2ef9b4f356999364a80",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To require the Consumer Product Safety Commission to carry out a public awareness campaign regarding the safe use of space heaters, and for other purposes.",
+          "to": "Heat Equipment Awareness and Training Act"
+        }
+      }
     }
   ]
 }
