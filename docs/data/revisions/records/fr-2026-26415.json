@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26415/self-regulatory-organizations-texas-stock-exchange-llc-notice-of-filing-of-a-proposed-rule-change-to"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "37e4ca06d289bbebc50c1812412d34c196a8465238cf09f7055a20c8c8bc795a",
+      "previousHash": "66897f9b25fb710739fdcdc50233988cbf81a42e1b553220c6e59c4c918070bd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

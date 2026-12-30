@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26395/sunshine-act-meeting"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "8ca556ee391c826e1588670fa0132b5f424690de1f3b9c2d1152148b3ce9b4e1",
+      "previousHash": "8d29d825fdca5a71216c103a25108a153235ed99e8dbd0e66725204119dae536",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

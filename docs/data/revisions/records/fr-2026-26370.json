@@ -70,6 +70,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26370/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "18ac5d923965b69b8bfadff0da4ec2a687d95836fac5d72c1b93e16af651c3bb",
+      "previousHash": "68b7e6b09c593f1f8e79f771d639944c7057ae6cd8ba537f92d8c75836d0b809",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "usitc"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

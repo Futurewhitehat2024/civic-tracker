@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26481/green-mountain-power-corporation-notice-of-settlement-agreement-and-soliciting-comments"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "1518309ecd082dc1d2014aeb95669ba8a8231223f994c1f6db996005f22cd3ed",
+      "previousHash": "c5771143a12ded3a52ff2484b5e786eed632e3500a09f97336ec1958ce7a49e9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

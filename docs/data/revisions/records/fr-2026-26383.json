@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26383/chemistry-manufacturing-and-controls-requirements-for-investigational-allergenic-products-used-to"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "9ee426fa5e9c519387e2bd5d5a34e2fad7690c01885a874f59aea90adad880ac",
+      "previousHash": "e0fc4bf1ceb14d5f1ece78d448dfbae56fca5047a30aaf61c96a668166e3d915",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

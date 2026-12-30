@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26417/self-regulatory-organizations-cboe-bzx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "96d8ad50da09d084ea17386eec75f5105624b61205097dee87904618835f911c",
+      "previousHash": "488d8f4d3747284fdc1ca31d388420efcb8a468d655c7a15abb11754d7d3a11d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

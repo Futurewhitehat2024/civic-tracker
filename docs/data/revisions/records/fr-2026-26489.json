@@ -65,6 +65,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26489/cut-to-length-carbon-steel-plate-from-china-russia-and-ukraine-determinations"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "0780edf7275294592a258e4a1452c2551ae3c4aa80e27051450eeb9b65331be3",
+      "previousHash": "4848697515c8e35473899900c1e863923c95e7c7cdda2d4e84c95662c0b270b9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "usitc"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

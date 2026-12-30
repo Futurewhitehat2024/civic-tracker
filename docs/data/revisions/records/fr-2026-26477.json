@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26477/wireless-telecommunications-bureau-seeks-comment-on-whether-proposed-upper-c-band-clearinghouse"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "05d563ae802dbebdd7943b11378728c5e60d764fb7cb730ecf617c072bf3ff30",
+      "previousHash": "3c3391fe387e15af1ed88fdb32a24168fd58e9d8674c6ca9837390300b347218",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

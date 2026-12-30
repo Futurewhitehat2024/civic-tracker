@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26381/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "7d2a6324351b78e106ff403292a99dac519711a9de160d25330cfd9f5775f0f4",
+      "previousHash": "2fe9ef3a453b52f4b60d4b42b02fc287aa8fb7c478657e663bed862cf5296110",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

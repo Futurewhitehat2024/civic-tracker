@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26492/wireless-telecommunications-bureau-refreshes-the-record-on-potential-nhpa-reforms-following-the"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "1ac602bf1570896b71bddd2b7a537ab7488199e3f00a927a884691351dc7bd74",
+      "previousHash": "dae46f7a40d3b9479244cd3b04507aac5b2db9f8bb70f5b70e3cdf90e932e986",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

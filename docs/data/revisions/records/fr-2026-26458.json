@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "a248e2dcb1359fee46428b6fd3d1414606725c0feac7f29412958704d17b8140",
+      "previousHash": "4c86ea9ea815b212867170ae5eee90fc990a6bb453fbf79ff71571378a1bd663",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

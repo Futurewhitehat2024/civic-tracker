@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26463/office-of-government-wide-policy-high-performance-building-advisory-committee-notification-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "c7928296a99540e53a734011e77372037be88531a0f7848d28eb62d68a7df597",
+      "previousHash": "16369b3173cb3b2b1396e7efc3617c900a129485356515c0ab124b4f36b07605",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

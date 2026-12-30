@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "85d58c232746257b0767ed7a2d8538cbc533be318397041e552920489f4a4a8a",
+      "previousHash": "a0d817bd174135640899d13205368294b19939314ca68e2f232e7fb8ffc559b4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

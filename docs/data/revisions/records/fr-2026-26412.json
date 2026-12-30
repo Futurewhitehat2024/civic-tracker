@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26412/self-regulatory-organizations-nyse-american-llc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "3b8f1cf4c8acb39555d8a11c3c16010760bde5c8b636e22d55819d16685aa780",
+      "previousHash": "534a8bf1ff3631e0a2611a37350e2d0602d04a28db2e69c9cafa2471e0163c6e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

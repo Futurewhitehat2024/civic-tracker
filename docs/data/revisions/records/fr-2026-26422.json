@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26422/self-regulatory-organizations-cboe-edgx-exchange-inc-notice-of-filing-and-immediate-effectiveness-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "9b1e2e329d3fe7471465c2dceb583efb468134e3951d78f0df2e5d558cf27253",
+      "previousHash": "4ebbfc9e43203daf41f9d2538f92a85aad7b3d9dad84b68101ccda7c73b084fb",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

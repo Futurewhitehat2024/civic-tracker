@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26466/export-health-certificate-request-forms-notice-of-request-for-extension-and-revision-of-a-currently"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "e113c909db916ea02bad2d7e5aba6184dbe3265f0bda58dbf42c97a3883f2231",
+      "previousHash": "60880bb5f147f616354648557c0a96efcd89550d48be24ac795cd63e607f0602",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

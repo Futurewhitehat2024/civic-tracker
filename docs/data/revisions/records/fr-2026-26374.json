@@ -67,6 +67,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26374/gas-powered-pressure-washers-from-thailand-initiation-of-countervailing-duty-investigation"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "189ac5083eda19e8c7a3cec3fbaaa5583a3f0a88c217bc0a5a45dd7d927ac5d7",
+      "previousHash": "f1d454726be19f1fb0bc116e0b0a890ae72233b89a49b78a636c4216b6daf3fc",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

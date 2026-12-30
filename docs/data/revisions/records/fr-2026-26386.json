@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26386/determination-that-urso-250-ursodiol-tablet-250-milligrams-and-urso-forte-ursodiol-tablet-500"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "878f8877def4466b90d47a1a4c91c7c250fd1e885d930a1635b36249305f93cc",
+      "previousHash": "e3ed9467603347a9d45a3a55abcd7b9b44d0700214802d982fddafd4b69567ae",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

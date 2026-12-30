@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26461/renewal-of-agency-information-collection-of-a-previously-approved-collection-request-for-comments"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "8500c7f3feb030a1f8c0a167bcc9e60371bf12d009b4c502449e51e146c6c99b",
+      "previousHash": "19ccf0c2e0b36c981cdd4234445dc9d78f8da58c81992573393dbeef90b18e05",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

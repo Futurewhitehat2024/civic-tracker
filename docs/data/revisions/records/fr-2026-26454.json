@@ -77,6 +77,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26454/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "24f6f56d017e197a6427a8f6682df8c8adbde16ee1fcd84ba985decdd57d4363",
+      "previousHash": "1d5aaf6ba9434bf3ec284dc437b8e31b2d4ac156197eee84f30ab648a145ad35",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "bis"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

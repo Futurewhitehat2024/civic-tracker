@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26378/accessible-emergency-information-and-apparatus-requirements-for-emergency-information-and-video"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "b19f0b180d0dee3ca08e8f8e7b30d2035a3d104d06fa7cfb368c7bcf3a691210",
+      "previousHash": "8ee4a7b36ee4a62659a2c130fbd82382bf7c5d56b649a939f98bb89c41ed5844",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

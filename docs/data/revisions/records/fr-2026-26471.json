@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26471/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "22c5bda50f5a060e8b366f57559f36d0a3fbb4a948f89e4ae1f350c3e4642419",
+      "previousHash": "a9caac4999aea62830956681611a262bbf18e487bfaf7236573fec6ee1d8076a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

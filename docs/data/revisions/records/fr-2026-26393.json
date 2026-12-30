@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26393/airworthiness-directives-the-boeing-company-airplanes"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "e9477810340b17e5d61d8ec9159bb01e427a8327896c950574dc2004d6d9fb47",
+      "previousHash": "51853bb6eb3b84b15080a40b9a44a1c3242d78fc04b7d401df952f19d7d61fe0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26470/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "458b0e5479fd3e06d3c0406eaf2b9869d6ec07bdc8e9503936416e42426a9d4e",
+      "previousHash": "acc07990dd8d8d0156fc56b34f263680b99977ab104f672b0af759ee451f883a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

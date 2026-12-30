@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26487/combined-notice-of-filings"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "4f5bf3d0a4259feca54c47f765c03aadc43d859e69bfebfac1e10cdac579dacd",
+      "previousHash": "232d01c6eaf1c9181a081934bbbd7b761d52f8ee3c7116a16d260eaecdf25a12",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

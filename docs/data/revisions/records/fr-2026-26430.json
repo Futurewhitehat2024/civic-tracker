@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26430/submission-for-omb-review-comment-request"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "1bad42defc9ea1fa47dd47ef839151ff78c0fdc6868a244bfb00eb0912b64643",
+      "previousHash": "c9a93a48d928065f493d8a1e24716349ba32ae5cf64c75d0af6fd2c42fe51e61",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

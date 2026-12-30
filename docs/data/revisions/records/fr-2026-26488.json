@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26488/columbia-gas-transmission-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "fc2ca9b4f99117ab8ff666b20fc15f55679653fd01a1ddf36b765ce4e930a1a7",
+      "previousHash": "58f1e2b7b387cb8f1af5a5ab63706875ba9d31fb9ee6a99cebf2ee4572c26ed9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

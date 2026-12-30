@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26462/agency-information-collection-activities-submission-for-omb-review-comment-request-extension-rule"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "32acae63927ec878dd525c294bf17538b39023e8fd625a1cd3bdf1460f2c50a8",
+      "previousHash": "7f3566d0a4c14ba3067b77411ed0ea0ae85250cd2301d51633502f01c8fd02a2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

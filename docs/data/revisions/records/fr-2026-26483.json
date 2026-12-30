@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26483/city-of-oswego-new-york-notice-of-intent-to-file-license-application-filing-of-pre-application"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "88a0e9c14445bd49a2d8441938ab32d395ef222cb3a8fa128b873496b426b190",
+      "previousHash": "2bfb0639de417937734f1a2a49be65773d0aa2892e241e17a3b8e0495b50b2ed",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

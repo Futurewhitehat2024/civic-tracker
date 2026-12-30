@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26441/self-regulatory-organizations-the-depository-trust-company-order-instituting-proceedings-to"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "aa681464c8132804cd89e767aa297d2bb1e57f927d32205d24a9f0b2aaef841c",
+      "previousHash": "8303def7fae2203ad9c9e19ed04ee1215b05d4bd2c0f1c86dc4fca8208e19f96",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

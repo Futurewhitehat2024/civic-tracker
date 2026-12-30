@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26450/agency-information-collection-activity-under-omb-review-foreign-air-carrier-application-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "cbd5b4314d526f5a72240d1f0c42ef22bae80260984a732d54176a45d99f3057",
+      "previousHash": "e1e2180545c9d19c041409ba7bdbf798ac225dd12933acabad403d4f625add48",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

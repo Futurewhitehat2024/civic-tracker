@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26377/determination-that-glumetza-metformin-hydrochloride-extended-release-oral-tablets-500-milligrams-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "9c74c36beeaccd6ca7c67ca980aa25a180784858ae0cba5b227538730981b72a",
+      "previousHash": "27b5cbaf9dbbf7c4b0f649f4d5cb95bf48bb8a79e1874d47b068721f2eddbf49",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

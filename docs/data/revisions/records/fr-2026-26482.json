@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26482/ktz-hydro-llc-notice-of-intent-to-file-license-application-filing-of-pre-application-document-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "ac7be8d6267f6303d7e07ad7abc2fb2a3c4210d27f66142400a8b4be09f2095a",
+      "previousHash": "82f69d1b1977f80b61cdb1701e7839323285e63fbe249dc65d9f8350fbb06070",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

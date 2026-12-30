@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26390/agency-information-collection-activities-renewal-of-an-approved-information-collection-practices-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "836bc1009e80ef0cd1e020302e625d544021b5604f26f5610afa158ade622247",
+      "previousHash": "b2cba1045298eb0f2f52074a2f73a5a515232dabd87d6f1b5bb5cd429dba7def",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

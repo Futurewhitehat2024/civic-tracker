@@ -71,6 +71,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26434/notice-of-federal-advisory-committee-meeting-defense-policy-board"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "8b4befa090d4c32657398ca227b4b998ec5887a9a4f7c11e12144bc1e9df8ebe",
+      "previousHash": "5968c9dae4b99188ca1cf13d5a2c0f5cb125479ea2dfe83df1e0e8e15cc1be6d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

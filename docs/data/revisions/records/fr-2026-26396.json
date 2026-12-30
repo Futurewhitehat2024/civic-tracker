@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26396/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-and-immediate"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "7d18b42f68ad419d9af06a509ce050ac17d7ddcef60613460411a752d4bfbee6",
+      "previousHash": "a4b773913dafe96b23fcba9a1abc55f5ba6b0d3e3b55fb6f09601f25b217ecd7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

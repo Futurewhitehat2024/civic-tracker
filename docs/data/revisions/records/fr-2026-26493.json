@@ -71,6 +71,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26493/notice-of-removal-of-designated-chinese-military-company"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "0c9ac2e996d4defdd1553057f61d4fe1fffa61073a9c81598254c730bd6b5136",
+      "previousHash": "19f63b8e1683d551e5c00cbed11b77b961e3e96e42251acab862a3be0a2bc153",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

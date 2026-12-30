@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26371/notice-of-request-for-approval-of-a-new-information-collection-consolidated-forms-for-plant-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "bd49bbc35cceec5fe914ebd34a7309abdb8d248e26dceb0d70b1acbb715f240f",
+      "previousHash": "d042e4499cb1885d75737a9b7bc4dd5f6ae0145c1d05de013b9747b2fae58455",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

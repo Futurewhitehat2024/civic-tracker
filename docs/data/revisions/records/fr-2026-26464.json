@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26464/new-postal-products"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "eb4a512b13b91e9b96325d252a7d4fc0378f1aaaf04fab80d16c0b6c8e90b285",
+      "previousHash": "1dc0711cde155e3b874d8863a1683661c7450e5208cc16c7294ba74e801f43f5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

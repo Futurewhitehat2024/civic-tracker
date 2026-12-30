@@ -80,6 +80,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "fa896d3b7aa455e6a9873a81de832d9a2135070d64bf9c56928449fa662e2535",
+      "previousHash": "6bb7c9c74f3f82de926bdcc28dceafe9de172e560b92eacc48dc6009b3d7cd36",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

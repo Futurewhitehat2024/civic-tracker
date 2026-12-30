@@ -72,6 +72,34 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26382/potassium-phosphate-salts-from-the-peoples-republic-of-china-continuation-of-antidumping-duty-order"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "1534f2f192b738a2b43d41ccaaa6b7fea01991b5dbc1a2469f95ea5be5a7a9af",
+      "previousHash": "5adb3a7e45420020627e2ac1014f0f2f48d940d80adee63eae82ab48acb04d7e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita",
+            "usitc"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

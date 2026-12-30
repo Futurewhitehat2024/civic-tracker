@@ -67,6 +67,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26373/gas-powered-pressure-washers-from-thailand-initiation-of-less-than-fair-value-investigation"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "e5359483501eb231e781cddb55e4e4e0e951b492c44ad45f860c560a9e0eade4",
+      "previousHash": "bab1062ebc64e04f43bf8d9587c241cdd6e1cea74ef5db166821884c4c37e2f6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

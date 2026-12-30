@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26438/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "0e5c8b43f5a2c4d6f7d0dbc6ac0e392d9549b69b039b562207d0716d2a41f3c1",
+      "previousHash": "ef71b0b06ab436451e5bc19649af04758caeeb80f36a6d1c26cc962d7cda6ebc",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

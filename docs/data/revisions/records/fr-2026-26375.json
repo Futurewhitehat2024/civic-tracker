@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26375/notice-of-request-for-extension-of-approval-of-an-information-collection-inspection-for-and"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "55a798c17e113b4c77dde5fe394fa18e4876a5f80bc0374914197a3b1dd338cc",
+      "previousHash": "17fb2d79f307e7391f9de52cbc0d068d91beab71a8d6877c4556c4835406995c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

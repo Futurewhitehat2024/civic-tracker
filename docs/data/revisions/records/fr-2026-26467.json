@@ -82,6 +82,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26467/transparency-in-property-broker-transactions-correction"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "1a50a7ec7634c23c13587ac726eef964b5d996fc84307ba50ca642ea9e67aade",
+      "previousHash": "5e96b5c232d70df04594c7d9d62a1877ddeeb0e8b6dc4c09af5d8c36cfe095fb",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

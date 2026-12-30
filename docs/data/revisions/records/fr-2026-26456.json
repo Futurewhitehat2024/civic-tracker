@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26456/fisheries-of-the-exclusive-economic-zone-off-alaska-north-pacific-observer-program-standard"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "8f0abec6012dbec56a32302e3d0380bbbee6a0e5eb9106fe05718272e3b39f97",
+      "previousHash": "3d2dafc76840ade328ecddd3106e827559c02cffcb768e042aa84431f121e7d5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

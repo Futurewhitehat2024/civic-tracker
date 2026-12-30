@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T22:41:54-05:00",
+  "updated": "2026-12-30T04:14:02-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T22:41:54-05:00"
+    "asOf": "2026-12-30T04:14:02-05:00"
   },
   "items": [
     {
@@ -1370,6 +1370,24 @@
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.Res. 529",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-154-119",
+      "kind": "bill",
+      "title": "Colorado River Basin System Conservation Extension Act",
+      "date": "2025-06-23",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/154",
+      "source": "Congress.gov",
+      "summary": "Held at the desk.",
+      "identifier": "S. 154",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

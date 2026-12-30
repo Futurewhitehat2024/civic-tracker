@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26368/request-for-information-regarding-information-technology-exams-extension-of-comment-period"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "22bc656f79b75f12a19d67fbf6c73ebc9caf6f7623d14c1b45f3cd4632b3b7be",
+      "previousHash": "7042a9bfb6a0fd2fde0496a0dae22b1dcfa9d6fa6141bfd6517cafb0c24ddbc0",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

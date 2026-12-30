@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26388/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-alcohol"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "2df0bc15f5044e55a2854ec84bf1f8fcaa5c2e49bdc8ecaaf44206a243c35d1f",
+      "previousHash": "8e6b8b34f711afab661293664a924e44908518c5e8dfdca22b285c77cb15565c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

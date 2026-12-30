@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26385/notice-of-intent-to-create-a-new-information-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "683c0cfef5534766ca147454373e73de2ea9b3691bfb8420f021b9afdfda0b7b",
+      "previousHash": "4809e339de167b34f52c78cf6a13f107ac3af74868717bfae381e6b8a55e1f5d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

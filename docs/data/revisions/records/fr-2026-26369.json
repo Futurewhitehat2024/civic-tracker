@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26369/in-the-matter-of-west-coast-marine-terminal-operators-agreement-fmc-no-201143"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "4dcd2644ad47d8deb6a3eb989db9fb33f64f00261387307b36e620f669739fa0",
+      "previousHash": "0c4d407847b55f7f02d9ce07ed5bec3050b2eb098a0762c006c5db1e986b363a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

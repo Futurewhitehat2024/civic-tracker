@@ -76,6 +76,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/29/2026-26433/proposed-collection-comment-request"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T04:14:02-05:00",
+      "action": "changed",
+      "hash": "2b73ff15b9afdb0689b96edacbe214e122d8dcc9a957b93b25e7fdb13538e287",
+      "previousHash": "cf9d9f8b03983ba86357320dad1ce27c63c602a649935d107c66a64e25f09754",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
