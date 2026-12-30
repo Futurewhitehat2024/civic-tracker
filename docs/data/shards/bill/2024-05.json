@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T15:56:25-05:00",
+  "updated": "2026-12-29T20:50:49-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T15:56:25-05:00"
+    "asOf": "2026-12-29T20:50:49-05:00"
   },
   "items": [
     {
@@ -767,6 +767,24 @@
       }
     },
     {
+      "id": "hr-8253-118",
+      "kind": "bill",
+      "title": "BUILD GREEN Infrastructure and Jobs Act",
+      "date": "2024-05-08",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8253",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H2945)",
+      "identifier": "H.R. 8253",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8329-118",
       "kind": "bill",
       "title": "Belarus Democracy, Human Rights, and Sovereignty Act of 2024",
@@ -847,6 +865,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "S. 4271",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4277-118",
+      "kind": "bill",
+      "title": "BUILD GREEN Infrastructure and Jobs Act",
+      "date": "2024-05-07",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4277",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 4277",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

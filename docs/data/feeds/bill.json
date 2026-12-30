@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-29T15:56:25-05:00",
+  "updated": "2026-12-29T20:50:49-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-29T15:56:25-05:00"
+    "asOf": "2026-12-29T20:50:49-05:00"
   },
   "items": [
     {
@@ -48512,6 +48512,24 @@
       "summary": "Referred to the House Committee on Transportation and Infrastructure.",
       "identifier": "H.Res. 1349",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4699-119",
+      "kind": "bill",
+      "title": "Guaranteeing Universal Access to Cybersecurity Act",
+      "date": "2026-06-08",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4699",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+      "identifier": "S. 4699",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -109433,6 +109451,24 @@
       }
     },
     {
+      "id": "hr-8917-118",
+      "kind": "bill",
+      "title": "Marijuana Misdemeanor Expungement Act",
+      "date": "2024-07-02",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8917",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 8917",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8923-118",
       "kind": "bill",
       "title": "Animal Cruelty Enforcement Act of 2024",
@@ -111269,6 +111305,24 @@
       }
     },
     {
+      "id": "hr-8253-118",
+      "kind": "bill",
+      "title": "BUILD GREEN Infrastructure and Jobs Act",
+      "date": "2024-05-08",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8253",
+      "source": "Congress.gov",
+      "summary": "Sponsor introductory remarks on measure. (CR H2945)",
+      "identifier": "H.R. 8253",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-8329-118",
       "kind": "bill",
       "title": "Belarus Democracy, Human Rights, and Sovereignty Act of 2024",
@@ -111349,6 +111403,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Energy and Natural Resources.",
       "identifier": "S. 4271",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4277-118",
+      "kind": "bill",
+      "title": "BUILD GREEN Infrastructure and Jobs Act",
+      "date": "2024-05-07",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4277",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+      "identifier": "S. 4277",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -135037,6 +135109,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
       "identifier": "H.R. 8534",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8557-117",
+      "kind": "bill",
+      "title": "Marijuana Misdemeanor Expungement Act",
+      "date": "2022-11-01",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8557",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.",
+      "identifier": "H.R. 8557",
       "chamber": "house",
       "documentType": null,
       "tags": [],
