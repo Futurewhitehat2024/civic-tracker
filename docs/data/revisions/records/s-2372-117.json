@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/2372"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "abc5f106bda2d1fd0151b9370d013d69d4bcbb874eb1f4d724d750d565ae87f3",
+      "previousHash": "d9d8efce4ccbe093a4b2d66e1aa7e716cc9c948ef0ca05192da1100b0f417366",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

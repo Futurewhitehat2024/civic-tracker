@@ -30,6 +30,31 @@
           "to": "Private Prison Information Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "381c9d6c2096f4d15fdc1af12c089dbbf4d6c4a8c1198ddacfb991835df3462c",
+      "previousHash": "f0babd933a0cc45d14f5d2c53b4a2e5cf2b14fb4544136af2ca025d0a50f511f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

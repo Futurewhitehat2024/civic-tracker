@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-resolution/648"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "4c591a3b62ebe2dd6cc67358f7039b1021fc46fc6892686e83a9fc89bd33d53b",
+      "previousHash": "cfcc085580e465f74e4da9e788878fe5376a924e5ad63d9cfac5a9d71d886be8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

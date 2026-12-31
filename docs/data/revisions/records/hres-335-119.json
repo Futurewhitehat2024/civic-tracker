@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/335"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "ec54740b6bc46b0296be84fc7aca7e36055a58624fe3bbdbb24e950d552e3b85",
+      "previousHash": "44f026b6b979fbf1312dd901c755f49478c116ba048fbd35dacec8f625836eb9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

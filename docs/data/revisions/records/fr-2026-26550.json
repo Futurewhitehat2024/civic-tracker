@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26550/security-zone-lower-mississippi-river-mile-marker-94-to-96-above-head-of-passes-new-orleans-la-new"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "87d11ec7a15c99840df494fbebf0760c480f2a338f56430b032a3e1e35b290dd",
+      "previousHash": "e550a8cdf65ddc71e2baaf7a4bea0eb0fed160ad43f59623efda14e9cc52f99c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

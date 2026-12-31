@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26559/notice-of-determinations-culturally-significant-objects-being-imported-for-storage-conservation"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "ddb5574131760834e523d84813832e0517b7bd93c007f5b59e215cadfdf05cab",
+      "previousHash": "a3536b5371d39c342bfa752f3a294709fdd42016d1e2d78020b0807265a034bb",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

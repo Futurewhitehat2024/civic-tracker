@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-resolution/266"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "9042d605b8c4d8fc8a63667a412dd89f2d194f9166051672b1c7b6a32396844b",
+      "previousHash": "dae8c353cd035ea198a7d030ae92f0ff9256bf07f68cbdb5a0c94b3e6abed42e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

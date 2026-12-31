@@ -72,6 +72,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26551/commercial-drivers-license-application-for-exemption-virginia-department-of-motor-vehicles"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "3ac6097dff81ab987010a0693dfecf2b307bdcad12fb684bf251859f26c79163",
+      "previousHash": "97d30476d5e5dc8843d1aceb0ddc7ccd88b41f1f00cd03f22eb8a04dba081aa3",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

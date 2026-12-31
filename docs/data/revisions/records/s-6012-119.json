@@ -30,6 +30,31 @@
           "to": "Rabun County Parcel 041-023 Access Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "9d13913fa21454ea5ea89af3c2d27abfe5c7c3ea81fa3b3e5e66e446272f30bc",
+      "previousHash": "e29943ae8314dab2130c42df13741ef6a9703b09fbfea8351daa13e8feff12f7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

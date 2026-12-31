@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26567/port-arthur-lng-north-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "0784cc35976ebefb422c93fbbfb4be475b589be4d647d84a0376e02e1bb58f55",
+      "previousHash": "b2e1fd0916192eb0e04919c5f8506694624af7747518d23dde1cb777053323c2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

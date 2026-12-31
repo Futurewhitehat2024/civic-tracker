@@ -82,6 +82,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "8726a1979d9548294358f8b2d2c0092fd3ff278c4b973d631cac0933d7c8e020",
+      "previousHash": "94207a0f07530c2db4fb8f9cbadeedfaa0c540df0753a6f77cd929df2a30d750",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

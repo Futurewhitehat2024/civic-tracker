@@ -30,6 +30,31 @@
           "to": "Independent Artificial Intelligence Examiner Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "20d979aa8b4eaeb9ec62b1ccc96916ed1810743c98a6fda9ac41af7abaf7fa4e",
+      "previousHash": "335c830101e0271e040cea1e1ee7f8e97bb66482f509d084dc51d5dfa75d96ff",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

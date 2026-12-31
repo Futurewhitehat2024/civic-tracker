@@ -67,6 +67,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26566/dundee-water-power-and-land-company-notice-of-application-for-surrender-of-exemption-accepted-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "a1e07e91b1704e2a0ff3a79b7d92e94a14387367cf5f0a5a156334cc4e712532",
+      "previousHash": "de56356f7c68a721a75fb75b74ebbf940ce4ff90760f9479a1f282c0942fbc74",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

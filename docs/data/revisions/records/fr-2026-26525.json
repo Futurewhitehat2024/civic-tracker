@@ -82,6 +82,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "260c287c3e549763e9f91e79e902373b88dce6bee4c0d05041d902e8ac05a039",
+      "previousHash": "cd8338fe18787d9484bfe667418a2580fe576a2213c06fe55b50b59e497d0416",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

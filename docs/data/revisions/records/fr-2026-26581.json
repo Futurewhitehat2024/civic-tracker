@@ -81,6 +81,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "f7315bfac4474d5f879ab8ec6eece216f28f9e4ae5baebef8931a63ec0c93ae2",
+      "previousHash": "beee09c40cf67b942f284377e90d320c3b77f6bd2260ae2de580adc0eaf9fd5a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

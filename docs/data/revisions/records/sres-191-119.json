@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-resolution/191"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "b3c187393cbc1369d6e7426ac31341c03d0437b735435bda5a24df5804ba3726",
+      "previousHash": "0f9510ec20d684877d9d4befe33e3076ce9e7f19d6d17717506b7e56fdd4ccb8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

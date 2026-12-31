@@ -186,6 +186,31 @@
           "to": "Fast Records for Veterans Act"
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "b61d60d07bbd0ebbcecaee8130999a97c94955908d3590ec66896acc9281db65",
+      "previousHash": "965ba8076b5481a4a7602d1d09a251171b252d4c34e5bcc9f49ccbf93ae3dd78",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

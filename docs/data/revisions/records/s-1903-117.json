@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/1903"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "04e8dac90989a5e4c6447d2832627b91571b1003edd24a465c5b380b1805e65d",
+      "previousHash": "6d0d13f6f6a9548eb9e9be7d00112ddec9032e103e94528c62f05c806a955f54",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

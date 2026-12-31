@@ -82,6 +82,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "c1540cd8405905b25f77e8b36454d21cee6075fb9be5315587e652127d79073e",
+      "previousHash": "43249c7db4bf9d9a6f1fd69638824b2fc266ced53e11412d8c04d0810f51198d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

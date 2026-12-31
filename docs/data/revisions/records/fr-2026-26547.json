@@ -82,6 +82,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26547/qualification-of-drivers-exemption-applications-hearing"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "cc9f6ed7579be3fe8cd5a83d4077651afbb9b2a578c1ec8abc3e239fcd74413c",
+      "previousHash": "0695e7f5e6597cda52031445e4615ede0ce5a8814bb0f84777ff759c067c6f91",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

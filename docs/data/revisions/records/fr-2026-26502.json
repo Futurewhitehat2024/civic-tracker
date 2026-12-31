@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26502/certain-pasta-from-italy-notice-of-court-decision-not-in-harmony-with-the-results-of-antidumping"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "00781fbb1726390a02f3f8e9afbee88685c89e9af9b913d051737072496993c7",
+      "previousHash": "59a3020b2f333fdfcb69197372abf110ce2eddfd224969ef31ac6f3982c15809",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

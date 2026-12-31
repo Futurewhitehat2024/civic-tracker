@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26579/advisory-committee-on-private-international-law"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "8c7431eb5efd581498361dd9594f58f6f5651a3aebb2dcc274baefdc7f0b031b",
+      "previousHash": "f40358d78b1b1cfe117fdced8789a8018107248480d948f7281281401b04ffc1",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

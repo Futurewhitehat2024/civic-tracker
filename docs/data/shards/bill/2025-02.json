@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T18:06:43-05:00",
+  "updated": "2026-12-30T20:39:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T18:06:43-05:00"
+    "asOf": "2026-12-30T20:39:17-05:00"
   },
   "items": [
     {
@@ -2081,6 +2081,24 @@
       }
     },
     {
+      "id": "hr-1401-119",
+      "kind": "bill",
+      "title": "Currency Optimization, Innovation, and National Savings Act of 2025",
+      "date": "2025-02-18",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1401",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 1401",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-1419-119",
       "kind": "bill",
       "title": "Contaminated Wells Relocation Act",
@@ -3205,6 +3223,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 1269",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-1270-119",
+      "kind": "bill",
+      "title": "To suspend the production of the penny and nickel, to require the Comptroller General of the United States to carry out a study on pennies and nickels, and for other purposes.",
+      "date": "2025-02-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1270",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Financial Services.",
+      "identifier": "H.R. 1270",
       "chamber": "house",
       "documentType": null,
       "tags": [],

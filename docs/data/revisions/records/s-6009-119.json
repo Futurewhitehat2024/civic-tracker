@@ -30,6 +30,31 @@
           "to": "Native American Graves Protection and Repatriation Improvement Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "e29d00b782a7905121bf96dc1d8810279b498027bd186aad7b26d8f451e93fa7",
+      "previousHash": "ca09a1ad818f7558f093db2ab7816679a8a7a27ceb63d89f3b4de066af52aa32",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "Keep Kids in School Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "efaa872db793b181910c22d9efbee978497219079d9a0bcbfb628971db17e712",
+      "previousHash": "071d07737484c1b65b02a2417f5727c0225a6732ea05085e2bc4682dbdfe52be",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

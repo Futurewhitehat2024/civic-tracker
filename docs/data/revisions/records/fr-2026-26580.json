@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26580/agency-information-collection-activities-proposed-collection-comment-request-fema-preparedness"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "bae5f1c043cc0a7e6f86d507d8e07cb1200ee75fb9a7e29bb2b2b1e427976024",
+      "previousHash": "85854a520e9d1109c9d46ae30b85a69b00dce9c473cddc8ca2790fe7a094f070",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

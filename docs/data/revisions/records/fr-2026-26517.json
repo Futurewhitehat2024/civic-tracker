@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26517/authorization-to-manufacture-and-distribute-postage-evidencing-systems"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "a941d82f29bfa4a04a3fe885fa35acaf556f038bc1c4c9b18c8aaba02f82e27d",
+      "previousHash": "137595d0079122053ca2fba248824b82e600d1cb62e69b59d6dba51964071517",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "Lily’s Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "078739ce93448077171cdd504134c89a27cc967fb1efbd6a4818e4f3c70f0c8d",
+      "previousHash": "246bbf80ffe1499a351a5347ca18592c6b9d662a6b3678bdd16b8dbe1640ecc1",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

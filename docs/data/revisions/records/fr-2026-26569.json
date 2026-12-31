@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26569/notice-of-proposed-subaward-under-a-council-selected-restoration-component-award"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "ca17ec97abd4ca11dceeedbe5ead6564ade23b162601fe6aa346e3ca7df853ca",
+      "previousHash": "dbd2ed11aa7c25d15b1a0b8e7f82389e773f7e6d2194915e92e84893de114b5c",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

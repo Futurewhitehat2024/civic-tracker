@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26508/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-and-immediate"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "db0da01c31e42add5dff7a118bad8c143dbdcdc5d15df9afba0b172ec85bafb3",
+      "previousHash": "b93487c6787d0ef641e831ef06fd49ccc64fd86ab82d64a76af2f1a61e322efd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

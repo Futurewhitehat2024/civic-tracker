@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26505/welded-line-pipe-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "35d244d827e370bc8cffeb1f71eec1673ab6a0445d86605a2b59840f242ed74b",
+      "previousHash": "4c58d89f5978eb7577f5c9eef3c36ccd246a14575617cbf8c7fb2294cbd7c428",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

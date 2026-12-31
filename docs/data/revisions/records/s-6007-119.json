@@ -30,6 +30,31 @@
           "to": "Protecting Home Deliveries Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "3a5446f190b4bf2c647b1f51c3cefe51914b1e8958f404b86f249ea5f6a67fda",
+      "previousHash": "4b94d87c21a68c4c2dfe07d05f72c239d9a1e124d88329abfe7c897c1a54a00d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

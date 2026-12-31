@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26496/common-alloy-aluminum-sheet-from-bahrain-final-results-of-countervailing-duty-administrative-review"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "78df12422c4b68c5ea1bcdb246d58ca6e7fc6ce482821eb614a35fbd4ae0871d",
+      "previousHash": "4684447cd6a03dc6b7676da5ba574803670b8b738ffcbd39aad86d372e6dba51",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

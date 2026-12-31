@@ -72,6 +72,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26497/chlorinated-isocyanurates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "80681420c6338e7ffa8d6172ee09f2329739bb952375c9b38ec35e4a9e3b2510",
+      "previousHash": "37affe3fa873098af6abac91011babd5eee3e96fe06fb6b91546261a92ed4df4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "ita"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }

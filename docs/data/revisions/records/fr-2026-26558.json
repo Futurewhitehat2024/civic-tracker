@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26558/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "7652ceb48eeec5672754db7bbe1475d497029745b835aa0a9dff6ca47cd73645",
+      "previousHash": "78f98060aaedb2d6919222c1f9942a8d779a2a6fa2afa49827cced42e9e95473",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

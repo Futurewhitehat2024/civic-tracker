@@ -30,6 +30,31 @@
           "to": "BEEF Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "2d917c98dd840810f496b831e7c2ea00504f1d2a33edb27a50ecef40b2e0c946",
+      "previousHash": "d4c544216a521a53175e3d9e13d95129602e05f30d3e06dd8884d7c055bfbfc4",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

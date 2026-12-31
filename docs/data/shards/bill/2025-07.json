@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T18:06:43-05:00",
+  "updated": "2026-12-30T20:39:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T18:06:43-05:00"
+    "asOf": "2026-12-30T20:39:17-05:00"
   },
   "items": [
     {
@@ -703,6 +703,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
       "identifier": "S. 2487",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-2489-119",
+      "kind": "bill",
+      "title": "Modular Housing Production Act",
+      "date": "2025-07-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2489",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+      "identifier": "S. 2489",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-resolution/290"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "071a45d01e5e4e7becfabd0bbc4460946dd1fe5aed1167f271ef4629d08f670f",
+      "previousHash": "18e3d98f0e1168c914e9842da77633c4a81561feea2f4d92273008dbeb037026",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

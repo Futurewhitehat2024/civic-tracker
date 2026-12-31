@@ -70,6 +70,33 @@
           "to": "https://www.federalregister.gov/documents/2026/12/30/2026-26557/certain-vaporizer-devices-cartridges-used-therewith-and-components-thereof-ii-notice-of-request-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T20:39:17-05:00",
+      "action": "changed",
+      "hash": "322183630cce9cd2850bc641971fed94a2a68ef5e505e703ca9914afe3004ee8",
+      "previousHash": "14921496206628b37d55bb732bcd77eacf2c7774fbe0d0c90834f6eb6d8021ea",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [
+            "usitc"
+          ],
+          "to": null
+        }
+      }
     }
   ]
 }
