@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
     {
@@ -2377,6 +2377,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
       "identifier": "H.R. 6093",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6094-119",
+      "kind": "bill",
+      "title": "Fire Innovation Unit Act",
+      "date": "2025-12-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6094",
+      "source": "Congress.gov",
+      "summary": "Referred to the Subcommittee on Forestry and Horticulture.",
+      "identifier": "H.R. 6094",
       "chamber": "house",
       "documentType": null,
       "tags": [],

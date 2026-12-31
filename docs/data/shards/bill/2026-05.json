@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
     {
@@ -1621,6 +1621,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 567.",
       "identifier": "H.R. 8845",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8849-119",
+      "kind": "bill",
+      "title": "Promoting Police Leadership Act",
+      "date": "2026-05-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8849",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 8849",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
     {
@@ -2359,6 +2359,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 5042",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5054-119",
+      "kind": "bill",
+      "title": "Data Center Tax Accountability and Disclosure Act of 2026",
+      "date": "2026-07-21",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5054",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5054",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

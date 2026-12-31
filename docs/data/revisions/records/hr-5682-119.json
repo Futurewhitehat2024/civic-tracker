@@ -210,6 +210,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-31T04:17:17-05:00",
+      "action": "changed",
+      "hash": "c8caffb82fc49372c94f133edc0bb8cd01989efd4e724a4c63db441342521465",
+      "previousHash": "765787cf029e26271f52d2cbf2508c7ca0ab1a13dafe53ffd0df8c1ca627be85",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-12-18",
+          "to": "2026-12-30"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Presented to President.",
+          "to": "Vetoed by President."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

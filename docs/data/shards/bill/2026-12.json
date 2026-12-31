@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
     {
@@ -613,6 +613,24 @@
       "source": "Congress.gov",
       "summary": "Signed by President.",
       "identifier": "H.R. 5517",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5682-119",
+      "kind": "bill",
+      "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
+      "date": "2026-12-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5682",
+      "source": "Congress.gov",
+      "summary": "Vetoed by President.",
+      "identifier": "H.R. 5682",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1415,6 +1433,24 @@
       }
     },
     {
+      "id": "s-296-119",
+      "kind": "bill",
+      "title": "Finish the Arkansas Valley Conduit Act",
+      "date": "2026-12-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+      "source": "Congress.gov",
+      "summary": "Vetoed by President.",
+      "identifier": "S. 296",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3175-119",
       "kind": "bill",
       "title": "CIPZIP Act of 2025",
@@ -1729,6 +1765,24 @@
       "source": "Congress.gov",
       "summary": "Signed by President.",
       "identifier": "S. 494",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5848-119",
+      "kind": "bill",
+      "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+      "date": "2026-12-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
+      "source": "Congress.gov",
+      "summary": "Vetoed by President.",
+      "identifier": "S. 5848",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -4061,24 +4115,6 @@
       }
     },
     {
-      "id": "s-296-119",
-      "kind": "bill",
-      "title": "Finish the Arkansas Valley Conduit Act",
-      "date": "2026-12-22",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
-      "source": "Congress.gov",
-      "summary": "Presented to President.",
-      "identifier": "S. 296",
-      "chamber": "senate",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "s-3467-119",
       "kind": "bill",
       "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
@@ -5690,42 +5726,6 @@
       "summary": "Presented to President.",
       "identifier": "H.R. 2280",
       "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5682-119",
-      "kind": "bill",
-      "title": "To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5682",
-      "source": "Congress.gov",
-      "summary": "Presented to President.",
-      "identifier": "H.R. 5682",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "s-5848-119",
-      "kind": "bill",
-      "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
-      "date": "2026-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
-      "source": "Congress.gov",
-      "summary": "Presented to President.",
-      "identifier": "S. 5848",
-      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
     {
@@ -1225,6 +1225,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Finance.",
       "identifier": "S. 5326",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5328-119",
+      "kind": "bill",
+      "title": "Empowering States to Serve Veterans Act",
+      "date": "2026-08-06",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5328",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Veterans' Affairs.",
+      "identifier": "S. 5328",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

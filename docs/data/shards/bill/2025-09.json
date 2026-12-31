@@ -1,15 +1,33 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-30T22:50:01-05:00",
+  "updated": "2026-12-31T04:17:17-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-30T22:50:01-05:00"
+    "asOf": "2026-12-31T04:17:17-05:00"
   },
   "items": [
+    {
+      "id": "hr-3838-119",
+      "kind": "bill",
+      "title": "Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
+      "date": "2025-09-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3838",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 3838",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "hr-5621-119",
       "kind": "bill",
@@ -1541,6 +1559,24 @@
       }
     },
     {
+      "id": "s-2822-119",
+      "kind": "bill",
+      "title": "Register America to Vote Act of 2025",
+      "date": "2025-09-16",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2822",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Rules and Administration.",
+      "identifier": "S. 2822",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "sres-389-119",
       "kind": "bill",
       "title": "A resolution condemning the extreme anti-vaccine policies of Secretary of Health and Human Services Robert F. Kennedy, Jr., strongly opposing the policies of the State of Florida that roll back immunization requirements, and expressing the sense of the Senate that vaccines are critical to protecting public health, eliminating preventable illness and death, and reducing hospitalizations and severity of illness, work best when adopted at a high level within each community, and must be made available to the public.",
@@ -2233,6 +2269,24 @@
       "source": "Congress.gov",
       "summary": "Subcommittee Hearings Held",
       "identifier": "H.R. 3654",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-5238-119",
+      "kind": "bill",
+      "title": "Stop Super PAC-Candidate Coordination Act",
+      "date": "2025-09-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5238",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on House Administration.",
+      "identifier": "H.R. 5238",
       "chamber": "house",
       "documentType": null,
       "tags": [],
