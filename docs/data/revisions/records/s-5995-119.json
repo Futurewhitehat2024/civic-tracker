@@ -30,6 +30,31 @@
           "to": "Artificial Intelligence Risk Assessment and Safety Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "7b5e56d25df56250194e3893c5cec132278dfffb660ac610d966a4e9a7ff08e6",
+      "previousHash": "8a3c1a81e4a07bab29bedd9ef8e52a53c3d465b2c36aacfcdc45318a408ef2ac",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

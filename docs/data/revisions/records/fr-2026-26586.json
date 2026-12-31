@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26586/mimedx-and-sanara-analysis-of-proposed-agreement-containing-consent-orders-to-aid-public-comment"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "002aca60896d4fe03ccf827a530dcf4a9b80d43ff4da2418c783f9809b795e8d",
+      "previousHash": "720844dc2f7b47cbb2fc7673aefaed1e2e4eb24bbdf23804ad820f7d52b69c9a",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FTC-2026-2311-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

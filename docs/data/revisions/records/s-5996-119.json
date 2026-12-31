@@ -30,6 +30,31 @@
           "to": "Defense AI Accountability Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "beed651b9aaa93922da4d41b5d3f40c131743cddb6c2964858a827ac2f6d00e6",
+      "previousHash": "7ee622110cf7a8566956656113ac07608579b5bb50157b5550e93ddaac8ee2ad",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

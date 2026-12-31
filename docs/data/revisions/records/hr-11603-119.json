@@ -186,6 +186,31 @@
           "to": "Fair BEAT Act"
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "7366675698bed7a0484109bd895f1024824e7f1c44f9726d3ee399b09916cf9a",
+      "previousHash": "080b266d55beb1b66b4f0b1cc6722fb890a9e75bd50e401aeead9b2459ad6bd6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

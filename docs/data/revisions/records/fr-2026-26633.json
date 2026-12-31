@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26633/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "126a79eedf4f1b65112a446f2e07bbd314003ddd3fc8320f273a9a3e5ac9cd31",
+      "previousHash": "7384f9ce7ad632733801345f27e5731856392ef91f9982d658be3cc259e59be5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

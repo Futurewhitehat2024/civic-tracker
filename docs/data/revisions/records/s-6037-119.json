@@ -30,6 +30,31 @@
           "to": "Healthy Soils, Healthy Climate Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "e992981d063dafb5742f6f47999188c2135756e94a3e835ad5bb5a69cab73e94",
+      "previousHash": "8f24d4ced224a6d693eb232afd33d19121c093a9f9a9409b7e6427a8dbd70213",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

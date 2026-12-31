@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "74c7d96878fcc8051eb3e0d72aca242a3977f35cf9016c40a7f727a6a1c7642a",
+      "previousHash": "0b30038415bc4a4d5576d423c8e170ae73cc4b4e8a49c25380b0b96be44fcbb8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

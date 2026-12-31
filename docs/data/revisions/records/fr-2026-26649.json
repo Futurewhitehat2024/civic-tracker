@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "d1391a547d4dfd57c4e2d00c64b90ff5d03022e548b7d02459f6f2bc0a401e6a",
+      "previousHash": "46fd051544fb813ea390ce63eacdfff44ca591ba0f53278c60187c09b5bc3c74",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOE_FRDOC_0001-5506"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

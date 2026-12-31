@@ -186,6 +186,31 @@
           "to": "CARE for Long COVID Act"
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "da796f793329e8051771b85c746c6ba6ccea595640ca32b058d60264f661060c",
+      "previousHash": "58db19fe2be6fcb994ec56fb1110bdb21b9c5d24c615c11ea0e569a8d05ff2cc",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

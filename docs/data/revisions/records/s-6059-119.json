@@ -205,6 +205,31 @@
           "to": "LIFT the BAR Act"
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "d79447991db4a15f9f7524a6f1e2153a20c706c24aa77803fe1f547b7e7e866d",
+      "previousHash": "f539a684975fa9e432d0c2b3ebc8424efa571247ae8f8b43f24a9dc9d2f4ca1a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

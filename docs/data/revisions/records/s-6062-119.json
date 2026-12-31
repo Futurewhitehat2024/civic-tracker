@@ -30,6 +30,31 @@
           "to": "Doctors Not AI Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "37b91b63f9b01b63e21e1f3352f42781314ba48142fa78d18922c50a55f3aaab",
+      "previousHash": "4c93fa3d50762f67ce34508c73647cbfe6f9c6cbf8fe9d20a45731b69ec3ccf2",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

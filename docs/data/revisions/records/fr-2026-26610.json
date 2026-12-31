@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26610/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "dc250b3415d62618a324b2c9ac3be6b85c2220b5130300b6ac038ba6e8856e11",
+      "previousHash": "29b831ea39b9d7bd00614cf2a56c67cf189894e037a94c58eeae1e526ed929b9",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/USCIS-2006-0028-0081"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

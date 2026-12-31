@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "37d234ae57c074afd4e4e1e0c3b0e749cf1157262e5741e2cb1d2e9aab883d74",
+      "previousHash": "fd4c3e604f4b2806b3800f69881ee2196b851d655f15dbfe1b3f7d15dc168432",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/DOE_FRDOC_0001-5505"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

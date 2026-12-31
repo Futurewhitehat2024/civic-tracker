@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26594/endorsement-of-american-society-of-mechanical-engineers-code-case-n-883-2"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "6dee7160d16163dda82eff30898eb7d605f72b2341b2980e811e0d823d54d388",
+      "previousHash": "b24a71dc2a4d6f7ce123aa5150357afc521ae478daf7a2f76ee61ab0c50fa968",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NRC-2026-2938-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

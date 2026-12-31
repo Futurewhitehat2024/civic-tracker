@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26622/animal-drug-user-fees-and-fee-waivers-and-reductions-draft-guidance-for-industry-availability"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "c2a9eb7c6583f1b7e11d619ba075381643e2ffcc965ff0cab4ca887592962d70",
+      "previousHash": "7cf9781d4f7bfbcf3cdd02d105bca5789bbddccf67d685c7d599f581d8164950",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

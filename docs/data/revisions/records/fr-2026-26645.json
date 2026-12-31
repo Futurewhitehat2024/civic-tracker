@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26645/segall-bryant-and-hamill-trust-and-segall-bryant-and-hamill-llc"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "caea18da6a3d72c0fd8116122d40e5d4325c53b1abb628b195484ef7cd14ee90",
+      "previousHash": "c392b76f704d84e1a99f3157d0346d0c87cf405db7d7ab515f727ba2e03cedcd",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

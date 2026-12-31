@@ -30,6 +30,31 @@
           "to": "Stopping Insider Trading Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "78c8dba98e5f27625f3ab2feebf4104df09dccdb5a8bc27c0bb18ed744e6d552",
+      "previousHash": "2fad65961d782520156ac0c889f3f4a5c7c4180eee39ef69c069cf9e720de476",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

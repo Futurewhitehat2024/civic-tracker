@@ -77,6 +77,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "fb9b55d36f50e8bf2f8adfd4ffef5d531b89eb6195216f61ab4f369e654dbfe0",
+      "previousHash": "0c6daf1c0bc32d16e6e7e00998956a266b2a956e20cd05617dc1f349fca25a01",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -75,6 +75,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26618/30-day-notice-of-proposed-information-collection-disaster-recovery-grant-reporting-system-drgr"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "14330e424e2302da481bfa7267358d30629066d30feb4da8190d7803e5308278",
+      "previousHash": "947849897b7c2b8ec4f1d3d71ae25849f0745c2fdceb59234f2759291cca9647",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

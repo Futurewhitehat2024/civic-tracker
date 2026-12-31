@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26650/name-of-information-collection-evaluation-surveys-for-nasa-stem-gateway"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "612d24f7c666c0c54a86b156bc1ec7b7f34719ece01e7f6ca6a0c82621317a21",
+      "previousHash": "0f55c9280eba264ccb654c44bc6bbc0c34149f6c9d17ba89ccaa6fa9bb33fe06",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/NASA_FRDOC_0001-1164"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "Cold War Nuclear Weapons Technician Veteran Act of 2026"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "3421e08bae1cb39667e6409e075cfa8e8e9d6f9cb5f401530cea1501620aeecb",
+      "previousHash": "81cd67ad476333e8f757b26ffc52d69ed9a471622493ee2279c53bf01c3711b6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

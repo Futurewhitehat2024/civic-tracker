@@ -186,6 +186,31 @@
           "to": "Blue Carbon Protection Act"
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "a8bebb351b3a662c9ab4fa1e57fb6bee85339e2a6dc6cb17d6a55b864afc9af7",
+      "previousHash": "68ff8be670519292a1f58cfa88ff0e610051d49d1454cdacc451b6a354e7c060",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -30,6 +30,31 @@
           "to": "Restoring Integrity to America’s Elections Act"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "7e10f031952a95ed2ee68a2677ec5476b3800460c6abc5c7a801431ce0421843",
+      "previousHash": "1cf0b5bed2b5f6a7f04ace6e182efe5fa3a2e627cb233523b2ed69665c24bb8a",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

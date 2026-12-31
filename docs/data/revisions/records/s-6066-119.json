@@ -236,6 +236,31 @@
           "to": "Russian Satellite Threat Assessment and Sanctions Act of 2026"
         }
       }
+    },
+    {
+      "revision": 9,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "7a67228385c08e221370d628f5461bc14d3777667807d4bf80f4ce72f79fc984",
+      "previousHash": "1625dbabc27cdcf0374c4b0fc41bb9be4e1920b9b3be831770869754ce8e6511",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

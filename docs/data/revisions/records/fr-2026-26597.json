@@ -70,6 +70,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26597/vistra-operations-company-llc-comanche-peak-nuclear-power-plant-and-perry-nuclear-power-plant"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "3d84008188ff47998b1dd5307f76e34de5863fc656828c80665ecbe73a529fec",
+      "previousHash": "05b6a689c437329110485d335ea420284962981d25692799ac27718a9248f264",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

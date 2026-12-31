@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26621/environmental-impact-statements-notice-of-availability"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "6101af31ca60d441af9a0e518aeba26e069dc9090fc1c720e253a3639102c968",
+      "previousHash": "fa63d3358d78ea826e6a1fc4bc45a273186b2dd167955619e18dd86a51abe79d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26596/request-for-information-rfi-program-circular-pc-7014-report-on-30-cfr-part-50"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "e83eb624c8cbc136e2ddeac6473467e0a58d09f7cd6b8f7f3a143bd51f809e32",
+      "previousHash": "05618e983f4e73bd476da113663598706b90535bff10d35b0b18682c931679cb",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/MSHA-2026-1057-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

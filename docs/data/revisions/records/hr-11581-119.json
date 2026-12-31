@@ -186,6 +186,31 @@
           "to": "Epstein Victims Bill of Rights"
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "b6274f966cea95c384ad3a1b929de58ffe3f28d9eabb09965a7175ad698c189d",
+      "previousHash": "d5d715dd63b188a490e5dea6459ad29cf4c3ba908f65fa40d5912e25a69da9a5",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

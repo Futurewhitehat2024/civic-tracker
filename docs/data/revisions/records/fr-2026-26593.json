@@ -65,6 +65,31 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26593/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-and-immediate-effectiveness-of-proposed"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "a990319399a41a1e55034637d30d3bed4fb03fa66c2deccd25327ecf26d44e7c",
+      "previousHash": "60393c37406d590ccbbcc0e1a7902f38661ee54100acafbccd938fe6cdc664a9",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

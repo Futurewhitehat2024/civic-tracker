@@ -77,6 +77,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26584/agency-information-collection-activities-requests-for-comments-clearance-of-a-renewed-approval-of"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "69f3cc1520edd5439d68816d0e5c3f0a58ce8e871d5f9c3fc2d2fb4e6d06613b",
+      "previousHash": "6a8661cf4a9effe1a6377c1b45782e1b5b9df247c85b8d45e82cb00cfe25772c",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/FAA-2026-16338-0001"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

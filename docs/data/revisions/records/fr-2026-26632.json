@@ -75,6 +75,36 @@
           "to": "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T13:37:21-05:00",
+      "action": "changed",
+      "hash": "8e9d4830c352f29d94108a77a896fbd1e46dac590ba1a1911742d74213cfcf2c",
+      "previousHash": "9679a6f8328bfa0561f8fd5d14f094cd9fefc78d26c0f2c3d9b3e86ee3001393",
+      "changed": [
+        "jurisdiction",
+        "regulationsGovUrl",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "regulationsGovUrl": {
+          "from": null,
+          "to": "https://www.regulations.gov/commenton/CPSC_FRDOC_0001-1578"
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
