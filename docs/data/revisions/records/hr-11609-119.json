@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "831028a4581343c25d7fac180608ec19151e9a69d2d8cc4a68fb36ea91b2176c",
+      "previousHash": "493425208766d470a29fe4e5ebc0ad5b291488e029addd27d9caba0c69062d47",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To assist parents in locating and utilizing child care that meets individual family needs.",
+          "to": "Helping Our Parents Enroll (HOPE) in Child Care Act"
+        }
+      }
     }
   ]
 }

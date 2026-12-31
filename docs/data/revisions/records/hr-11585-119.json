@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "da796f793329e8051771b85c746c6ba6ccea595640ca32b058d60264f661060c",
+      "previousHash": "dacc825d0edfe20fd2013b80f4f69756d57b4093896e5468cd365921264404f2",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To address research on, and improve access to, supportive services for individuals with Long COVID.",
+          "to": "CARE for Long COVID Act"
+        }
+      }
     }
   ]
 }

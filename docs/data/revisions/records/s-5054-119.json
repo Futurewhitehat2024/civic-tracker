@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/5054"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "592572f01b775d02332bf8f0476eda8a270cf13bd167ee65e8405739611567ac",
+      "previousHash": "9eaf1e7bb42e60a0ca73816d13c36ab90bf116f98149d859bd68e3b72259cb9e",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

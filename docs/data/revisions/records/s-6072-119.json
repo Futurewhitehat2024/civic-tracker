@@ -206,6 +206,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "b98af994a66d30e0155150cb49c3cac1a796ea6c2dea3e1dd943f8d75b6a3132",
+      "previousHash": "1e355a088b10ece8b221c5cf3dcc2537748c2650f5d6a952b36ce02533c02796",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to establish a competitive grant program to support out-of-school-time youth workforce readiness programs, providing employability skills development, career exploration, employment readiness training, mentoring, work-based learning, and workforce opportunities for eligible youth.",
+          "to": "Youth Workforce Readiness Act of 2026"
+        }
+      }
     }
   ]
 }

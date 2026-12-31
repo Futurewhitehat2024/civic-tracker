@@ -206,6 +206,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "d991160d3b4dbe4889183a24fdc261a75cc139ffadc5208cbd9e6884de4d04c6",
+      "previousHash": "7a6fdb787a6b40cb41ff3a76ec6fb13a909788861ea6dd5b21d898c71df9830c",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to provide grants to States, Indian Tribes, and Tribal organizations for activities to increase the availability of child care options and to support the child care workforce, and for other purposes.",
+          "to": "Childcare Supply Improvement Act of 2026"
+        }
+      }
     }
   ]
 }

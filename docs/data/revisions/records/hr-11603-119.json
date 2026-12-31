@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "7366675698bed7a0484109bd895f1024824e7f1c44f9726d3ee399b09916cf9a",
+      "previousHash": "8df56d324bf9636e891ad16d23686658ca32a1fdb28a2e5654811e37c1ac73b6",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Internal Revenue Code of 1986 to modify the base erosion and anti-abuse tax.",
+          "to": "Fair BEAT Act"
+        }
+      }
     }
   ]
 }

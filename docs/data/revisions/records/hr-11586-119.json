@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "a7f65f0a137f72f9db14e55cdd1fb1f04256c406f0cea1154db8a75c8413d727",
+      "previousHash": "93e7bd14cd464842597cf7efb9b7c7317a3b5167a6acc6971210b385656dc2f5",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Public Health Service Act to establish within the National Institutes of Health the Office of Infection-Associated Chronic Conditions and Illnesses, and for other purposes.",
+          "to": "Chronic Condition Research Improvement Act"
+        }
+      }
     }
   ]
 }

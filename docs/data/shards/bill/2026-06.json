@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T04:17:17-05:00",
+  "updated": "2026-12-31T07:40:07-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T04:17:17-05:00"
+    "asOf": "2026-12-31T07:40:07-05:00"
   },
   "items": [
     {
@@ -2882,6 +2882,24 @@
       "summary": "Placed on the Union Calendar, Calendar No. 598.",
       "identifier": "H.R. 9170",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-1318-119",
+      "kind": "bill",
+      "title": "Fallen Servicemembers Religious Heritage Restoration Act",
+      "date": "2026-06-05",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1318",
+      "source": "Congress.gov",
+      "summary": "Motion to proceed to consideration of the House message to accompany S. 1318 rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 164.",
+      "identifier": "S. 1318",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "162690e0b9a14eaa4a434b77e074d8cb8fd497c6fe52095b55f5b671a8b2f9da",
+      "previousHash": "05c0aac86eabf4a3848916009a5e221dd90b7f19b66955ad7ae9a7ed1fcfde08",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the National Oceans and Coastal Security Act to make improvements to that Act, and for other purposes.",
+          "to": "National Oceans and Coastal Security Improvements Act of 2026"
+        }
+      }
     }
   ]
 }

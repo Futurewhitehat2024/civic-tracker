@@ -206,6 +206,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "7a67228385c08e221370d628f5461bc14d3777667807d4bf80f4ce72f79fc984",
+      "previousHash": "f25731815156773a5cc319a4e0bccc98425aa80f6dfb4df164e43601efd97fa6",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+          "to": "Russian Satellite Threat Assessment and Sanctions Act of 2026"
+        }
+      }
     }
   ]
 }

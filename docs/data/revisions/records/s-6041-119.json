@@ -175,6 +175,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "feb7f4ab58db841a930dd2e86befb2e505675d839654174b689b7a71983fc196",
+      "previousHash": "193e73e2b0034cb02c16a84feec273e1e22112a474981a2ea2a0509e45c0b5b8",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to prohibit targeted advertising by advertisers and advertising facilitators, and for other purposes.",
+          "to": "Banning Surveillance Advertising Act of 2026"
+        }
+      }
     }
   ]
 }

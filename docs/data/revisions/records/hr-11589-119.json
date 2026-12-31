@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "f1c29466088d6edb18b337101dcc67ec16bb111311fed2acb3f90b54324664fa",
+      "previousHash": "84aea73faa266205895dbff0f2df0f2b3e18420144ebb9bc77bd86ec03f1aab9",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To ensure that Federal work-study funding is available for students enrolled in residency programs for teachers, principals, or school leaders, and for other purposes.",
+          "to": "Teacher, Principal, and Leader Residency Access Act"
+        }
+      }
     }
   ]
 }

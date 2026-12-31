@@ -1,0 +1,35 @@
+{
+  "id": "s-6026-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "32dd0228d7d6e704a6944d130f55a7b04ea931ca44385a599409823ff7042253",
+      "previousHash": "0f512de5af5b29b39d8383fca678a4db475226633287dcede2829be2cf2e83b4",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to amend the Housing and Community Development Act of 1980 to strengthen verification of eligibility for certain housing assistance, and for other purposes.",
+          "to": "Housing Assistance Eligibility Verification Act"
+        }
+      }
+    }
+  ]
+}

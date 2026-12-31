@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "f07baf7203136d17a36040005095a067a79803b88b0cd33c763d8b79e1ad37aa",
+      "previousHash": "300c7c42865aa30c8d8c68a6e1326fc3451f04ff2de2c4f4080da58c4baed237",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Public Health Service Act to authorize a scholarship and loan repayment program to incentivize physicians to enter into the field of sickle cell disease research, treatment, and patient care, and for other purposes.",
+          "to": "Sickle Cell Care Expansion Act of 2026"
+        }
+      }
     }
   ]
 }

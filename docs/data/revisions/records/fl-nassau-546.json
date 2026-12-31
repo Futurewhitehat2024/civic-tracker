@@ -1,0 +1,70 @@
+{
+  "id": "fl-nassau-546",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "added",
+      "hash": "a7dada8ecf809a3adfae823ead9845bd4392ff16a2586a7fa776d5bc01c0d5b4",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-05"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-nassau-546"
+        },
+        "identifier": {
+          "from": null,
+          "to": "546"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12089"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Nassau County PrimeGov"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Nassau County Planning and Zoning Board"
+        },
+        "url": {
+          "from": null,
+          "to": "https://nassaucountyfl.primegov.com/Portal/Meeting?meetingTemplateId=2294"
+        }
+      }
+    }
+  ]
+}

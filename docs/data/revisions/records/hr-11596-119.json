@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "4d517cb317332450c55d6e3f8aa241fdd02672b3b3c67e7dc51b00a0bc7cd19b",
+      "previousHash": "162c9ad72bc63f5a66c04cba4dab185b3cd63d5cb23f95b1f90a535b8e8d98e9",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend title 18, United States Code, to combat child trafficking.",
+          "to": "Combating Child Smuggling and Trafficking Act of 2026"
+        }
+      }
     }
   ]
 }

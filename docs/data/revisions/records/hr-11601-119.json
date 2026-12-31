@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "a8bebb351b3a662c9ab4fa1e57fb6bee85339e2a6dc6cb17d6a55b864afc9af7",
+      "previousHash": "a3522c2961a36ab9cac30cc4e783c26a72d6a40d4db5e573045e1b697e82cc9d",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To require the Administrator of the National Oceanic and Atmospheric Administration to establish a Blue Carbon Program to conserve and restore blue carbon ecosystems, and for other purposes.",
+          "to": "Blue Carbon Protection Act"
+        }
+      }
     }
   ]
 }

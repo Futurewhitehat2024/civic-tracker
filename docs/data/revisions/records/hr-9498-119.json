@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/9498"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "729af5822dc717944ec840577600ea8ba8bd35d9ee6dfe8e68b45755a62ca84f",
+      "previousHash": "73a7e68178af8657315424b47614a9e39df483469d5d6da7588c9182fbbb1f5b",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

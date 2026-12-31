@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T04:17:17-05:00",
+  "updated": "2026-12-31T07:40:07-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T04:17:17-05:00"
+    "asOf": "2026-12-31T07:40:07-05:00"
   },
   "items": [
     {
@@ -182,6 +182,24 @@
       "summary": "Received in the Senate.",
       "identifier": "H.R. 8595",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-4399-119",
+      "kind": "bill",
+      "title": "Geese House Site Conveyance Act",
+      "date": "2026-07-29",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4399",
+      "source": "Congress.gov",
+      "summary": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+      "identifier": "S. 4399",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

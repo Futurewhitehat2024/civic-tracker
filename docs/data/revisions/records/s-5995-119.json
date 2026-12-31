@@ -1,0 +1,35 @@
+{
+  "id": "s-5995-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "7b5e56d25df56250194e3893c5cec132278dfffb660ac610d966a4e9a7ff08e6",
+      "previousHash": "3afaaca3f32cf8be1a0d3e8ac4a731f5df8a5a2af12a0e9f4f20ceabcda296d0",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
+          "to": "Artificial Intelligence Risk Assessment and Safety Act"
+        }
+      }
+    }
+  ]
+}

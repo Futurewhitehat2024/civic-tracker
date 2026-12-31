@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "b6274f966cea95c384ad3a1b929de58ffe3f28d9eabb09965a7175ad698c189d",
+      "previousHash": "73a9e2fe586abcabd97db5a9b0f65ca82ddcad88574ade061e4de125beb66a87",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Epstein Files Transparency Act with respect to victim access.",
+          "to": "Epstein Victims Bill of Rights"
+        }
+      }
     }
   ]
 }

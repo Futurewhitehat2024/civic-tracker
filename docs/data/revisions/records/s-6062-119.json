@@ -1,0 +1,35 @@
+{
+  "id": "s-6062-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2026-12-31T07:40:07-05:00",
+      "action": "changed",
+      "hash": "37b91b63f9b01b63e21e1f3352f42781314ba48142fa78d18922c50a55f3aaab",
+      "previousHash": "63e93b254667100d5a7f297eeabbf80761d37363a22bc2ac6a016ae411f1e403",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+          "to": "Doctors Not AI Act"
+        }
+      }
+    }
+  ]
+}
