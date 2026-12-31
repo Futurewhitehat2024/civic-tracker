@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/2489"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2026-12-30T22:50:01-05:00",
+      "action": "changed",
+      "hash": "572ea2c9049bf8f4c65e8c25945db1d877a005faf5b837c123644944eb905485",
+      "previousHash": "7a49c42bef61ec15b3feb32f7e1b6e98000f47dd4fca4e627671a42f19e3f2f8",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
