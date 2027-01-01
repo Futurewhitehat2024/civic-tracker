@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/11627"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-01T08:07:26-05:00",
+      "action": "changed",
+      "hash": "a66e34506168c3c0cdba226c3740bff21feeb7b53c21f4dcbf7142cd487cc813",
+      "previousHash": "5cf4334d697742dfa68aaa51741a297f24340d13768c0ba6de7df7181c9d3f86",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/6444"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-01T08:07:26-05:00",
+      "action": "changed",
+      "hash": "985f2b02c56031d45bc4fa644150bfff7d5ff8e989fe7ac63bf5ad2f57bb469d",
+      "previousHash": "fd863a831e331a7eb123fd4b74fa1ac1da241bb3c79fa9c64f8b8c5e99c80c53",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/house-bill/11639"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-01T08:07:26-05:00",
+      "action": "changed",
+      "hash": "e1c85d1aac2b31a901235166cd4884c691ab4d07c202c2222aa3f5bf0b097dd2",
+      "previousHash": "e653b56df739da01bb0b052bf925f3b5bbb232b677e1f2d39e1855d54a6152b6",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

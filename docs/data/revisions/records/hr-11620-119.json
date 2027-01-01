@@ -211,6 +211,31 @@
           "to": "FLOAT Act of 2026"
         }
       }
+    },
+    {
+      "revision": 8,
+      "at": "2027-01-01T08:07:26-05:00",
+      "action": "changed",
+      "hash": "a3d040407960d138af09c1db93aced2cf4c0196455b6d352c7153783f11b5934",
+      "previousHash": "4586ff216b7bb9280680c81897e7a6633dd55b3b29aa977e92bc3bd5c6496270",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
