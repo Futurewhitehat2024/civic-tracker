@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "3a46ac4ed6f73d076ae56347e0d19cae8c272b861e76c9554d23ed42dbd52747",
+      "previousHash": "f9608b321318e9d00058fe66f1842c15435dfb2bae998df90a99accd1bbe9794",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To require certain minimum health standards in immigration detention facilities, and for other purposes.",
+          "to": "Immigration Medical Integrity Act"
+        }
+      }
     }
   ]
 }

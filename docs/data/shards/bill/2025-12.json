@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T22:58:25-05:00",
+  "updated": "2027-01-01T04:39:03-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T22:58:25-05:00"
+    "asOf": "2027-01-01T04:39:03-05:00"
   },
   "items": [
     {
@@ -1909,6 +1909,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Subcommittee on Health.",
       "identifier": "H.R. 5665",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-6371-119",
+      "kind": "bill",
+      "title": "No Robot Bosses Act",
+      "date": "2025-12-03",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6371",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on House Administration, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 6371",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,0 +1,75 @@
+{
+  "id": "fl-osceola-2146",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "added",
+      "hash": "41163e159f298ee01247e4b97cb70b20da441f3f1440c599f49fd15f4f180765",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-01-11"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-osceola-2146"
+        },
+        "identifier": {
+          "from": null,
+          "to": "2146"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12097"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Osceola County OnBase Agenda Online"
+        },
+        "summary": {
+          "from": null,
+          "to": "BCC Public Comments Meeting"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "BCC Public Comments Meeting"
+        },
+        "url": {
+          "from": null,
+          "to": "https://docs.osceola.org/OnBaseAgendaOnline/"
+        }
+      }
+    }
+  ]
+}

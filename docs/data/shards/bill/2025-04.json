@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T22:58:25-05:00",
+  "updated": "2027-01-01T04:39:03-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T22:58:25-05:00"
+    "asOf": "2027-01-01T04:39:03-05:00"
   },
   "items": [
     {
@@ -3583,6 +3583,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on Education and Workforce.",
       "identifier": "H.R. 2691",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-2692-119",
+      "kind": "bill",
+      "title": "No Tax Breaks for Union Busting (NTBUB) Act",
+      "date": "2025-04-07",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2692",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on Ways and Means.",
+      "identifier": "H.R. 2692",
       "chamber": "house",
       "documentType": null,
       "tags": [],

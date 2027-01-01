@@ -1,15 +1,33 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T22:58:25-05:00",
+  "updated": "2027-01-01T04:39:03-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T22:58:25-05:00"
+    "asOf": "2027-01-01T04:39:03-05:00"
   },
   "items": [
+    {
+      "id": "hr-9983-119",
+      "kind": "bill",
+      "title": "Lori Jackson-Nicolette Elias Domestic Violence Survivor Protection Act",
+      "date": "2026-07-30",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9983",
+      "source": "Congress.gov",
+      "summary": "Referred to the House Committee on the Judiciary.",
+      "identifier": "H.R. 9983",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
     {
       "id": "hr-9988-119",
       "kind": "bill",
@@ -2099,24 +2117,6 @@
       }
     },
     {
-      "id": "hr-7970-119",
-      "kind": "bill",
-      "title": "STOP Nitazenes Act",
-      "date": "2026-07-21",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7970",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 28 - 21.",
-      "identifier": "H.R. 7970",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-8437-119",
       "kind": "bill",
       "title": "Geo POWER Act",
@@ -2855,24 +2855,6 @@
       }
     },
     {
-      "id": "hr-3108-119",
-      "kind": "bill",
-      "title": "RPM Access Act",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3108",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 39 - 0.",
-      "identifier": "H.R. 3108",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
       "id": "hr-5587-119",
       "kind": "bill",
       "title": "HEATS Act",
@@ -2917,78 +2899,6 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 653.",
       "identifier": "H.R. 9368",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9603-119",
-      "kind": "bill",
-      "title": "Less Bureaucracy, Better International Education Oversight Act",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9603",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.",
-      "identifier": "H.R. 9603",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9609-119",
-      "kind": "bill",
-      "title": "Less Bureaucracy, Better Student Aid Act",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9609",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "identifier": "H.R. 9609",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9610-119",
-      "kind": "bill",
-      "title": "Less Bureaucracy, Better K–12 Education Act",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9610",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
-      "identifier": "H.R. 9610",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-9641-119",
-      "kind": "bill",
-      "title": "Essential Caregivers Act of 2026",
-      "date": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9641",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 38 - 0.",
-      "identifier": "H.R. 9641",
       "chamber": "house",
       "documentType": null,
       "tags": [],

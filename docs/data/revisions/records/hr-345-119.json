@@ -1,0 +1,40 @@
+{
+  "id": "hr-345-119",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "e3c658eb7e051d90dc5f7a3b2f09da27244c40bd93ab8793a06167141caa2ffb",
+      "previousHash": "dae24fd8153bdeb08b171957a74c0a5703e07923bbe1b17e726cd18705f946a7",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2025-07-23",
+          "to": "2026-12-31"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Ordered to be Reported (Amended) by Unanimous Consent.",
+          "to": "Placed on the Union Calendar, Calendar No. 879."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
+    }
+  ]
+}

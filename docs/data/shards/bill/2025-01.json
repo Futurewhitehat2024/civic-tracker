@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T22:58:25-05:00",
+  "updated": "2027-01-01T04:39:03-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T22:58:25-05:00"
+    "asOf": "2027-01-01T04:39:03-05:00"
   },
   "items": [
     {
@@ -1333,6 +1333,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on House Administration, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 535",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-539-119",
+      "kind": "bill",
+      "title": "Chiropractic Medicare Coverage Modernization Act of 2025",
+      "date": "2025-01-16",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/539",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 539",
       "chamber": "house",
       "documentType": null,
       "tags": [],

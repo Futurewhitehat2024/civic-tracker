@@ -156,6 +156,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 6,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "b1740e2c9a338d46345a8a9114214d605c63d539dc75ce1152fc1cfce7f47755",
+      "previousHash": "0d84e03606bd21dbaf1cc8679ef25eec0680b8af32611e21574ab257eb948476",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
+          "to": "FUTURE of Workers Act"
+        }
+      }
     }
   ]
 }

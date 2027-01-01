@@ -181,6 +181,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "843efd31eef35bfef802fd97332d1b55fdf97e75b77b20a5702d4c6db4c3b348",
+      "previousHash": "51c831b08e96a186228c48c7d5b78629c5ee3d9fff0453a57e26a94648d63eaf",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.",
+          "to": "TRUST for Women Veterans Act"
+        }
+      }
     }
   ]
 }

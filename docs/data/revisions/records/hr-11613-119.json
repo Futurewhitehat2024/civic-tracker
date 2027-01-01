@@ -181,6 +181,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "27cd2a3450a8c3482900d43fbf8406e450fa19f8b8f2ab5f76034bf447d6e790",
+      "previousHash": "227b0216cfe349dd8ec8bee2ea74688ff43d555f3d97edd7a6545c487c30d9a4",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.",
+          "to": "Assault Weapons Excise Act"
+        }
+      }
     }
   ]
 }

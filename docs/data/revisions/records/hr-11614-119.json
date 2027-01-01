@@ -181,6 +181,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "54dd19d5fdda3211a1359031f61f6ffd4589583d34f447130e4cd6394e2375a5",
+      "previousHash": "a3fced6996174f3c3d25f2646a846e381440b9f5b7307969fd9c5124db506303",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
+          "to": "National Public Health Act"
+        }
+      }
     }
   ]
 }

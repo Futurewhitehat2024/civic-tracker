@@ -181,6 +181,36 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 7,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "a3d040407960d138af09c1db93aced2cf4c0196455b6d352c7153783f11b5934",
+      "previousHash": "6d8af2ddcac55bf0239d621fc983e446df2c4e30200be0bf2b00d0bc2434f474",
+      "changed": [
+        "jurisdiction",
+        "tags",
+        "title"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        },
+        "title": {
+          "from": "To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.",
+          "to": "FLOAT Act of 2026"
+        }
+      }
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2026-12-31T22:58:25-05:00",
+  "updated": "2027-01-01T04:39:03-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2026-12-31T22:58:25-05:00"
+    "asOf": "2027-01-01T04:39:03-05:00"
   },
   "items": [
     {
@@ -19,24 +19,6 @@
       "source": "Congress.gov",
       "summary": "Subcommittee Hearings Held",
       "identifier": "H.R. 4398",
-      "chamber": "house",
-      "documentType": null,
-      "tags": [],
-      "jurisdiction": {
-        "level": "federal",
-        "state": null,
-        "countyFips": null
-      }
-    },
-    {
-      "id": "hr-5775-119",
-      "kind": "bill",
-      "title": "FCRA Liability Harmonization Act",
-      "date": "2026-06-30",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5775",
-      "source": "Congress.gov",
-      "summary": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 23.",
-      "identifier": "H.R. 5775",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1117,6 +1099,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 9401",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9402-119",
+      "kind": "bill",
+      "title": "Stop Spying Bosses Act",
+      "date": "2026-06-23",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9402",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Oversight and Government Reform, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9402",
       "chamber": "house",
       "documentType": null,
       "tags": [],

@@ -1,0 +1,75 @@
+{
+  "id": "fl-escambia-3215",
+  "revisions": [
+    {
+      "revision": 1,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "added",
+      "hash": "ba158ab9aaafb8839ed176e8ecb6838e60991e75d825ae027523dbafe4566ee1",
+      "previousHash": null,
+      "changed": [
+        "date",
+        "documentType",
+        "id",
+        "identifier",
+        "jurisdiction",
+        "kind",
+        "source",
+        "summary",
+        "tags",
+        "title",
+        "url"
+      ],
+      "fields": {
+        "date": {
+          "from": null,
+          "to": "2027-04-01"
+        },
+        "documentType": {
+          "from": null,
+          "to": "Meeting"
+        },
+        "id": {
+          "from": null,
+          "to": "fl-escambia-3215"
+        },
+        "identifier": {
+          "from": null,
+          "to": "3215"
+        },
+        "jurisdiction": {
+          "from": null,
+          "to": {
+            "level": "county",
+            "state": "FL",
+            "countyFips": "12033"
+          }
+        },
+        "kind": {
+          "from": null,
+          "to": "meeting"
+        },
+        "source": {
+          "from": null,
+          "to": "Escambia County CivicClerk"
+        },
+        "summary": {
+          "from": null,
+          "to": "Community Redevelopment Agency"
+        },
+        "tags": {
+          "from": null,
+          "to": []
+        },
+        "title": {
+          "from": null,
+          "to": "Community Redevelopment Agency"
+        },
+        "url": {
+          "from": null,
+          "to": "https://escambiacofl.portal.civicclerk.com/event/3215"
+        }
+      }
+    }
+  ]
+}

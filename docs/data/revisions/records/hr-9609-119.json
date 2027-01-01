@@ -225,6 +225,41 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 10,
+      "at": "2027-01-01T04:39:03-05:00",
+      "action": "changed",
+      "hash": "19e6ef1dc7bead67a7903734e3157aa583617df774a9aa286fdb905adf7ce0b2",
+      "previousHash": "059977227a08a3219b706f49c4b2103cc09bbcb9231c082c0eef7630f8b8437a",
+      "changed": [
+        "date",
+        "jurisdiction",
+        "summary",
+        "tags"
+      ],
+      "fields": {
+        "date": {
+          "from": "2026-07-15",
+          "to": "2026-12-31"
+        },
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "summary": {
+          "from": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.",
+          "to": "Placed on the Union Calendar, Calendar No. 861."
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
