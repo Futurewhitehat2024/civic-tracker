@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/9691"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "ae35e641d52a9a9f728d8f9952dd97b83bd00586d4bd37e7658573488b24e1f4",
+      "previousHash": "b04aa1a15ad706bd05abedb21fbc513da8e4c505317bcaed7fc7f93e60ec888f",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

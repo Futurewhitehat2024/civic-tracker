@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/house-bill/7106"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "f5833573354b2913085760506ec6eb36571d8192d106591f1f6028e739ac8a77",
+      "previousHash": "9fdeb7ad82f3cd02e7b3a88325e3f54bf722642368365ea755d57e5d9c71d373",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

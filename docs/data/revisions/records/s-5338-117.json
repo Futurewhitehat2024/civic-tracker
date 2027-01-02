@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/senate-bill/5338"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "a1b122a639c73415c5d3788deda3af0afc75c0a3c23310738deebcf22542177c",
+      "previousHash": "644de08de19725497fde92b6da6bc1a9ee1c703b79d54bd32f55b40c198f4a7d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

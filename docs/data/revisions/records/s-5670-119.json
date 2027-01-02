@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/119th-congress/senate-bill/5670"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "1d3e2329d83a5646779b9dc4484496767c567f1ef073baa988c210da389ef93f",
+      "previousHash": "c2282028853c0e61c473d992e553e726eb35102c94d6260ac94f8ba6893f4390",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

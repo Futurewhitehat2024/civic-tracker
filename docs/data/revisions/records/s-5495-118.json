@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/118th-congress/senate-bill/5495"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "3a3775033309844790de464625c6ffb716bfbf72b29a8d1bbb57ec04bdbae7be",
+      "previousHash": "4ac62f637161dfda11aca2e4463238211dae2c53cfc8fde3e334f2afac6d015d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

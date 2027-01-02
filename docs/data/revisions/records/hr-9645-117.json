@@ -56,6 +56,31 @@
           "to": "https://www.congress.gov/bill/117th-congress/house-bill/9645"
         }
       }
+    },
+    {
+      "revision": 2,
+      "at": "2027-01-02T06:42:59-05:00",
+      "action": "changed",
+      "hash": "f962a349f02f4bd1c473f069510027d54ad1049a50bf77f43ed5678dc739dafd",
+      "previousHash": "42dcdffbe588c1326b24f9b4e09431704bc8d056bc6c8a691a7cd9bc7d79cee7",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }
