@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2027-01-01T22:39:30-05:00"
+    "asOf": "2027-01-02T04:00:05-05:00"
   },
   "items": [
     {
@@ -469,6 +469,24 @@
       "source": "Congress.gov",
       "summary": "Referred to the House Committee on the Judiciary.",
       "identifier": "H.R. 10486",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-10491-118",
+      "kind": "bill",
+      "title": "Blue Carbon Protection Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10491",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 10491",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -1631,6 +1649,24 @@
       }
     },
     {
+      "id": "hr-10418-118",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2024",
+      "date": "2024-12-16",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10418",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 10418",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10420-118",
       "kind": "bill",
       "title": "CONSTRUCTS Act of 2024",
@@ -2179,6 +2215,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 5476",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5495-118",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2024",
+      "date": "2024-12-11",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5495",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5495",
       "chamber": "senate",
       "documentType": null,
       "tags": [],

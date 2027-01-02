@@ -1,8 +1,29 @@
 {
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "schemaVersion": "1.1.0",
   "dataset": "counties",
   "items": [
+    {
+      "id": "fl-collier-2855",
+      "kind": "meeting",
+      "title": "Special Magistrate Hearing",
+      "date": "2027-04-02",
+      "url": "https://colliercofl.portal.civicclerk.com/event/2855",
+      "source": "Collier County CivicClerk",
+      "summary": "Special Magistrate",
+      "identifier": "2855",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12021"
+      }
+    },
     {
       "id": "fl-citrus-9205",
       "kind": "meeting",
@@ -6805,6 +6826,27 @@
         "level": "county",
         "state": "FL",
         "countyFips": "12081"
+      }
+    },
+    {
+      "id": "fl-osceola-2232",
+      "kind": "meeting",
+      "title": "Bid Opening",
+      "date": "2027-01-12",
+      "url": "https://docs.osceola.org/OnBaseAgendaOnline/Meetings/ViewMeeting?id=2232&doctype=1",
+      "source": "Osceola County OnBase Agenda Online",
+      "summary": "Bid and Proposal Openings",
+      "identifier": "2232",
+      "chamber": null,
+      "documentType": "Meeting",
+      "commentsCloseOn": null,
+      "effectiveOn": null,
+      "agencies": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "county",
+        "state": "FL",
+        "countyFips": "12097"
       }
     },
     {

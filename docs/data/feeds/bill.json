@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2027-01-01T22:39:30-05:00"
+    "asOf": "2027-01-02T04:00:05-05:00"
   },
   "items": [
     {
@@ -36659,6 +36659,24 @@
       }
     },
     {
+      "id": "s-5670-119",
+      "kind": "bill",
+      "title": "A bill to ensure the prudent obligation of budget authority, and for other purposes.",
+      "date": "2026-09-30",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5670",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Appropriations.",
+      "identifier": "S. 5670",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-5675-119",
       "kind": "bill",
       "title": "Nutrition Continuity for Military Families Act of 2026",
@@ -48997,6 +49015,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate.",
       "identifier": "H.R. 8464",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8467-119",
+      "kind": "bill",
+      "title": "ZOMBIE Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8467",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 8467",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -104177,6 +104213,24 @@
       }
     },
     {
+      "id": "hr-10491-118",
+      "kind": "bill",
+      "title": "Blue Carbon Protection Act",
+      "date": "2024-12-18",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10491",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 10491",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10493-118",
       "kind": "bill",
       "title": "SHIPS for America Act of 2024",
@@ -105329,6 +105383,24 @@
       }
     },
     {
+      "id": "hr-10418-118",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2024",
+      "date": "2024-12-16",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/10418",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 10418",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "hr-10420-118",
       "kind": "bill",
       "title": "CONSTRUCTS Act of 2024",
@@ -105877,6 +105949,24 @@
       "source": "Congress.gov",
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 5476",
+      "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5495-118",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2024",
+      "date": "2024-12-11",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5495",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5495",
       "chamber": "senate",
       "documentType": null,
       "tags": [],
@@ -117002,6 +117092,24 @@
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 3690",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7106-118",
+      "kind": "bill",
+      "title": "National Oceans and Coastal Security Improvements Act of 2024",
+      "date": "2024-01-29",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7106",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 7106",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
@@ -135371,6 +135479,24 @@
       }
     },
     {
+      "id": "hr-9691-117",
+      "kind": "bill",
+      "title": "Justice For Journalists Act",
+      "date": "2022-12-23",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9691",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9691",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
       "id": "s-3873-117",
       "kind": "bill",
       "title": "A bill to designate the outdoor amphitheater at the Blue Ridge Music Center in Galax, Virginia, as the \"Rock Boucher Amphitheater\".",
@@ -135434,6 +135560,42 @@
       "summary": "Referred to the Committee on Education and Labor, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 9689",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9645-117",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2022",
+      "date": "2022-12-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9645",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9645",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5338-117",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2022",
+      "date": "2022-12-21",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/5338",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5338",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

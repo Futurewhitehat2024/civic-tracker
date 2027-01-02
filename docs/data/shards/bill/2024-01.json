@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2027-01-01T22:39:30-05:00"
+    "asOf": "2027-01-02T04:00:05-05:00"
   },
   "items": [
     {
@@ -128,6 +128,24 @@
       "summary": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
       "identifier": "S. 3690",
       "chamber": "senate",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-7106-118",
+      "kind": "bill",
+      "title": "National Oceans and Coastal Security Improvements Act of 2024",
+      "date": "2024-01-29",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7106",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 7106",
+      "chamber": "house",
       "documentType": null,
       "tags": [],
       "jurisdiction": {

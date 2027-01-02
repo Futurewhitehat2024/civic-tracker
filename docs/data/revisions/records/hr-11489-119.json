@@ -255,6 +255,31 @@
           "to": null
         }
       }
+    },
+    {
+      "revision": 11,
+      "at": "2027-01-02T04:00:05-05:00",
+      "action": "changed",
+      "hash": "6455f02d7dd776608469ebdd7eed2bee35fd019f697ba38991170aa360f968c4",
+      "previousHash": "ae71091caaad4908d5298d3587b3deee3730cf40bc0e14ff39dd6bf3b1b7ac4d",
+      "changed": [
+        "jurisdiction",
+        "tags"
+      ],
+      "fields": {
+        "jurisdiction": {
+          "from": {
+            "level": "federal",
+            "state": null,
+            "countyFips": null
+          },
+          "to": null
+        },
+        "tags": {
+          "from": [],
+          "to": null
+        }
+      }
     }
   ]
 }

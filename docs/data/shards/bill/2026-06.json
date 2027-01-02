@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2027-01-01T22:39:30-05:00"
+    "asOf": "2027-01-02T04:00:05-05:00"
   },
   "items": [
     {
@@ -1837,6 +1837,24 @@
       "source": "Congress.gov",
       "summary": "Received in the Senate.",
       "identifier": "H.R. 8464",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-8467-119",
+      "kind": "bill",
+      "title": "ZOMBIE Act",
+      "date": "2026-06-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8467",
+      "source": "Congress.gov",
+      "summary": "Received in the Senate.",
+      "identifier": "H.R. 8467",
       "chamber": "house",
       "documentType": null,
       "tags": [],

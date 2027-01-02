@@ -1,13 +1,13 @@
 {
   "schema": "govwatcher.feed.v1",
   "kind": "bill",
-  "updated": "2027-01-01T22:39:30-05:00",
+  "updated": "2027-01-02T04:00:05-05:00",
   "source": {
     "id": "congress-bills",
     "name": "Congress.gov bills",
     "attribution": "Congress.gov, Library of Congress",
     "termsUrl": "https://www.congress.gov/help/using-data-offsite",
-    "asOf": "2027-01-01T22:39:30-05:00"
+    "asOf": "2027-01-02T04:00:05-05:00"
   },
   "items": [
     {
@@ -37,6 +37,24 @@
       "source": "Congress.gov",
       "summary": "Placed on the Union Calendar, Calendar No. 509.",
       "identifier": "H.R. 4130",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9691-117",
+      "kind": "bill",
+      "title": "Justice For Journalists Act",
+      "date": "2022-12-23",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9691",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9691",
       "chamber": "house",
       "documentType": null,
       "tags": [],
@@ -110,6 +128,42 @@
       "summary": "Referred to the Committee on Education and Labor, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "identifier": "H.R. 9689",
       "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "hr-9645-117",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2022",
+      "date": "2022-12-21",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9645",
+      "source": "Congress.gov",
+      "summary": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "identifier": "H.R. 9645",
+      "chamber": "house",
+      "documentType": null,
+      "tags": [],
+      "jurisdiction": {
+        "level": "federal",
+        "state": null,
+        "countyFips": null
+      }
+    },
+    {
+      "id": "s-5338-117",
+      "kind": "bill",
+      "title": "Healthy Climate and Family Security Act of 2022",
+      "date": "2022-12-21",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/5338",
+      "source": "Congress.gov",
+      "summary": "Read twice and referred to the Committee on Finance.",
+      "identifier": "S. 5338",
+      "chamber": "senate",
       "documentType": null,
       "tags": [],
       "jurisdiction": {
